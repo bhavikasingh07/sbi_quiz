@@ -1,0 +1,1412 @@
+[
+{
+"id": "c37-q101",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Project Pratham",
+"level": 2,
+"type": "direct",
+"q": "Which project has been launched by the Bank for SME Revamp and for a relook at all processes and formats in line with emerging market conditions?",
+"options": [
+"Project Pratham",
+"Project Lakshya",
+"Project Vijay",
+"Project Shikhar"
+],
+"answer": 0,
+"explain": "The source opens: 'Project Pratham has been launched by the Bank for SME Revamp and to have a relook at all the processes and formats in line with emerging market conditions.' Under it the revised process flow with Business Rule Engine (BRE) is implemented for MSME loans specified products for NTB, ETB, NTC and ETC customers as well as for Renewals.",
+"why": [
+"Correct - Project Pratham is the SME Revamp project under which the revised BRE process flow was implemented.",
+"Project Lakshya is not the name given in this source for the SME revamp.",
+"Project Vijay is not mentioned in the source.",
+"Project Shikhar is not mentioned in the source."
+],
+"trick": "PRATHAM = 'first' -> the FIRST step of the SME revamp journey (BRE).",
+"takeaway": "PROJECT PRATHAM = SME Revamp; revised process flow with BRE for MSME specified products for ALL customer types - NTB, ETB, NTC, ETC and RENEWALS; objective = reduce TAT of processing and increase productivity of processing officers; covers credit process from SOURCING stage to SANCTION.",
+"src": "pp. 633-647",
+"retest": {
+"q": "The revised Pratham loan journey covers the credit process from which stage to which stage?",
+"options": [
+"Sourcing stage to Sanction",
+"Sanction to Disbursement",
+"Disbursement to Review",
+"Appraisal to Documentation"
+],
+"answer": 0,
+"explain": "The revised process flow / loan journey involves the credit process from sourcing stage to Sanction, with the objective of reducing TAT."
+}
+},
+{
+"id": "c37-q102",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "BRE definition and coverage",
+"level": 1,
+"type": "direct",
+"q": "Business Rule Engine (BRE) is a composite acquisition scorecard model for the SME portfolio up to what limit?",
+"options": [
+"Rs. 100.00 lakhs",
+"Rs. 200.00 lakhs",
+"Rs. 500.00 lakhs",
+"Rs. 1000.00 lakhs"
+],
+"answer": 2,
+"explain": "Point 1 of the source states: 'Business Rule Engine (BRE) is a composite acquisition scorecard model for SME portfolio up to Rs. 500.00 lakhs.' Point 3 adds that as of now loans under the Bank's usual credit dispensation up to Rs. 500.00 lakhs can be processed under BRE.",
+"why": [
+"Rs. 100.00 lakhs is only the MUDRA/small journey region, not the BRE ceiling.",
+"Rs. 200.00 lakhs is not the figure given.",
+"Correct - BRE is a composite acquisition scorecard model for the SME portfolio up to Rs. 500.00 lakhs (Rs. 5 crores).",
+"Rs. 1000.00 lakhs (Rs. 10 crore) exceeds the stated BRE ceiling."
+],
+"trick": "BRE stops at 5 CRORE = 500 LAKHS - the same ceiling as the top BRE journey.",
+"takeaway": "BRE = composite acquisition SCORECARD model for SME portfolio up to Rs. 500.00 LAKHS (Rs. 5 crore); CASH CREDIT, TERM LOAN, LC and BG facilities can all be assessed under BRE.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q103",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Functions of BRE",
+"level": 2,
+"type": "conceptual",
+"q": "BRE carries out three functions. Which of the following correctly lists them?",
+"options": [
+"Sourcing, Documentation and Disbursement",
+"Rating, Inspection and Renewal",
+"Rating, Pricing and Disbursement",
+"Rating, Decisioning and Computation of CC limit"
+],
+"answer": 3,
+"explain": "Point 2 of the source: 'BRE will carry out three functions viz Rating, Decisioning and Computation of CC limit.' BRE rating replaces the existing CUE rating, BRE conveys Go/No-Go decisions through digitally fetched data models, and BRE computes the CC limit in the case of brownfield units along with a rating and Go/No-Go decision.",
+"why": [
+"Sourcing, documentation and disbursement are not the BRE functions listed.",
+"Inspection and renewal are not BRE functions.",
+"BRE's mapping with CUE/CRA is expressly NOT to be referred to for pricing of loans.",
+"Correct - the three BRE functions are Rating, Decisioning (Go/No-Go) and Computation of CC limit."
+],
+"trick": "R-D-C: Rate it, Decide it, Compute the CC.",
+"takeaway": "BRE's THREE functions: (1) RATING - replaces existing CUE rating; (2) DECISIONING - Go/No-Go through digitally fetched data models; (3) COMPUTATION OF CC LIMIT - for BROWNFIELD units only, along with rating and Go/No-Go decision.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q104",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Types of BRE journeys",
+"level": 2,
+"type": "numerical",
+"q": "Which of the following is NOT one of the three types of journeys envisaged in BRE?",
+"options": [
+"Loans up to Rs. 10.00 lakhs (MUDRA)",
+"Loans above Rs. 5.00 crores to Rs. 10.00 crores",
+"Loans above Rs. 10.00 lakhs to Rs. 50.00 lakhs",
+"Loans above Rs. 50.00 lakhs to Rs. 5.00 crores"
+],
+"answer": 1,
+"explain": "Point 5 lists exactly three journeys: (i) Loans up to Rs. 10.00 lakhs (MUDRA); (ii) Loans above Rs. 10.00 lakhs to Rs. 50.00 lakhs; (iii) Loans above Rs. 50.00 lakhs to Rs. 5.00 crores. There is no journey above Rs. 5.00 crores because BRE covers the SME portfolio only up to Rs. 500.00 lakhs.",
+"why": [
+"Loans up to Rs. 10.00 lakhs is the MUDRA journey - it is listed.",
+"Correct - there is no BRE journey above Rs. 5.00 crores; BRE stops at Rs. 500.00 lakhs.",
+"Above Rs. 10.00 lakhs to Rs. 50.00 lakhs is the second journey - it is listed.",
+"Above Rs. 50.00 lakhs to Rs. 5.00 crores is the third journey - it is listed."
+],
+"trick": "Three journeys: 10 lakh -> 50 lakh -> 5 crore. Nothing beyond 5 crore.",
+"takeaway": "BRE JOURNEYS: (i) up to Rs. 10.00 LAKHS = MUDRA; (ii) above Rs. 10.00 lakhs to Rs. 50.00 LAKHS; (iii) above Rs. 50.00 lakhs to Rs. 5.00 CRORES. Front end = Contactless Lending Platform (CLP).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q105",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Pre-requisites for sanction",
+"level": 3,
+"type": "eligibility",
+"q": "What are the pre-requisites to be checked in CBS (mandatory) for sanction of loans through the BRE process?",
+"options": [
+"Aadhaar, Voter ID and ration card",
+"Udyam number, GST number and IEC code",
+"PAN, Mobile Number and email id",
+"CIBIL report, ITR and balance sheet"
+],
+"answer": 2,
+"explain": "Point 7 states the pre-requisites for sanction of loans through BRE: 'PAN, Mobile Number and email id to be checked in CBS (mandatory) and the same to be used in CLP journey.' The branch user must also ensure that the customer has enabled API access in the GST portal; detailed instructions and a video on enabling API access are available on the CLP platform.",
+"why": [
+"Aadhaar, voter ID and ration card are not the three mandatory CBS checks specified.",
+"Udyam, GST number and IEC are not listed as the CBS pre-requisites.",
+"Correct - PAN, Mobile Number and email id must be checked in CBS (mandatory) and the same used in the CLP journey.",
+"These are inputs that BRE digitally fetches; they are not the CBS pre-requisite trio."
+],
+"trick": "PME in CBS - PAN, Mobile, Email - then switch on GST API.",
+"takeaway": "BRE PRE-REQUISITES: PAN + MOBILE NUMBER + EMAIL ID checked in CBS (MANDATORY) and the SAME used in the CLP journey; branch user must ensure customer has enabled API ACCESS in the GST PORTAL (instructions and video available on CLP platform).",
+"src": "pp. 633-647",
+"retest": {
+"q": "On which URL can branch users / RMs apply for MSME loans on behalf of customers through the Partner Interface / Assisted Journey?",
+"options": [
+"https://www.psbloansin59minutes.com/banker",
+"https://www.sbiloans.com/msme",
+"https://www.udyamregistration.gov.in",
+"https://www.contactlesslending.in"
+],
+"answer": 0,
+"explain": "The Branch User / RM Assisted CLP Journey (ETB/NTB) is run on https://www.psbloansin59minutes.com/banker through the Partner Interface / Assisted Journey. It was developed to help non-tech-savvy borrowers, whereby the entire loan process can be managed by the branch user on behalf of the customer."
+}
+},
+{
+"id": "c37-q106",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "BRE rating",
+"level": 3,
+"type": "conceptual",
+"q": "BRE rating is awarded on which scale and on what basis?",
+"options": [
+"BRE-1 to BRE-10, based on probability of default (PD) values",
+"BRE-1 to BRE-8, based on the CIBIL score",
+"BRE-1 to BRE-15, based on turnover",
+"BRE-1 to BRE-16, based on the Hunter Score"
+],
+"answer": 0,
+"explain": "Point 8 states: 'BRE rating viz BRE-1 to BRE-10 is awarded to the entity based on the probability of default (PD) values. No need to carry out any other internal rating for the loans processed through BRE.' Point 15 adds that for loans above Rs. 50.00 lakhs and up to Rs. 5.00 crores processed in BRE, CUE rating need not be worked out and validation of BRE rating is not required as the process is automated.",
+"why": [
+"Correct - BRE-1 to BRE-10, awarded on probability of default (PD) values; no other internal rating is needed.",
+"BRE-8 is the hurdle rate, not the end of the scale.",
+"CUE/CRA scales run to 15; the BRE scale stops at 10.",
+"The Hunter Score is a gating parameter, not the basis of the BRE grade."
+],
+"trick": "TEN BRE grades from PD - and no second rating needed.",
+"takeaway": "BRE RATING = BRE-1 to BRE-10 based on PROBABILITY OF DEFAULT (PD); NO other internal rating needed; for loans ABOVE Rs. 50 LAKHS up to Rs. 5 CRORES, CUE rating need NOT be worked out and VALIDATION of BRE rating is NOT required (process is automated).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q107",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Collateral security grid",
+"level": 3,
+"type": "numerical",
+"q": "For non-CGTMSE covered MSME loans sanctioned through BRE, what is the minimum collateral requirement for a unit rated BRE 4-6?",
+"options": [
+"20% of the loan amount",
+"25% of the loan amount",
+"35% of the loan amount",
+"50% of the loan amount"
+],
+"answer": 2,
+"explain": "The grid-based collateral requirement for all MSME loans (Manufacturing, Services and Trading) is: BRE 1-3 -> 20% of the loan amount; BRE 4-6 -> 35% of the loan amount; BRE 7 and above -> 50% of the loan amount. Collateral requirement is based on BRE rating for Non-CGTMSE covered loans.",
+"why": [
+"20% applies to BRE 1-3, the best rated band.",
+"25% does not appear in the collateral grid.",
+"Correct - BRE 4-6 attracts a minimum collateral of 35% of the loan amount.",
+"50% applies to BRE 7 and above."
+],
+"trick": "20-35-50 climbing with the grade: 1-3, 4-6, 7+.",
+"takeaway": "BRE COLLATERAL GRID (non-CGTMSE, all MSME - Manufacturing/Services/Trading): BRE 1-3 = 20%; BRE 4-6 = 35%; BRE 7 and above = 50% of the loan amount.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q108",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Collateral security grid",
+"level": 3,
+"type": "situation",
+"q": "A trading unit rated BRE 8 is sanctioned a BRE loan without CGTMSE cover. What is the minimum collateral to be obtained?",
+"options": [
+"20% of the loan amount",
+"35% of the loan amount",
+"45% of the loan amount",
+"50% of the loan amount"
+],
+"answer": 3,
+"explain": "BRE 8 falls in the band 'BRE 7 and above', for which the grid prescribes a minimum collateral requirement of 50% of the loan amount. The grid applies uniformly to all MSME loans - Manufacturing, Services and Trading - where the loan is not covered by CGTMSE.",
+"why": [
+"20% is for BRE 1-3 only.",
+"35% is for BRE 4-6 only.",
+"45% does not appear anywhere in the grid.",
+"Correct - BRE 7 and above requires 50% of the loan amount as minimum collateral."
+],
+"trick": "BRE 7 and above = HALF the loan as collateral.",
+"takeaway": "Collateral is driven by BRE RATING only for NON-CGTMSE covered loans: 1-3 = 20%, 4-6 = 35%, 7 AND ABOVE = 50%; the grid is the same for MANUFACTURING, SERVICES and TRADING.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q109",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "No Go decision",
+"level": 3,
+"type": "eligibility",
+"q": "An applicant gets a 'No Go' decision in BRE. For how long is the entity ineligible for any credit facility in the Bank, and what happens thereafter?",
+"options": [
+"3 months; thereafter the branch may sanction outside BRE",
+"6 months; thereafter any lead must be routed through BRE only, with no deviation permitted",
+"6 months; thereafter the proposal may be considered by the next higher authority outside BRE",
+"12 months; thereafter a fresh CUE rating must be obtained"
+],
+"answer": 1,
+"explain": "Point 11 states: 'Applicant/Entity who got No Go decision in BRE is not eligible for any credit facility in the Bank for a period of 6 months. After 6 months, if the Branch wish to consider extending any credit facility, the lead shall be routed through BRE only. No deviation is permitted in this regard.'",
+"why": [
+"The cooling period is 6 months, not 3, and the lead cannot be taken outside BRE.",
+"Correct - 6 months of ineligibility, after which the lead must again be routed through BRE only; no deviation is permitted.",
+"Routing outside BRE is expressly barred - no deviation is permitted.",
+"The period is 6 months and no fresh CUE rating is prescribed."
+],
+"trick": "NO GO = NO credit for 6 months, and the only road back is through BRE again.",
+"takeaway": "BRE 'NO GO' -> entity NOT eligible for ANY credit facility in the Bank for 6 MONTHS; after 6 months the lead shall be routed through BRE ONLY - NO DEVIATION permitted.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q110",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Hurdle rate",
+"level": 3,
+"type": "direct",
+"q": "What is the BRE hurdle rate applicable for all loans processed under the BRE model?",
+"options": [
+"BRE-4",
+"BRE-6",
+"BRE-8",
+"BRE-10"
+],
+"answer": 2,
+"explain": "Point 14 states: 'BRE Hurdle rate of BRE-8 will be applicable for all loans that will be processed under BRE model.' The BRE scale itself runs from BRE-1 (best) to BRE-10.",
+"why": [
+"BRE-4 is within the 35% collateral band, not the hurdle rate.",
+"BRE-6 is the top of the band eligible for enhancement relaxations, not the hurdle rate.",
+"Correct - the BRE hurdle rate is BRE-8 for all loans processed under the BRE model.",
+"BRE-10 is the worst grade on the scale, not the hurdle."
+],
+"trick": "Hurdle is EIGHT - like the figure 8 you must not fall below.",
+"takeaway": "BRE HURDLE RATE = BRE-8 for ALL loans processed under BRE; scale is BRE-1 to BRE-10 based on PD; enhancement relaxations are available only to units rated BRE 1 to 6.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q111",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Gating parameters",
+"level": 4,
+"type": "numerical",
+"q": "Under the BRE gating parameters, what are the criteria for the CIBIL Consumer Bureau Score (proprietor/individuals/directors/partners) and the CIBIL Commercial MSME Rank (borrowing unit)?",
+"options": [
+"Score >= 651 and CMR <= 6",
+"Score >= 700 and CMR <= 4",
+"Score >= 651 and CMR <= 8",
+"Score >= 600 and CMR <= 6"
+],
+"answer": 0,
+"explain": "The BRE gating parameters table prescribes: CIBIL Consumer Bureau Score (Proprietor/Individuals/Directors/Partners) >= 651; CIBIL Commercial MSME Rank (Borrowing Unit) CMR <= 6.",
+"why": [
+"Correct - the gating criteria are CIBIL Consumer Bureau Score >= 651 and CIBIL Commercial MSME Rank CMR <= 6.",
+"700 and CMR 4 are not the figures in the gating table.",
+"The CMR cut-off is 6, not 8.",
+"The consumer score cut-off is 651, not 600."
+],
+"trick": "651 and 6 - remember 'six-five-one, CMR six'.",
+"takeaway": "BRE GATING: CIBIL Consumer Bureau Score >= 651; CIBIL Commercial MSME RANK CMR <= 6; Hunter Score (Experian) > 899; Maximum DPDs last 3 months = 59 DAYS for both consumer and commercial bureau; presence of delinquent accounts (consumer and commercial) = YES.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q112",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Gating parameters",
+"level": 4,
+"type": "rapidfire",
+"q": "In the BRE gating parameters, the Hunter Score (Experian) criterion and the maximum DPDs allowed in the last 3 months are respectively:",
+"options": [
+"> 650 and 30 days",
+"> 750 and 90 days",
+"> 899 and 59 days",
+"> 899 and 89 days"
+],
+"answer": 2,
+"explain": "The gating parameters table prescribes a Hunter Score (Experian) of > 899, and Maximum DPDs Allowed (Last 3 Months) of 59 days - both for the proprietor/individual(s)/partner(s)/promoter(s)/guarantor(s) on the consumer bureau and for the commercial bureau.",
+"why": [
+"650 and 30 days are not the gating figures.",
+"750 and 90 days are not the gating figures.",
+"Correct - Hunter Score (Experian) > 899 and maximum DPDs allowed in the last 3 months = 59 days.",
+"The Hunter Score is right but the DPD cap is 59 days, not 89 days."
+],
+"trick": "Hunter must clear 899; DPD must stay under 60 - i.e. 59 days.",
+"takeaway": "BRE gating: HUNTER SCORE (Experian) > 899; MAX DPDs (last 3 months) = 59 DAYS on BOTH the Consumer Bureau (proprietor/individual/partner/promoter/guarantor) and the Commercial Bureau; presence of delinquent accounts on either bureau = YES.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q113",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Brownfield vs greenfield",
+"level": 3,
+"type": "difference",
+"q": "Which statement correctly describes limit computation under BRE?",
+"options": [
+"BRE computes the CC/OD limit for brownfield units only; Term Loan, LC/BG and credit facilities for greenfield units are assessed outside/manually",
+"BRE computes CC, Term Loan and NFB limits for both brownfield and greenfield units",
+"BRE computes Term Loan limits only, while CC limits are assessed manually",
+"BRE computes limits for greenfield units only, brownfield units being handled manually"
+],
+"answer": 0,
+"explain": "Points 10, 19 and 21 state that BRE will compute the CC limit for brownfield units only. Term Loan / LC / BG and CC limit for greenfield units need to be assessed by the processing officers using appropriate Annexures built in PDM (appraisal format in LLMS up to Rs. 50 lac) and DDS-Pratham Digital Memo (DDS-PDM for limits above Rs. 50 lac). Credit facilities for greenfield units have to be processed outside BRE. The limit calculation table shows 'System computed: Yes' only for Cash Credit (brownfield); Term Loan and NFB are RM-led assessments.",
+"why": [
+"Correct - only the brownfield CC/OD limit is system computed; TL, NFB and all greenfield facilities are assessed manually/outside BRE.",
+"BRE does not compute TL or NFB limits, and greenfield proposals go outside BRE.",
+"The reverse is true - CC (brownfield) is system computed and TL is RM-led.",
+"Greenfield proposals are expressly to be processed outside BRE."
+],
+"trick": "Only the BROWN CC is computed by the machine; everything GREEN is manual.",
+"takeaway": "BRE computes CC/OD limit for BROWNFIELD units ONLY (System computed = YES); TERM LOAN and NFB (LC/BG) = RM-led manual assessment; GREENFIELD proposals processed OUTSIDE BRE; manual annexures - PDM appraisal format in LLMS UP TO Rs. 50 LAC, DDS-Pratham Digital Memo (DDS-PDM) for limits ABOVE Rs. 50 LAC.",
+"src": "pp. 633-647",
+"retest": {
+"q": "All eligible loans must mandatorily be processed through BRE except which proposals, and what must be recorded when BRE cannot be used?",
+"options": [
+"Except renewals; the reason is recorded in the inspection report",
+"Except greenfield proposals; the reasons for not processing through BRE must be incorporated in the proposal as a template item",
+"Except CGTMSE covered loans; no recording is needed",
+"Except loans below Rs. 10 lakhs; the reason is advised to the controller separately"
+],
+"answer": 1,
+"explain": "Operating functionaries are advised to process all eligible loans mandatorily through BRE only except greenfield proposals. Wherever loans cannot be processed through BRE, the reasons must be incorporated in the proposal as a template item to enable the Sanctioning Authority to take an informed decision."
+}
+},
+{
+"id": "c37-q114",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Limit computation basis",
+"level": 4,
+"type": "application",
+"q": "On what basis does BRE compute the limit for a brownfield unit?",
+"options": [
+"On the audited balance sheet net worth of the last 3 years",
+"On the drawing power as per the latest stock statement",
+"On 20% of the accepted projected turnover without any growth adjustment",
+"On the Projected Annual Turnover after applying an incremental growth rate over the previous 12 months sales/revenue as per GST return, with ITR sales used where GST is not applicable/available"
+],
+"answer": 3,
+"explain": "Point 20 states: 'Limit computation will be done by BRE based on Projected Annual Turnover after applying incremental growth rate over the previous 12 months sales/revenue as per GST return. ITR sales will be used in case GST is not applicable/available.' The limit calculation table confirms the Cash Credit assessment basis is 'GST / Revenue or Sale as per ITRs'.",
+"why": [
+"Net worth of the last 3 years is not the stated basis.",
+"Drawing power from the stock statement is a post-sanction monitoring tool, not the BRE assessment basis.",
+"No flat 20% without growth adjustment is prescribed; the growth rate is applied to the previous 12 months' sales.",
+"Correct - Projected Annual Turnover after applying an incremental growth rate over the previous 12 months' sales/revenue as per GST return; ITR sales where GST is not applicable/available."
+],
+"trick": "GST first, ITR only as the fallback; growth applied on the last 12 months' sales.",
+"takeaway": "BRE limit computation = PROJECTED ANNUAL TURNOVER after an INCREMENTAL GROWTH RATE on the PREVIOUS 12 MONTHS sales/revenue as per GST RETURN; ITR sales used only if GST is NOT applicable/available; CC methodology = 'as per Projected Annual turnover', TL = D/E, DSCR etc., NFB = extant norms.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q115",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Staff accountability",
+"level": 4,
+"type": "exception",
+"q": "For BRE processed loans, staff accountability will NOT be examined for certain activities. Which of the following WILL still attract staff accountability?",
+"options": [
+"Verification of IT returns",
+"Verification of GST returns",
+"Title investigation and valuation of security",
+"BRE assessed CC/OD limit for brown field units"
+],
+"answer": 2,
+"explain": "Point 16 exempts four activities from staff accountability because the data is validated and pre-fetched from the GST site, Credit Bureau, ITR and account statement analysis: (a) verification of IT returns, (b) verification of GST returns, (c) carrying out due diligence checks (auto-fetch enabled checks only) and (d) BRE assessed CC/OD limit for brown field units. Point 17 confirms that staff accountability remains applicable for all manual due diligence checks, project viability evaluation, title investigation, valuation, field inspection and manual assessment of limit.",
+"why": [
+"Verification of IT returns is expressly exempted from staff accountability.",
+"Verification of GST returns is expressly exempted from staff accountability.",
+"Correct - title investigation and valuation are manual activities, so staff accountability continues to apply.",
+"The BRE assessed CC/OD limit for brownfield units is expressly exempted."
+],
+"trick": "Machine-fetched = no accountability; hand-done = full accountability.",
+"takeaway": "NO staff accountability (data auto-fetched/validated): verification of IT RETURNS, GST RETURNS, AUTO-FETCH due diligence checks, BRE-ASSESSED CC/OD limit for BROWNFIELD units. ACCOUNTABILITY CONTINUES for: all MANUAL due diligence, PROJECT VIABILITY evaluation, TITLE INVESTIGATION, VALUATION, FIELD INSPECTION and MANUAL assessment of limit.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Which manual due diligence investigations are required only for collateralized loans, rather than for all loans?",
+"options": [
+"KYC checks and ECGC caution list",
+"Pre-sanction field visit and Central Fraud Registry check",
+"Title investigation report and valuation report",
+"EPFO site check and IBG Defaulters List check"
+],
+"answer": 2,
+"explain": "The manual due diligence table shows that the manual due diligence checks (KYC, ECGC caution list, Central Fraud Registry, EPFO site, IBG List, quotations/estimates, opinion reports, CMA verification with ABS) and the pre-sanction field visit apply to ALL loans, while the Title investigation report (legal clearance of security) and the Valuation report (valuing the security) are applicable only for COLLATERALIZED loans."
+}
+},
+{
+"id": "c37-q116",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Stock statement and inspection periodicity",
+"level": 4,
+"type": "application",
+"q": "For a loan of Rs. 50 lac to Rs. 5 crore with a CUE/CRA rating of 9 and below, what is the prescribed stock statement periodicity?",
+"options": [
+"Quarterly",
+"Monthly",
+"Bi-monthly",
+"Half yearly"
+],
+"answer": 1,
+"explain": "The stock statement grid prescribes for Rs. 50 lac to Rs. 5 crore: CUE/CRA 1-8 -> Bi-Monthly; CUE/CRA 9 and below -> Monthly. For Rs. 5 crore to Rs. 50 crore the stock statement is Monthly for both rating bands.",
+"why": [
+"Quarterly applies only to loans up to Rs. 10 lac.",
+"Correct - for Rs. 50 lac to Rs. 5 crore with CUE/CRA 9 and below, the stock statement is required Monthly.",
+"Bi-monthly applies to Rs. 10 lac - 50 lac, and to Rs. 50 lac - 5 crore where CUE/CRA is 1-8.",
+"Half yearly is an inspection periodicity, not a stock statement periodicity."
+],
+"trick": "Worse rating -> shorter interval. 9 and below in the 50L-5Cr slab = every month.",
+"takeaway": "STOCK STATEMENT: up to Rs. 10 LAC = QUARTERLY (both bands); Rs. 10-50 LAC = BI-MONTHLY (both bands); Rs. 50 LAC-5 CRORE = BI-MONTHLY if CUE/CRA 1-8, MONTHLY if 9 and below; Rs. 5-50 CRORE = MONTHLY for both. Rating bands up to Rs. 50 lac are set by CUE LITE 1-8/score 70 and above vs CUE LITE 9 and below/score below 70.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q117",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Inspection periodicity",
+"level": 3,
+"type": "direct",
+"q": "For loans up to Rs. 10 lac, what is the prescribed inspection arrangement?",
+"options": [
+"Yearly by a Bank Official and Quarterly by an SBOSS representative",
+"Monthly by a Bank Official only",
+"Half yearly by a Bank Official and Yearly by an SBOSS representative",
+"Quarterly by a Bank Official only"
+],
+"answer": 0,
+"explain": "The inspection grid prescribes for loans up to Rs. 10 lac: 'Yearly by Bank Official and Quarterly by SBOSS representative' - the same for both the CUE Lite 1-8/score 70-and-above band and the CUE Lite 9-and-below/score-below-70 band.",
+"why": [
+"Correct - up to Rs. 10 lac: yearly by a Bank Official plus quarterly by an SBOSS representative.",
+"Monthly inspection applies to the Rs. 50 lac - 50 crore slabs rated CUE/CRA 9 and below.",
+"Half yearly is prescribed for Rs. 10 lac - 50 lac where CUE Lite is 9 and below.",
+"Quarterly by a Bank Official applies to Rs. 50 lac - 50 crore rated CUE/CRA 1-8."
+],
+"trick": "Small loans: Bank once a year, SBOSS every quarter.",
+"takeaway": "INSPECTION: up to Rs. 10 LAC = YEARLY by Bank Official + QUARTERLY by SBOSS; Rs. 10-50 LAC = YEARLY (CUE Lite 1-8/score 70+) or HALF YEARLY (CUE Lite 9 and below), plus QUARTERLY by SBOSS; Rs. 50 LAC-5 CRORE and Rs. 5-50 CRORE = QUARTERLY if CUE/CRA 1-8, MONTHLY if 9 and below.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q118",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Enhancement in BRE computed limit",
+"level": 5,
+"type": "case",
+"q": "For a unit rated BRE 1 to 6 with a limit above Rs. 10 lacs to Rs. 50 lacs, the proposed enhancement in estimated sales/turnover beyond the normal cap and the approving authority are:",
+"options": [
+"Increase up to 25%, approved by minimum RCC",
+"Increase up to 15%, approved by minimum RCC",
+"Increase up to 25%, approved by the Branch Manager",
+"Increase up to 40%, approved by minimum RCC"
+],
+"answer": 0,
+"explain": "For limits above Rs. 10 lacs to Rs. 50 lacs the existing guideline was 'no deviation irrespective of BRE rating'; the approved structure now permits an increase up to 25% in estimated sales/turnover for units with BRE Rating 1 to 6, with a minimum RCC as the approving authority. For limits above Rs. 50 lacs to Rs. 5 crores the existing guideline of 'increase up to 15%' has likewise been raised to 'increase up to 25%' with minimum RCC approving. Both relaxations apply only to genuine cases with due justification where projected sales exceed the 15% cap.",
+"why": [
+"Correct - increase up to 25% in estimated sales/turnover for BRE 1 to 6 units, approved by minimum RCC.",
+"15% was the existing guideline for the Rs. 50 lacs - 5 crores bracket, not the enhanced figure.",
+"The approving authority is minimum RCC, not the Branch Manager.",
+"40% is the existing cap on need-based limit enhancement for BRE 1-3 units, not the sales/turnover relaxation."
+],
+"trick": "Projected sales beyond the 15% cap -> allowed up to 25%, and only RCC and above can bless it.",
+"takeaway": "RELAXATION in PROJECTED SALES beyond the 15% cap (units rated BRE 1 to 6, genuine cases with justification): limits above Rs. 10-50 LACS - existing 'NO DEVIATION irrespective of BRE rating' -> INCREASE UP TO 25%; limits above Rs. 50 LACS-5 CRORES - existing 'up to 15%' -> UP TO 25%. Approving authority in BOTH = MINIMUM RCC.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q119",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Enhancement over existing cap",
+"level": 5,
+"type": "numerical",
+"q": "For limits above Rs. 10 lacs to Rs. 50 lacs, what were the existing caps on need-based enhancement for BRE rating 1-3 and 4-6, and to what level can these now be increased?",
+"options": [
+"30% and 15%, increased up to 50%",
+"40% and 20%, increased up to 60%",
+"40% and 20%, increased up to 100%",
+"20% and 10%, increased up to 100%"
+],
+"answer": 2,
+"explain": "For limits above Rs. 10 lacs to Rs. 50 lacs the existing caps were 40% for BRE Rating 1 to 3 and 20% for BRE Rating 4 to 6; the approved structure permits increasing the need-based enhancement up to 100% for units rated BRE 1 to 6, with minimum RCC as approving authority. For limits above Rs. 50 lacs to Rs. 5 crores the existing caps are 30% (BRE 1-3) and 15% (BRE 4-6), with caps of 40% and 20% respectively up to Rs. 1 crore; there too the enhancement can be increased up to 100%, and even above 100%, with minimum RCC approving.",
+"why": [
+"30% and 15% are the caps for the Rs. 50 lacs - 5 crores bracket, not the Rs. 10-50 lacs bracket.",
+"The enhanced level is 100%, not 60%.",
+"Correct - existing caps 40% (BRE 1-3) and 20% (BRE 4-6), now increasable up to 100% need-based, with minimum RCC approving.",
+"20% and 10% are not the caps given for this bracket."
+],
+"trick": "10-50 lacs: 40/20; 50 lacs-5 crore: 30/15 (but 40/20 up to Rs. 1 crore). Everything can go to 100% with RCC.",
+"takeaway": "NEED-BASED LIMIT ENHANCEMENT over the existing cap (units BRE 1 to 6): Rs. 10-50 LACS existing caps 40% (BRE 1-3) and 20% (BRE 4-6) -> UP TO 100%; Rs. 50 LACS-5 CRORES existing caps 30% (BRE 1-3) and 15% (BRE 4-6), but 40% and 20% UP TO Rs. 1 CRORE -> UP TO 100%, and ABOVE 100% also permitted. Approving authority throughout = MINIMUM RCC.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Takeover of new loans processed through BRE may be covered under CGTMSE without insisting on continuation of existing collaterals with our Bank where the existing collateral coverage with the other bank is:",
+"options": [
+"Up to 75% of the limits",
+"Up to 50% of the limits",
+"More than 75% of the limits",
+"Up to 100% of the limits"
+],
+"answer": 0,
+"explain": "Takeover of new loans processed through BRE are permitted to be covered under CGTMSE without insisting on continuation of existing collaterals in respect of exposures covered by existing collaterals up to 75% of the limits with the other bank. Where collateral coverage is MORE than 75% of the limits, the existing takeover norms continue to apply, i.e. all existing collaterals must be obtained."
+}
+},
+{
+"id": "c37-q120",
+"ch": 37,
+"topic": "Business Rule Engine",
+"subtopic": "Turn around time",
+"level": 4,
+"type": "numerical",
+"q": "What is the proposed TAT for sanction of a BRE lead, after clearance by BRE, for a loan WITHOUT CGTMSE cover above Rs. 50 lacs to Rs. 5 crores?",
+"options": [
+"T + 5 days",
+"T + 8 days",
+"T + 10 days",
+"T + 15 days"
+],
+"answer": 3,
+"explain": "The TAT table for sanction of BRE leads after clearance by BRE prescribes: BRE loans WITH CGTMSE cover - Rs. 10 lacs to Rs. 50 lacs: T + 5 days; above Rs. 50 lacs to Rs. 5 crores: T + 8 days. BRE loans WITHOUT CGTMSE cover - Rs. 10 lacs to Rs. 50 lacs: T + 8 days; above Rs. 50 lacs to Rs. 5 crores: T + 15 days.",
+"why": [
+"T + 5 days applies to CGTMSE covered loans of Rs. 10 lacs to Rs. 50 lacs.",
+"T + 8 days applies to CGTMSE covered loans above Rs. 50 lacs - 5 crores and to non-CGTMSE loans of Rs. 10-50 lacs.",
+"T + 10 days does not appear in the TAT table.",
+"Correct - without CGTMSE cover, above Rs. 50 lacs to Rs. 5 crores, the proposed TAT is T + 15 days."
+],
+"trick": "5 - 8 - 8 - 15: CGTMSE small, CGTMSE big, non-CGTMSE small, non-CGTMSE big.",
+"takeaway": "TAT AFTER BRE CLEARANCE: WITH CGTMSE cover - Rs. 10-50 lacs = T+5 DAYS, above Rs. 50 lacs-5 crores = T+8 DAYS; WITHOUT CGTMSE cover - Rs. 10-50 lacs = T+8 DAYS, above Rs. 50 lacs-5 crores = T+15 DAYS.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q121",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Legal basis",
+"level": 3,
+"type": "direct",
+"q": "RBI issues guidelines on Priority Sector Lending in exercise of the powers conferred by which sections of the Banking Regulation Act, 1949?",
+"options": [
+"Sections 5 and 6",
+"Sections 21 and 35A",
+"Sections 19 and 20",
+"Sections 45 and 47A"
+],
+"answer": 1,
+"explain": "The source states that RBI issues guidelines on Priority Sector Lending in exercise of the powers conferred by Sections 21 and 35A of the Banking Regulation Act, 1949, in the public interest.",
+"why": [
+"Sections 5 and 6 are not cited for PSL guidelines.",
+"Correct - Sections 21 and 35A of the Banking Regulation Act, 1949, exercised in the public interest.",
+"Sections 19 and 20 are not cited here.",
+"Sections 45 and 47A are not cited here."
+],
+"trick": "21 and 35A - RBI's power to control advances and issue directions.",
+"takeaway": "PSL guidelines issued by RBI under SECTIONS 21 and 35A of the BANKING REGULATION ACT, 1949, in the PUBLIC INTEREST.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q122",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "History of PSL",
+"level": 3,
+"type": "direct",
+"q": "A description of Priority Sector lending was made in 1972. In 1974 banks were advised to achieve a Priority Sector Lending target of what percentage, and by when?",
+"options": [
+"33.33% by March 1979",
+"40% by March 1979",
+"33.33% by March 1985",
+"40% by March 1985"
+],
+"answer": 0,
+"explain": "The source records that the description of Priority Sector lending was made during the year 1972 and in the year 1974 banks were advised to achieve a Priority Sector Lending target of 33.33% by March 1979. The 40% target came later, on the recommendation of the Dr. K.S. Krishnaswamy Committee, to be achieved by 1985.",
+"why": [
+"Correct - in 1974 banks were advised to achieve a PSL target of 33.33% by March 1979.",
+"40% was the later Krishnaswamy Committee target, to be achieved by 1985.",
+"33.33% was to be achieved by March 1979, not 1985.",
+"40% by 1985 was the Krishnaswamy recommendation, not the 1974 advice."
+],
+"trick": "1972 described it, 1974 set one-third by 1979, Krishnaswamy raised it to 40% by 1985.",
+"takeaway": "PSL TIMELINE: description of PSL made in 1972; in 1974 banks advised to achieve 33.33% by MARCH 1979; on Dr. K.S. KRISHNASWAMY Committee recommendation target raised to 40% to be achieved by 1985.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q123",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Committees",
+"level": 3,
+"type": "direct",
+"q": "On the recommendation of which committee was the PSL target enhanced to 40%, to be achieved by 1985?",
+"options": [
+"M.V. Nair Committee",
+"U.K. Sinha Committee",
+"Dr. K.S. Krishnaswamy Committee",
+"M.K. Jain Internal Working Group"
+],
+"answer": 2,
+"explain": "The source states: 'On the recommendation of Dr. K.S. Krishnaswamy Committee the PSL target was enhanced to 40% to be achieved by 1985.' The M.V. Nair committee's recommendations led to the 2012 revision of the PSL guidelines.",
+"why": [
+"The M.V. Nair committee led to the 2012 revision of the PSL guidelines, not the 40% target.",
+"The U.K. Sinha committee was the Expert Committee on Micro, Small and Medium Enterprises considered in the 2020 review.",
+"Correct - Dr. K.S. Krishnaswamy Committee recommended enhancing the PSL target to 40%, to be achieved by 1985.",
+"The M.K. Jain group was the Internal Working Group to Review Agriculture Credit considered in the 2020 review."
+],
+"trick": "KRISHNASWAMY -> the 40% KEY.",
+"takeaway": "Dr. K.S. KRISHNASWAMY Committee -> PSL target raised to 40% by 1985; M.V. NAIR committee -> PSL guidelines revised in 2012; U.K. SINHA -> Expert Committee on MSME; M.K. JAIN -> Internal Working Group to Review Agriculture Credit.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q124",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Review history",
+"level": 4,
+"type": "match",
+"q": "The PSL guidelines were revised in 2012 on the recommendation of the M.V. Nair committee and were last reviewed for Commercial Banks and for UCBs respectively in:",
+"options": [
+"April 2012 and May 2015",
+"March 2015 and April 2018",
+"April 2018 and May 2020",
+"April 2015 and May 2018"
+],
+"answer": 3,
+"explain": "The source states that the PSL guidelines were revised in the year 2012 on the recommendation of the M.V. Nair committee and 'were last reviewed for Commercial Banks in April 2015 and for UCBs in May 2018 respectively'. Comprehensive harmonized guidelines were then issued in 2020.",
+"why": [
+"These dates reverse and misstate the review months.",
+"The commercial bank review was in April 2015, not March 2015.",
+"These are not the review dates given.",
+"Correct - last reviewed for Commercial Banks in April 2015 and for UCBs in May 2018."
+],
+"trick": "Commercial banks APRIL 2015, UCBs MAY 2018 - the UCBs came three years later.",
+"takeaway": "PSL guidelines REVISED 2012 (M.V. NAIR committee); LAST REVIEWED for COMMERCIAL BANKS in APRIL 2015 and for UCBs in MAY 2018; comprehensive harmonized guidelines issued in 2020 covering Commercial Banks, SFBs, RRBs, UCBs and LABs, to support environment friendly lending and help achieve the SUSTAINABLE DEVELOPMENT GOALS (SDGs).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q125",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "2020 review inputs",
+"level": 4,
+"type": "match",
+"q": "The 2020 comprehensive PSL review took into account the recommendations of the Expert Committee on MSME and the Internal Working Group to Review Agriculture Credit, chaired respectively by:",
+"options": [
+"Shri M.K. Jain and Shri U.K. Sinha",
+"Shri U.K. Sinha and Shri M.K. Jain",
+"Shri M.V. Nair and Dr. K.S. Krishnaswamy",
+"Dr. K.S. Krishnaswamy and Shri M.V. Nair"
+],
+"answer": 1,
+"explain": "The review took into account the recommendations made by the 'Expert Committee on Micro, Small and Medium Enterprises (Chairman: Shri U.K. Sinha)' and the 'Internal Working Group to Review Agriculture Credit (Chairman: Shri M. K. Jain)', apart from discussions with all stakeholders.",
+"why": [
+"The chairmen are the other way round.",
+"Correct - U.K. Sinha chaired the Expert Committee on MSME and M.K. Jain chaired the Internal Working Group to Review Agriculture Credit.",
+"Nair and Krishnaswamy relate to the 2012 revision and the 40% target respectively.",
+"Krishnaswamy and Nair are earlier committees, not these two."
+],
+"trick": "SINHA = SME; JAIN = Jameen (land/agriculture).",
+"takeaway": "2020 PSL review inputs: Expert Committee on MSME (Chairman: Shri U.K. SINHA) + Internal Working Group to Review AGRICULTURE CREDIT (Chairman: Shri M.K. JAIN), plus discussions with all stakeholders.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q126",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Latest revision",
+"level": 2,
+"type": "direct",
+"q": "RBI carried out various revisions to the PSL guidelines on which date, and with effect from when?",
+"options": [
+"On 1st April 2025, with effect from 24th March 2025",
+"On 24th March 2024, with effect from 1st April 2024",
+"On 24th March 2025, with effect from 1st April 2025",
+"On 31st March 2025, with effect from 1st July 2025"
+],
+"answer": 2,
+"explain": "The source states: 'On 24th March 2025, RBI carried out various revisions to the guidelines with effect from 1st April 2025.' These revisions raised a large number of category limits - for example agriculture pledge loans, FPO limits, education, social infrastructure and renewable energy limits.",
+"why": [
+"The dates are reversed; the circular preceded the effective date.",
+"The year is 2025, not 2024.",
+"Correct - revisions carried out on 24th March 2025, with effect from 1st April 2025.",
+"Neither 31st March nor 1st July is the date given."
+],
+"trick": "Issued 24 MARCH 2025, live from 1 APRIL 2025 - the start of the financial year.",
+"takeaway": "Latest PSL revision: issued 24 MARCH 2025, EFFECTIVE 1 APRIL 2025 - raised limits across categories (e.g. education Rs. 20 lakh -> Rs. 25 LAKH, social infrastructure Rs. 5 crore -> Rs. 8 CRORE and Rs. 10 crore -> Rs. 12 CRORE, renewable energy Rs. 30 crore -> Rs. 35 CRORE).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q127",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Categories",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT listed as one of the categories under priority sector?",
+"options": [
+"Social Infrastructure",
+"Renewable Energy",
+"Export Credit",
+"Infrastructure and Core Industries"
+],
+"answer": 3,
+"explain": "The eight categories under priority sector are: (1) Agriculture, (2) Micro, Small and Medium Enterprises, (3) Export Credit, (4) Education, (5) Housing, (6) Social Infrastructure, (7) Renewable Energy and (8) Others. 'Infrastructure and Core Industries' is not one of them.",
+"why": [
+"Social Infrastructure is category 6.",
+"Renewable Energy is category 7.",
+"Export Credit is category 3.",
+"Correct - 'Infrastructure and Core Industries' is not a priority sector category; the eighth category is simply 'Others'."
+],
+"trick": "A-M-E-E-H-S-R-O: Agriculture, MSME, Export, Education, Housing, Social infra, Renewable, Others.",
+"takeaway": "EIGHT PSL CATEGORIES: 1 AGRICULTURE, 2 MICRO SMALL AND MEDIUM ENTERPRISES, 3 EXPORT CREDIT, 4 EDUCATION, 5 HOUSING, 6 SOCIAL INFRASTRUCTURE, 7 RENEWABLE ENERGY, 8 OTHERS.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q128",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Basis of computation",
+"level": 2,
+"type": "conceptual",
+"q": "PSL targets and sub-targets are computed on which basis?",
+"options": [
+"Adjusted Net Bank Credit (ANBC) or Credit Equivalent of Off-Balance Sheet Exposure (CEOBE), whichever is higher, as on the corresponding date of the preceding year",
+"Gross Bank Credit as on the last day of the current quarter",
+"Total assets as on 31st March of the current year",
+"Net Demand and Time Liabilities as on the reporting Friday"
+],
+"answer": 0,
+"explain": "The source states the targets and sub-targets are 'to be computed on the basis of the Adjusted Net Bank Credit (ANBC)/ Credit Equivalent of Off-Balances Sheet Exposure (CEOBE) as applicable whichever is higher, as on the corresponding date of the preceding year'.",
+"why": [
+"Correct - ANBC or CEOBE, whichever is HIGHER, as on the CORRESPONDING DATE OF THE PRECEDING YEAR.",
+"Gross Bank Credit of the current quarter is not the prescribed base.",
+"Total assets are not the base for PSL computation.",
+"NDTL is the base for CRR/SLR, not for PSL targets."
+],
+"trick": "ANBC vs CEOBE - take the HIGHER, and look back to the SAME DATE LAST YEAR.",
+"takeaway": "PSL base = ANBC or CEOBE, WHICHEVER IS HIGHER, as on the CORRESPONDING DATE OF THE PRECEDING YEAR. Banks report the ACTUAL OUTSTANDING amount in QUARTERLY PRIORITY SECTOR ADVANCES (QPSA) returns.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q129",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Total priority sector target",
+"level": 3,
+"type": "direct",
+"q": "What is the Total Priority Sector target for domestic commercial banks (excluding RRBs and SFBs) and foreign banks with 20 branches and above?",
+"options": [
+"33.33% of ANBC or CEOBE, whichever is higher",
+"40% of ANBC or CEOBE, whichever is higher",
+"60% of ANBC or CEOBE, whichever is higher",
+"75% of ANBC or CEOBE, whichever is higher"
+],
+"answer": 1,
+"explain": "The target table prescribes Total Priority Sector of 40% of ANBC or CEOBE whichever is higher for domestic commercial banks (excluding RRBs and SFBs) and foreign banks with 20 branches and above. RRBs are at 75%, SFBs at 60% and UCBs at 60%.",
+"why": [
+"33.33% was the 1974 target, superseded by 40%.",
+"Correct - 40% of ANBC or CEOBE, whichever is higher.",
+"60% is the Total PS target for Small Finance Banks and for UCBs.",
+"75% is the Total PS target for Regional Rural Banks."
+],
+"trick": "40 for banks, 60 for SFBs and UCBs, 75 for RRBs.",
+"takeaway": "TOTAL PRIORITY SECTOR: Domestic commercial banks (excl. RRBs & SFBs) and foreign banks with 20+ branches = 40%; Foreign banks with LESS THAN 20 BRANCHES = 40% (of which UP TO 32% can be lending to EXPORTS); RRBs = 75%; SFBs = 60%; UCBs = 60%. All of ANBC or CEOBE, whichever is higher.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q130",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "RRB target",
+"level": 4,
+"type": "tricky",
+"q": "For Regional Rural Banks, the Total Priority Sector target is 75% of ANBC or CEOBE whichever is higher. However, lending to Medium Enterprises, Social Infrastructure and Renewable Energy shall be reckoned only up to what proportion of ANBC?",
+"options": [
+"7.5% of ANBC",
+"10% of ANBC",
+"15% of ANBC",
+"18% of ANBC"
+],
+"answer": 2,
+"explain": "The target table states for RRBs: '75% of ANBC or CEOBE whichever is higher; However, lending to Medium Enterprises, Social Infrastructure and Renewable Energy shall be reckoned only up to 15% of ANBC.'",
+"why": [
+"7.5% is the Micro Enterprises sub-target.",
+"10% is the Small and Marginal Farmers sub-target.",
+"Correct - for RRBs, Medium Enterprises, Social Infrastructure and Renewable Energy count only up to 15% of ANBC.",
+"18% is the Agriculture target."
+],
+"trick": "RRB 75% total, but the three 'non-core' heads are capped at 15%.",
+"takeaway": "RRBs: TOTAL PS = 75% of ANBC/CEOBE whichever higher, BUT lending to MEDIUM ENTERPRISES, SOCIAL INFRASTRUCTURE and RENEWABLE ENERGY reckoned ONLY UP TO 15% of ANBC. RRB WEAKER SECTIONS target continues at 15%.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q131",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Foreign banks",
+"level": 4,
+"type": "exception",
+"q": "For foreign banks with less than 20 branches, the Total Priority Sector target is 40% of ANBC or CEOBE whichever is higher, out of which up to what percentage can be in the form of lending to Exports?",
+"options": [
+"12%",
+"18%",
+"20%",
+"32%"
+],
+"answer": 3,
+"explain": "The target table provides that foreign banks with less than 20 branches must achieve 40% of ANBC or CEOBE whichever is higher, 'out of which up to 32% can be in the form of lending to Exports'. For such banks the Agriculture, Micro Enterprises and Weaker Sections sub-targets are shown as 'Not applicable'.",
+"why": [
+"12% is the Weaker Sections target for domestic banks and SFBs.",
+"18% is the Agriculture target.",
+"20% does not appear as the export component.",
+"Correct - up to 32% of the 40% target can be in the form of lending to Exports."
+],
+"trick": "Small foreign banks: 40 total, of which 32 may be EXPORTS - only 8 must come from elsewhere.",
+"takeaway": "FOREIGN BANKS WITH LESS THAN 20 BRANCHES: Total PS = 40% of ANBC/CEOBE whichever higher, of which UP TO 32% can be EXPORTS; AGRICULTURE, MICRO ENTERPRISES and WEAKER SECTIONS sub-targets are NOT APPLICABLE to them.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q132",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Agriculture sub-targets",
+"level": 3,
+"type": "numerical",
+"q": "Within the Agriculture target of 18% of ANBC or CEOBE, what are the sub-targets prescribed for Non-Corporate Farmers (NCFs) and Small & Marginal Farmers (SMFs)?",
+"options": [
+"14% for NCFs, out of which 10% for SMFs",
+"10% for NCFs, out of which 8% for SMFs",
+"12% for NCFs, out of which 10% for SMFs",
+"14% for NCFs, out of which 12% for SMFs"
+],
+"answer": 0,
+"explain": "The target table prescribes Agriculture at 18% of ANBC or CEOBE whichever is higher. 'Within this target, 14% is prescribed for Non-Corporate Farmers (NCFs), out of which a target of 10% is prescribed for Small & Marginal Farmers (SMFs).' The same 18/14/10 structure applies to RRBs and SFBs.",
+"why": [
+"Correct - 18% Agriculture, within which 14% for NCFs, out of which 10% for SMFs.",
+"The NCF target is 14%, not 10%.",
+"12% is the Weaker Sections target, not the NCF sub-target.",
+"The SMF sub-target is 10%, not 12%."
+],
+"trick": "18 -> 14 -> 10: nested Russian dolls, each four points smaller.",
+"takeaway": "AGRICULTURE = 18% of ANBC/CEOBE whichever higher; within it 14% for NON-CORPORATE FARMERS (NCFs); within that 10% for SMALL & MARGINAL FARMERS (SMFs). Same for domestic banks, RRBs and SFBs; NOT APPLICABLE to foreign banks with under 20 branches; SMF sub-target NOT applicable to UCBs.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q133",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Micro enterprises sub-target",
+"level": 2,
+"type": "direct",
+"q": "What is the Micro Enterprises sub-target under priority sector lending for domestic commercial banks, RRBs and SFBs?",
+"options": [
+"5% of ANBC or CEOBE, whichever is higher",
+"6% of ANBC or CEOBE, whichever is higher",
+"7.5% of ANBC or CEOBE, whichever is higher",
+"12% of ANBC or CEOBE, whichever is higher"
+],
+"answer": 2,
+"explain": "The target table prescribes Micro Enterprises at 7.5% of ANBC or CEOBE, whichever is higher, for domestic commercial banks, RRBs and SFBs alike (and 7.50% for UCBs). It is 'Not applicable' to foreign banks with less than 20 branches.",
+"why": [
+"5% is not the Micro Enterprises sub-target.",
+"6% is not the Micro Enterprises sub-target.",
+"Correct - Micro Enterprises sub-target is 7.5% of ANBC or CEOBE, whichever is higher.",
+"12% is the Weaker Sections target for domestic banks and SFBs."
+],
+"trick": "MICRO = 7.5 - the same figure that KVI loans count towards.",
+"takeaway": "MICRO ENTERPRISES sub-target = 7.5% of ANBC/CEOBE whichever higher for domestic banks, RRBs, SFBs and UCBs (7.50%); NOT APPLICABLE to foreign banks with under 20 branches. ALL loans to units in the KVI sector are eligible under this 7.5% sub-target, and PMJDY OVERDRAFTS also qualify towards it.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q134",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Weaker sections target",
+"level": 3,
+"type": "difference",
+"q": "What is the Advances to Weaker Sections target for domestic commercial banks and SFBs, and how does it differ for RRBs?",
+"options": [
+"10% for domestic banks and SFBs; 12% for RRBs",
+"12% for domestic banks and SFBs; 15% for RRBs",
+"15% for domestic banks and SFBs; 12% for RRBs",
+"12% for domestic banks and SFBs; 18% for RRBs"
+],
+"answer": 1,
+"explain": "The target table prescribes Advances to Weaker Sections at 12% of ANBC or CEOBE whichever is higher for domestic commercial banks and for SFBs, and 15% for RRBs. The source also notes that the 'Weaker Sections target for RRBs will continue to be 15% of ANBC or CEOBE, whichever is higher.' For UCBs the weaker sections target is 12%. It is not applicable to foreign banks with less than 20 branches.",
+"why": [
+"10% is the SMF sub-target, not the weaker sections target.",
+"Correct - 12% for domestic commercial banks and SFBs (and UCBs); RRBs continue at 15%.",
+"The figures are reversed.",
+"18% is the Agriculture target, not the RRB weaker sections target."
+],
+"trick": "Weaker sections: 12 for everyone, 15 only for RRBs.",
+"takeaway": "WEAKER SECTIONS: 12% of ANBC/CEOBE whichever higher for domestic commercial banks, SFBs and UCBs; 15% for RRBs; NOT APPLICABLE to foreign banks with under 20 branches.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Which of the following is NOT listed as a Weaker Sections borrower under PSL?",
+"options": [
+"Artisans, village and cottage industries where individual credit limits do not exceed Rs. 1 lakh",
+"Individual women beneficiaries up to Rs. 2 lakh per borrower",
+"Medium enterprises with investment up to Rs. 125 crore",
+"Beneficiaries of the Differential Rate of Interest (DRI) scheme"
+],
+"answer": 2,
+"explain": "Weaker Sections includes small and marginal farmers; artisans/village and cottage industries with individual credit limits not exceeding Rs. 1 lakh; beneficiaries under NRLM, NULM and SRMS; SCs and STs; DRI beneficiaries; SHGs; distressed farmers indebted to non-institutional lenders; distressed persons other than farmers with loans not exceeding Rs. 1 lakh; individual women beneficiaries up to Rs. 2 lakh (earlier Rs. 1 lakh, and the Rs. 2 lakh limit is not applicable for UCBs); persons with disabilities; notified minority communities; and PMJDY overdrafts. Medium enterprises are not a weaker sections category."
+}
+},
+{
+"id": "c37-q135",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "UCB targets",
+"level": 4,
+"type": "eligibility",
+"q": "What are the priority sector lending targets for Urban Co-operative Banks (UCBs)?",
+"options": [
+"Total PS 40%, Micro Enterprises 7.50%, Weaker Sections 12%",
+"Total PS 75%, Micro Enterprises 7.50%, Weaker Sections 15%",
+"Total PS 60%, Micro Enterprises 10%, Weaker Sections 15%",
+"Total PS 60%, Micro Enterprises 7.50%, Weaker Sections 12%"
+],
+"answer": 3,
+"explain": "The source states: 'Priority sector lending targets for UCBs: Total Priority Sector: 60%, Micro Enterprises: 7.50% and Advances to Weaker Sections: 12%.' It also notes that the sub-target for Small and Marginal farmers is not applicable for UCBs.",
+"why": [
+"40% is the domestic commercial bank total PS target, not the UCB target.",
+"75% is the RRB total PS target and 15% the RRB weaker sections target.",
+"The UCB Micro Enterprises target is 7.50% and Weaker Sections 12%.",
+"Correct - UCBs: Total Priority Sector 60%, Micro Enterprises 7.50%, Weaker Sections 12%."
+],
+"trick": "UCB = 60 / 7.5 / 12, and NO small-and-marginal-farmer sub-target.",
+"takeaway": "UCB PSL TARGETS: TOTAL PRIORITY SECTOR 60%, MICRO ENTERPRISES 7.50%, WEAKER SECTIONS 12%; SMF SUB-TARGET NOT APPLICABLE to UCBs; UCBs are also NOT PERMITTED to lend to co-operatives of farmers, and their investments in NHB/HUDCO bonds on or after 1 APRIL 2007 are not eligible for PSL classification.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q136",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "District level incentive framework",
+"level": 5,
+"type": "numerical",
+"q": "From FY 2024-25 onwards, what weights are assigned to incremental priority sector credit in identified districts, and at what per capita PSL thresholds?",
+"options": [
+"125% where per capita PSL is less than Rs. 9,000 and 90% where it is greater than Rs. 42,000",
+"125% where per capita PSL is less than Rs. 6,000 and 90% where it is greater than Rs. 25,000",
+"110% where per capita PSL is less than Rs. 9,000 and 80% where it is greater than Rs. 42,000",
+"90% where per capita PSL is less than Rs. 9,000 and 125% where it is greater than Rs. 42,000"
+],
+"answer": 0,
+"explain": "On a review, from FY 2024-25 onwards a higher weight of 125% is assigned to incremental priority sector credit in identified districts where credit flow is comparatively lower, i.e. per capita PSL less than Rs. 9,000 (earlier Rs. 6,000), and a lower weight of 90% is assigned in identified districts where credit flow is comparatively higher, i.e. per capita PSL greater than Rs. 42,000 (earlier Rs. 25,000).",
+"why": [
+"Correct - 125% weight where per capita PSL is below Rs. 9,000 and 90% weight where it exceeds Rs. 42,000.",
+"Rs. 6,000 and Rs. 25,000 are the EARLIER thresholds, replaced from FY 2024-25.",
+"The weights are 125% and 90%, not 110% and 80%.",
+"The weights are reversed - the incentive (125%) goes to the under-served districts."
+],
+"trick": "Under-banked gets a BONUS (125% at under Rs. 9,000); over-banked gets a HAIRCUT (90% above Rs. 42,000).",
+"takeaway": "DISTRICT INCENTIVE FRAMEWORK from FY 2024-25: 125% weight where per capita PSL < Rs. 9,000 (earlier Rs. 6,000); 90% weight where per capita PSL > Rs. 42,000 (earlier Rs. 25,000). Banks report actual outstanding in QPSA returns; weight adjustments done by RBI from district-wise reporting to FIDD, CO through the ADEPT database. RRBs, UCBs, LABs and FOREIGN BANKS (including Wholly Owned Subsidiaries) are EXEMPTED from these weight adjustments.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Which banks are exempted from the adjustment of weights in PSL achievement under the district-level framework?",
+"options": [
+"Only RRBs and UCBs",
+"RRBs, UCBs, LABs and foreign banks including Wholly Owned Subsidiaries",
+"Only SFBs and LABs",
+"All banks except public sector banks"
+],
+"answer": 1,
+"explain": "RRBs, UCBs, LABs and foreign banks (including Wholly Owned Subsidiaries) are exempted from adjustments of weights in PSL achievement, due to their currently limited area of operation or catering to a niche segment."
+}
+},
+{
+"id": "c37-q137",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Farm credit - pledge loans",
+"level": 4,
+"type": "case",
+"q": "For individual farmers, loans against pledge/hypothecation of agricultural produce (including warehouse receipts) qualify as PSL for a period not exceeding 12 months, subject to limits of:",
+"options": [
+"Rs. 75 lakh against NWRs/eNWRs and Rs. 50 lakh against other warehouse receipts",
+"Rs. 90 lakh against NWRs/eNWRs and Rs. 60 lakh against other warehouse receipts",
+"Rs. 60 lakh against NWRs/eNWRs and Rs. 90 lakh against other warehouse receipts",
+"Rs. 1 crore against NWRs/eNWRs and Rs. 75 lakh against other warehouse receipts"
+],
+"answer": 1,
+"explain": "Under loans to individual farmers, the source prescribes loans against pledge/hypothecation of agricultural produce (including warehouse receipts) for a period not exceeding 12 months subject to a limit up to Rs. 90 lakh (earlier Rs. 75 lakh) against NWRs/eNWRs and up to Rs. 60 lakh (earlier Rs. 50 lakh) against warehouse receipts other than NWRs/eNWRs.",
+"why": [
+"Rs. 75 lakh and Rs. 50 lakh are the EARLIER limits, now revised upward.",
+"Correct - up to Rs. 90 lakh against NWRs/eNWRs and up to Rs. 60 lakh against other warehouse receipts, for a period not exceeding 12 months.",
+"The figures are reversed - the higher limit goes to the negotiable warehouse receipts.",
+"Rs. 1 crore is not a prescribed limit here."
+],
+"trick": "NWR gets the better deal: 90 vs 60; the clock is always 12 MONTHS.",
+"takeaway": "INDIVIDUAL FARMERS, pledge/hypothecation of agri produce incl. warehouse receipts, period NOT EXCEEDING 12 MONTHS: up to Rs. 90 LAKH (earlier Rs. 75 lakh) against NWRs/eNWRs; up to Rs. 60 LAKH (earlier Rs. 50 lakh) against other warehouse receipts. For the other-than-individual-farmer category the corresponding limits are Rs. 4 CRORE (earlier Rs. 75 lakh) and Rs. 2.50 CRORE (earlier Rs. 50 lakh).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q138",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Farm credit aggregate limit",
+"level": 4,
+"type": "direct",
+"q": "Crop loans, medium and long-term loans for agriculture and allied activities, and loans for pre and post-harvest activities are subject to what aggregate limit per borrowing entity?",
+"options": [
+"Rs. 2 crore per borrowing entity",
+"Rs. 4 crore per borrowing entity",
+"Rs. 10 crore per borrowing entity",
+"Rs. 100 crore per borrowing entity"
+],
+"answer": 1,
+"explain": "The source states that loans for crop loans (including traditional/non-traditional plantations and horticulture and loans for allied activities), medium and long-term loans for agriculture and allied activities, and loans for pre and post-harvest activities (spraying, harvesting, grading and transporting of their own farm produce) 'will be subject to an aggregate limit of Rs. 4 crore (earlier Rs. 2 crore) per borrowing entity'.",
+"why": [
+"Rs. 2 crore is the EARLIER aggregate limit, now doubled.",
+"Correct - an aggregate limit of Rs. 4 crore (earlier Rs. 2 crore) per borrowing entity.",
+"Rs. 10 crore applies to FPOs/FPCs with assured marketing and to co-operative societies of farmers.",
+"Rs. 100 crore is the agriculture infrastructure and food/agro-processing aggregate sanctioned limit per borrower."
+],
+"trick": "Crop + MLT + pre/post harvest = FOUR crore (doubled from two).",
+"takeaway": "AGGREGATE LIMIT Rs. 4 CRORE (earlier Rs. 2 crore) PER BORROWING ENTITY for: CROP LOANS (incl. plantations/horticulture and allied), MEDIUM & LONG-TERM loans for agriculture and allied activities, and PRE/POST-HARVEST activities (spraying, harvesting, grading, transporting own farm produce).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q139",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "FPOs and co-operatives",
+"level": 4,
+"type": "numerical",
+"q": "What is the PSL limit for loans to FPOs/FPCs undertaking farming with assured marketing of their produce at a pre-determined price, and to co-operative societies of farmers for purchase of members' produce?",
+"options": [
+"Rs. 10 crore per borrowing entity in each case (earlier Rs. 5 crore)",
+"Rs. 5 crore per borrowing entity in each case (earlier Rs. 2 crore)",
+"Rs. 4 crore per borrowing entity in each case",
+"Rs. 100 crore per borrowing entity in each case"
+],
+"answer": 0,
+"explain": "The source prescribes 'Loans up to Rs. 10 crore (earlier Rs. 5 crore) per borrowing entity to FPOs/FPCs undertaking farming with assured marketing of their produce at a pre-determined price' and 'Loans up to Rs. 10 crore (Rs. 5 crore earlier) to co-operative societies of farmers for purchase of the produce of members directly engaged in agriculture and allied activities'. UCBs are not permitted to lend to co-operatives of farmers.",
+"why": [
+"Correct - Rs. 10 crore per borrowing entity in both cases, raised from Rs. 5 crore.",
+"Rs. 5 crore is the earlier limit in both cases.",
+"Rs. 4 crore is the aggregate limit for crop/MLT/pre-post harvest loans.",
+"Rs. 100 crore applies to agriculture infrastructure and food/agro-processing."
+],
+"trick": "FPOs and farmer co-ops both doubled from 5 to 10 crore - but UCBs cannot touch farmer co-ops.",
+"takeaway": "FPOs/FPCs with ASSURED MARKETING at a PRE-DETERMINED PRICE: up to Rs. 10 CRORE (earlier Rs. 5 crore) per borrowing entity. CO-OPERATIVE SOCIETIES OF FARMERS for purchase of members' produce: up to Rs. 10 CRORE (earlier Rs. 5 crore). UCBs are NOT PERMITTED to lend to co-operatives of farmers.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q140",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Agriculture infrastructure",
+"level": 4,
+"type": "numerical",
+"q": "Loans for agriculture infrastructure are subject to what aggregate sanctioned limit per borrower from the banking system?",
+"options": [
+"Rs. 100 crore per borrower",
+"Rs. 50 crore per borrower",
+"Rs. 35 crore per borrower",
+"Rs. 10 crore per borrower"
+],
+"answer": 0,
+"explain": "The source states: 'Loans for agriculture infrastructure will be subject to an aggregate sanctioned limit of Rs. 100 crore per borrower from the banking system' for activities such as construction of storage facilities (warehouse, market yards, godowns and silos) including cold storage units/chains irrespective of their location, soil conservation and watershed development, plant tissue culture and agro-biotechnology, seed production, bio-pesticides, bio-fertilizer and vermi composting, and oil extraction/processing units for bio-fuels including Compressed Bio Gas (CBG) plants.",
+"why": [
+"Correct - an aggregate sanctioned limit of Rs. 100 crore per borrower from the banking system.",
+"Rs. 50 crore is the start-up limit under ancillary activities.",
+"Rs. 35 crore is the renewable energy limit.",
+"Rs. 10 crore applies to FPOs/FPCs and farmer co-operatives."
+],
+"trick": "Infrastructure is the biggest build - Rs. 100 CRORE from the whole banking system.",
+"takeaway": "AGRICULTURE INFRASTRUCTURE: aggregate SANCTIONED limit Rs. 100 CRORE PER BORROWER FROM THE BANKING SYSTEM - storage facilities (warehouse, market yards, godowns, silos) incl. COLD STORAGE units/chains IRRESPECTIVE OF LOCATION; soil conservation and watershed development; plant tissue culture, agro-biotechnology, seed production, bio-pesticides, bio-fertilizer, vermi composting; oil extraction/processing for BIO-FUELS incl. COMPRESSED BIO GAS (CBG) plants.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q141",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Ancillary activities",
+"level": 4,
+"type": "match",
+"q": "Under ancillary services in agriculture, what are the limits for loans to Start-ups engaged in agriculture and allied services, and for Food and Agro-processing?",
+"options": [
+"Rs. 25 crore to Start-ups and Rs. 50 crore for Food and Agro-processing",
+"Rs. 50 crore to Start-ups and Rs. 100 crore aggregate sanctioned limit per borrower for Food and Agro-processing",
+"Rs. 10 crore to Start-ups and Rs. 35 crore for Food and Agro-processing",
+"Rs. 100 crore to Start-ups and Rs. 50 crore for Food and Agro-processing"
+],
+"answer": 1,
+"explain": "Under ancillary services the source prescribes 'Loans up to Rs. 50 crore to Start-ups, as per definition of Ministry of Commerce and Industry, Govt. of India that are engaged in agriculture and allied services' and 'Loans for Food and Agro-processing up to an aggregate sanctioned limit of Rs. 100 crore per borrower from the banking system'.",
+"why": [
+"Neither Rs. 25 crore nor Rs. 50 crore for food processing matches the source.",
+"Correct - Rs. 50 crore to agri Start-ups and Rs. 100 crore aggregate sanctioned limit per borrower for Food and Agro-processing.",
+"These figures belong to other categories (FPOs and renewable energy).",
+"The figures are reversed."
+],
+"trick": "Start-ups 50 everywhere in PSL; Food & Agro-processing joins Agri-infra at 100 crore.",
+"takeaway": "ANCILLARY ACTIVITIES: START-UPS (Ministry of Commerce and Industry definition) engaged in agriculture and allied services up to Rs. 50 CRORE; FOOD AND AGRO-PROCESSING up to an aggregate sanctioned limit of Rs. 100 CRORE per borrower from the banking system; also AGRI-CLINICS and AGRI-BUSINESS CENTRES, CUSTOM SERVICE UNITS, loans to PACS/FSS/LAMPS for on-lending to agriculture, loans to MFIs and to registered NBFCs, and outstanding RIDF deposits with NABARD on account of PSL shortfall.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q142",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Small and marginal farmers",
+"level": 4,
+"type": "conceptual",
+"q": "For computation of the SMF sub-target, which of the following definitions is correct?",
+"options": [
+"Marginal farmers hold up to 2 hectares and small farmers more than 2 and up to 5 hectares",
+"Marginal farmers hold up to 1 hectare; small farmers hold more than 1 hectare and up to 2 hectares",
+"Marginal farmers hold up to 0.5 hectare; small farmers hold more than 0.5 and up to 1 hectare",
+"Marginal and small farmers are defined by turnover, not landholding"
+],
+"answer": 1,
+"explain": "For computation of achievement of the sub-target, Small and Marginal Farmers include farmers with a landholding of up to 1 hectare (Marginal Farmers) and farmers with a landholding of more than 1 hectare and up to 2 hectares (Small Farmers). The category also covers landless agricultural labourers, tenant farmers, oral lessees and share-croppers whose share of landholding is within SMF limits, SHGs/JLGs of individual SMFs, loans up to Rs. 2.50 lakh (earlier Rs. 2.00 lakh) to individuals solely engaged in allied activities without any land holding criteria, and FPOs/FPCs and co-operatives of farmers where the landholding share of SMFs is not less than 75 per cent.",
+"why": [
+"2 hectares is the ceiling for SMALL farmers, not for marginal farmers.",
+"Correct - marginal = up to 1 hectare; small = more than 1 hectare and up to 2 hectares.",
+"0.5 hectare is not a threshold used in the definition.",
+"The definition is based on landholding, with a specific exception for those solely engaged in allied activities."
+],
+"trick": "ONE hectare marginal, TWO hectares small - and allied-only borrowers need no land at all (up to Rs. 2.50 lakh).",
+"takeaway": "SMF for sub-target: MARGINAL = landholding UP TO 1 HECTARE; SMALL = MORE THAN 1 and UP TO 2 HECTARES; also landless agricultural labourers, tenant farmers, oral lessees and share-croppers within SMF limits; SHGs/JLGs of SMFs (with disaggregated data); loans up to Rs. 2.50 LAKH (earlier Rs. 2.00 lakh) to individuals SOLELY ENGAGED IN ALLIED ACTIVITIES with NO land holding criteria; FPOs/FPCs and farmer co-operatives where SMF landholding share is NOT LESS THAN 75 PER CENT.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q143",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "MSME classification",
+"level": 3,
+"type": "direct",
+"q": "Under the revised criteria, a micro enterprise is one where the investment in plant and machinery or equipment and the turnover do not exceed:",
+"options": [
+"Rs. 1 crore investment and Rs. 5 crore turnover",
+"Rs. 2 crore investment and Rs. 10 crore turnover",
+"Rs. 2.50 crore investment and Rs. 5 crore turnover",
+"Rs. 2.50 crore investment and Rs. 10 crore turnover"
+],
+"answer": 3,
+"explain": "The revised classification states: 'A micro enterprise, where the investment in plant and machinery or equipment does not exceed Rs. 2.50 crore (Rs. 1 crore earlier) and turnover does not exceed Rs. 10 crore (Rs. 5 crore earlier).' All bank loans to MSMEs qualify for classification under priority sector lending.",
+"why": [
+"Rs. 1 crore and Rs. 5 crore are the EARLIER micro enterprise criteria.",
+"The investment ceiling is Rs. 2.50 crore, not Rs. 2 crore.",
+"The turnover ceiling is Rs. 10 crore, not Rs. 5 crore.",
+"Correct - micro enterprise: investment up to Rs. 2.50 crore and turnover up to Rs. 10 crore."
+],
+"trick": "Micro = 2.5 and 10; multiply by 10 for small (25 and 100); multiply small by 5 for medium (125 and 500).",
+"takeaway": "MSME CLASSIFICATION (revised): MICRO - investment up to Rs. 2.50 CRORE (earlier Rs. 1 crore), turnover up to Rs. 10 CRORE (earlier Rs. 5 crore); SMALL - Rs. 25 CRORE (earlier Rs. 10 crore) and Rs. 100 CRORE (earlier Rs. 50 crore); MEDIUM - Rs. 125 CRORE (earlier Rs. 50 crore) and Rs. 500 CRORE (earlier Rs. 250 crore). ALL bank loans to MSMEs qualify as PSL.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q144",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "MSME classification",
+"level": 4,
+"type": "numerical",
+"q": "What are the investment and turnover ceilings for a small enterprise and a medium enterprise respectively?",
+"options": [
+"Small: Rs. 25 crore and Rs. 100 crore; Medium: Rs. 125 crore and Rs. 500 crore",
+"Small: Rs. 10 crore and Rs. 50 crore; Medium: Rs. 50 crore and Rs. 250 crore",
+"Small: Rs. 25 crore and Rs. 50 crore; Medium: Rs. 100 crore and Rs. 250 crore",
+"Small: Rs. 50 crore and Rs. 100 crore; Medium: Rs. 250 crore and Rs. 500 crore"
+],
+"answer": 0,
+"explain": "The revised criteria state: a small enterprise is one where investment in plant and machinery or equipment does not exceed Rs. 25 crore (Rs. 10 crore earlier) and turnover does not exceed Rs. 100 crore (Rs. 50 crore earlier); a medium enterprise is one where investment does not exceed Rs. 125 crore (Rs. 50 crore earlier) and turnover does not exceed Rs. 500 crore (Rs. 250 crore earlier).",
+"why": [
+"Correct - Small: Rs. 25 crore investment / Rs. 100 crore turnover; Medium: Rs. 125 crore investment / Rs. 500 crore turnover.",
+"These are the EARLIER ceilings for small and medium enterprises.",
+"The medium ceilings are Rs. 125 crore and Rs. 500 crore, not Rs. 100 crore and Rs. 250 crore.",
+"The small investment ceiling is Rs. 25 crore, not Rs. 50 crore."
+],
+"trick": "Investment ladder 2.5 - 25 - 125; turnover ladder 10 - 100 - 500.",
+"takeaway": "MSME CEILINGS - MICRO Rs. 2.50 CRORE / Rs. 10 CRORE; SMALL Rs. 25 CRORE / Rs. 100 CRORE; MEDIUM Rs. 125 CRORE / Rs. 500 CRORE (investment in plant and machinery or equipment / turnover). Earlier: 1/5, 10/50 and 50/250 crore respectively.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Which statement about Udyam registration and trade is correct?",
+"options": [
+"Only manufacturing enterprises may register on the Udyam portal",
+"All MSMEs must register online on the Udyam Registration portal and obtain a Udyam Registration Certificate; Retail and Wholesale trade are included as MSMEs for the limited purpose of priority sector lending and may register on the portal",
+"Retail and Wholesale trade are excluded from MSME classification altogether",
+"Udyam registration is optional for micro enterprises"
+],
+"answer": 1,
+"explain": "All the enterprises are required to register online on the Udyam Registration portal and obtain a 'Udyam Registration Certificate'. Retail and Wholesale trade are included as MSMEs for the limited purpose of priority sector lending and are allowed to be registered on the Udyam Registration Portal."
+}
+},
+{
+"id": "c37-q145",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "MSME - on-lending and factoring",
+"level": 4,
+"type": "difference",
+"q": "Loans to registered NBFCs (other than MFIs) for on-lending to Micro & Small Enterprises qualify as PSL up to what limit per borrower?",
+"options": [
+"Rs. 10 lakh per borrower",
+"Rs. 20 lakh per borrower",
+"Rs. 50 lakh per borrower",
+"Rs. 1 crore per borrower"
+],
+"answer": 1,
+"explain": "The source prescribes 'Loans to registered NBFCs (other than MFIs) up to Rs. 20 lakh per borrower for on-lending to Micro & Small Enterprises (not applicable to RRBs, SFBs and UCBs)'. Separately, under agriculture, bank credit to registered NBFCs (other than MFIs) towards on-lending for the 'Term lending' component is allowed up to Rs. 10 lakh per borrower.",
+"why": [
+"Rs. 10 lakh is the agriculture 'term lending' on-lending limit for NBFCs other than MFIs.",
+"Correct - up to Rs. 20 lakh per borrower for on-lending to Micro & Small Enterprises; not applicable to RRBs, SFBs and UCBs.",
+"Rs. 50 lakh is not the prescribed on-lending limit.",
+"Rs. 1 crore is not the prescribed on-lending limit."
+],
+"trick": "MSE on-lending 20 lakh; agriculture term-lending on-lending 10 lakh.",
+"takeaway": "ON-LENDING LIMITS: registered NBFCs (other than MFIs) - Rs. 20 LAKH per borrower for MICRO & SMALL ENTERPRISES (not applicable to RRBs, SFBs, UCBs); Rs. 10 LAKH per borrower for the TERM LENDING component under AGRICULTURE (not applicable to RRBs, UCBs, SFBs, LABs). HFCs approved by NHB for refinance - up to Rs. 20 LAKH for individual borrowers for housing. 'WITH RECOURSE' FACTORING where the assignor is an MSME, and MSME factoring through TReDS, are eligible for PSL classification.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q146",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Education",
+"level": 3,
+"type": "direct",
+"q": "Loans to individuals for educational purposes, including vocational courses, are eligible for priority sector classification up to what amount?",
+"options": [
+"Rs. 10 lakh",
+"Rs. 20 lakh",
+"Rs. 25 lakh",
+"Rs. 50 lakh"
+],
+"answer": 2,
+"explain": "The source states: 'Loans to individuals for educational purposes, including vocational courses, not exceeding Rs. 25 lakh (earlier Rs. 20 lakh) will be considered as eligible for priority sector classification.'",
+"why": [
+"Rs. 10 lakh is not the education PSL limit.",
+"Rs. 20 lakh is the EARLIER limit, revised upward.",
+"Correct - education loans to individuals, including vocational courses, not exceeding Rs. 25 lakh.",
+"Rs. 50 lakh is the housing loan limit for the largest population centres, not the education limit."
+],
+"trick": "Education now a quarter-crore: Rs. 25 LAKH (up from 20).",
+"takeaway": "EDUCATION: loans to INDIVIDUALS for educational purposes INCLUDING VOCATIONAL COURSES, NOT EXCEEDING Rs. 25 LAKH (earlier Rs. 20 lakh), are eligible for PSL classification.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q147",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Housing",
+"level": 4,
+"type": "numerical",
+"q": "For loans to individuals for purchase/construction of a dwelling unit per family in centres with a population of 50 lakh and above, the maximum loan amount and maximum cost of dwelling unit for PSL classification are:",
+"options": [
+"Rs. 50 lakh loan and Rs. 63 lakh cost",
+"Rs. 45 lakh loan and Rs. 57 lakh cost",
+"Rs. 35 lakh loan and Rs. 44 lakh cost",
+"Rs. 63 lakh loan and Rs. 50 lakh cost"
+],
+"answer": 0,
+"explain": "The housing table (both criteria to be satisfied) prescribes: centres with population of 50 lakh and above - maximum loan Rs. 50 lakh, maximum cost of dwelling unit Rs. 63 lakh; centres with population of 10 lakh and above but below 50 lakh - Rs. 45 lakh loan and Rs. 57 lakh cost; centres with population below 10 lakh - Rs. 35 lakh loan and Rs. 44 lakh cost.",
+"why": [
+"Correct - Rs. 50 lakh maximum loan and Rs. 63 lakh maximum cost of dwelling unit, both criteria to be satisfied.",
+"Rs. 45 lakh / Rs. 57 lakh applies to centres with population of 10 lakh and above but below 50 lakh.",
+"Rs. 35 lakh / Rs. 44 lakh applies to centres with population below 10 lakh.",
+"The loan and cost figures are reversed."
+],
+"trick": "50/63, 45/57, 35/44 - and BOTH the loan cap and the cost cap must be satisfied.",
+"takeaway": "HOUSING - PURCHASE/CONSTRUCTION of a dwelling unit PER FAMILY (BOTH criteria must be satisfied): population 50 LAKH AND ABOVE - loan Rs. 50 LAKH / cost Rs. 63 LAKH; population 10 LAKH and above but BELOW 50 LAKH - Rs. 45 LAKH / Rs. 57 LAKH; population BELOW 10 LAKH - Rs. 35 LAKH / Rs. 44 LAKH.",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q148",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Housing - repairs",
+"level": 4,
+"type": "rapidfire",
+"q": "What are the maximum loan amounts for repairs to damaged dwelling units eligible for PSL classification across the three population centres?",
+"options": [
+"Rs. 10 lakh, Rs. 8 lakh and Rs. 6 lakh",
+"Rs. 20 lakh, Rs. 15 lakh and Rs. 10 lakh",
+"Rs. 15 lakh, Rs. 12 lakh and Rs. 10 lakh",
+"Rs. 50 lakh, Rs. 45 lakh and Rs. 35 lakh"
+],
+"answer": 2,
+"explain": "For repairs to damaged dwelling units the limits are: centres with population of 50 lakh and above - maximum loan Rs. 15 lakh (cost of dwelling unit Rs. 63 lakh); centres with population of 10 lakh and above but below 50 lakh - Rs. 12 lakh (cost Rs. 57 lakh); centres with population below 10 lakh - Rs. 10 lakh (cost Rs. 44 lakh).",
+"why": [
+"These are not the repair limits prescribed.",
+"Rs. 20 lakh does not appear as a repair limit.",
+"Correct - Rs. 15 lakh, Rs. 12 lakh and Rs. 10 lakh respectively, with the same maximum dwelling unit costs of Rs. 63/57/44 lakh.",
+"Rs. 50/45/35 lakh are the purchase/construction limits, not the repair limits."
+],
+"trick": "Repairs: 15 - 12 - 10, but the COST caps stay the same as for purchase (63/57/44).",
+"takeaway": "HOUSING - REPAIRS to damaged dwelling units: population 50 LAKH and above - loan Rs. 15 LAKH / cost Rs. 63 LAKH; 10 lakh to below 50 lakh - Rs. 12 LAKH / Rs. 57 LAKH; below 10 lakh - Rs. 10 LAKH / Rs. 44 LAKH.",
+"src": "pp. 633-647",
+"retest": {
+"q": "Which of the following housing loans is NOT eligible for priority sector classification?",
+"options": [
+"Housing loans to the bank's own employees",
+"Bank loans to a government agency for construction of dwelling units with carpet area not more than 60 sq.m.",
+"Bank loans for affordable housing projects using at least 50% of FAR/FSI for dwelling units with carpet area not more than 60 sq.m.",
+"Loans to HFCs approved by NHB for on-lending up to Rs. 20 lakh for individual borrowers"
+],
+"answer": 0,
+"explain": "Housing loans to banks' own employees will not be eligible for classification under the priority sector. Housing loans backed by long term bonds are also excluded as they are exempt from inclusion in ANBC, and UCB investments in NHB/HUDCO bonds on or after April 1, 2007 are not eligible. The other three options are expressly eligible."
+}
+},
+{
+"id": "c37-q149",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Social infrastructure",
+"level": 4,
+"type": "match",
+"q": "Under Social Infrastructure, what are the per-borrower limits for (i) setting up schools, drinking water and sanitation facilities and (ii) building health care facilities in Tier II to Tier VI centres?",
+"options": [
+"Rs. 5 crore and Rs. 10 crore",
+"Rs. 8 crore and Rs. 12 crore",
+"Rs. 10 crore and Rs. 8 crore",
+"Rs. 12 crore and Rs. 35 crore"
+],
+"answer": 1,
+"explain": "The source prescribes bank loans up to a limit of Rs. 8 crore per borrower (earlier Rs. 5 crore) for setting up schools, drinking water facilities and sanitation facilities including construction/refurbishment of household toilets and water improvements at household level, and loans up to a limit of Rs. 12 crore per borrower (earlier Rs. 10 crore) for building health care facilities in Tier II to Tier VI centres. Bank loans to MFIs for on-lending to individuals and SHG/JLG members for water and sanitation facilities also qualify (not applicable to RRBs, UCBs and SFBs).",
+"why": [
+"Rs. 5 crore and Rs. 10 crore are the EARLIER limits.",
+"Correct - Rs. 8 crore (earlier Rs. 5 crore) for schools/drinking water/sanitation and Rs. 12 crore (earlier Rs. 10 crore) for health care facilities in Tier II to Tier VI centres.",
+"The figures are reversed.",
+"Rs. 35 crore is the renewable energy limit, not a social infrastructure limit."
+],
+"trick": "Schools and water EIGHT crore; health care TWELVE crore (only Tier II to Tier VI).",
+"takeaway": "SOCIAL INFRASTRUCTURE: Rs. 8 CRORE per borrower (earlier Rs. 5 crore) for SCHOOLS, DRINKING WATER and SANITATION facilities incl. household toilets and water improvements; Rs. 12 CRORE per borrower (earlier Rs. 10 crore) for HEALTH CARE facilities in TIER II TO TIER VI centres; loans to MFIs for on-lending for water and sanitation also qualify (NOT applicable to RRBs, UCBs and SFBs).",
+"src": "pp. 633-647"
+},
+{
+"id": "c37-q150",
+"ch": 37,
+"topic": "Priority Sector Lending",
+"subtopic": "Renewable energy and shortfall",
+"level": 4,
+"type": "numerical",
+"q": "Under Renewable Energy, what is the PSL limit per borrower generally, and for individual households?",
+"options": [
+"Rs. 30 crore generally and Rs. 10 lakh for individual households",
+"Rs. 35 crore generally and Rs. 20 lakh for individual households",
+"Rs. 35 crore generally and Rs. 10 lakh for individual households",
+"Rs. 50 crore generally and Rs. 10 lakh for individual households"
+],
+"answer": 2,
+"explain": "The source states bank loans up to a limit of Rs. 35 crore (earlier Rs. 30 crore) to borrowers for purposes like solar based power generators, biomass-based power generators, wind mills, micro-hydel plants and for non-conventional energy based public utilities such as street lighting systems and remote village electrification will be eligible for Priority Sector classification, and 'For individual households, the loan limit will be Rs. 10 lakh per borrower.'",
+"why": [
+"Rs. 30 crore is the EARLIER limit, since revised to Rs. 35 crore.",
+"The individual household limit is Rs. 10 lakh, not Rs. 20 lakh.",
+"Correct - Rs. 35 crore (earlier Rs. 30 crore) per borrower, and Rs. 10 lakh per borrower for individual households.",
+"Rs. 50 crore is the start-up limit, not the renewable energy limit."
+],
+"trick": "Renewable 35 CRORE for projects, 10 LAKH for a household.",
+"takeaway": "RENEWABLE ENERGY: up to Rs. 35 CRORE per borrower (earlier Rs. 30 crore) for solar power generators, biomass-based generators, WIND MILLS, MICRO-HYDEL plants and non-conventional energy based public utilities (street lighting, remote village electrification); INDIVIDUAL HOUSEHOLDS Rs. 10 LAKH per borrower.",
+"src": "pp. 633-647",
+"retest": {
+"q": "What interest rate applies to a bank's contribution to RIDF or other funds when the shortfall in the overall priority sector lending target is 10 percentage points and above?",
+"options": [
+"Bank Rate minus 2 percentage points",
+"Bank Rate minus 3 percentage points",
+"Bank Rate minus 4 percentage points",
+"Bank Rate plus 2 percentage points"
+],
+"answer": 2,
+"explain": "The deposit rates on banks' contribution to RIDF or other funds are: shortfall less than 5 percentage points - Bank Rate minus 2 percentage points; 5 and above but less than 10 percentage points - Bank Rate minus 3 percentage points; 10 percentage points and above - Bank Rate minus 4 percentage points. Shortfall/excess for each quarter is monitored separately and a simple average of all quarters is used to compute the overall shortfall/excess at the end of the year."
+}
+}
+]

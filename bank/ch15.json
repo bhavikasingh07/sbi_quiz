@@ -1,16 +1,1688 @@
 [
-{"id":"c15-q001","ch":15,"topic":"Customer Rights Policy","subtopic":"The five rights","level":2,"type":"direct","q":"The Customer Rights Policy 2026 enshrines how many rights, and which of the following is one of them?","options":["Four rights, including Right to Credit","FIVE rights, including the Right to Suitability","Three rights, including Right to Interest","Six rights, including Right to Nomination"],"answer":1,"explain":"There are FIVE rights: Fair Treatment; Transparency, Fair and Honest Dealing; Suitability; Privacy; and Grievance Redressal and Compensation. The policy was issued on 20.03.2026.","why":["There are five rights and no 'Right to Credit'.","Correct — five rights, Suitability being one.","There are five, not three.","There are five, and nomination is not among them."],"trick":"F-T-S-P-G: Fair treatment, Transparency, Suitability, Privacy, Grievance redressal.","takeaway":"Customer Rights Policy 2026 (issued 20.03.2026): FIVE rights — Fair Treatment · Transparency, Fair and Honest Dealing · Suitability · Privacy · Grievance Redressal and Compensation.","src":"pp. 426-445"},
-{"id":"c15-q002","ch":15,"topic":"Right to Fair Treatment","subtopic":"Permitted differentiation","level":4,"type":"exception","q":"Which of the following does NOT amount to unfair discrimination?","options":["Refusing service on grounds of caste","Special schemes for a target market group, a defensible commercially acceptable economic rationale, and affirmative-action schemes such as for women or backward classes","Refusing service on grounds of literacy","Refusing service on grounds of physical ability"],"answer":1,"explain":"Special schemes for a target market group, differentiation with a defensible commercially acceptable economic rationale, and affirmative-action schemes such as those for women or backward classes do NOT amount to unfair discrimination — but the rationale must be explained wherever required. Discrimination on gender, age, religion, caste, literacy, economic status and physical ability is prohibited.","why":["Caste-based discrimination is expressly prohibited.","Correct — these three categories are permitted differentiation.","Literacy-based discrimination is expressly prohibited.","Discrimination on physical ability is expressly prohibited."],"trick":"Targeting a market is fine; excluding a community is not. But be ready to explain the rationale.","takeaway":"Prohibited grounds: gender, age, religion, caste, literacy, economic status, physical ability. Permitted: target market schemes, defensible economic rationale, affirmative action — rationale to be explained where required.","src":"pp. 426-445"},
-{"id":"c15-q003","ch":15,"topic":"Right to Transparency","subtopic":"Notice periods","level":4,"type":"numerical","q":"An ADVERSE change in terms requires prior notice of minimum 30 days. Within what period may the customer close or switch the account without paying the revised charge?","options":["30 days of the notice","60 DAYS of such notice","90 days of the notice","Immediately only"],"answer":1,"explain":"For an adverse change, prior notice of a minimum of 30 days is given, and the customer may close the account or switch to any other eligible account WITHOUT paying the revised charge or interest within 60 DAYS of such notice. A FAVOURABLE change made without notice is notified within 30 days.","why":["30 days is the notice period, not the customer's window to exit.","Correct — 60 days to close or switch without the revised charge.","The window is 60 days, not 90.","The customer has a 60-day window."],"trick":"30 days' warning, 60 days to walk away free.","takeaway":"Changes notified at least ONE MONTH prior, effective prospectively. Favourable change without notice: notified within 30 days. Adverse change: minimum 30 days' prior notice, customer may exit free within 60 DAYS. 30 days' advance notice also for discontinuation of products, relocation, working hours, telephone numbers and branch closure.","src":"pp. 426-445","retest":{"q":"A FAVOURABLE change in terms made without prior notice must be notified within:","options":["7 days","30 days","60 days","No notification needed"],"answer":1,"explain":"A favourable change made without notice must be notified within 30 days. Only adverse changes need prior notice."}},
-{"id":"c15-q004","ch":15,"topic":"Grievance redressal","subtopic":"The 3/20/30 timeline","level":3,"type":"numerical","q":"Complaints must be acknowledged, resolved and finally decided within which periods?","options":["Acknowledge 3 working days; resolve within 20 calendar days; final decision within 30 calendar days","Acknowledge 7 days; resolve within 15 days; decide within 45 days","Acknowledge 1 day; resolve within 30 days; decide within 60 days","Acknowledge 3 days; resolve within 30 days; decide within 90 days"],"answer":0,"explain":"All formal complaints, including those lodged electronically, are acknowledged within THREE WORKING DAYS, resolved within a reasonable period not exceeding 20 CALENDAR DAYS, and finally decided within 30 CALENDAR DAYS inclusive of the Internal Ombudsman's examination of partially or fully rejected complaints — all reckoned from the date of RECEIPT.","why":["Correct — 3 working days / 20 calendar days / 30 calendar days.","These periods do not match the policy.","These periods do not match the policy.","The final decision period is 30 days, not 90."],"trick":"3-20-30: acknowledge, resolve, decide. The 30 INCLUDES the Internal Ombudsman's time.","takeaway":"3 working days to acknowledge · 20 calendar days to resolve · 30 calendar days for final decision including Internal Ombudsman examination, from date of RECEIPT. EXCEPTION: POS/CNP/MasterCard/VISA complaints follow card network guidelines including pre-arbitration claims. Ombudsman may be approached after 30 days.","src":"pp. 426-445"},
-{"id":"c15-q005","ch":15,"topic":"Unauthorised transactions","subtopic":"Liability by reporting delay","level":4,"type":"numerical","q":"A customer reports an unauthorised electronic transaction on the 5th working day after receiving the communication. What is the liability?","options":["Zero liability","The transaction value OR the Table 1 amount, WHICHEVER IS LOWER","Full liability","Half the transaction value"],"answer":1,"explain":"Reporting within 3 working days gives ZERO liability. Reporting within 4 to 7 working days makes the customer liable for the transaction value OR the Table 1 amount, whichever is LOWER. Beyond 7 working days, liability is FULL. Working days follow the HOME BRANCH schedule, EXCLUDING the date of receiving the communication.","why":["Zero liability applies only within 3 working days.","Correct — days 4 to 7 attract the lower of transaction value or the Table 1 cap.","Full liability applies only beyond 7 working days.","There is no half-value rule."],"trick":"3 days free, 4–7 days capped, beyond 7 you pay it all.","takeaway":"Within 3 working days — ZERO. 4 to 7 working days — lower of transaction value or Table 1 cap. Beyond 7 — FULL liability. SHADOW REVERSAL credited within 10 WORKING DAYS of notification, VALUE DATED to the transaction date.","src":"pp. 426-445"},
-{"id":"c15-q006","ch":15,"topic":"Unauthorised transactions","subtopic":"Table 1 caps","level":4,"type":"numerical","q":"The maximum customer liability for a BSBD account and for an ordinary savings account respectively is:","options":["Rs. 5,000 and Rs. 10,000","Rs. 10,000 and Rs. 25,000","Rs. 5,000 and Rs. 25,000","Rs. 10,000 and Rs. 10,000"],"answer":0,"explain":"BSBD accounts carry a Rs. 5,000 cap. Rs. 10,000 applies to all other SB accounts, PPIs and gift cards, MSME current/CC/OD accounts, individuals' current/CC/OD accounts with limit up to Rs. 25 lakh, and credit cards with limit up to Rs. 5 lakh. Rs. 25,000 applies to all other current/CC/OD accounts and credit cards with limit above Rs. 5 lakh.","why":["Correct — BSBD Rs. 5,000, other SB Rs. 10,000.","Rs. 10,000 is the other-SB figure; BSBD is Rs. 5,000.","The SB figure is Rs. 10,000, not Rs. 25,000.","BSBD is Rs. 5,000, not Rs. 10,000."],"trick":"5,000 / 10,000 / 25,000 — poorest account, ordinary account, business account.","takeaway":"Table 1 caps: BSBD Rs. 5,000 · other SB, PPI, gift cards, MSME and individual CA/CC/OD up to Rs. 25 lakh, credit cards up to Rs. 5 lakh — Rs. 10,000 · all other CA/CC/OD and credit cards above Rs. 5 lakh — Rs. 25,000.","src":"pp. 426-445"},
-{"id":"c15-q007","ch":15,"topic":"Zero liability","subtopic":"Grounds","level":4,"type":"conceptual","q":"Zero liability arises in which two situations?","options":["Only where the Bank is at fault","Contributory fraud/negligence/deficiency by the BANK (whether or not reported), and THIRD PARTY BREACH notified within THREE working days","Only where a third party is at fault","Wherever the customer reports within 7 days"],"answer":1,"explain":"Zero liability arises (1) on contributory fraud, negligence or deficiency on the part of the BANK — irrespective of whether or not the customer reports it; and (2) on a THIRD PARTY BREACH where the deficiency lies neither with the Bank nor the customer but elsewhere in the system, AND the customer notifies the Bank within THREE WORKING DAYS of receiving the communication.","why":["Third party breach is also a zero-liability ground, subject to the 3-day notification.","Correct — Bank's own fault (no reporting condition) and third party breach (3-day notification).","The Bank's own fault is also a ground.","The third-day condition applies only to third party breach, and 7 days is not the test."],"trick":"If the BANK is at fault, reporting time does not matter at all. If a THIRD PARTY is at fault, you must report within 3 working days.","takeaway":"Zero liability: (1) Bank's contributory fraud/negligence/deficiency — irrespective of reporting; (2) third party breach — notified within 3 working days. Customer's own negligence (e.g. sharing credentials): bears the ENTIRE loss until reporting; loss after reporting is the Bank's.","src":"pp. 426-445"},
-{"id":"c15-q008","ch":15,"topic":"Compensation","subtopic":"Staff fraud","level":4,"type":"numerical","q":"Where fraud by a MEMBER OF STAFF is established, the customer receives:","options":["The amount restored only","The amount restored PLUS compensation at 1% ABOVE the applicable interest rate on the account for the period on the amount involved","The amount restored plus Rs. 100","The amount restored plus Savings Bank rate interest"],"answer":1,"explain":"Where fraud by a member of staff is established, the amount is restored PLUS compensation at 1% ABOVE the applicable interest rate on the deposit, overdraft or loan account, for the period, on the amount involved. Where the Bank is at fault generally, the amount is restored without delay or demur once the fraud is established.","why":["Staff fraud attracts additional compensation beyond restoration.","Correct — restoration plus 1% above the applicable rate for the period.","Rs. 100 is the fixed compensation for other categories.","SB rate applies to wrongly debited amounts generally, not to established staff fraud."],"trick":"Staff fraud costs the Bank an extra 1% over the account rate — a penalty for its own people's wrongdoing.","takeaway":"Staff fraud established: amount restored + compensation at 1% ABOVE the applicable interest rate on the account, for the period, on the amount involved.","src":"pp. 426-445"},
-{"id":"c15-q009","ch":15,"topic":"Compensation","subtopic":"Fixed amounts","level":4,"type":"numerical","q":"Failure to carry out an ECS, direct debit or NACH instruction attracts compensation of:","options":["Financial loss plus SB-rate interest, minimum Rs. 100, maximum Rs. 1,000","A flat Rs. 100","A flat Rs. 1,000","Repo rate plus 2%"],"answer":0,"explain":"ECS, direct debit or NACH not carried out or delayed attracts the actual financial loss plus Savings Bank rate interest, with a MINIMUM of Rs. 100 and a MAXIMUM of Rs. 1,000. Delay in returning a failed NEFT/NECS/ECS/RTGS payment attracts the CURRENT REPO RATE PLUS 2% to the originating customer.","why":["Correct — loss + SB-rate interest, minimum Rs. 100, maximum Rs. 1,000.","There is both a floor and a ceiling, not a flat amount.","Rs. 1,000 is the ceiling, not a flat amount.","Repo + 2% applies to delayed RETURN of a failed payment, not to a failed mandate."],"trick":"Failed mandate: Rs. 100 floor, Rs. 1,000 ceiling. Delayed RETURN of a failed payment: repo + 2%.","takeaway":"ECS/direct debit/NACH failure: loss + SB rate, min Rs. 100, max Rs. 1,000. Delayed return of failed NEFT/NECS/ECS/RTGS: CURRENT REPO RATE + 2%. Unsolicited card: cancelled, charges reversed + Rs. 100 (a REPLACEMENT card is not unsolicited).","src":"pp. 426-445"},
-{"id":"c15-q010","ch":15,"topic":"Unauthorised transactions","subtopic":"Reporting requirement","level":3,"type":"numerical","q":"For an unauthorised electronic transaction, a police FIR is required where the amount is:","options":["Any amount","Up to Rs. 1,00,000","ABOVE Rs. 1,00,000","Above Rs. 10,00,000"],"answer":2,"explain":"Up to and including Rs. 1,00,000, a copy of a police complaint OR a report at https://cybercrime.gov.in or the State/Regional Police website suffices. ABOVE Rs. 1,00,000 an FIR with the police station concerned is required. The dedicated toll-free helpline is 1800 11 1109.","why":["The requirement varies by amount.","Up to Rs. 1 lakh a complaint copy or online report is enough.","Correct — above Rs. 1,00,000 an FIR is required.","The threshold is Rs. 1 lakh, not Rs. 10 lakh."],"trick":"A lakh is the line: online report below, FIR above.","takeaway":"Up to Rs. 1,00,000: police complaint copy OR report at cybercrime.gov.in / State Police website. ABOVE Rs. 1,00,000: FIR. Helpline 1800 11 1109. Mobile number registration is MANDATORY for electronic banking.","src":"pp. 426-445"},
-{"id":"c15-q011","ch":15,"topic":"CLIC and Cyber Cells","subtopic":"Institutional set-up","level":4,"type":"direct","q":"The Customer Liability Identification Cell (CLIC) operates at which level, and within what period must liability be determined?","options":["One cell at Corporate Centre; 30 days","A single dedicated Cell at EACH CIRCLE; within 90 DAYS","One cell per LHO; 60 days","One cell per RBO; 45 days"],"answer":1,"explain":"CLIC is a single dedicated Cell at EACH CIRCLE handling Unauthorised Electronic Debit complaints, which flow to it directly through CRM for end-to-end resolution including lodging insurance claims. It decides whether to identify the case as fraud in the Bank's books, irrespective of amount and channel. Complaints are resolved and customer liability determined WITHIN 90 DAYS.","why":["CLIC operates at Circle level, and the period is 90 days.","Correct — one dedicated Cell per Circle; liability determined within 90 days.","CLIC is at Circle level with a 90-day period.","CLIC is not an RBO-level function."],"trick":"CLIC is per CIRCLE, 90 days. Cyber Cells are per LHO, headed by AGM (Surveillance), 24×7.","takeaway":"CLIC: one dedicated Cell per CIRCLE for UAED complaints via CRM, end-to-end including insurance claims, decides fraud classification irrespective of amount and channel, liability determined within 90 DAYS. Cyber Cells at LHO from 01.07.2021, headed by AGM (Surveillance). MHA helpline 1930 and cybercrime.gov.in to be DISPLAYED IN BRANCH PREMISES.","src":"pp. 426-445"},
-{"id":"c15-q012","ch":15,"topic":"Pre-empting grievances","subtopic":"Customer meetings","level":3,"type":"numerical","q":"The Customer Service Committee at every branch meets on which date, and Customers' Day falls on which dates?","options":["15th of every month; Customers' Day on the 10th and 20th","1st of every month; Customers' Day on the 15th","25th of every month; Customers' Day on the 5th and 25th","Last working day; Customers' Day on the 1st"],"answer":0,"explain":"The Customer Service Committee — comprising officers, clerical and subordinate staff AND customers including senior citizens — meets on the 15th of EVERY month (previous working day if a holiday). Customers' Day falls on the 10th and 20th of every month, with top functionaries available for a MINIMUM OF TWO HOURS, 3.00 pm to 5.00 pm.","why":["Correct — Committee on the 15th; Customers' Day on the 10th and 20th.","These dates do not match the policy.","The 25th is for Customer Relations Programmes (quarterly).","These dates do not match the policy."],"trick":"15th committee · 10th and 20th Customers' Day · 25th Feb/May/Aug/Nov Customer Relations Programmes.","takeaway":"Customer Service Committee: 15th monthly, includes customers and senior citizens. Customers' Day: 10th and 20th, top functionaries available minimum 2 hours, 3–5 pm. Customer Relations Programmes: quarterly on 25 Feb, 25 May, 25 Aug, 25 Nov. Staff training over 3 DAYS must include a session on handling irate customers.","src":"pp. 426-445"},
-{"id":"c15-q013","ch":15,"topic":"Nodal Officers","subtopic":"Designations","level":3,"type":"match","q":"The Principal Nodal Officer at Corporate Centre and the Nodal Officer at LHO respectively are:","options":["GM (Customer Experience); GM (Network)","DMD (CX); AGM (RBO)","CGM (Circle); DGM (B&O)","GM (Network); GM (Customer Experience)"],"answer":0,"explain":"The Principal Nodal Officer at Corporate Centre, Mumbai is the GENERAL MANAGER (CUSTOMER EXPERIENCE) of the Customer Experience Enhancement Department, responsible for implementation and monitoring across the Bank. The Nodal Officer at each LHO is the respective GENERAL MANAGER (NETWORK).","why":["Correct — GM (Customer Experience) at Corporate Centre; GM (Network) at LHO.","These are not the designated nodal officers.","These are escalation levels, not the nodal officer designations.","This reverses the two."],"trick":"Customer Experience at the top, Network at the Circle.","takeaway":"Principal Nodal Officer: GM (Customer Experience), Corporate Centre Mumbai, with helplines at 17 LHOs. LHO Nodal Officer: GM (Network). Escalation: AGM (RBO) → DGM (B&O) → GM (Network) at LHO.","src":"pp. 426-445"},
-{"id":"c15-q014","ch":15,"topic":"Foreign currency cheques","subtopic":"Cooling periods","level":4,"type":"numerical","q":"The cooling period for a GBP cheque payable in the UK, and for a CAD cheque of CAD 10,000 and above, respectively is:","options":["14 working days; NIL but a HOLDING PERIOD of 60 days","10 working days; 13 working days","11 working days; 21 days","14 working days; 13 working days"],"answer":0,"explain":"A GBP cheque payable in the UK has a 14-working-day cooling period. A CAD cheque of CAD 10,000 and above has NIL cooling period but a HOLDING PERIOD of 60 days; below CAD 10,000 the cooling period is 13 working days. USD cheques payable in the USA take 10 working days, EURO cheques in the specified countries 11 working days, and other currencies 21 days.","why":["Correct — GBP 14 working days; CAD 10,000+ NIL cooling but 60-day holding period.","10 days is the USD figure; 13 days applies to CAD below 10,000.","11 days is the EURO figure; 21 days is for other currencies.","CAD 10,000 and above has NIL cooling but a 60-day holding period."],"trick":"USD 10 · EURO 11 · CAD<10k 13 · GBP 14 · others 21. Big CAD is the odd one: no cooling, but held 60 days.","takeaway":"Cooling: USD 10 wd · EURO (9 countries) 11 wd · CAD <10,000 13 wd · GBP 14 wd · other currencies 21 days · CAD 10,000+ NIL cooling but 60-day HOLDING period. Payment within 10 days of clear credit to NOSTRO, not exceeding 45 days from deposit.","src":"pp. 426-445"}
+{
+"id": "c15-q001",
+"ch": 15,
+"topic": "Customer Rights Policy",
+"subtopic": "The five rights",
+"level": 2,
+"type": "direct",
+"q": "The Customer Rights Policy 2026 enshrines how many rights, and which of the following is one of them?",
+"options": [
+"Four rights, including Right to Credit",
+"FIVE rights, including the Right to Suitability",
+"Three rights, including Right to Interest",
+"Six rights, including Right to Nomination"
+],
+"answer": 1,
+"explain": "There are FIVE rights: Fair Treatment; Transparency, Fair and Honest Dealing; Suitability; Privacy; and Grievance Redressal and Compensation. The policy was issued on 20.03.2026.",
+"why": [
+"There are five rights and no 'Right to Credit'.",
+"Correct — five rights, Suitability being one.",
+"There are five, not three.",
+"There are five, and nomination is not among them."
+],
+"trick": "F-T-S-P-G: Fair treatment, Transparency, Suitability, Privacy, Grievance redressal.",
+"takeaway": "Customer Rights Policy 2026 (issued 20.03.2026): FIVE rights — Fair Treatment · Transparency, Fair and Honest Dealing · Suitability · Privacy · Grievance Redressal and Compensation.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q002",
+"ch": 15,
+"topic": "Right to Fair Treatment",
+"subtopic": "Permitted differentiation",
+"level": 4,
+"type": "exception",
+"q": "Which of the following does NOT amount to unfair discrimination?",
+"options": [
+"Refusing service on grounds of caste",
+"Special schemes for a target market group, a defensible commercially acceptable economic rationale, and affirmative-action schemes such as for women or backward classes",
+"Refusing service on grounds of literacy",
+"Refusing service on grounds of physical ability"
+],
+"answer": 1,
+"explain": "Special schemes for a target market group, differentiation with a defensible commercially acceptable economic rationale, and affirmative-action schemes such as those for women or backward classes do NOT amount to unfair discrimination — but the rationale must be explained wherever required. Discrimination on gender, age, religion, caste, literacy, economic status and physical ability is prohibited.",
+"why": [
+"Caste-based discrimination is expressly prohibited.",
+"Correct — these three categories are permitted differentiation.",
+"Literacy-based discrimination is expressly prohibited.",
+"Discrimination on physical ability is expressly prohibited."
+],
+"trick": "Targeting a market is fine; excluding a community is not. But be ready to explain the rationale.",
+"takeaway": "Prohibited grounds: gender, age, religion, caste, literacy, economic status, physical ability. Permitted: target market schemes, defensible economic rationale, affirmative action — rationale to be explained where required.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q003",
+"ch": 15,
+"topic": "Right to Transparency",
+"subtopic": "Notice periods",
+"level": 4,
+"type": "numerical",
+"q": "An ADVERSE change in terms requires prior notice of minimum 30 days. Within what period may the customer close or switch the account without paying the revised charge?",
+"options": [
+"30 days of the notice",
+"60 DAYS of such notice",
+"90 days of the notice",
+"Immediately only"
+],
+"answer": 1,
+"explain": "For an adverse change, prior notice of a minimum of 30 days is given, and the customer may close the account or switch to any other eligible account WITHOUT paying the revised charge or interest within 60 DAYS of such notice. A FAVOURABLE change made without notice is notified within 30 days.",
+"why": [
+"30 days is the notice period, not the customer's window to exit.",
+"Correct — 60 days to close or switch without the revised charge.",
+"The window is 60 days, not 90.",
+"The customer has a 60-day window."
+],
+"trick": "30 days' warning, 60 days to walk away free.",
+"takeaway": "Changes notified at least ONE MONTH prior, effective prospectively. Favourable change without notice: notified within 30 days. Adverse change: minimum 30 days' prior notice, customer may exit free within 60 DAYS. 30 days' advance notice also for discontinuation of products, relocation, working hours, telephone numbers and branch closure.",
+"src": "pp. 426-445",
+"retest": {
+"q": "A FAVOURABLE change in terms made without prior notice must be notified within:",
+"options": [
+"7 days",
+"30 days",
+"60 days",
+"No notification needed"
+],
+"answer": 1,
+"explain": "A favourable change made without notice must be notified within 30 days. Only adverse changes need prior notice."
+}
+},
+{
+"id": "c15-q004",
+"ch": 15,
+"topic": "Grievance redressal",
+"subtopic": "The 3/20/30 timeline",
+"level": 3,
+"type": "numerical",
+"q": "Complaints must be acknowledged, resolved and finally decided within which periods?",
+"options": [
+"Acknowledge 3 working days; resolve within 20 calendar days; final decision within 30 calendar days",
+"Acknowledge 7 days; resolve within 15 days; decide within 45 days",
+"Acknowledge 1 day; resolve within 30 days; decide within 60 days",
+"Acknowledge 3 days; resolve within 30 days; decide within 90 days"
+],
+"answer": 0,
+"explain": "All formal complaints, including those lodged electronically, are acknowledged within THREE WORKING DAYS, resolved within a reasonable period not exceeding 20 CALENDAR DAYS, and finally decided within 30 CALENDAR DAYS inclusive of the Internal Ombudsman's examination of partially or fully rejected complaints — all reckoned from the date of RECEIPT.",
+"why": [
+"Correct — 3 working days / 20 calendar days / 30 calendar days.",
+"These periods do not match the policy.",
+"These periods do not match the policy.",
+"The final decision period is 30 days, not 90."
+],
+"trick": "3-20-30: acknowledge, resolve, decide. The 30 INCLUDES the Internal Ombudsman's time.",
+"takeaway": "3 working days to acknowledge · 20 calendar days to resolve · 30 calendar days for final decision including Internal Ombudsman examination, from date of RECEIPT. EXCEPTION: POS/CNP/MasterCard/VISA complaints follow card network guidelines including pre-arbitration claims. Ombudsman may be approached after 30 days.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q005",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Liability by reporting delay",
+"level": 4,
+"type": "numerical",
+"q": "A customer reports an unauthorised electronic transaction on the 5th working day after receiving the communication. What is the liability?",
+"options": [
+"Zero liability",
+"The transaction value OR the Table 1 amount, WHICHEVER IS LOWER",
+"Full liability",
+"Half the transaction value"
+],
+"answer": 1,
+"explain": "Reporting within 3 working days gives ZERO liability. Reporting within 4 to 7 working days makes the customer liable for the transaction value OR the Table 1 amount, whichever is LOWER. Beyond 7 working days, liability is FULL. Working days follow the HOME BRANCH schedule, EXCLUDING the date of receiving the communication.",
+"why": [
+"Zero liability applies only within 3 working days.",
+"Correct — days 4 to 7 attract the lower of transaction value or the Table 1 cap.",
+"Full liability applies only beyond 7 working days.",
+"There is no half-value rule."
+],
+"trick": "3 days free, 4–7 days capped, beyond 7 you pay it all.",
+"takeaway": "Within 3 working days — ZERO. 4 to 7 working days — lower of transaction value or Table 1 cap. Beyond 7 — FULL liability. SHADOW REVERSAL credited within 10 WORKING DAYS of notification, VALUE DATED to the transaction date.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q006",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Table 1 caps",
+"level": 4,
+"type": "numerical",
+"q": "The maximum customer liability for a BSBD account and for an ordinary savings account respectively is:",
+"options": [
+"Rs. 5,000 and Rs. 10,000",
+"Rs. 10,000 and Rs. 25,000",
+"Rs. 5,000 and Rs. 25,000",
+"Rs. 10,000 and Rs. 10,000"
+],
+"answer": 0,
+"explain": "BSBD accounts carry a Rs. 5,000 cap. Rs. 10,000 applies to all other SB accounts, PPIs and gift cards, MSME current/CC/OD accounts, individuals' current/CC/OD accounts with limit up to Rs. 25 lakh, and credit cards with limit up to Rs. 5 lakh. Rs. 25,000 applies to all other current/CC/OD accounts and credit cards with limit above Rs. 5 lakh.",
+"why": [
+"Correct — BSBD Rs. 5,000, other SB Rs. 10,000.",
+"Rs. 10,000 is the other-SB figure; BSBD is Rs. 5,000.",
+"The SB figure is Rs. 10,000, not Rs. 25,000.",
+"BSBD is Rs. 5,000, not Rs. 10,000."
+],
+"trick": "5,000 / 10,000 / 25,000 — poorest account, ordinary account, business account.",
+"takeaway": "Table 1 caps: BSBD Rs. 5,000 · other SB, PPI, gift cards, MSME and individual CA/CC/OD up to Rs. 25 lakh, credit cards up to Rs. 5 lakh — Rs. 10,000 · all other CA/CC/OD and credit cards above Rs. 5 lakh — Rs. 25,000.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q007",
+"ch": 15,
+"topic": "Zero liability",
+"subtopic": "Grounds",
+"level": 4,
+"type": "conceptual",
+"q": "Zero liability arises in which two situations?",
+"options": [
+"Only where the Bank is at fault",
+"Contributory fraud/negligence/deficiency by the BANK (whether or not reported), and THIRD PARTY BREACH notified within THREE working days",
+"Only where a third party is at fault",
+"Wherever the customer reports within 7 days"
+],
+"answer": 1,
+"explain": "Zero liability arises (1) on contributory fraud, negligence or deficiency on the part of the BANK — irrespective of whether or not the customer reports it; and (2) on a THIRD PARTY BREACH where the deficiency lies neither with the Bank nor the customer but elsewhere in the system, AND the customer notifies the Bank within THREE WORKING DAYS of receiving the communication.",
+"why": [
+"Third party breach is also a zero-liability ground, subject to the 3-day notification.",
+"Correct — Bank's own fault (no reporting condition) and third party breach (3-day notification).",
+"The Bank's own fault is also a ground.",
+"The third-day condition applies only to third party breach, and 7 days is not the test."
+],
+"trick": "If the BANK is at fault, reporting time does not matter at all. If a THIRD PARTY is at fault, you must report within 3 working days.",
+"takeaway": "Zero liability: (1) Bank's contributory fraud/negligence/deficiency — irrespective of reporting; (2) third party breach — notified within 3 working days. Customer's own negligence (e.g. sharing credentials): bears the ENTIRE loss until reporting; loss after reporting is the Bank's.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q008",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Staff fraud",
+"level": 4,
+"type": "numerical",
+"q": "Where fraud by a MEMBER OF STAFF is established, the customer receives:",
+"options": [
+"The amount restored only",
+"The amount restored PLUS compensation at 1% ABOVE the applicable interest rate on the account for the period on the amount involved",
+"The amount restored plus Rs. 100",
+"The amount restored plus Savings Bank rate interest"
+],
+"answer": 1,
+"explain": "Where fraud by a member of staff is established, the amount is restored PLUS compensation at 1% ABOVE the applicable interest rate on the deposit, overdraft or loan account, for the period, on the amount involved. Where the Bank is at fault generally, the amount is restored without delay or demur once the fraud is established.",
+"why": [
+"Staff fraud attracts additional compensation beyond restoration.",
+"Correct — restoration plus 1% above the applicable rate for the period.",
+"Rs. 100 is the fixed compensation for other categories.",
+"SB rate applies to wrongly debited amounts generally, not to established staff fraud."
+],
+"trick": "Staff fraud costs the Bank an extra 1% over the account rate — a penalty for its own people's wrongdoing.",
+"takeaway": "Staff fraud established: amount restored + compensation at 1% ABOVE the applicable interest rate on the account, for the period, on the amount involved.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q009",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Fixed amounts",
+"level": 4,
+"type": "numerical",
+"q": "Failure to carry out an ECS, direct debit or NACH instruction attracts compensation of:",
+"options": [
+"Financial loss plus SB-rate interest, minimum Rs. 100, maximum Rs. 1,000",
+"A flat Rs. 100",
+"A flat Rs. 1,000",
+"Repo rate plus 2%"
+],
+"answer": 0,
+"explain": "ECS, direct debit or NACH not carried out or delayed attracts the actual financial loss plus Savings Bank rate interest, with a MINIMUM of Rs. 100 and a MAXIMUM of Rs. 1,000. Delay in returning a failed NEFT/NECS/ECS/RTGS payment attracts the CURRENT REPO RATE PLUS 2% to the originating customer.",
+"why": [
+"Correct — loss + SB-rate interest, minimum Rs. 100, maximum Rs. 1,000.",
+"There is both a floor and a ceiling, not a flat amount.",
+"Rs. 1,000 is the ceiling, not a flat amount.",
+"Repo + 2% applies to delayed RETURN of a failed payment, not to a failed mandate."
+],
+"trick": "Failed mandate: Rs. 100 floor, Rs. 1,000 ceiling. Delayed RETURN of a failed payment: repo + 2%.",
+"takeaway": "ECS/direct debit/NACH failure: loss + SB rate, min Rs. 100, max Rs. 1,000. Delayed return of failed NEFT/NECS/ECS/RTGS: CURRENT REPO RATE + 2%. Unsolicited card: cancelled, charges reversed + Rs. 100 (a REPLACEMENT card is not unsolicited).",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q010",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Reporting requirement",
+"level": 3,
+"type": "numerical",
+"q": "For an unauthorised electronic transaction, a police FIR is required where the amount is:",
+"options": [
+"Any amount",
+"Up to Rs. 1,00,000",
+"ABOVE Rs. 1,00,000",
+"Above Rs. 10,00,000"
+],
+"answer": 2,
+"explain": "Up to and including Rs. 1,00,000, a copy of a police complaint OR a report at https://cybercrime.gov.in or the State/Regional Police website suffices. ABOVE Rs. 1,00,000 an FIR with the police station concerned is required. The dedicated toll-free helpline is 1800 11 1109.",
+"why": [
+"The requirement varies by amount.",
+"Up to Rs. 1 lakh a complaint copy or online report is enough.",
+"Correct — above Rs. 1,00,000 an FIR is required.",
+"The threshold is Rs. 1 lakh, not Rs. 10 lakh."
+],
+"trick": "A lakh is the line: online report below, FIR above.",
+"takeaway": "Up to Rs. 1,00,000: police complaint copy OR report at cybercrime.gov.in / State Police website. ABOVE Rs. 1,00,000: FIR. Helpline 1800 11 1109. Mobile number registration is MANDATORY for electronic banking.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q011",
+"ch": 15,
+"topic": "CLIC and Cyber Cells",
+"subtopic": "Institutional set-up",
+"level": 4,
+"type": "direct",
+"q": "The Customer Liability Identification Cell (CLIC) operates at which level, and within what period must liability be determined?",
+"options": [
+"One cell at Corporate Centre; 30 days",
+"A single dedicated Cell at EACH CIRCLE; within 90 DAYS",
+"One cell per LHO; 60 days",
+"One cell per RBO; 45 days"
+],
+"answer": 1,
+"explain": "CLIC is a single dedicated Cell at EACH CIRCLE handling Unauthorised Electronic Debit complaints, which flow to it directly through CRM for end-to-end resolution including lodging insurance claims. It decides whether to identify the case as fraud in the Bank's books, irrespective of amount and channel. Complaints are resolved and customer liability determined WITHIN 90 DAYS.",
+"why": [
+"CLIC operates at Circle level, and the period is 90 days.",
+"Correct — one dedicated Cell per Circle; liability determined within 90 days.",
+"CLIC is at Circle level with a 90-day period.",
+"CLIC is not an RBO-level function."
+],
+"trick": "CLIC is per CIRCLE, 90 days. Cyber Cells are per LHO, headed by AGM (Surveillance), 24×7.",
+"takeaway": "CLIC: one dedicated Cell per CIRCLE for UAED complaints via CRM, end-to-end including insurance claims, decides fraud classification irrespective of amount and channel, liability determined within 90 DAYS. Cyber Cells at LHO from 01.07.2021, headed by AGM (Surveillance). MHA helpline 1930 and cybercrime.gov.in to be DISPLAYED IN BRANCH PREMISES.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q012",
+"ch": 15,
+"topic": "Pre-empting grievances",
+"subtopic": "Customer meetings",
+"level": 3,
+"type": "numerical",
+"q": "The Customer Service Committee at every branch meets on which date, and Customers' Day falls on which dates?",
+"options": [
+"15th of every month; Customers' Day on the 10th and 20th",
+"1st of every month; Customers' Day on the 15th",
+"25th of every month; Customers' Day on the 5th and 25th",
+"Last working day; Customers' Day on the 1st"
+],
+"answer": 0,
+"explain": "The Customer Service Committee — comprising officers, clerical and subordinate staff AND customers including senior citizens — meets on the 15th of EVERY month (previous working day if a holiday). Customers' Day falls on the 10th and 20th of every month, with top functionaries available for a MINIMUM OF TWO HOURS, 3.00 pm to 5.00 pm.",
+"why": [
+"Correct — Committee on the 15th; Customers' Day on the 10th and 20th.",
+"These dates do not match the policy.",
+"The 25th is for Customer Relations Programmes (quarterly).",
+"These dates do not match the policy."
+],
+"trick": "15th committee · 10th and 20th Customers' Day · 25th Feb/May/Aug/Nov Customer Relations Programmes.",
+"takeaway": "Customer Service Committee: 15th monthly, includes customers and senior citizens. Customers' Day: 10th and 20th, top functionaries available minimum 2 hours, 3–5 pm. Customer Relations Programmes: quarterly on 25 Feb, 25 May, 25 Aug, 25 Nov. Staff training over 3 DAYS must include a session on handling irate customers.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q013",
+"ch": 15,
+"topic": "Nodal Officers",
+"subtopic": "Designations",
+"level": 3,
+"type": "match",
+"q": "The Principal Nodal Officer at Corporate Centre and the Nodal Officer at LHO respectively are:",
+"options": [
+"GM (Customer Experience); GM (Network)",
+"DMD (CX); AGM (RBO)",
+"CGM (Circle); DGM (B&O)",
+"GM (Network); GM (Customer Experience)"
+],
+"answer": 0,
+"explain": "The Principal Nodal Officer at Corporate Centre, Mumbai is the GENERAL MANAGER (CUSTOMER EXPERIENCE) of the Customer Experience Enhancement Department, responsible for implementation and monitoring across the Bank. The Nodal Officer at each LHO is the respective GENERAL MANAGER (NETWORK).",
+"why": [
+"Correct — GM (Customer Experience) at Corporate Centre; GM (Network) at LHO.",
+"These are not the designated nodal officers.",
+"These are escalation levels, not the nodal officer designations.",
+"This reverses the two."
+],
+"trick": "Customer Experience at the top, Network at the Circle.",
+"takeaway": "Principal Nodal Officer: GM (Customer Experience), Corporate Centre Mumbai, with helplines at 17 LHOs. LHO Nodal Officer: GM (Network). Escalation: AGM (RBO) → DGM (B&O) → GM (Network) at LHO.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q014",
+"ch": 15,
+"topic": "Foreign currency cheques",
+"subtopic": "Cooling periods",
+"level": 4,
+"type": "numerical",
+"q": "The cooling period for a GBP cheque payable in the UK, and for a CAD cheque of CAD 10,000 and above, respectively is:",
+"options": [
+"14 working days; NIL but a HOLDING PERIOD of 60 days",
+"10 working days; 13 working days",
+"11 working days; 21 days",
+"14 working days; 13 working days"
+],
+"answer": 0,
+"explain": "A GBP cheque payable in the UK has a 14-working-day cooling period. A CAD cheque of CAD 10,000 and above has NIL cooling period but a HOLDING PERIOD of 60 days; below CAD 10,000 the cooling period is 13 working days. USD cheques payable in the USA take 10 working days, EURO cheques in the specified countries 11 working days, and other currencies 21 days.",
+"why": [
+"Correct — GBP 14 working days; CAD 10,000+ NIL cooling but 60-day holding period.",
+"10 days is the USD figure; 13 days applies to CAD below 10,000.",
+"11 days is the EURO figure; 21 days is for other currencies.",
+"CAD 10,000 and above has NIL cooling but a 60-day holding period."
+],
+"trick": "USD 10 · EURO 11 · CAD<10k 13 · GBP 14 · others 21. Big CAD is the odd one: no cooling, but held 60 days.",
+"takeaway": "Cooling: USD 10 wd · EURO (9 countries) 11 wd · CAD <10,000 13 wd · GBP 14 wd · other currencies 21 days · CAD 10,000+ NIL cooling but 60-day HOLDING period. Payment within 10 days of clear credit to NOSTRO, not exceeding 45 days from deposit.",
+"src": "pp. 426-445"
+},
+{
+"id": "c15-q101",
+"ch": 15,
+"topic": "Customer Rights Policy",
+"subtopic": "Issue and applicability",
+"level": 2,
+"type": "direct",
+"q": "The Customer Rights Policy - 2026 was issued on which date, and to what does it apply?",
+"options": [
+"20.03.2026; it applies only to products sold across the counter at branches",
+"20.03.2026; it applies to all products and services offered by the Bank or its agents, whether provided across the counter, over phone, by post, through interactive electronic devices, on internet or by any other method",
+"01.07.2021; it applies only to digital banking products",
+"20.09.2019; it applies only to deposit accounts"
+],
+"answer": 1,
+"explain": "The Customer Rights Policy - 2026 was issued on 20.03.2026. It enshrines the basic rights of customers of Banks regulated by the Reserve Bank of India, spells out the rights of the customer and the responsibilities of the Bank, and applies to all products and services offered by the Bank or its agents, whether provided across the counter, over phone, by post, through interactive electronic devices, on internet or by any other method.",
+"why": [
+"The Policy is not limited to over-the-counter products - it covers every delivery channel.",
+"Correct - issued 20.03.2026 and applicable to all products and services through every channel, including through the Bank's agents.",
+"01.07.2021 is the date from which Cyber Cells at LHO level became operational.",
+"20.09.2019 is the date of the RBI notification on Harmonisation of TAT for failed transactions."
+],
+"trick": "One policy, every channel - counter, phone, post, electronic device, internet or any other method.",
+"takeaway": "CUSTOMER RIGHTS POLICY - 2026 issued ON 20.03.2026; enshrines the BASIC RIGHTS of customers of banks REGULATED BY THE RBI; spells out CUSTOMER RIGHTS and BANK RESPONSIBILITIES; applies to ALL PRODUCTS AND SERVICES of the Bank OR ITS AGENTS - ACROSS THE COUNTER, OVER PHONE, BY POST, through INTERACTIVE ELECTRONIC DEVICES, on INTERNET or BY ANY OTHER METHOD.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q102",
+"ch": 15,
+"topic": "Right to Fair Treatment",
+"subtopic": "Grounds of discrimination",
+"level": 3,
+"type": "statement",
+"q": "Under the Right to Fair Treatment, the Bank will treat all customers fairly and not discriminate on grounds such as:",
+"options": [
+"Caste and physical ability only",
+"Economic status and literacy only",
+"Gender, age and religion only",
+"Gender, age, religion, caste, literacy, economic status and physical ability"
+],
+"answer": 3,
+"explain": "Under the Right to Fair Treatment, both the customer and the financial services provider have a right to be treated with courtesy. The Bank will treat all customers fairly and not discriminate against any customer on grounds such as gender, age, religion, caste, literacy, economic status and physical ability, etc.",
+"why": [
+"Caste and physical ability are only two of the listed grounds.",
+"Economic status and literacy are only two of the listed grounds.",
+"The list is wider - it also covers caste, literacy, economic status and physical ability.",
+"Correct - gender, age, religion, caste, literacy, economic status and physical ability, etc."
+],
+"trick": "Remember the seven: Gender, Age, Religion, Caste, Literacy, Economic status, Physical ability.",
+"takeaway": "RIGHT TO FAIR TREATMENT: no discrimination on GENDER, AGE, RELIGION, CASTE, LITERACY, ECONOMIC STATUS and PHYSICAL ABILITY; the Bank will PROMOTE GOOD AND FAIR BANKING PRACTICES by setting MINIMUM STANDARDS, promote a FAIR AND EQUITABLE RELATIONSHIP, TRAIN staff adequately and appropriately, and ensure staff attend to customers PROMPTLY AND COURTEOUSLY.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q103",
+"ch": 15,
+"topic": "Right to Transparency",
+"subtopic": "Change in terms and conditions",
+"level": 4,
+"type": "numerical",
+"q": "How much prior notice must the Bank give of a change in terms and conditions, and within what period must a change FAVOURABLE to the customer be notified if made without such notice?",
+"options": [
+"At least one month prior notice; a favourable change made without notice is notified within 30 days of such change",
+"At least 60 days prior notice; favourable change notified within 60 days",
+"No prior notice is needed; all changes are notified within 7 days",
+"At least 15 days prior notice; favourable change notified within 15 days"
+],
+"answer": 0,
+"explain": "The Bank will inform the customer of any change in terms and conditions through a letter, Statement of Account, SMS, email or on the Bank's website (www.sbi.bank.in or bank.sbi) or as agreed by the customer, at least one month prior to the revised terms and conditions becoming effective. Such changes are made only with prospective effect after giving notice of one month. If the Bank has made any change without giving such notice which is favourable to the customer, it will notify the change within 30 days of such change.",
+"why": [
+"Correct - at least one month prior notice, and a favourable change made without notice is notified within 30 days.",
+"60 days is the window within which the customer may close or switch the account on an adverse change, not the notice period.",
+"Prior notice IS required, and changes take effect only prospectively.",
+"The prior notice period is one month, not 15 days."
+],
+"trick": "One month's warning before any change; a pleasant surprise can be told within 30 days afterwards.",
+"takeaway": "CHANGE IN TERMS AND CONDITIONS: informed by LETTER, STATEMENT OF ACCOUNT, SMS, EMAIL or the Bank's WEBSITE (www.sbi.bank.in or bank.sbi) at least ONE MONTH PRIOR to becoming effective; change made only with PROSPECTIVE EFFECT; a FAVOURABLE change made without notice is notified WITHIN 30 DAYS; an ADVERSE change needs PRIOR NOTICE OF MINIMUM 30 DAYS with the option to CLOSE or SWITCH within 60 DAYS without paying the revised charge or interest.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q104",
+"ch": 15,
+"topic": "Right to Transparency",
+"subtopic": "Advance notice of 30 days",
+"level": 4,
+"type": "match",
+"q": "Which of the following must be communicated with advance notice of at least 30 days through the Bank's website, notice board at branches and digital signage systems?",
+"options": [
+"Only the closure of a branch",
+"Only a change in interest rates",
+"Discontinuation of particular products, relocation of offices, changes in working hours, changes in telephone numbers and closure of any office or branch",
+"Only the discontinuation of particular products"
+],
+"answer": 2,
+"explain": "The Bank will communicate unambiguously the information about (a) discontinuation of particular products, (b) relocation of their offices, (c) changes in working hours, (d) changes in telephone numbers and (e) closure of any office or Branch, with advance notice of at least 30 days through the Bank's website, notice board at branches, digital signage systems etc.",
+"why": [
+"Closure of a branch is only one of the five listed items.",
+"Changes in interest rates are covered by the general terms-and-conditions notice, not this five-item list.",
+"Correct - all five items (products discontinued, offices relocated, working hours, telephone numbers, office/branch closure) need at least 30 days advance notice.",
+"Discontinuation of products is only one of the five listed items."
+],
+"trick": "Five things need 30 days: Product gone, Office moved, Hours changed, Phone changed, Branch closed.",
+"takeaway": "ADVANCE NOTICE OF AT LEAST 30 DAYS (through WEBSITE, BRANCH NOTICE BOARD, DIGITAL SIGNAGE) for: DISCONTINUATION OF PARTICULAR PRODUCTS, RELOCATION OF OFFICES, CHANGES IN WORKING HOURS, CHANGES IN TELEPHONE NUMBERS and CLOSURE OF ANY OFFICE OR BRANCH. The Bank will also NOT TERMINATE a customer relationship without reasonable or contractual PRIOR NOTICE.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q105",
+"ch": 15,
+"topic": "Right to Transparency",
+"subtopic": "MITC and Tariff Schedule",
+"level": 3,
+"type": "direct",
+"q": "Through which channels are the Most Important Terms and Conditions (MITC) brought to the notice of the customer?",
+"options": [
+"Only through SMS and email",
+"Only through the branch notice board",
+"Through the Bank's website, welcome kits and sanction letters as applicable for the products / services",
+"Only through the Statement of Account"
+],
+"answer": 2,
+"explain": "The Bank will ensure that the Most Important Terms and Conditions (MITC) associated with the product or service are clearly brought to the notice of the customer through the Bank's website, welcome kits and sanction letters as applicable for the products / services. In general, it will be ensured that such terms will not inhibit a customer's future choice.",
+"why": [
+"SMS and email are channels for notifying changes in terms and conditions.",
+"The notice board is used for information on interest rates, fees and charges, not specifically for MITC.",
+"Correct - MITC is conveyed through the Bank's website, welcome kits and sanction letters.",
+"The Statement of Account is one channel used for notifying changes in terms, not for MITC disclosure."
+],
+"trick": "MITC travels three ways: Website, Welcome kit, Sanction letter.",
+"takeaway": "MITC is brought to notice through the BANK'S WEBSITE, WELCOME KITS and SANCTION LETTERS, and must NOT INHIBIT the customer's FUTURE CHOICE. The TARIFF SCHEDULE is DISPLAYED ON THE WEBSITE, a COPY is MADE AVAILABLE ON DEMAND at ALL BRANCHES, and branches DISPLAY A NOTICE about its availability. Interest rates, fees and charges are given on the BRANCH NOTICE BOARD or WEBSITE or through HELPLINES / HELPDESK.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q106",
+"ch": 15,
+"topic": "Right to Suitability",
+"subtopic": "Third party products",
+"level": 4,
+"type": "conceptual",
+"q": "Under the Right to Suitability, what must the Bank do before selling third-party products?",
+"options": [
+"Obtain RBI approval for each individual sale",
+"Obtain a written waiver from the customer for every third party product",
+"Nothing special is required, as third party products are regulated by the product manufacturer",
+"Have a Board approved policy for assessing the suitability of products prior to the sale of third-party products, sell them only if authorised to do so after putting in place a Board approved policy for marketing and distributing third party financial products, and not compel a customer to subscribe as a quid-pro-quo for any service availed"
+],
+"answer": 3,
+"explain": "Under the Right to Suitability, the products offered should be appropriate to the needs of the customer and based on an assessment of the customer's financial circumstances and understanding. The Bank will ensure it has a Board approved policy for assessing suitability of products for customers prior to sale of third-party products, will sell third party products only if authorised to do so after putting in place a Board approved policy for marketing and distributing third party financial products, and will not compel a customer to subscribe to any third-party product as a quid-pro-quo for any service availed from the Bank.",
+"why": [
+"Individual RBI approval for each sale is not required by the Policy.",
+"A customer waiver is not what the Policy prescribes.",
+"A Board approved suitability policy and a Board approved marketing/distribution policy are both required.",
+"Correct - Board approved suitability policy, authorisation plus a Board approved marketing and distribution policy, and no compulsion as a quid-pro-quo."
+],
+"trick": "Two Board approved policies before any third party sale - one for suitability, one for marketing and distribution - and never a quid-pro-quo.",
+"takeaway": "RIGHT TO SUITABILITY: products must be APPROPRIATE to the customer's needs based on an assessment of FINANCIAL CIRCUMSTANCES and UNDERSTANDING; BOARD APPROVED POLICY for assessing SUITABILITY before sale of THIRD-PARTY PRODUCTS; third party products sold only if AUTHORISED and after a BOARD APPROVED POLICY for MARKETING and DISTRIBUTING them; NO COMPULSION as a QUID-PRO-QUO; the customer is responsible for promptly and honestly providing relevant information for the suitability assessment.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q107",
+"ch": 15,
+"topic": "Right to Privacy",
+"subtopic": "Exceptions to confidentiality",
+"level": 4,
+"type": "exception",
+"q": "Customers' personal information must be kept confidential EXCEPT in which situations?",
+"options": [
+"Where the customer has offered specific consent, where the information is required to be provided under the law, or where it is provided for a mandated business purpose such as to credit information companies",
+"Where any staff member requires it for internal review",
+"Where a third party requests it in writing",
+"Confidentiality can never be lifted under any circumstances"
+],
+"answer": 0,
+"explain": "Under the Right to Privacy, customers' personal information should be kept confidential unless they have offered specific consent to the financial services provider, or such information is required to be provided under the law, or it is provided for a mandated business purpose (for example, to credit information companies). The customer should be informed upfront about likely mandated business purposes. Customers have the right to protection from all kinds of communications, electronic or otherwise, which infringe upon their privacy.",
+"why": [
+"Correct - specific consent, a legal requirement, or a mandated business purpose such as disclosure to credit information companies.",
+"An internal staff review is not one of the three stated exceptions.",
+"A written request from a third party is not a stated exception.",
+"There ARE three stated exceptions to confidentiality."
+],
+"trick": "Three keys unlock privacy: Consent, Law, Mandated business purpose (e.g. credit information companies).",
+"takeaway": "RIGHT TO PRIVACY: personal information kept CONFIDENTIAL unless (1) the customer gives SPECIFIC CONSENT, (2) it is REQUIRED UNDER THE LAW, or (3) it is for a MANDATED BUSINESS PURPOSE, for example to CREDIT INFORMATION COMPANIES; the customer must be INFORMED UPFRONT about likely mandated business purposes; customers also have the RIGHT TO PROTECTION from ALL KINDS OF COMMUNICATIONS, ELECTRONIC OR OTHERWISE, which INFRINGE UPON THEIR PRIVACY.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q108",
+"ch": 15,
+"topic": "Grievance Redressal",
+"subtopic": "Definition of Complaint",
+"level": 3,
+"type": "direct",
+"q": "According to the Policy's definition, a 'Complaint' may be made by which persons and in what form?",
+"options": [
+"Only through the CRM-CMS portal, by the customer",
+"Only in writing, and only by the account holder personally",
+"Orally or in writing, by the customer or the representative / legal guardian / nominee / appointee of the customer",
+"Only by a legal guardian, and only in writing"
+],
+"answer": 2,
+"explain": "A Complaint is defined as 'An expression/representation of grievance or dissatisfaction, oral or written, by the customer, representative/legal guardian/nominee/appointee of the customer about the deficiency in service or delay in delivery of service, while handling of any of the Banking related transactions that may have resulted in financial loss, distress, or material inconvenience to the customer.'",
+"why": [
+"CRM-CMS is one lodging channel; the definition is not restricted to it.",
+"A complaint may be oral as well as written, and may come from a representative, legal guardian, nominee or appointee.",
+"Correct - oral or written, by the customer or his representative / legal guardian / nominee / appointee.",
+"A legal guardian is only one of the persons listed, and oral complaints also qualify."
+],
+"trick": "Oral or written, by the customer or anyone standing in for him - representative, legal guardian, nominee, appointee.",
+"takeaway": "DEFINITION OF COMPLAINT: an EXPRESSION / REPRESENTATION of GRIEVANCE or DISSATISFACTION, ORAL OR WRITTEN, by the CUSTOMER or his REPRESENTATIVE / LEGAL GUARDIAN / NOMINEE / APPOINTEE, about DEFICIENCY IN SERVICE or DELAY IN DELIVERY OF SERVICE while handling any banking related transaction, that may have resulted in FINANCIAL LOSS, DISTRESS or MATERIAL INCONVENIENCE to the customer.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q109",
+"ch": 15,
+"topic": "Ombudsman",
+"subtopic": "Schemes compared",
+"level": 4,
+"type": "difference",
+"q": "Which pairing of scheme and function is correct?",
+"options": [
+"Both schemes are of 2021",
+"Both schemes are of 2018",
+"Reserve Bank - Integrated Ombudsman Scheme 2018 for external escalation; Internal Ombudsman Scheme 2021 for review of negative closures",
+"Reserve Bank - Integrated Ombudsman Scheme 2021, information about which is placed in the public domain for aggrieved customers; Internal Ombudsman Scheme, 2018 of RBI, which guides the Internal Ombudsman who reviews negative closures of complaints"
+],
+"answer": 3,
+"explain": "The Bank will place in public domain information about the Reserve Bank - Integrated Ombudsman Scheme 2021, and will provide aggrieved customers with its details for resolution of a complaint if the customer is not satisfied with the resolution. Separately, one or more Internal Ombudsmen (I.O.) are appointed by the Bank who review the negative closures of complaints and are guided by the provisions contained in the Internal Ombudsman Scheme, 2018 of RBI.",
+"why": [
+"The Internal Ombudsman Scheme is of 2018.",
+"The Integrated Ombudsman Scheme is of 2021.",
+"The years are swapped - the Integrated Ombudsman Scheme is of 2021 and the Internal Ombudsman Scheme is of 2018.",
+"Correct - Integrated Ombudsman Scheme 2021 (external escalation) and Internal Ombudsman Scheme 2018 (review of negative closures)."
+],
+"trick": "Integrated = 2021 (outside the bank), Internal = 2018 (inside the bank).",
+"takeaway": "RESERVE BANK - INTEGRATED OMBUDSMAN SCHEME 2021: placed in PUBLIC DOMAIN; details given to AGGRIEVED CUSTOMERS; the BANKING OMBUDSMAN'S NAME and CONTACT DETAILS under whose jurisdiction the branch falls are DISPLAYED AT CUSTOMER CONTACT POINTS. INTERNAL OMBUDSMAN SCHEME, 2018 of RBI: ONE OR MORE INTERNAL OMBUDSMEN appointed by the Bank REVIEW THE NEGATIVE CLOSURES of complaints; the Scheme is on www.sbi.co.in or bank.sbi.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q110",
+"ch": 15,
+"topic": "Grievance Redressal",
+"subtopic": "Card network complaints",
+"level": 4,
+"type": "exception",
+"q": "Complaints relating to Point of Sale (POS) / Card Not Present (CNP) transactions and Master Card / VISA complaints are dealt with:",
+"options": [
+"Within the period prescribed, including pre-arbitration claims, as per the guidelines of Master Card / VISA / Europay / CUP and Ru-Pay",
+"Within 90 days by the Customer Liability Identification Cell",
+"Only after reference to the Banking Ombudsman",
+"Within 20 calendar days like all other complaints, with no exception"
+],
+"answer": 0,
+"explain": "The Bank will acknowledge all formal complaints within three working days and work to resolve them within a reasonable period, not exceeding 20 calendar days, communicating a final decision within 30 calendar days. However, complaints relating to Point of Sales (POS) / Card Not Present (CNP) transactions and Master Card / VISA complaints will be dealt with within the period prescribed, including pre-arbitration claims, as per the guidelines of Master Card / VISA / Europay / CUP and Ru-Pay.",
+"why": [
+"Correct - they follow the prescribed period, including pre-arbitration claims, as per Master Card / VISA / Europay / CUP and Ru-Pay guidelines.",
+"CLIC's 90-day norm applies to Unauthorised Electronic Debit (UAED) complaints, not to POS/CNP card network disputes.",
+"Escalation to the Banking Ombudsman is a customer option, not the route for these complaints.",
+"These complaints are an express exception to the general 20 calendar day norm."
+],
+"trick": "Card network disputes run on card network clocks - MasterCard, VISA, Europay, CUP and RuPay - pre-arbitration included.",
+"takeaway": "POS / CARD NOT PRESENT (CNP) and MASTER CARD / VISA complaints are dealt with WITHIN THE PERIOD PRESCRIBED, INCLUDING PRE-ARBITRATION CLAIMS, as per the guidelines of MASTER CARD / VISA / EUROPAY / CUP and RU-PAY - an exception to the general norm of ACKNOWLEDGE in 3 WORKING DAYS, RESOLVE within 20 CALENDAR DAYS and FINAL DECISION within 30 CALENDAR DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q111",
+"ch": 15,
+"topic": "Grievances Redressal Policy",
+"subtopic": "Reckoning of days",
+"level": 3,
+"type": "conceptual",
+"q": "Under the Customer Grievances Redressal Policy - 2026, wherever a number of days is mentioned, how is it to be read?",
+"options": [
+"Always as business days excluding Sundays only",
+"As calendar days for branches and working days for administrative offices",
+"Always as working days",
+"As calendar days, unless mentioned specifically as working days"
+],
+"answer": 3,
+"explain": "The Policy states: 'Wherever number of days is mentioned, the number of days is considered as Calendar days, unless mentioned specifically as working days.' SBI's policy on customer grievances redressal covers all the branches and offices of SBI in India.",
+"why": [
+"There is no 'excluding Sundays only' rule in the Policy.",
+"The rule is uniform and does not vary by type of office.",
+"The default is calendar days, not working days.",
+"Correct - calendar days by default, working days only where specifically stated."
+],
+"trick": "Default = calendar days. Only the words 'working days' change the clock.",
+"takeaway": "CUSTOMER GRIEVANCES REDRESSAL POLICY - 2026 covers ALL BRANCHES AND OFFICES OF SBI IN INDIA; wherever a number of days is mentioned it means CALENDAR DAYS UNLESS SPECIFICALLY STATED AS WORKING DAYS. Guiding principle - the CUSTOMER IS THE FOCUS of the Bank's products, services and people; any MISTAKE must be APOLOGIZED FOR and RECTIFIED IMMEDIATELY and the redressal mechanism must be in the DOMAIN OF PUBLIC KNOWLEDGE.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q112",
+"ch": 15,
+"topic": "Branch grievances",
+"subtopic": "Complaint book",
+"level": 3,
+"type": "direct",
+"q": "Where is the complaint book available at a branch, and what happens to the complaint once lodged in it?",
+"options": [
+"With the cashier; the complaint is filed at the branch and no copy is given",
+"With the Branch Manager / Service Manager; a copy of the complaint is returned to the customer with an acknowledgement of receipt",
+"With the Regional Business Office; the branch keeps the original",
+"With the Internal Ombudsman; the customer receives a confirmation after 7 days"
+],
+"answer": 1,
+"explain": "Customers may demand the complaint book, which will be available in all Branches with the Branch Manager / Service Manager, and lodge a written complaint. A copy of the complaint shall be returned to the customer with an acknowledgement of receipt. In case of difficulty in transactions, the customers may first approach the Service Manager at the Branch, the Customer Relations Executive or the Branch Manager.",
+"why": [
+"The complaint book is held by the Branch Manager / Service Manager, and a copy IS returned to the customer.",
+"Correct - the complaint book is with the Branch Manager / Service Manager and a copy is returned with an acknowledgement of receipt.",
+"The complaint book is kept at the branch, not at the RBO.",
+"The Internal Ombudsman reviews negative closures; he does not hold the complaint book."
+],
+"trick": "Ask the Branch Manager or Service Manager for the complaint book - and walk away with an acknowledged copy.",
+"takeaway": "BRANCH GRIEVANCES: first approach the SERVICE MANAGER, CUSTOMER RELATIONS EXECUTIVE or BRANCH MANAGER; the COMPLAINT BOOK is available in ALL BRANCHES with the BRANCH MANAGER / SERVICE MANAGER; a COPY of the complaint is RETURNED TO THE CUSTOMER with an ACKNOWLEDGEMENT OF RECEIPT; the branch resolves within NOT EXCEEDING 20 CALENDAR DAYS and communicates a FINAL DECISION within 30 CALENDAR DAYS; if it cannot redress within 20 calendar days the CUSTOMER IS INFORMED of the REASONS and the ACTION TAKEN.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q113",
+"ch": 15,
+"topic": "Branch grievances",
+"subtopic": "CRM-CMS entry",
+"level": 4,
+"type": "numerical",
+"q": "A complaint entered in the branch complaint book must be entered in the CRM-CMS application within what time, and how is the complaint number conveyed?",
+"options": [
+"Within 7 working days; by letter sent by post",
+"Within 3 working days; by the Branch Manager in person",
+"Within the next working day; by SMS on the registered mobile number / on the registered email address automatically by the CRM-CMS application",
+"Within 20 calendar days; through the Contact Centre only"
+],
+"answer": 2,
+"explain": "The complaint entered in the complaint book will be entered in CRM-CMS (Complaint Management System) application by the Branch within the next working day and the complaint number will be conveyed to the customer by SMS on the registered mobile number / on the registered email address automatically by the CRM-CMS application.",
+"why": [
+"The entry must be made by the next working day and the number is sent automatically by SMS/email.",
+"Three working days is the period for acknowledging a formal complaint, not for making the CRM-CMS entry.",
+"Correct - next working day, with the complaint number sent automatically by SMS on the registered mobile number or registered email address.",
+"20 calendar days is the resolution period, not the CRM-CMS entry period."
+],
+"trick": "Complaint book today, CRM-CMS tomorrow - and the number goes out by itself.",
+"takeaway": "CRM-CMS ENTRY: a complaint in the COMPLAINT BOOK is entered in CRM-CMS by the branch within the NEXT WORKING DAY and the COMPLAINT NUMBER is conveyed AUTOMATICALLY by SMS on the REGISTERED MOBILE NUMBER / REGISTERED EMAIL by the CRM-CMS application. ALL complaints received are lodged in CRM WITHOUT ANY EXCEPTION, and queries, feedback and suggestions are classified by CRM as NON-COMPLAINTS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q114",
+"ch": 15,
+"topic": "Complaint channels",
+"subtopic": "UNHAPPY SMS and ODR",
+"level": 3,
+"type": "direct",
+"q": "Which statement about complaint lodging channels is correct?",
+"options": [
+"A customer unable to visit the branch may lodge a complaint through Contact Centre toll free numbers or by sending the SMS 'UNHAPPY' to the designated number, and for UPI, third party app providers (TPAPs) must provide a grievance facility in the same mobile app, integrated with the Online Dispute Resolution (ODR) System",
+"Complaints may be lodged only in writing at the home branch",
+"The SMS keyword for lodging a complaint is 'HELP'",
+"UPI complaints can be lodged only at the branch"
+],
+"answer": 0,
+"explain": "In case the customer is unable to visit the Branch, he may lodge his complaint through other channels viz. Contact Centre toll free numbers or through the SMS Unhappy channel by sending SMS 'UNHAPPY' to the designated number. Customers shall be provided with one or more channels - web-based or paper-based complaint form, IVR, Mobile Application, Call Centre, SMS, through branches or offices etc. In addition, in case of mobile phone-based systems like Unified Payments Interface (UPI), third party app providers (TPAPs) shall also provide customers with a facility to lodge disputes and grievances through the same mobile app used for making payments, which shall be integrated with the Online Dispute Resolution (ODR) System.",
+"why": [
+"Correct - Contact Centre toll free numbers, the SMS 'UNHAPPY' channel, and for UPI the TPAP's own app integrated with the ODR System.",
+"Many channels exist besides written complaints at the home branch.",
+"The keyword is 'UNHAPPY', not 'HELP'.",
+"UPI grievances can be lodged through the TPAP's own mobile app integrated with ODR."
+],
+"trick": "Type UNHAPPY to complain; on UPI, the app you paid with must also take your dispute - through ODR.",
+"takeaway": "COMPLAINT CHANNELS: CONTACT CENTRE TOLL FREE NUMBERS, SMS 'UNHAPPY' to the designated number, EMAIL to the designated id, the website www.sbi.co.in or bank.sbi under 'CUSTOMER CARE', the PRE-LOGIN PAGE of onlinesbi.com / YONO LITE, plus WEB-BASED or PAPER-BASED COMPLAINT FORM, IVR, MOBILE APPLICATION, CALL CENTRE, SMS and BRANCHES/OFFICES; for UPI, TPAPs must offer grievance lodging in the SAME MOBILE APP, INTEGRATED WITH THE ONLINE DISPUTE RESOLUTION (ODR) SYSTEM; every complainant gets a UNIQUE TICKET / COMPLAINT NUMBER for tracking.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q115",
+"ch": 15,
+"topic": "Escalation",
+"subtopic": "Officials to approach",
+"level": 3,
+"type": "sequence",
+"q": "If a customer is dissatisfied with the reply from the branch, which officials may he approach?",
+"options": [
+"Only the Internal Ombudsman",
+"Only the Banking Ombudsman",
+"The Assistant General Manager (Regional Business Office) / Dy General Manager (B&O) / General Manager (Network) of the Local Head Office under whose administrative control the branch functions",
+"Only the Principal Nodal Officer at Corporate Centre"
+],
+"answer": 2,
+"explain": "In case of difficulty with the Branch, or an unsatisfactory reply in respect of a complaint lodged with the Branch / other channels, the customer can approach the Assistant General Manager [Regional Business Office (RBO)] / Dy General Manager (B&O) / General Manager (Network) of the Local Head Office under whose administrative control the Branch functions. The customer can also write to the Customer Service Department at the concerned Local Head Office. The RBO / AO / LHO concerned will enter the details of the complaint in CRM-CMS for resolution.",
+"why": [
+"The Internal Ombudsman reviews negative closures internally and is not approached by the customer directly.",
+"The Banking Ombudsman is for escalation after the bank's own channels, if the grievance is not redressed within 30 days.",
+"Correct - AGM (RBO), DGM (B&O) and GM (Network) of the LHO having administrative control over the branch.",
+"The Principal Nodal Officer is at Corporate Centre and is approached quoting the complaint number, but he is not the only escalation route."
+],
+"trick": "Climb the ladder: Branch -> AGM (RBO) -> DGM (B&O) -> GM (Network) at LHO -> Banking Ombudsman.",
+"takeaway": "ESCALATION FROM THE BRANCH: AGM (REGIONAL BUSINESS OFFICE) / DGM (B&O) / GM (NETWORK) of the LOCAL HEAD OFFICE having ADMINISTRATIVE CONTROL over the branch; also the CUSTOMER SERVICE DEPARTMENT at the concerned LHO; contact particulars from the branch or LHO HELPLINE NUMBERS, all placed on the website; the RBO / AO / LHO enters the complaint details in CRM-CMS; the customer may approach the BANKING OMBUDSMAN if the grievance is not redressed WITHIN 30 DAYS of lodging the complaint.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q116",
+"ch": 15,
+"topic": "Escalation matrix",
+"subtopic": "Trigger hours",
+"level": 5,
+"type": "numerical",
+"q": "In the escalation matrix for customer complaints (where T = case created on plus TAT), the Level 0, 1st, 2nd and 3rd level escalation triggers are at:",
+"options": [
+"T - 72, T - 48, T - 24 and T hours",
+"T, T + 24, T + 36 and T + 48 hours",
+"T - 24, T - 12, T - 6 and T hours",
+"T - 48, T - 36, T - 24 and T hours"
+],
+"answer": 3,
+"explain": "The escalation matrix (through email alert) for customer complaints, where T = Case created on + TAT, triggers at T - 48 hours (Level 0), T - 36 hours (1st Level), T - 24 hours (2nd Level) and T (3rd Level). Escalation is sent to Level 0: Case Owner and Case Assigned To; Level 1: Level 0 plus their controller; Level 2: Level 0 plus Level 1 plus their controller; Level 3: Level 0 plus Level 1 plus Level 2 plus their controller.",
+"why": [
+"The first trigger is at T - 48 hours, not T - 72.",
+"The alerts fire BEFORE T (and at T), not after it.",
+"The sequence starts 48 hours before T, not 24.",
+"Correct - T - 48, T - 36, T - 24 and T hours."
+],
+"trick": "Countdown of 48 - 36 - 24 - 0 hours to the TAT deadline, each level pulling in one more controller.",
+"takeaway": "ESCALATION MATRIX (email alert; T = CASE CREATED ON + TAT): LEVEL 0 at T-48 HOURS, 1ST LEVEL at T-36 HOURS, 2ND LEVEL at T-24 HOURS, 3RD LEVEL at T. Recipients - LEVEL 0: CASE OWNER and CASE ASSIGNED TO; LEVEL 1: Level 0 + THEIR CONTROLLER; LEVEL 2: Level 0 + Level 1 + their controller; LEVEL 3: Level 0 + Level 1 + Level 2 + their controller. Trigger condition: INTERNAL COMPLAINT TAT BREACH + CATEGORY + SUBCATEGORY + SUB-SUB-CATEGORY. A complaint must be redressed within an OVERALL MAXIMUM PERIOD OF 3 WEEKS except a few categories of DIGITAL COMPLAINTS where the TAT is separately prescribed; complaints are first assigned to the CCRC.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q117",
+"ch": 15,
+"topic": "Branch Darpan",
+"subtopic": "Scores and categories",
+"level": 4,
+"type": "numerical",
+"q": "Under Branch Darpan, branches are categorised by score as:",
+"options": [
+"Platinum 90 and above, Gold 80 to below 90, Silver 70 to below 80, Bronze below 70",
+"Platinum 100, Gold 90, Silver 80, Bronze 70",
+"Platinum 80 and above, Gold 70-80, Silver 60-70, Bronze below 60",
+"Platinum 95 and above, Gold 85-95, Silver 75-85, Bronze below 75"
+],
+"answer": 0,
+"explain": "Branch Darpan is a web-based portal for branches and controllers covering infrastructure, BCSBI compliance, Anytime channels, CEEP compliance and e-lobby. Data can be submitted by branches from the 1st to the 15th, with responses chosen on a 0-4 range (0 Poor, 1 Average, 2 Above Average, 3 Good, 4 Excellent). Based on the Branch Darpan Score, branches are categorised as Platinum (90 and above), Gold (80 and above but below 90), Silver (70 and above but below 80) and Bronze (below 70).",
+"why": [
+"Correct - Platinum 90 and above, Gold 80 to below 90, Silver 70 to below 80, Bronze below 70.",
+"These are single values, not the prescribed bands.",
+"The Platinum threshold is 90, not 80.",
+"The Platinum cut-off is 90, not 95."
+],
+"trick": "Darpan medals in tens: 90 Platinum, 80 Gold, 70 Silver, below 70 Bronze.",
+"takeaway": "BRANCH DARPAN: WEB-BASED PORTAL for BRANCHES and CONTROLLERS covering INFRASTRUCTURE, BCSBI COMPLIANCE, ANYTIME CHANNELS, CEEP COMPLIANCE and E-LOBBY; data submitted from the 1ST TO THE 15TH; responses on a 0-4 SCALE (0 POOR, 1 AVERAGE, 2 ABOVE AVERAGE, 3 GOOD, 4 EXCELLENT); categories - PLATINUM 90 AND ABOVE, GOLD 80 to below 90, SILVER 70 to below 80, BRONZE BELOW 70; accessed at https://darpan.statebanktimes.in or via info.sbi > Useful links 1 > Branch Darpan.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q118",
+"ch": 15,
+"topic": "Review Mechanism",
+"subtopic": "PRAGATI and Board review",
+"level": 4,
+"type": "numerical",
+"q": "The PRAGATI Report submitted to Top Management at Corporate Centre is a review of:",
+"options": [
+"Ten complaints every fortnight",
+"All complaints every day",
+"Fifty complaints every month",
+"Twenty complaints every week"
+],
+"answer": 3,
+"explain": "Apart from random review of serious types of complaints by the Top Management, the Bank has committees at Corporate Centre level and similar review mechanisms at all Local Head Offices. Based on RBI benchmarks, a half yearly self-appraisal of Customer Service along with review of complaints is placed before the Central Board of the Bank. Further, a weekly review of twenty complaints (PRAGATI Report) is reported / submitted to Top Management at Corporate Centre.",
+"why": [
+"It is weekly, and the count is twenty, not ten fortnightly.",
+"PRAGATI covers a selection of twenty complaints weekly, not all complaints daily.",
+"PRAGATI is weekly and covers twenty complaints, not fifty monthly.",
+"Correct - a weekly review of twenty complaints, called the PRAGATI Report."
+],
+"trick": "PRAGATI = 20 complaints, every week, straight to Top Management.",
+"takeaway": "REVIEW MECHANISM: TOP MANAGEMENT does RANDOM REVIEW of serious complaints; COMMITTEES at CORPORATE CENTRE and similar mechanisms at ALL LOCAL HEAD OFFICES; based on RBI BENCHMARKS a HALF YEARLY SELF-APPRAISAL of Customer Service with a review of complaints is placed before the CENTRAL BOARD; a WEEKLY REVIEW OF TWENTY COMPLAINTS (PRAGATI REPORT) goes to TOP MANAGEMENT at Corporate Centre.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q119",
+"ch": 15,
+"topic": "Customer service meetings",
+"subtopic": "Customer Relations Programs",
+"level": 4,
+"type": "direct",
+"q": "Customer Relations Programs are to be organised at all branches on which dates?",
+"options": [
+"On the 15th of every month",
+"At least once every quarter on 25th February, 25th May, 25th August and 25th November (on the previous working day in case of a holiday)",
+"On the 10th and 20th of every month",
+"On the last working day of every quarter"
+],
+"answer": 1,
+"explain": "Customer Relations Programs shall be organised at all Branches at least once every quarter on 25th of Feb, 25th May, 25th Aug and 25th Nov (on the previous working day in case of a holiday) where staff and customers meet and interact freely on service-related issues. The Customer Service Committee meets on the 15th of every month, and Customers' Day is observed on the 10th and 20th of every month.",
+"why": [
+"The 15th of every month is the Customer Service Committee meeting date.",
+"Correct - quarterly on 25 February, 25 May, 25 August and 25 November, shifted to the previous working day if a holiday.",
+"The 10th and 20th are Customers' Day dates.",
+"The dates are fixed as the 25th of the four stated months, not the last working day."
+],
+"trick": "Three service dates to remember: 15th (Committee), 10th and 20th (Customers' Day), 25th of Feb/May/Aug/Nov (Relations Programs).",
+"takeaway": "CUSTOMER RELATIONS PROGRAMS: at ALL BRANCHES at least ONCE EVERY QUARTER on 25 FEB, 25 MAY, 25 AUG and 25 NOV (PREVIOUS WORKING DAY if a holiday). CUSTOMER SERVICE COMMITTEE meets on the 15TH of every month (previous working day if a holiday) with officers, clerical and subordinate staff AND customers INCLUDING SENIOR CITIZEN CUSTOMERS. CUSTOMERS' DAY on the 10TH and 20TH of every month - designated top functionaries at RBO, ADMINISTRATIVE OFFICE, LHO and CORPORATE CENTRE available a MINIMUM OF TWO HOURS (3.00 PM to 5.00 PM), the FOLLOWING WORKING DAY if a holiday.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q120",
+"ch": 15,
+"topic": "Staff sensitisation",
+"subtopic": "Training programmes",
+"level": 3,
+"type": "direct",
+"q": "Which staff training programmes must include a session dedicated to sensitising staff and imparting soft skills for handling irate customers?",
+"options": [
+"All programmes, irrespective of duration",
+"Only induction programmes for new recruits",
+"All staff training programmes of duration exceeding 3 days",
+"Only programmes conducted at the Corporate Centre"
+],
+"answer": 2,
+"explain": "The Bank shall conduct training programmes regularly for staff on customer service with the intent to reduce customer grievances by improving soft skills and job knowledge. Further, all staff training programmes of duration exceeding 3 days will have a session dedicated for sensitising the staff and imparting soft skills required for handling irate customers. The Bank shall also conduct customer satisfaction surveys periodically.",
+"why": [
+"The requirement is pegged to programmes exceeding 3 days in duration.",
+"The requirement is not confined to induction programmes.",
+"Correct - all staff training programmes of duration exceeding 3 days.",
+"The requirement applies to all such programmes, not only those at Corporate Centre."
+],
+"trick": "Longer than 3 days? Then one session must be about calming the angry customer.",
+"takeaway": "STAFF SENSITISATION: ALL STAFF TRAINING PROGRAMMES EXCEEDING 3 DAYS must have a SESSION DEDICATED to SENSITISING STAFF and imparting SOFT SKILLS for handling IRATE CUSTOMERS; the Bank conducts regular customer service training to reduce grievances by improving SOFT SKILLS and JOB KNOWLEDGE, and conducts CUSTOMER SATISFACTION SURVEYS PERIODICALLY to identify priority areas for improvement.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q121",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Reporting helpline",
+"level": 3,
+"type": "rapidfire",
+"q": "The dedicated toll-free helpline number for reporting unauthorised electronic banking transactions, and the national helpline launched by the Ministry of Home Affairs for financial cybercrime frauds, are respectively:",
+"options": [
+"1091 and 1930",
+"1930 and 1800111109",
+"1800111109 and 1930",
+"1800111109 and 155260"
+],
+"answer": 2,
+"explain": "For notifying the Bank of any unauthorised electronic banking transactions, customers are required to immediately report on the dedicated toll-free (helpline) number 1800111109. Separately, the Ministry of Home Affairs (MHA) has launched the national helpline number 1930 and rolled out https://cybercrime.gov.in for reporting financial cybercrime frauds by victims.",
+"why": [
+"1091 is not mentioned in the source.",
+"The numbers are reversed - 1800111109 is the Bank's helpline and 1930 is the MHA helpline.",
+"Correct - 1800111109 is the Bank's dedicated toll-free number and 1930 is the MHA national helpline.",
+"155260 is not mentioned in the source."
+],
+"trick": "Bank's own line is the long one (1800111109); the Government's cybercrime line is the short one (1930).",
+"takeaway": "UNAUTHORISED ELECTRONIC TRANSACTIONS: report IMMEDIATELY on the Bank's DEDICATED TOLL-FREE NUMBER 1800111109, or through the SEPARATE LINK on the Bank's website, or by FORWARDING THE TRANSACTION SMS from the REGISTERED MOBILE NUMBER or the TRANSACTION EMAIL from the REGISTERED EMAIL ADDRESS, or at the HOME BRANCH during working hours. MHA NATIONAL HELPLINE 1930 and https://CYBERCRIME.GOV.IN are to be DISPLAYED IN BRANCH PREMISES; the operating unit receiving the complaint first must also lodge it on the MHA HELPLINE / PORTAL. The Bank provides 24*7 ACCESS through multiple channels.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q122",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Mobile registration",
+"level": 4,
+"type": "exception",
+"q": "What is the consequence for a customer who does not register a mobile number with the Bank?",
+"options": [
+"The Bank may not offer the facility of electronic banking, other than ATM cash withdrawals",
+"All banking facilities including the savings account are withdrawn",
+"Only cheque book facility is withdrawn",
+"There is no consequence; registration is purely optional"
+],
+"answer": 0,
+"explain": "For availing electronic banking facilities, customers must mandatorily register their mobile number for SMS alerts and, wherever available, email address for email alerts. The Bank may not offer the facility of electronic banking, other than ATM cash withdrawals, to customers who do not register mobile numbers with the Bank.",
+"why": [
+"Correct - the Bank may withhold electronic banking other than ATM cash withdrawals.",
+"The account itself is not closed; only electronic banking facilities may be withheld.",
+"The restriction concerns electronic banking, not the cheque book.",
+"Registration of the mobile number is MANDATORY for availing electronic banking facilities."
+],
+"trick": "No mobile number, no e-banking - the only thing left is cash from the ATM.",
+"takeaway": "MOBILE REGISTRATION: MANDATORY for SMS ALERTS (and email address wherever available for EMAIL ALERTS) to avail ELECTRONIC BANKING; without it the Bank MAY NOT OFFER ELECTRONIC BANKING OTHER THAN ATM CASH WITHDRAWALS. The Bank sends ADVICE / ALERTS of electronic banking transactions by SMS and/or EMAIL containing a mechanism to INSTANTLY NOTIFY OBJECTIONS; the LONGER the delay in notifying, the HIGHER the customer's risk of loss.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q123",
+"ch": 15,
+"topic": "Cyber Cells",
+"subtopic": "Set-up and head",
+"level": 4,
+"type": "direct",
+"q": "Cyber Cells at LHO level became operational from which date and are headed by whom?",
+"options": [
+"20.03.2026, headed by the Principal Nodal Officer",
+"20.09.2019, headed by DGM (B&O)",
+"01.04.2021, headed by the General Manager (Network)",
+"01.07.2021, headed by AGM (Surveillance) as Nodal Officer, working in staggering hours to provide 24*7 resolutions"
+],
+"answer": 3,
+"explain": "To comply with MHA guidelines and to have focused monitoring, Cyber Cells at LHO level have been made operational from 01.07.2021. These Cells are headed by AGM (Surveillance) as a Nodal Officer, with a team of officers / employees, and work in staggering hours to provide 24*7 resolutions.",
+"why": [
+"20.03.2026 is the date of issue of the Customer Rights Policy.",
+"20.09.2019 is the date of the RBI notification on harmonisation of TAT.",
+"The date is 01.07.2021 and the head is AGM (Surveillance); the GM (Network) is the Nodal Officer for grievance redressal at LHOs.",
+"Correct - operational from 01.07.2021, headed by AGM (Surveillance) as Nodal Officer, staggering hours, 24*7 resolutions."
+],
+"trick": "Cyber Cells: 1 July 2021, AGM (Surveillance) at the helm, round the clock in staggered shifts.",
+"takeaway": "CYBER CELLS at LHO LEVEL: operational from 01.07.2021 to comply with MHA GUIDELINES and for FOCUSED MONITORING; headed by AGM (SURVEILLANCE) as NODAL OFFICER with a team of officers/employees, working in STAGGERING HOURS to provide 24*7 RESOLUTIONS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q124",
+"ch": 15,
+"topic": "CLIC",
+"subtopic": "Scope of examination",
+"level": 4,
+"type": "conceptual",
+"q": "Which cases must be examined by the Customer Liability Identification Cell (CLIC)?",
+"options": [
+"All eligible cases, irrespective of the amount involved and irrespective of the channel through which the unauthorised electronic debit transaction was reported",
+"Only cases where the customer has filed an FIR",
+"Only ATM-related cases",
+"Only cases above Rs. 1,00,000 reported through the website"
+],
+"answer": 0,
+"explain": "A single dedicated Cell named the 'Customer Liability Identification Cell' (CLIC) has been set up at each Circle, exclusively dealing with complaints emanating from Unauthorised Electronic Debit (UAED) transactions. All UAED related complaints flow directly to CLIC through CRM for end-to-end resolution including lodging of insurance claims. All eligible cases must be examined by CLIC for taking a decision to identify the case as fraud in the books of the Bank and for restoration of amount, irrespective of the amount involved and irrespective of the channel through which the unauthorised electronic debit transaction was reported.",
+"why": [
+"Correct - all eligible cases, irrespective of amount involved and irrespective of reporting channel.",
+"An FIR is required for cases above Rs. 1,00,000, but CLIC's examination is not conditional on it.",
+"CLIC deals with all Unauthorised Electronic Debit (UAED) complaints, not only ATM cases.",
+"There is no monetary or channel filter on CLIC's examination."
+],
+"trick": "CLIC looks at every eligible UAED case - no amount is too small, no channel is excluded.",
+"takeaway": "CLIC (CUSTOMER LIABILITY IDENTIFICATION CELL): a SINGLE DEDICATED CELL at EACH CIRCLE handling UNAUTHORISED ELECTRONIC DEBIT (UAED) complaints; all UAED complaints flow to it DIRECTLY THROUGH CRM for END-TO-END RESOLUTION INCLUDING LODGING OF INSURANCE CLAIMS; ALL ELIGIBLE CASES examined IRRESPECTIVE OF THE AMOUNT INVOLVED and IRRESPECTIVE OF THE CHANNEL of reporting, to decide whether to identify the case as FRAUD IN THE BOOKS OF THE BANK and to restore the amount; a complaint must be RESOLVED and CUSTOMER LIABILITY DETERMINED WITHIN 90 DAYS. On receipt of a complaint the Bank BLOCKS THE CONCERNED DIGITAL CHANNEL IMMEDIATELY and sends an SMS/EMAIL ACKNOWLEDGEMENT IMMEDIATELY with the registered complaint number.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q125",
+"ch": 15,
+"topic": "Limited liability",
+"subtopic": "Table 1 - Rs. 10,000 band",
+"level": 5,
+"type": "match",
+"q": "Which of the following carries a maximum customer liability of Rs. 10,000 under Table 1?",
+"options": [
+"BSBD Accounts",
+"Current / Cash Credit / Overdraft accounts of individuals with annual average balance (during the 365 days preceding the incidence of fraud) / limit up to Rs. 25 lakh, and credit cards with limit up to Rs. 5 lakh",
+"All other Current / Cash Credit / Overdraft Accounts",
+"Credit cards with limit above Rs. 5 lakh"
+],
+"answer": 1,
+"explain": "Table 1 fixes maximum customer liability as: BSBD Accounts Rs. 5,000; all other SB accounts, Pre-paid Payment Instruments and Gift Cards, Current/Cash Credit/Overdraft accounts of MSMEs, Current/Cash Credit/Overdraft accounts of individuals with annual average balance (during 365 days preceding the incidence of fraud)/limit up to Rs. 25 lakh, and credit cards with limit up to Rs. 5 lakh Rs. 10,000; and all other Current/Cash Credit/Overdraft accounts and credit cards with limit above Rs. 5 lakh Rs. 25,000.",
+"why": [
+"BSBD accounts carry the lowest cap of Rs. 5,000.",
+"Correct - individual Current/CC/OD accounts with annual average balance or limit up to Rs. 25 lakh, and credit cards with limit up to Rs. 5 lakh, fall in the Rs. 10,000 band.",
+"All other Current/CC/OD accounts carry the Rs. 25,000 cap.",
+"Credit cards with a limit above Rs. 5 lakh carry the Rs. 25,000 cap."
+],
+"trick": "Rs. 5,000 BSBD, Rs. 10,000 the broad middle (SB, PPI, gift cards, MSME and small individual CC/OD, credit cards up to Rs. 5 lakh), Rs. 25,000 the big accounts.",
+"takeaway": "TABLE 1 MAXIMUM CUSTOMER LIABILITY: RS. 5,000 - BSBD ACCOUNTS; RS. 10,000 - ALL OTHER SB ACCOUNTS, PRE-PAID PAYMENT INSTRUMENTS and GIFT CARDS, CURRENT/CC/OD ACCOUNTS OF MSMEs, CURRENT/CC/OD of INDIVIDUALS with ANNUAL AVERAGE BALANCE (during the 365 DAYS PRECEDING the incidence of fraud) / LIMIT UP TO RS. 25 LAKH, and CREDIT CARDS with LIMIT UP TO RS. 5 LAKH; RS. 25,000 - ALL OTHER CURRENT/CC/OD ACCOUNTS and CREDIT CARDS with LIMIT ABOVE RS. 5 LAKH.",
+"src": "pp. 223-244",
+"retest": {
+"q": "The maximum customer liability for a Current / Cash Credit / Overdraft account of an MSME under Table 1 is:",
+"options": [
+"Rs. 5,000",
+"Rs. 10,000",
+"Rs. 25,000",
+"Nil"
+],
+"answer": 1,
+"explain": "Current/Cash Credit/Overdraft accounts of MSMEs fall in the Rs. 10,000 band of Table 1."
+}
+},
+{
+"id": "c15-q126",
+"ch": 15,
+"topic": "Limited liability",
+"subtopic": "Customer negligence",
+"level": 4,
+"type": "case",
+"q": "A customer shares his payment credentials with a stranger and an unauthorised transaction follows. How is the loss borne?",
+"options": [
+"The loss is shared equally between the Bank and the customer",
+"The customer's liability is capped at the Table 1 amount",
+"The Bank bears the entire loss because the transaction was unauthorised",
+"The customer bears the entire loss until he reports the unauthorised transaction to the Bank, and any loss occurring after the reporting is borne by the Bank"
+],
+"answer": 3,
+"explain": "In cases where the loss is due to negligence by a customer, such as where he has shared the payment credentials, the customer will bear the entire loss until he reports the unauthorised transaction to the Bank. Any loss occurring after the reporting of the unauthorised transaction shall be borne by the Bank.",
+"why": [
+"There is no equal sharing rule for customer negligence.",
+"The Table 1 cap applies to third party breaches reported with a delay of four to seven working days, not to customer negligence.",
+"Customer negligence shifts the loss to the customer until the point of reporting.",
+"Correct - entire loss on the customer until reporting; loss after reporting is borne by the Bank."
+],
+"trick": "Share your credentials and you own the loss - but only up to the moment you pick up the phone.",
+"takeaway": "CUSTOMER NEGLIGENCE (e.g. SHARING PAYMENT CREDENTIALS): the CUSTOMER BEARS THE ENTIRE LOSS UNTIL HE REPORTS the unauthorised transaction; ANY LOSS AFTER REPORTING is BORNE BY THE BANK. THIRD PARTY BREACH with a DELAY OF FOUR TO SEVEN WORKING DAYS after receiving the Bank's communication: PER TRANSACTION LIABILITY limited to the TRANSACTION VALUE or the TABLE 1 AMOUNT, WHICHEVER IS LOWER.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q127",
+"ch": 15,
+"topic": "Limited liability",
+"subtopic": "Table 2 and counting of days",
+"level": 5,
+"type": "tricky",
+"q": "Under Table 2, how are the working days counted and what is the liability if reporting is delayed beyond seven working days?",
+"options": [
+"Counted as per the RBI calendar; liability is limited to the Table 1 amount",
+"Counted as per the working schedule of the Corporate Centre, including the date of receiving the communication; liability is capped at Rs. 25,000",
+"Counted as per the working schedule of the Home Branch of the customer, excluding the date of receiving the communication; the customer's liability shall be FULL",
+"Counted as calendar days from the date of the transaction; liability is zero"
+],
+"answer": 2,
+"explain": "Table 2 provides: within 3 working days - zero liability; within 4 to 7 working days - the transaction value or the amount mentioned in Table 1, whichever is lower; beyond 7 working days - full liability. The number of working days in Table 2 shall be counted as per the working schedule of the Home Branch of the customer, excluding the date of receiving the communication. Further, if the delay in reporting is beyond seven working days, the customer liability shall be full.",
+"why": [
+"The counting follows the Home Branch's schedule, and beyond 7 working days there is no Table 1 cap.",
+"The reference is the Home Branch's working schedule and the date of receipt is excluded; beyond 7 working days liability is full, not capped.",
+"Correct - counted per the Home Branch working schedule excluding the date of receiving the communication, and the liability beyond 7 working days is FULL.",
+"Table 2 counts working days, not calendar days, and liability beyond 7 working days is full."
+],
+"trick": "Clock starts the day AFTER the alert, runs on YOUR branch's calendar: 3 days free, 4-7 days capped, beyond 7 days you pay it all.",
+"takeaway": "TABLE 2 - CUSTOMER LIABILITY in THIRD PARTY BREACHES: WITHIN 3 WORKING DAYS - ZERO LIABILITY; WITHIN 4 TO 7 WORKING DAYS - TRANSACTION VALUE or the TABLE 1 AMOUNT, WHICHEVER IS LOWER; BEYOND 7 WORKING DAYS - FULL LIABILITY. Working days are counted as per the WORKING SCHEDULE OF THE CUSTOMER'S HOME BRANCH, EXCLUDING the DATE OF RECEIVING THE COMMUNICATION.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q128",
+"ch": 15,
+"topic": "Unauthorised transactions",
+"subtopic": "Reversal timeline",
+"level": 4,
+"type": "numerical",
+"q": "Where a customer has zero or limited liability, within what period must the Bank credit (shadow reverse) the amount involved, and with what value date?",
+"options": [
+"Within 2 working days, value dated as of the date of notification",
+"Within 7 working days, value dated as of the date of credit",
+"Within 10 working days from the date of notification by the customer, value dated to be as of the date of the unauthorised transaction",
+"Within 90 days, with no value dating"
+],
+"answer": 2,
+"explain": "On being notified by the customer, the Bank will credit (shadow reversal) the amount involved in the unauthorised electronic transaction to the customer's account within 10 working days from the date of such notification by the customer. The credit shall be value dated to be as of the date of the unauthorised transaction.",
+"why": [
+"Two working days is the period for reversing a cheque paid after stop payment or an un-blocked card transaction.",
+"Seven working days is the verification period where no third party is involved, and the value date is that of the unauthorised transaction.",
+"Correct - shadow reversal within 10 working days from the date of notification, value dated as of the date of the unauthorised transaction.",
+"Ninety days is the period within which CLIC must resolve the complaint and determine customer liability, and value dating IS prescribed."
+],
+"trick": "10 working days to put the money back, back-dated to the day it left.",
+"takeaway": "REVERSAL TIMELINE for ZERO / LIMITED LIABILITY: the Bank credits (SHADOW REVERSAL) the amount of the unauthorised electronic transaction WITHIN 10 WORKING DAYS from the DATE OF NOTIFICATION BY THE CUSTOMER, VALUE DATED AS OF THE DATE OF THE UNAUTHORISED TRANSACTION; CLIC must RESOLVE the complaint and DETERMINE CUSTOMER LIABILITY WITHIN 90 DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q129",
+"ch": 15,
+"topic": "Compensation Policy",
+"subtopic": "RBI notification",
+"level": 3,
+"type": "direct",
+"q": "The RBI instructions on Harmonisation of TAT and customer compensation for failed transactions using authorised Payment Systems are contained in a notification dated:",
+"options": [
+"20.09.2019",
+"20.03.2026",
+"01.07.2021",
+"07.06.2018"
+],
+"answer": 0,
+"explain": "The Compensation Policy (Banking Services) - 2026 records that RBI has been issuing various instructions/guidelines from time to time, including instructions on Harmonisation of TAT and customer compensation for failed transactions using authorised Payment Systems, vide Notification no. DPSS.CO.PD.no.629/02.01.014/2019-20 dated 20.09.2019.",
+"why": [
+"Correct - the notification DPSS.CO.PD.no.629/02.01.014/2019-20 is dated 20.09.2019.",
+"20.03.2026 is the date of issue of the Customer Rights Policy - 2026.",
+"01.07.2021 is the date from which Cyber Cells at LHO level became operational.",
+"07.06.2018 is an RBI circular date relating to the agricultural Interest Subvention Scheme, not this notification."
+],
+"trick": "Harmonisation of TAT = 20 September 2019, the same date that fixes the T+5 ATM auto-reversal rule.",
+"takeaway": "COMPENSATION POLICY (BANKING SERVICES) - 2026 is built on RBI's instructions on HARMONISATION OF TAT and CUSTOMER COMPENSATION FOR FAILED TRANSACTIONS using AUTHORISED PAYMENT SYSTEMS - NOTIFICATION NO. DPSS.CO.PD.NO.629/02.01.014/2019-20 DATED 20.09.2019.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q130",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Erroneous debit",
+"level": 4,
+"type": "numerical",
+"q": "Where an unauthorised / erroneous debit causes a cheque to be returned for insufficiency of balance, what compensation is payable?",
+"options": [
+"A flat Rs. 1,000 with no interest",
+"Interest at 2% above the term deposit rate only",
+"Only the cheque return charges are refunded",
+"The financial loss, plus interest on the erroneously debited amount at the applicable Savings Bank rate with a minimum of Rs. 100, besides refunding the cheque return charges"
+],
+"answer": 3,
+"explain": "If the Bank has raised an unauthorised / erroneous debit, the entry shall be reversed with value dated credit immediately on being detected/informed, after due verification. Further, if the customer has suffered any financial loss incidental to return of a cheque or non-carrying out of direct debit instructions due to insufficiency of balance on account of the unauthorised/erroneous debit, the Bank will compensate the customer to the extent of such financial loss in addition to an amount equivalent to interest calculated on the unauthorised/erroneously debited amount at the applicable Savings Bank rate, minimum Rs. 100, besides refunding the cheque return charges.",
+"why": [
+"There is no flat Rs. 1,000 compensation for an erroneous debit.",
+"2% above the term deposit rate applies to abnormal delays in collection, not to erroneous debits.",
+"The compensation goes beyond the cheque return charges - financial loss and interest with a Rs. 100 floor are also payable.",
+"Correct - financial loss plus interest at the applicable Savings Bank rate with a minimum of Rs. 100, plus refund of the cheque return charges."
+],
+"trick": "Erroneous debit: reverse with value date, pay the loss, pay SB-rate interest (at least Rs. 100), and give back the cheque return charges.",
+"takeaway": "UNAUTHORISED / ERRONEOUS DEBIT: entry REVERSED with VALUE DATED CREDIT to the deposit / overdraft / loan account IMMEDIATELY on being detected or informed, after DUE VERIFICATION; plus the FINANCIAL LOSS incidental to CHEQUE RETURN or FAILED DIRECT DEBIT, plus INTEREST at the applicable SAVINGS BANK RATE on the wrongly debited amount, MINIMUM RS. 100, BESIDES REFUNDING THE CHEQUE RETURN CHARGES.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q131",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Verification period",
+"level": 4,
+"type": "numerical",
+"q": "The Bank must complete verification of an entry reported as unauthorised / erroneous within:",
+"options": [
+"7 working days from the date of reporting where no third party is involved, and a maximum of one month where a third party is involved or verification is to be done at overseas centres",
+"15 days in all cases",
+"One month in all cases",
+"3 working days where no third party is involved and 10 working days otherwise"
+],
+"answer": 0,
+"explain": "In case verification of the entry reported to be unauthorised / erroneous by the customer does not involve a third party, the Bank shall complete the process of verification within a maximum period of 7 working days from the date of reporting of the erroneous debit. If it involves a third party, or where verification is to be done at overseas centres, the Bank shall complete the verification process within a maximum period of one month from the date of reporting.",
+"why": [
+"Correct - 7 working days without a third party, one month with a third party or at overseas centres.",
+"There is no uniform 15-day verification period.",
+"One month applies only where a third party or overseas centre is involved.",
+"The periods are 7 working days and one month, not 3 and 10 working days."
+],
+"trick": "In-house check: 7 working days. Outsiders or overseas: one month.",
+"takeaway": "VERIFICATION OF UNAUTHORISED / ERRONEOUS ENTRY: MAXIMUM 7 WORKING DAYS from the date of reporting where NO THIRD PARTY is involved; MAXIMUM ONE MONTH where a THIRD PARTY is involved or verification is to be done at OVERSEAS CENTRES. Where the amount was debited due to a FRAUDULENT TRANSACTION and the BANK IS AT FAULT, the amount is RESTORED WITHOUT DELAY / DEMUR once the fraud is ESTABLISHED, with due verification.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q132",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Failed payment return",
+"level": 4,
+"type": "numerical",
+"q": "Where there is a delay in returning a failed NEFT / NECS / ECS / RTGS payment, the originating customer is eligible to receive compensation at:",
+"options": [
+"The current repo rate plus 2%",
+"The term deposit rate plus 1%",
+"A flat Rs. 100 per day",
+"The applicable Savings Bank rate"
+],
+"answer": 0,
+"explain": "In terms of the NEFT/NECS/ECS Procedural Guidelines of RBI, the Bank will afford credit to beneficiary accounts or return transactions (not credited for whatever reason) to the originating/sponsor Bank within the prescribed timeline. In case of any delay in returning the failed payment, the originating customer is eligible to receive compensation at current repo rate plus 2%.",
+"why": [
+"Correct - compensation at the current repo rate plus 2%.",
+"The term deposit rate plus 2% applies to abnormal delays in collection beyond 90 days, not to failed payment returns.",
+"Rs. 100 per day applies to the failed digital transactions listed in the harmonised TAT tables.",
+"The Savings Bank rate applies to erroneous debits, ECS/NACH delays and delayed cheque collection, not to the return of a failed payment."
+],
+"trick": "Failed payment not returned? Repo + 2% - the only place the repo rate appears in this Policy.",
+"takeaway": "DELAY IN RETURNING A FAILED PAYMENT (NEFT / NECS / ECS / RTGS): the ORIGINATING CUSTOMER is eligible for compensation at the CURRENT REPO RATE PLUS 2%. ECS / DIRECT DEBIT / NACH non-compliance or delayed compliance: the FINANCIAL LOSS plus interest at the applicable SAVINGS BANK RATE for the delayed period, MINIMUM RS. 100 and MAXIMUM RS. 1,000.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q133",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Unsolicited cards",
+"level": 3,
+"type": "direct",
+"q": "If the Bank dispatches an ATM / Debit card to a customer unsolicited, what follows?",
+"options": [
+"The customer may keep the card and no compensation is payable",
+"The card will be taken back by the Bank and cancelled, charges if levied will be reversed immediately, and compensation of Rs. 100 will be paid to the customer",
+"The card is simply deactivated with no reversal of charges",
+"Compensation of Rs. 1,000 is payable"
+],
+"answer": 1,
+"explain": "The Bank shall not dispatch a card to a customer unsolicited, except where the card is a replacement for a card already held by the customer. If done, the said ATM / Debit card will be taken back by the Bank and cancelled. The Bank would not only reverse the charges, if levied, immediately but also pay compensation to the customer @ Rs. 100 (Rupees One Hundred only).",
+"why": [
+"The card is taken back and cancelled, and Rs. 100 compensation is payable.",
+"Correct - card taken back and cancelled, charges reversed immediately, and Rs. 100 compensation.",
+"The charges levied must be reversed immediately in addition to cancelling the card.",
+"The compensation prescribed is Rs. 100, not Rs. 1,000."
+],
+"trick": "Unsolicited card = card cancelled, charges reversed and Rs. 100 in the customer's hand. A replacement card is the only exception.",
+"takeaway": "UNSOLICITED ATM / DEBIT CARD: the Bank SHALL NOT dispatch a card unsolicited EXCEPT as a REPLACEMENT for a card already held; if done, the card is TAKEN BACK and CANCELLED, CHARGES (if levied) are REVERSED IMMEDIATELY, and COMPENSATION OF RS. 100 is paid.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q134",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Stop payment and blocking",
+"level": 4,
+"type": "numerical",
+"q": "A cheque is paid after acknowledgement of its stop payment instruction, or a lost ATM card / UPI / INB service is not blocked after an acknowledged request. What is the remedy?",
+"options": [
+"Reversal within 10 working days with no compensation",
+"Reversal only after police verification",
+"Reversal within 7 working days with Rs. 1,000 compensation",
+"Reversal within 2 working days of the customer intimating the transaction to the Bank, with value dated credit, plus compensation of Rs. 100"
+],
+"answer": 3,
+"explain": "In case a cheque has been paid after acknowledgement of its stop payment instruction, or an ATM card has not been blocked, or UPI services / INB services have not been disabled in the requested account after such a request has been acknowledged by the Bank, the Bank shall reverse the debit on account of the stopped cheque / blocked ATM card / UPI transaction - INB transaction with value dated credit within two working days of the customer intimating the transaction to the Bank, and also compensate the customer with Rs. 100.",
+"why": [
+"Compensation of Rs. 100 IS payable and the period is two working days.",
+"No police verification is required for this remedy.",
+"The reversal period is two working days and the compensation is Rs. 100.",
+"Correct - value dated reversal within two working days of intimation, plus Rs. 100 compensation."
+],
+"trick": "Stop payment ignored or card not blocked: money back in 2 working days, value dated, plus Rs. 100.",
+"takeaway": "CHEQUE PAID AFTER ACKNOWLEDGED STOP PAYMENT / ATM CARD NOT BLOCKED / UPI or INB SERVICES NOT DISABLED after an acknowledged request: the Bank REVERSES the debit with VALUE DATED CREDIT WITHIN TWO WORKING DAYS of the customer's intimation and pays COMPENSATION OF RS. 100. Stop payment / blocking instructions are accepted at ANY BRANCH or through the CONTACT CENTRE (from AUTHENTICATED PHONE BANKING USERS).",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q135",
+"ch": 15,
+"topic": "Foreign currency cheques",
+"subtopic": "Cooling period",
+"level": 5,
+"type": "match",
+"q": "The cooling periods for USD cheques payable in the USA, EURO cheques payable in countries like Germany and Italy, and 'other currencies' respectively are:",
+"options": [
+"10 working days, 11 working days and 21 days",
+"14 working days, 13 working days and 21 days",
+"10 working days, 14 working days and 30 days",
+"11 working days, 10 working days and 21 days"
+],
+"answer": 0,
+"explain": "The cooling periods stipulated in the FOREX manual are: USD cheques payable in USA - 10 working days; Traveller's Cheque, Money Order and Gift cheques in USD - 10 working days; EURO payable in countries like Austria, Belgium, France, Germany, Italy, Luxemburg, The Netherlands, Portugal and Spain - 11 working days; GBP payable in UK - 14 working days; CAD less than CAD 10,000 - 13 working days; CAD 10,000 and above - NIL but with a holding period of 60 days; Other Currencies - 21 days.",
+"why": [
+"Correct - USD in USA 10 working days, EURO 11 working days, other currencies 21 days.",
+"14 working days is for GBP payable in UK and 13 working days for CAD below CAD 10,000.",
+"The EURO cooling period is 11 working days and other currencies 21 days, not 14 and 30.",
+"The figures are transposed - USD is 10 and EURO is 11 working days."
+],
+"trick": "Cooling ladder: USD 10, EURO 11, CAD(small) 13, GBP 14, others 21 - and big CAD has NIL cooling but a 60-day hold.",
+"takeaway": "FOREIGN CURRENCY CHEQUE COOLING PERIODS: USD CHEQUES PAYABLE IN USA 10 WORKING DAYS; TRAVELLER'S CHEQUE, MONEY ORDER, GIFT CHEQUES IN USD 10 WORKING DAYS; EURO payable in AUSTRIA, BELGIUM, FRANCE, GERMANY, ITALY, LUXEMBURG, THE NETHERLANDS, PORTUGAL and SPAIN 11 WORKING DAYS; GBP PAYABLE IN UK 14 WORKING DAYS; CAD LESS THAN CAD 10,000 13 WORKING DAYS; CAD 10,000 AND ABOVE NIL but HOLDING PERIOD OF 60 DAYS; OTHER CURRENCIES 21 DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q136",
+"ch": 15,
+"topic": "Foreign currency cheques",
+"subtopic": "Credit timeframe",
+"level": 4,
+"type": "numerical",
+"q": "The time frame for credit of proceeds of Foreign Currency Cheques to the customer's account is:",
+"options": [
+"60 days from the date of deposit",
+"45 days from the date of deposit in every case",
+"10 days from the date of clear credit to the NOSTRO account including the cooling period, but not exceeding 45 days from the date of deposit of the cheque - except for CAD 10,000 and above, where it is 10 days from credit to NOSTRO",
+"21 days from the date of deposit"
+],
+"answer": 2,
+"explain": "The timeframe for credit of proceeds of Foreign Currency Cheques to the customer's account will be 10 days from the date of clear credit to the NOSTRO account, including the cooling period. However, it must not exceed 45 days from the date of deposit of cheques / instruments, except for cheques / instruments in Canadian Dollar (CAD) for 10,000 and above, where it will be 10 days from credit to NOSTRO account. Delay will be construed if the customer's account is not credited within 10 days, i.e. after taking into account the prescribed cooling period for that currency, from the date of clear credit.",
+"why": [
+"60 days is the holding period for CAD 10,000 and above.",
+"45 days is the outer limit from the date of deposit, not the normal time frame.",
+"Correct - 10 days from clear credit to NOSTRO including cooling period, outer limit 45 days from deposit, with CAD 10,000 and above following only the 10-day-from-NOSTRO rule.",
+"21 days is the cooling period for 'other currencies', not the credit timeframe."
+],
+"trick": "10 days from clear NOSTRO credit, never more than 45 days from deposit - big CAD cheques are the exception.",
+"takeaway": "FOREIGN CURRENCY CHEQUES - CREDIT TIMEFRAME: 10 DAYS from the DATE OF CLEAR CREDIT TO NOSTRO (INCLUDING COOLING PERIOD), and NOT EXCEEDING 45 DAYS from the DATE OF DEPOSIT, EXCEPT CAD 10,000 AND ABOVE where it is 10 DAYS FROM CREDIT TO NOSTRO. CLEAR CREDIT DATE = the date clear funds are available in the Bank's NOSTRO account after an ACTUAL OR NOTIONAL COOLING PERIOD per the agreement with the CORRESPONDENT BANK; with no specific agreement, or where funds are collected directly from a PAYING BANK, it is after a cooling period AT THE BANK'S DISCRETION for that currency / country / clearing system. Collection runs through the GLOBAL LINK SERVICES (GLS) DEPARTMENT using CORRESPONDENT BANKS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q137",
+"ch": 15,
+"topic": "Foreign currency cheques",
+"subtopic": "Delay compensation",
+"level": 5,
+"type": "numerical",
+"q": "For delay in collection of foreign currency instruments, interest is paid at which rates for delays of 45 to 90 days and beyond 90 days?",
+"options": [
+"Savings Bank rate and term deposit rate respectively",
+"Term deposit rate and 2% above the term deposit rate respectively, with a minimum of Rs. 25",
+"2% above the term deposit rate in both cases",
+"Repo rate plus 2% in both cases"
+],
+"answer": 1,
+"explain": "Compensation for delay in collection of instruments in foreign currency is paid in Indian Rupee at the Savings Bank rate from the date of clear credit to the NOSTRO account till the date of payment if the period of delay is beyond the prescribed collection period. In case of abnormal delay, i.e. delay exceeding 45 days, interest is paid at the term deposit rate applicable for the period, and for delays beyond 90 days, 2% above the applicable term deposit rate. Such interest is payable with a minimum of Rs. 25. Compensation is paid without any formal demand from customers, and no separate compensation is payable on account of movement in the value of the respective currencies.",
+"why": [
+"The Savings Bank rate applies up to the prescribed collection period; beyond 45 days the TDR rate applies.",
+"Correct - TDR rate for delays above 45 days up to 90 days and 2% above TDR rate beyond 90 days, with a minimum of Rs. 25.",
+"The 2% loading applies only beyond 90 days.",
+"The repo rate plus 2% applies to delay in returning a failed payment, not to collection delays."
+],
+"trick": "Up to the limit - SB rate. 45 to 90 days - TDR. Beyond 90 days - TDR + 2%. Never less than Rs. 25.",
+"takeaway": "FC COLLECTION DELAY (paid in INDIAN RUPEE): SAVINGS BANK RATE from the DATE OF CLEAR CREDIT TO NOSTRO till the DATE OF PAYMENT where delay is beyond the prescribed collection period; DELAY >45 DAYS TO 90 DAYS - TDR RATE; DELAY >90 DAYS - 2% ABOVE TDR RATE; if the proceeds go to an OVERDRAFT / LOAN ACCOUNT - the LOAN ACCOUNT RATE where the delay is LESS THAN 45 DAYS and 2% ABOVE it for ABNORMAL DELAYS BEYOND 45 DAYS; MINIMUM RS. 25; PAID WITHOUT ANY FORMAL DEMAND; NO SEPARATE COMPENSATION for MOVEMENT IN CURRENCY VALUES.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q138",
+"ch": 15,
+"topic": "Cheque collection",
+"subtopic": "Collection periods",
+"level": 5,
+"type": "match",
+"q": "Under the Cheque Collection Policy, the collection periods for (a) metropolitan centres / major 'A' class cities, (b) between those centres and State Capitals and Area I cities, and (c) all other centres, for cheques drawn on SBI branches and on branches of other banks respectively are:",
+"options": [
+"7/8 days, 9/11 days and 11/15 days",
+"6/8 days, 8/12 days and 10/16 days",
+"5/6 days, 7/9 days and 9/13 days",
+"6/7 days, 8/10 days and 10/14 days"
+],
+"answer": 3,
+"explain": "The Bank's Cheque Collection Policy prescribes: (a) collections between Metropolitan Centres / Major 'A' Class Cities (Mumbai, Chennai, Kolkata, New Delhi, Ahmedabad, Bangalore and Hyderabad) - 6 days for SBI branches and 7 days for branches of other banks; (b) collections between those places and State Capitals (other than North Eastern States and Sikkim) and Area I Cities, i.e. Pune, Nagpur, Kanpur, Surat, Visakhapatnam, Vadodara, Kochi, Indore, Ludhiana, Coimbatore, Agra, Madurai and Varanasi - 8 days and 10 days; (c) collections between all other centres - 10 days and 14 days.",
+"why": [
+"These figures are each one day higher than the Policy's periods.",
+"The 'other bank' columns here do not match the Policy's 7, 10 and 14 days.",
+"These figures do not match the Policy.",
+"Correct - 6/7 days, 8/10 days and 10/14 days respectively."
+],
+"trick": "SBI 6-8-10, other banks 7-10-14. Interest starts the very next day - 7th/9th/11th for SBI and 8th/11th/15th for others.",
+"takeaway": "CHEQUE COLLECTION PERIODS (SBI branches / other banks): METRO and MAJOR 'A' CLASS CITIES (MUMBAI, CHENNAI, KOLKATA, NEW DELHI, AHMEDABAD, BANGALORE, HYDERABAD) 6 DAYS / 7 DAYS; between those and STATE CAPITALS (other than NORTH EASTERN STATES and SIKKIM) and AREA I CITIES (PUNE, NAGPUR, KANPUR, SURAT, VISAKHAPATNAM, VADODARA, KOCHI, INDORE, LUDHIANA, COIMBATORE, AGRA, MADURAI, VARANASI) 8 DAYS / 10 DAYS; ALL OTHER CENTRES 10 DAYS / 14 DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q139",
+"ch": 15,
+"topic": "Cheque collection",
+"subtopic": "Delayed collection interest",
+"level": 5,
+"type": "numerical",
+"q": "For delayed collection of outstation cheques, from which day does interest become payable and at what rate for delays beyond 14 days?",
+"options": [
+"From the 7th / 9th / 11th day for cheques drawn on SBI and the 8th / 11th / 15th day for cheques drawn on other banks; for delay beyond 14 days, at the term deposit rate for the corresponding period or the Savings Bank rate, whichever is higher",
+"From the 10th day in all cases; at the Savings Bank rate only",
+"From the 15th day in all cases; at 2% above the term deposit rate",
+"From the 6th day in all cases; at the repo rate plus 2%"
+],
+"answer": 0,
+"explain": "For collection of cheques drawn on SBI, interest is paid at the Savings Bank rate for the period of delay beyond 6/8 days for centres (a) and (b) and 10 days for centre (c), i.e. payable from the 7th/9th day for centres (a) and (b) and the 11th day for centre (c). For outstation cheques drawn on other banks, the Savings Bank rate applies for delay beyond 7/10/14 days, i.e. interest is payable from the 8th/11th/15th day. Where the period of delay is beyond 14 days, interest is paid at the rate applicable for term deposit for the corresponding period or the Savings Bank rate, whichever is higher. In case of extraordinary delay, i.e. delays exceeding 90 days, interest is paid at 2% above the corresponding Term Deposit rate.",
+"why": [
+"Correct - 7th/9th/11th day for SBI cheques, 8th/11th/15th day for other banks, and beyond 14 days the higher of the corresponding term deposit rate and the Savings Bank rate.",
+"Interest starts from different days depending on the centre and the drawee bank, and beyond 14 days a term deposit comparison applies.",
+"Interest starts well before the 15th day for most centres and the 2% loading applies only beyond 90 days.",
+"Interest does not begin on the 6th day, and the repo rate plus 2% applies to failed payment returns."
+],
+"trick": "Interest begins the day after the free period ends; beyond 14 days take the BETTER of TD rate and SB rate; beyond 90 days add 2% to the TD rate.",
+"takeaway": "DELAYED CHEQUE COLLECTION: SB RATE from the 7TH / 9TH DAY (centres a and b) and 11TH DAY (centre c) for cheques DRAWN ON SBI, and from the 8TH / 11TH / 15TH DAY for cheques DRAWN ON OTHER BANKS; DELAY BEYOND 14 DAYS - TERM DEPOSIT RATE for the corresponding period or SB RATE, WHICHEVER IS HIGHER; EXTRAORDINARY DELAY EXCEEDING 90 DAYS - 2% ABOVE the corresponding TERM DEPOSIT RATE; proceeds credited to an OVERDRAFT / LOAN ACCOUNT carry the LOAN ACCOUNT RATE, and 2% ABOVE it for delays EXCEEDING 90 DAYS; MINIMUM RS. 25, PAID WITHOUT ANY DEMAND in ALL TYPES OF ACCOUNTS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q140",
+"ch": 15,
+"topic": "Local cheques",
+"subtopic": "Clearance period",
+"level": 3,
+"type": "numerical",
+"q": "A cheque deposited in the drop-box within branch premises BEFORE the specified cut-off time carries which clearance period, and what applies to one deposited after the cut-off?",
+"options": [
+"T+2 working days before cut-off and T+3 working days after cut-off",
+"T+1 working days before cut-off (sent for clearance the same day) and T+2 working days after cut-off (sent for clearing the next day)",
+"Same day in both cases",
+"T+1 calendar days in both cases"
+],
+"answer": 1,
+"explain": "Cheques deposited in the drop-box within branch premises before the specified cut-off time will be sent for clearance on the same day, for which the clearance period will be T+1 working days. Cheques deposited after the cut-off time will be sent for clearing on the next day, for which the clearance period will be T+2 working days. Compensation is payable in case of delay in clearance of local cheques beyond the stipulated period, in all types of accounts, at the Savings Bank interest rate.",
+"why": [
+"The periods are T+1 and T+2 working days, not T+2 and T+3.",
+"Correct - T+1 working days if deposited before the cut-off (sent the same day) and T+2 working days if after (sent the next day).",
+"Clearance is not same-day; the cheque is only SENT for clearing the same day if deposited before cut-off.",
+"The periods differ by cut-off time and are reckoned in working days."
+],
+"trick": "Beat the cut-off and it is T+1; miss it and it is T+2. Delay beyond that earns SB-rate compensation.",
+"takeaway": "LOCAL CHEQUES: deposited in the DROP-BOX within branch premises BEFORE the specified CUT-OFF - sent for clearance the SAME DAY, clearance period T+1 WORKING DAYS; AFTER the cut-off - sent for clearing the NEXT DAY, clearance period T+2 WORKING DAYS; COMPENSATION for delay beyond this period is payable in ALL TYPES OF ACCOUNTS at the SAVINGS BANK INTEREST RATE.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q141",
+"ch": 15,
+"topic": "ATM failure",
+"subtopic": "T+5 auto-reversal",
+"level": 4,
+"type": "numerical",
+"q": "Where an ATM transaction fails for reasons not attributable to the customer, within what period must the amount be re-credited, and what compensation follows?",
+"options": [
+"T+1 day, with Rs. 50 per day of delay",
+"T+3 days, with Rs. 100 per day of delay, payable only on a customer complaint",
+"T+5 days (T being the day of transaction, a calendar date), with compensation of Rs. 100 per day of delay beyond T+5 paid suo moto without waiting for a complaint or claim",
+"T+7 days, with compensation of Rs. 100 per transaction"
+],
+"answer": 2,
+"explain": "As per RBI instructions dated 20th September 2019, if an ATM transaction fails or is not completed for any reason not attributable to the customer - such as failure in communication links, non-availability of cash in an ATM or time-out of sessions - it should be pro-actively reversed / auto-reversed in the customer's account within a maximum of T+5 days (where T is the day of transaction and refers to the calendar date). On failure to re-credit within T+5 days, the bank should pay compensation @ Rs. 100 per day of delay beyond T+5 days suo moto, without waiting for a complaint or claim from the customer.",
+"why": [
+"T+1 applies to CNP (e-commerce), IMPS, UPI fund transfers, APBS and NACH, and the rate is Rs. 100 per day.",
+"The period is T+5 days and compensation is paid suo moto, not only on complaint.",
+"Correct - T+5 days (T being the calendar date of the transaction) with Rs. 100 per day of delay beyond T+5, paid suo moto.",
+"The period is T+5 days and the compensation is Rs. 100 per DAY of delay, not per transaction."
+],
+"trick": "T counts in calendar dates; 5 days to auto-reverse; then Rs. 100 a day without being asked.",
+"takeaway": "ATM / ADWM FAILURE (RBI instructions dated 20 SEPTEMBER 2019): a FAILED TRANSACTION is one NOT FULLY COMPLETED for any reason NOT ATTRIBUTABLE TO THE CUSTOMER - COMMUNICATION LINK FAILURE, NON-AVAILABILITY OF CASH, TIME-OUT OF SESSIONS, and also credits not effected to the beneficiary for LACK OF FULL or PROPER INFORMATION and DELAY IN INITIATING A REVERSAL; it must be AUTO-REVERSED WITHIN A MAXIMUM OF T+5 DAYS (T = DAY OF TRANSACTION, a CALENDAR DATE); failing which RS. 100 PER DAY OF DELAY BEYOND T+5 is paid SUO MOTO WITHOUT WAITING FOR A COMPLAINT OR CLAIM. A FORTNIGHTLY REPORT is put to the CHIEF GENERAL MANAGER of the circle by DGM (B&O) for information; customers must ensure the WELCOME SCREEN is displayed before leaving the ATM premises.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q142",
+"ch": 15,
+"topic": "Failed transactions",
+"subtopic": "CNP and PoS",
+"level": 4,
+"type": "difference",
+"q": "For a Card Not Present (CNP / e-commerce) transaction where the account is debited but confirmation is not received at the merchant's system, and for a Point of Sale (card present) transaction where the charge-slip is not generated, compensation of Rs. 100 per day of delay runs beyond:",
+"options": [
+"T+1 day for CNP and T+5 days for PoS",
+"T+5 days for CNP and T+1 day for PoS",
+"T+1 day for both",
+"T+5 days for both"
+],
+"answer": 0,
+"explain": "Under the harmonised compensation table: ATM including Micro ATMs where the customer's account is debited but cash is not dispensed - Rs. 100 per day of delay beyond T+5 days; Card Not Present (CNP) (e-commerce) where the account is debited but confirmation is not received at the merchant's system - Rs. 100 per day of delay beyond T+1 day; Point of Sale (PoS) (Card Present) including Cash at PoS where the account is debited but confirmation is not received at the merchant location, i.e. the charge-slip is not generated - Rs. 100 per day of delay beyond T+5 days.",
+"why": [
+"Correct - CNP carries T+1 and PoS (card present) carries T+5.",
+"The periods are the other way round - CNP is T+1 and PoS is T+5.",
+"PoS (card present) carries T+5, not T+1.",
+"CNP carries T+1, not T+5."
+],
+"trick": "Card NOT present = T+1 (the quicker cure); card present at PoS and ATM = T+5.",
+"takeaway": "FAILED TRANSACTION COMPENSATION - RS. 100 PER DAY OF DELAY beyond: ATM INCLUDING MICRO ATMs (account debited, cash not dispensed) T+5 DAYS; CARD NOT PRESENT (CNP / E-COMMERCE) (account debited, confirmation not received at the merchant's system) T+1 DAY; POINT OF SALE (CARD PRESENT) INCLUDING CASH AT POS (account debited, charge-slip not generated) T+5 DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q143",
+"ch": 15,
+"topic": "Failed transactions",
+"subtopic": "Digital channels",
+"level": 5,
+"type": "match",
+"q": "Compensation of Rs. 100 per day of delay beyond T+5 days (and not T+1) applies to which of the following?",
+"options": [
+"IMPS where the account is debited but the beneficiary account is not credited",
+"UPI fund transfer where the account is debited but the beneficiary account is not credited",
+"UPI payment to a merchant where the account is debited but transaction confirmation is not received at the merchant location, and Aadhaar Enabled Payment System (including Aadhaar Pay)",
+"Aadhaar Payment Bridge System (APBS) delay in crediting the beneficiary's account"
+],
+"answer": 2,
+"explain": "The harmonised table provides Rs. 100 per day of delay beyond T+1 day for IMPS (account debited, beneficiary not credited), UPI fund transfer (account debited, beneficiary not credited), APBS (delay in crediting the beneficiary's account), NACH (delay in crediting the beneficiary's account or reversal of amount, and account debited despite revocation of the debit mandate) and PPIs - on us transactions (beneficiary's PPI not credited / PPI debited but confirmation not received at the merchant location). It provides Rs. 100 per day of delay beyond T+5 days for UPI payment to a merchant where confirmation is not received at the merchant location, and for the Aadhaar Enabled Payment System including Aadhaar Pay.",
+"why": [
+"IMPS carries T+1 day.",
+"UPI fund transfer to a beneficiary carries T+1 day.",
+"Correct - UPI payment to a merchant and AePS (including Aadhaar Pay) carry T+5 days.",
+"APBS carries T+1 day."
+],
+"trick": "Money going to a PERSON moves on T+1; money going to a MERCHANT (UPI merchant payment, AePS) gets T+5.",
+"takeaway": "DIGITAL FAILED TRANSACTIONS - RS. 100 PER DAY beyond T+1 DAY: IMPS (beneficiary not credited), UPI FUND TRANSFER (beneficiary not credited), APBS (delay in crediting beneficiary), NACH (delay in crediting or reversal, and DEBIT DESPITE REVOCATION OF THE DEBIT MANDATE), PPIs ON-US (beneficiary's PPI not credited / confirmation not received at merchant); beyond T+5 DAYS: UPI PAYMENT TO MERCHANT (confirmation not received) and AADHAAR ENABLED PAYMENT SYSTEM INCLUDING AADHAAR PAY. PPIs OFF-US transactions ride on UPI, CARD NETWORK, IMPS etc., and the COMPENSATION RULE OF THE RESPECTIVE SYSTEM APPLIES.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q144",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Pension delay",
+"level": 4,
+"type": "numerical",
+"q": "Compensation for delay in pension payment is paid at what rate, and the due date is reckoned as:",
+"options": [
+"Repo rate plus 2%; the first day of the month following the order",
+"Term deposit rate; 30 days from the date of the order",
+"Savings Bank rate; the date of issue of the order by the Government Department",
+"8% (fixed rate) on the revised pension / arrears for the delay period; the last date of the succeeding month subsequent to the month of issue of order by the concerned Government Department"
+],
+"answer": 3,
+"explain": "Compensation for Delay in Pension Payment: the concerned pensioner should be compensated for delay beyond the due date - the last date of the succeeding month subsequent to the month of issue of order by the concerned Government Department - at the rate of 8% (fixed rate) on the revised pension / arrears for the delay period.",
+"why": [
+"The repo rate plus 2% applies to delay in returning a failed payment.",
+"The rate is a fixed 8%, not the term deposit rate.",
+"The rate is a fixed 8% and the due date is the last date of the succeeding month, not the date of the order.",
+"Correct - 8% fixed on the revised pension / arrears for the delay period, with the due date being the last date of the succeeding month after the month of issue of the order."
+],
+"trick": "Pension delay is the only 8% FIXED compensation in this Policy, and the clock starts at the end of the NEXT month after the order.",
+"takeaway": "DELAY IN PENSION PAYMENT: compensation at 8% (FIXED RATE) on the REVISED PENSION / ARREARS for the DELAY PERIOD, for delay beyond the DUE DATE = the LAST DATE OF THE SUCCEEDING MONTH SUBSEQUENT TO THE MONTH OF ISSUE OF THE ORDER by the concerned GOVERNMENT DEPARTMENT.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q145",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Duplicate IOI",
+"level": 3,
+"type": "numerical",
+"q": "A duplicate Inter Office Instrument (IOI) must be issued within what period, and what is payable for delay beyond it?",
+"options": [
+"3 working days; Rs. 100 per day",
+"7 working days from the date of receipt of the request from the purchaser; interest at the rate applicable for a Fixed Deposit of the corresponding period for the delay beyond 7 days",
+"15 days; Savings Bank rate interest",
+"One month; Rs. 1,000 lump sum"
+],
+"answer": 1,
+"explain": "Compensation for delay in issuance of a duplicate IOI (Inter Office Instrument): a duplicate IOI will be issued within 7 working days from the date of receipt of such request from the purchaser thereof. For delay beyond the above stipulated period, interest at the rate applicable for a Fixed Deposit of the corresponding period will be paid for the delay beyond 7 days as compensation to the customer.",
+"why": [
+"The period is 7 working days and the compensation is FD-rate interest, not Rs. 100 per day.",
+"Correct - 7 working days from receipt of the purchaser's request, with FD-rate interest of the corresponding period for the delay beyond 7 days.",
+"15 days is the lenders' liability period for returning securities and title deeds.",
+"The period is 7 working days, and the compensation is interest, not a lump sum."
+],
+"trick": "Duplicate IOI in 7 working days; miss it and the customer earns FD-rate interest.",
+"takeaway": "DUPLICATE IOI (INTER OFFICE INSTRUMENT): issued WITHIN 7 WORKING DAYS from the DATE OF RECEIPT OF THE REQUEST FROM THE PURCHASER; for delay beyond that, INTEREST at the rate applicable for a FIXED DEPOSIT OF THE CORRESPONDING PERIOD is paid for the DELAY BEYOND 7 DAYS.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q146",
+"ch": 15,
+"topic": "Lenders' liability",
+"subtopic": "Return of title deeds",
+"level": 5,
+"type": "numerical",
+"q": "Under 'Lenders' liability', within what period must securities / documents / title deeds be returned after repayment, and what compensation applies for delay and for loss of title deeds?",
+"options": [
+"Within 15 days of repayment of all dues agreed to or contracted; Rs. 100 per day of delay (maximum Rs. 5,000), and for loss of title deeds out-of-pocket expenses for obtaining duplicate documents on actual basis subject to a ceiling of Rs. 5,000 plus a lump sum amount decided by the Bank",
+"Within 7 working days; Rs. 1,000 lump sum",
+"Within 45 days; interest at the loan account rate",
+"Within 30 days; Rs. 50 per day of delay and Rs. 10,000 for loss of title deeds"
+],
+"answer": 0,
+"explain": "In terms of the guidelines for 'lenders' liability' and the 'Code of Bank's commitment to customers', the Bank would return to the borrowers all the securities / documents / title deeds of the mortgaged property within 15 days of repayment of all dues agreed to or contracted, subject to any other right / lien / claim by the Bank till the relevant claim is settled / paid. In the event of loss of title deeds at the hands of the Bank, compensation will cover out-of-pocket expenses for obtaining duplicate documents on actual basis subject to a ceiling of Rs. 5,000 plus a lump sum amount as decided by the Bank. The Bank would pay compensation for delay in return beyond 15 days at Rs. 100 per day (maximum Rs. 5,000) to the borrower.",
+"why": [
+"Correct - return within 15 days; Rs. 100 per day of delay subject to a maximum of Rs. 5,000; and for loss of title deeds, actual out-of-pocket expenses for duplicates subject to a Rs. 5,000 ceiling plus a lump sum decided by the Bank.",
+"Seven working days is the duplicate IOI period, and the compensation is not a Rs. 1,000 lump sum.",
+"Forty-five days has no application here.",
+"The period is 15 days and the rate is Rs. 100 per day with a Rs. 5,000 cap."
+],
+"trick": "15 days to hand back the deeds; after that Rs. 100 a day up to Rs. 5,000 - and if the deeds are lost, duplicates up to Rs. 5,000 plus a lump sum.",
+"takeaway": "LENDERS' LIABILITY: all SECURITIES / DOCUMENTS / TITLE DEEDS of the mortgaged property returned WITHIN 15 DAYS of REPAYMENT OF ALL DUES agreed to or contracted, subject to any other RIGHT / LIEN / CLAIM of the Bank; any RIGHT OF SET OFF requires DUE NOTICE WITH FULL PARTICULARS of the other claims; DELAY BEYOND 15 DAYS - RS. 100 PER DAY, MAXIMUM RS. 5,000; LOSS OF TITLE DEEDS - OUT-OF-POCKET EXPENSES for duplicate documents ON ACTUAL BASIS subject to a CEILING OF RS. 5,000 PLUS A LUMP SUM AMOUNT as decided by the Bank.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q147",
+"ch": 15,
+"topic": "Compensation",
+"subtopic": "Wrongful dishonour",
+"level": 4,
+"type": "numerical",
+"q": "For wrongful dishonour of cheques / ECS / SI, or for non-updating of customer instructions such as the mobile number, mode of operation or signature, the Bank must investigate and communicate within what period, and what compensation applies otherwise?",
+"options": [
+"Within 3 working days; a flat Rs. 500",
+"Within 7 working days from the date of receipt of complaint; failing which compensation for financial loss as decided by the Bank with a minimum of Rs. 100 per day for the period of delay, subject to a maximum of Rs. 1,000, wherever justified",
+"Within 20 calendar days; interest at the Savings Bank rate",
+"Within one month; Rs. 100 per day with no maximum"
+],
+"answer": 1,
+"explain": "In case of complaints received for wrongful dishonour of cheques / ECS / SI, the Bank shall take appropriate steps to investigate the reason for such lapses and shall communicate to the customer within 7 working days from the date of receipt of complaint. Otherwise, the Bank may compensate the customer suitably for financial loss as decided by the Bank with a minimum of Rs. 100 per day for the period of delay, subject to a maximum of Rs. 1,000, wherever justified. The same applies to non-compliance / non-updating of customer instructions, for example non-updating of mobile number, mode of operation or signature of the customer.",
+"why": [
+"Three working days is the complaint acknowledgement period, and there is no flat Rs. 500.",
+"Correct - communicate within 7 working days from receipt of the complaint, failing which minimum Rs. 100 per day for the delay period subject to a maximum of Rs. 1,000, wherever justified.",
+"Twenty calendar days is the general complaint resolution period, not this investigation period.",
+"There IS a maximum of Rs. 1,000, and the period is 7 working days."
+],
+"trick": "Same formula twice: investigate and reply in 7 working days, else Rs. 100 a day capped at Rs. 1,000.",
+"takeaway": "WRONGFUL DISHONOUR OF CHEQUES / ECS / SI and NON-COMPLIANCE or NON-UPDATING OF CUSTOMER INSTRUCTIONS (MOBILE NUMBER, MODE OF OPERATION, SIGNATURE): INVESTIGATE and COMMUNICATE to the customer WITHIN 7 WORKING DAYS from the DATE OF RECEIPT OF COMPLAINT; otherwise compensate for FINANCIAL LOSS as decided by the Bank, MINIMUM RS. 100 PER DAY for the period of delay, MAXIMUM RS. 1,000, WHEREVER JUSTIFIED.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q148",
+"ch": 15,
+"topic": "Green Remit Card",
+"subtopic": "Features and limits",
+"level": 4,
+"type": "direct",
+"q": "Which statement about the SBI Green Remit Card (GRC) is correct?",
+"options": [
+"It requires both proof of identity and address proof, with no monthly ceiling",
+"It can be used for cash withdrawals as well as deposits, up to Rs. 40,000 per transaction",
+"It is a chip-and-PIN card issued only to account holders, with a deposit limit of Rs. 50,000 per transaction",
+"It is a simple Magstripe based card without PIN, issued to walk-in customers who do not hold a bank account, with a deposit limit of Rs. 25,000 per transaction or Rs. 1,00,000 per month per remitter"
+],
+"answer": 3,
+"explain": "SBI Green Remit Card is a simple Magstripe based card without PIN. It facilitates cash deposits of small value, subject to monthly ceilings and monitoring, and enables walk-in customers who do not have a bank account (for instance, migrant workers) to remit funds to bank accounts of, say, family members or others by cash deposit. The remitter submits KYC documents (proof of identity, with authenticated photographs thereon) to get the card; branches need not insist on an address proof document. Deposit limit: Rs. 25,000 per transaction or Rs. 1,00,000 per month per remitter.",
+"why": [
+"Only proof of identity with authenticated photographs is required - branches need NOT insist on address proof - and there IS a monthly ceiling.",
+"The GRC is for cash deposits / remittance, and Rs. 40,000 is the per transaction cash deposit limit using an ATM / Debit card.",
+"The GRC is a Magstripe card WITHOUT PIN, meant for walk-in non-account holders, and the per transaction limit is Rs. 25,000.",
+"Correct - Magstripe based without PIN, for walk-in customers without a bank account, Rs. 25,000 per transaction or Rs. 1,00,000 per month per remitter."
+],
+"trick": "Green Remit Card: no PIN, no account, no address proof - just Rs. 25,000 a time and Rs. 1 lakh a month.",
+"takeaway": "SBI GREEN REMIT CARD (GRC): a SIMPLE MAGSTRIPE BASED CARD WITHOUT PIN for CASH DEPOSITS of small value subject to MONTHLY CEILINGS and MONITORING; it lets WALK-IN CUSTOMERS WITHOUT A BANK ACCOUNT (for instance MIGRANT WORKERS) REMIT FUNDS to bank accounts by cash deposit; the remitter submits KYC DOCUMENTS (PROOF OF IDENTITY with AUTHENTICATED PHOTOGRAPHS) and branches need NOT INSIST ON ADDRESS PROOF; DEPOSIT LIMIT RS. 25,000 PER TRANSACTION or RS. 1,00,000 PER MONTH PER REMITTER.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q149",
+"ch": 15,
+"topic": "Green Channel Counter",
+"subtopic": "Transaction limits",
+"level": 4,
+"type": "numerical",
+"q": "Under the GCC transaction limits, the daily fund transfer limit and the per transaction cash deposit limits are:",
+"options": [
+"Rs. 25,000 daily fund transfer; Rs. 25,000 per transaction by ATM / Debit card",
+"Rs. 40,000 daily fund transfer irrespective of card variant, combined for GCC and ATM / Recyclers; cash deposit has no daily limit, with Rs. 40,000 per transaction using an ATM / Debit card and Rs. 25,000 per transaction using a GRC with a monthly limit of Rs. 1.00 lakh per remitter",
+"Rs. 1,00,000 daily fund transfer; Rs. 50,000 per transaction",
+"Rs. 40,000 daily fund transfer varying by card variant; cash deposit capped at Rs. 40,000 per day"
+],
+"answer": 1,
+"explain": "GCC limits: the daily withdrawal limit of GCC is part of the daily limit of the ATM / Debit Card (card variant wise), being a combined daily limit for cash withdrawal for both GCC and ATM / Recyclers. The daily fund transfer limit of GCC is part of the daily fund transfer limit of the ATM / Debit Card, Rs. 40,000 irrespective of card variant, as a combined daily limit for fund transfer of Rs. 40,000 for both GCC and ATM / Recyclers. Cash deposit has no daily limit: using an ATM / Debit card the per transaction limit is Rs. 40,000, and using a GRC the per transaction limit is Rs. 25,000 with a monthly limit of Rs. 1.00 lakh per remitter.",
+"why": [
+"The daily fund transfer limit is Rs. 40,000, and Rs. 25,000 is the GRC per transaction cash deposit limit.",
+"Correct - Rs. 40,000 combined daily fund transfer irrespective of card variant; cash deposit with no daily limit, Rs. 40,000 per transaction by card and Rs. 25,000 per transaction by GRC with a Rs. 1.00 lakh monthly cap per remitter.",
+"Rs. 1,00,000 is the GRC MONTHLY limit per remitter, not the daily fund transfer limit.",
+"The Rs. 40,000 fund transfer limit applies IRRESPECTIVE of card variant, and cash deposit has NO daily limit."
+],
+"trick": "GCC: withdrawal follows the card variant, fund transfer is a flat Rs. 40,000, cash deposit has no daily cap - Rs. 40,000 by card, Rs. 25,000 by GRC.",
+"takeaway": "GCC LIMITS: WITHDRAWAL - daily limit is PART OF the ATM/DEBIT CARD daily limit (CARD VARIANT WISE), a COMBINED daily limit for GCC and ATM/RECYCLERS; FUND TRANSFER - RS. 40,000 IRRESPECTIVE OF CARD VARIANT, a COMBINED daily limit of RS. 40,000 for GCC and ATM/RECYCLERS; CASH DEPOSIT - NO DAILY LIMIT, per transaction RS. 40,000 using an ATM/DEBIT CARD and RS. 25,000 using a GRC with a MONTHLY LIMIT OF RS. 1.00 LAKH PER REMITTER. Complaints / feedback: gcc.helpdesk@sbi.co.in.",
+"src": "pp. 223-244"
+},
+{
+"id": "c15-q150",
+"ch": 15,
+"topic": "LITMAS",
+"subtopic": "Scope",
+"level": 3,
+"type": "direct",
+"q": "The Litigation Management System (LITMAS) enables users to view, manage and create litigation cases relating to:",
+"options": [
+"Only criminal cases filed by SBI",
+"Only Consumer Forum and Civil cases filed against SBI",
+"Human Resources (HR), Consumer Forum, Civil, Criminal, DRT and SARFAESI, both for cases filed by and filed against SBI",
+"Only DRT and SARFAESI cases"
+],
+"answer": 2,
+"explain": "LITMAS enables users to view, manage and create litigation cases related to Human Resources (HR), Consumer Forum, Civil, Criminal, DRT and SARFAESI, both for cases filed by and filed against SBI. It helps in generating reports in the required format and provides a graphical representation of existing cases. With LITMAS, user departments can keep track of all litigation case records and generate MIS reports; the system automates the existing SBI Legal Litigation Workflow, captures all case related information and generates customized MIS.",
+"why": [
+"LITMAS covers cases both filed by and filed against SBI, across six case types.",
+"The scope is far wider and covers cases filed BY SBI as well.",
+"Correct - HR, Consumer Forum, Civil, Criminal, DRT and SARFAESI, both by and against SBI.",
+"DRT and SARFAESI are only two of the six case types."
+],
+"trick": "LITMAS covers six baskets - HR, Consumer Forum, Civil, Criminal, DRT, SARFAESI - in both directions.",
+"takeaway": "LITMAS (LITIGATION MANAGEMENT SYSTEM): view, manage and create litigation cases in HUMAN RESOURCES (HR), CONSUMER FORUM, CIVIL, CRIMINAL, DRT and SARFAESI, BOTH FILED BY AND FILED AGAINST SBI; generates REPORTS in the required format and a GRAPHICAL REPRESENTATION of existing cases; AUTOMATES the existing SBI LEGAL LITIGATION WORKFLOW, CAPTURES ALL CASE RELATED INFORMATION and generates CUSTOMIZED MIS.",
+"src": "pp. 223-244"
+}
 ]

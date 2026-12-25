@@ -1,18 +1,1817 @@
 [
-{"id":"c05-q001","ch":5,"topic":"Observance days","subtopic":"KYC and AML days","level":2,"type":"match","q":"AML-CFT Day is observed on which date, and when was it first observed?","options":["1 August, first observed 2015","2 November, first observed 2 November 2015","1 September, first observed 2015","1 July, first observed 2005"],"answer":1,"explain":"AML-CFT Day is observed on 2 November and was first observed on 2 November 2015. KYC Compliance and Fraud Prevention Day is 1 August, Risk Awareness Day (Jokhim Jagrukta Diwas) is 1 September, and RBI reviews the KYC Policy on 1 July.","why":["1 August is KYC Compliance and Fraud Prevention Day.","Correct — AML-CFT Day, 2 November, first observed 2 November 2015.","1 September is Risk Awareness Day / Jokhim Jagrukta Diwas.","1 July is the RBI KYC Policy review date."],"trick":"July RBI review, August KYC/Fraud, September Risk Awareness, November AML-CFT. One a month, four months running.","takeaway":"1 Jul RBI KYC Policy review · 1 Aug KYC Compliance & Fraud Prevention Day · 1 Sep Risk Awareness Day · 2 Nov AML-CFT Day (first in 2015).","src":"pp. 121-160","retest":{"q":"Risk Awareness Day (Jokhim Jagrukta Diwas) is observed on:","options":["1 July","1 August","1 September","2 November"],"answer":2,"explain":"Risk Awareness Day / Jokhim Jagrukta Diwas falls on 1 September."}},
-{"id":"c05-q002","ch":5,"topic":"PMLA","subtopic":"Commencement","level":2,"type":"rapidfire","q":"The Prevention of Money Laundering Act, 2002 came into force on:","options":["1 July 2002","1 July 2005","2 November 2015","1 April 2004"],"answer":1,"explain":"Although enacted in 2002, the PMLA came into force on 1 July 2005. It applies to all Reporting Entities.","why":["2002 is the year of enactment, not of coming into force.","Correct — PMLA came into force on 1 July 2005.","2 November 2015 is the first AML-CFT Day.","2004 is the year FIU-IND was set up."],"trick":"Enacted 2002, enforced 2005 — a three-year gap worth remembering.","takeaway":"PMLA 2002 in force from 1 July 2005, applicable to all Reporting Entities.","src":"pp. 121-160"},
-{"id":"c05-q003","ch":5,"topic":"PMLA","subtopic":"Sections","level":3,"type":"match","q":"Under the PMLA, which section deals with the maintenance of records?","options":["Section 3","Section 4","Section 12","Section 9"],"answer":2,"explain":"Section 12 deals with the maintenance of records. Section 3 defines the offence of money laundering and Section 4 prescribes the punishment. Rule 2(g) defines suspicious transactions and Rule 3 governs reports to FIU-IND.","why":["Section 3 defines the OFFENCE of money laundering.","Section 4 prescribes the PUNISHMENT.","Correct — Section 12 covers maintenance of records.","Section 9 is not the record-maintenance provision."],"trick":"3 = offence, 4 = punishment, 12 = records. Crime, consequence, carbon copy.","takeaway":"Sec 3 offence · Sec 4 punishment · Sec 12 records · Rule 2(g) suspicious transactions · Rule 3 reports to FIU-IND · Rule 9(1A) CKYCR filing.","src":"pp. 121-160"},
-{"id":"c05-q004","ch":5,"topic":"PMLA","subtopic":"Record retention","level":4,"type":"numerical","q":"Under Section 12(4), identity records must be retained for:","options":["5 years from the date of the transaction","5 years after the relationship ends or the account is closed, whichever is later","10 years from account opening","3 years after the account is closed"],"answer":1,"explain":"Section 12(2) and 12(3) require 5 years from the transaction, while Section 12(4) requires 5 years after the business relationship ends or the account is closed, whichever is LATER. The Central Government may grant exemptions under Section 12(5).","why":["That is the Section 12(2)/(3) requirement for transaction records.","Correct — 5 years after the relationship ends or the account closes, whichever is later.","10 years is not prescribed.","The period is 5 years, not 3."],"trick":"Transactions run 5 years from the transaction; identity runs 5 years from the END of the relationship.","takeaway":"Sec 12(2)/(3): 5 yrs from transaction. Sec 12(4): 5 yrs after relationship ends/account closed, whichever later. Sec 12(5): Central Govt may exempt.","src":"pp. 121-160"},
-{"id":"c05-q005","ch":5,"topic":"Architecture","subtopic":"Key officers","level":3,"type":"direct","q":"Who is the Designated Director and who is the Principal Officer for AML-CFT purposes?","options":["Designated Director is the Chairman; Principal Officer is the CVO","Designated Director is the Managing Director; Principal Officer is the GM (AML-CFT), Jaipur","Designated Director is the GM (AML-CFT); Principal Officer is the Managing Director","Both roles are held by the Chief Compliance Officer"],"answer":1,"explain":"The Designated Director is the Managing Director, responsible for Chapter IV compliance. The Principal Officer is the GM (AML-CFT) at Jaipur, who files STRs and handles all communication with FIU-IND. The Principal Officer's name, designation and address are communicated to FIU-IND.","why":["The Chairman is not the Designated Director for this purpose.","Correct — MD is Designated Director; GM (AML-CFT) Jaipur is Principal Officer.","This reverses the two roles.","Neither role sits with the Chief Compliance Officer."],"trick":"Designated Director sits at the TOP (MD); Principal Officer sits at JAIPUR and does the actual filing.","takeaway":"Designated Director = Managing Director (Chapter IV compliance). Principal Officer = GM (AML-CFT), Jaipur — files STRs, all FIU-IND communication.","src":"pp. 121-160"},
-{"id":"c05-q006","ch":5,"topic":"Bodies","subtopic":"FATF","level":2,"type":"direct","q":"The Financial Action Task Force (FATF) was founded in which year, by whom, and is headquartered where?","options":["1989, by the G7, headquartered in Paris","1989, by the G20, headquartered in Basel","2004, by the United Nations, headquartered in Vienna","1995, by the G7, headquartered in London"],"answer":0,"explain":"FATF is an inter-governmental body founded in 1989 by the G7 — Canada, France, Germany, Italy, Japan, the UK and the USA — and is headquartered in Paris. It is the global watchdog for money laundering and terrorist financing.","why":["Correct — 1989, G7, Paris.","FATF was founded by the G7, not the G20, and sits in Paris, not Basel.","2004 is when FIU-IND was set up; FATF is older and not a UN body.","FATF was founded in 1989, not 1995, and is based in Paris."],"trick":"FATF: 1989, G7, Paris. The Basel Committee is the other body — do not confuse the two.","takeaway":"FATF — inter-governmental, founded 1989 by G7 (Canada, France, Germany, Italy, Japan, UK, USA), HQ Paris.","src":"pp. 121-160"},
-{"id":"c05-q007","ch":5,"topic":"Bodies","subtopic":"FIU-IND","level":3,"type":"conceptual","q":"Which statement about FIU-IND is correct?","options":["It is a regulatory authority that can penalise banks directly","It was set up in 2004 and reports to the Economic Intelligence Council headed by the Finance Minister, and is NOT a regulatory authority","It reports to the RBI Governor","It was set up in 2002 along with the PMLA"],"answer":1,"explain":"FIU-IND was set up in 2004 by the Government of India as the central national agency for receiving and analysing financial intelligence. It reports to the Economic Intelligence Council headed by the Finance Minister and is expressly NOT a regulatory authority. It shares intelligence with RBI, SEBI and IRDA.","why":["FIU-IND is expressly not a regulatory authority.","Correct — set up 2004, reports to EIC headed by the Finance Minister, not a regulator.","It reports to the Economic Intelligence Council, not to the RBI Governor.","It was set up in 2004, two years after the PMLA was enacted."],"trick":"FIU-IND collects and shares intelligence; it does not regulate. The regulators are RBI, SEBI and IRDA, with whom it shares.","takeaway":"FIU-IND: set up 2004, central national agency, reports to EIC headed by Finance Minister, NOT a regulator, shares with RBI/SEBI/IRDA.","src":"pp. 121-160","retest":{"q":"FIU-IND reports to which body?","options":["The Reserve Bank of India","The Economic Intelligence Council, headed by the Finance Minister","The Ministry of Home Affairs","FATF"],"answer":1,"explain":"FIU-IND reports to the Economic Intelligence Council (EIC), which is headed by the Finance Minister."}},
-{"id":"c05-q008","ch":5,"topic":"Reporting","subtopic":"CTR and STR","level":3,"type":"numerical","q":"The Cash Transaction Report threshold and the Suspicious Transaction Report timeline are:","options":["Above Rs. 10 lakh; STR within 7 working days of detection","Above Rs. 5 lakh; STR within 15 days of detection","Above Rs. 10 lakh; STR by the 15th of the succeeding month","Above Rs. 20 lakh; STR within 7 working days"],"answer":0,"explain":"CTR covers cash transactions, or a series within a month, above Rs. 10 lakh, and is filed monthly by the 15th of the succeeding month. An STR, by contrast, must be filed as and when detected, within 7 WORKING days — whether or not the transaction is in cash.","why":["Correct — CTR above Rs. 10 lakh; STR within 7 working days of detection.","Rs. 5 lakh is the CBWTR threshold, not CTR.","The monthly 15th deadline applies to CTR, CCR, NTR and CBWTR — NOT to STR.","The CTR threshold is Rs. 10 lakh, not Rs. 20 lakh."],"trick":"Four reports go monthly by the 15th. Only the STR runs on its own clock — 7 working days from detection.","takeaway":"CTR >Rs. 10 lakh · CCR forged notes (no threshold) · NTR NPO receipts >Rs. 10 lakh · CBWTR >Rs. 5 lakh — all monthly by the 15th. STR: 7 working days from detection, cash or not.","src":"pp. 121-160"},
-{"id":"c05-q009","ch":5,"topic":"Reporting","subtopic":"Penalty","level":4,"type":"numerical","q":"The penalty for a deficiency in filing reports to FIU-IND is:","options":["A flat Rs. 1 lakh per instance","Minimum Rs. 10,000 up to Rs. 1,00,000 per instance per day","Minimum Rs. 1,000 up to Rs. 10,000 per instance","Rs. 50,000 per instance, one time"],"answer":1,"explain":"The penalty ranges from a minimum of Rs. 10,000 up to Rs. 1,00,000 PER INSTANCE PER DAY. The per-day element means delay compounds the exposure rapidly.","why":["The penalty is a range, not a flat amount, and accrues per day.","Correct — Rs. 10,000 to Rs. 1,00,000 per instance per day.","The range is ten times higher than this.","It is not a one-time penalty; it accrues daily."],"trick":"Per instance PER DAY — the daily accrual is what makes delay expensive.","takeaway":"Filing deficiency: minimum Rs. 10,000 up to Rs. 1,00,000 per instance per day.","src":"pp. 121-160"},
-{"id":"c05-q010","ch":5,"topic":"OVD","subtopic":"Officially Valid Documents","level":2,"type":"incorrect","q":"Which of the following is NOT an Officially Valid Document (OVD)?","options":["Passport","PAN card","NREGA Job Card signed by a State Government officer","Voter's Identity Card issued by the Election Commission"],"answer":1,"explain":"PAN is NOT an OVD because it does not carry a valid address. The six OVDs are Passport, Driving Licence, Proof of possession of Aadhaar Number, Voter's Identity Card, NREGA Job Card signed by a State Government officer, and the NPR letter containing name and address.","why":["Passport is one of the six OVDs.","Correct answer — PAN is not an OVD as it carries no valid address.","The NREGA Job Card, when signed by a State Government officer, is an OVD.","The Voter's Identity Card issued by the ECI is an OVD."],"trick":"An OVD must prove ADDRESS. PAN has no address, so it cannot be an OVD however official it looks.","takeaway":"Six OVDs: Passport · Driving Licence · Proof of possession of Aadhaar · Voter's ID (ECI) · NREGA Job Card signed by State Govt officer · NPR letter. PAN is NOT an OVD.","src":"pp. 121-160","retest":{"q":"A utility bill qualifies as a deemed OVD if it is not older than:","options":["1 month","2 months","3 months","6 months"],"answer":1,"explain":"A utility bill (electricity, telephone, post-paid mobile, piped gas or water) is a deemed OVD if it is not more than 2 months old."}},
-{"id":"c05-q011","ch":5,"topic":"Beneficial ownership","subtopic":"Thresholds","level":4,"type":"numerical","q":"The beneficial ownership thresholds for a Company, a Trust, a Partnership and an unincorporated association respectively are:","options":["More than 10%, 10% or more, more than 10%, more than 15%","10%, 10%, 10%, 10%","More than 25%, 15%, 15%, 15%","More than 15%, 15%, 10%, 10%"],"answer":0,"explain":"Company: more than 10%. Trust: 10% or more. Partnership: more than 10%. Unincorporated association or body of individuals: more than 15%. The Trust threshold uses 'or more' while the others use 'more than' — a fine but testable distinction.","why":["Correct — Company >10%, Trust 10% or more, Partnership >10%, Unincorporated/BOI >15%.","The unincorporated association threshold is 15%, not 10%.","These thresholds are too high.","The company and trust thresholds are 10%, not 15%."],"trick":"Three tens and a fifteen. The odd one out is the unincorporated association at 15%.","takeaway":"Company >10% · Trust 10% or more · Partnership >10% · Unincorporated association/BOI >15%.","src":"pp. 121-160"},
-{"id":"c05-q012","ch":5,"topic":"Definitions","subtopic":"PEP","level":3,"type":"conceptual","q":"A Politically Exposed Person (PEP) is defined as an individual entrusted with prominent public functions:","options":["In India","In a foreign country","In any country including India","Only in a FATF member country"],"answer":1,"explain":"A PEP is an individual entrusted with prominent public functions in a FOREIGN country — Heads of State or Government, senior politicians, senior government, judicial or military officers, senior executives of state-owned corporations and important political party officials.","why":["The definition expressly refers to a foreign country.","Correct — prominent public functions in a FOREIGN country.","The definition is limited to foreign countries.","It is not limited to FATF member countries."],"trick":"PEP looks OUTWARD — the definition is about foreign public functions.","takeaway":"PEP = prominent public functions in a FOREIGN country, including heads of state, senior politicians, senior judicial/military officers, senior state-owned corporation executives and important political party officials.","src":"pp. 121-160"},
-{"id":"c05-q013","ch":5,"topic":"Architecture","subtopic":"Three lines of defence","level":3,"type":"sequence","q":"Under the Three Lines of Defence model for AML-CFT, the second line is:","options":["Operational managers","The AML/CFT Department","Internal Audit","The Central Board"],"answer":1,"explain":"The first line is operational managers, the second line is the AML/CFT Department, and the third line is Internal Audit. Quarterly audit notes go to the Audit Committee.","why":["Operational managers form the FIRST line.","Correct — the AML/CFT Department is the second line.","Internal Audit is the THIRD line.","The Central Board is not one of the three lines."],"trick":"Do it (operations) → Oversee it (AML/CFT Dept) → Check it (Internal Audit).","takeaway":"1st line operational managers · 2nd line AML/CFT Department · 3rd line Internal Audit; quarterly audit notes to the Audit Committee.","src":"pp. 121-160"},
-{"id":"c05-q014","ch":5,"topic":"Definitions","subtopic":"Customer types","level":2,"type":"difference","q":"What distinguishes a 'walk-in customer' from a 'Non-Face-to-Face (NFTF)' customer?","options":["A walk-in customer has no account-based relationship but transacts; an NFTF customer opens an account without visiting the branch or meeting officials","A walk-in customer opens an account in person; an NFTF customer has no account","Both mean the same thing","A walk-in customer is always a PEP"],"answer":0,"explain":"A walk-in customer has NO account-based relationship with the Bank but carries out a transaction. An NFTF customer does open an account, but does so without visiting a branch or meeting an official — for example through Video KYC.","why":["Correct — walk-in has no account relationship; NFTF opens an account remotely.","This reverses the two concepts.","They are distinct categories with different risk profiles.","There is no connection between walk-in status and PEP status."],"trick":"Walk-in = no account, but transacts. NFTF = has an account, but never walked in.","takeaway":"Walk-in: no account-based relationship but transacts. NFTF: opens an account without visiting a branch or meeting officials.","src":"pp. 121-160"},
-{"id":"c05-q015","ch":5,"topic":"CDD","subtopic":"Sole proprietary firms","level":4,"type":"direct","q":"For opening the account of a sole proprietary firm, the requirement is:","options":["OVD of the proprietor only","OVD of the proprietor plus any TWO of the eight prescribed documents","Any two of the eight prescribed documents, without an OVD","Three of the eight prescribed documents"],"answer":1,"explain":"A sole proprietary firm requires the OVD of the proprietor PLUS any two of the eight prescribed activity-proof documents. The OVD establishes the individual; the two further documents establish the existence of the business.","why":["The OVD alone is not sufficient for a proprietary firm.","Correct — OVD of the proprietor plus any TWO of the eight documents.","The proprietor's OVD is also required.","The requirement is two of the eight, not three."],"trick":"One OVD for the person, two documents for the business. 1 + 2.","takeaway":"Sole proprietary firm: OVD of proprietor + any TWO of the eight prescribed documents.","src":"pp. 121-160"},
-{"id":"c05-q016","ch":5,"topic":"Reporting","subtopic":"Counterfeit notes","level":3,"type":"application","q":"A branch detects forged notes. Which report is filed, and is there a threshold?","options":["CTR, above Rs. 10 lakh","CCR, with no threshold","STR, above Rs. 5 lakh","NTR, with no threshold"],"answer":1,"explain":"A Counterfeit Currency Report (CCR) is filed for forged or counterfeit notes, and there is NO threshold — even a single forged note must be reported. CCRs are filed monthly by the 15th of the succeeding month.","why":["CTR relates to cash transactions above Rs. 10 lakh, not counterfeit notes.","Correct — CCR, with no threshold at all.","STR relates to suspicious transactions and has its own 7-working-day timeline.","NTR relates to non-profit organisation receipts above Rs. 10 lakh."],"trick":"CCR has NO threshold — one fake note is enough.","takeaway":"CCR: forged or counterfeit notes, no threshold, filed monthly by the 15th. Reported via https://ccr.statebanktimes.in and processed at ABD (BOD).","src":"pp. 121-160"}
+{
+"id": "c05-q001",
+"ch": 5,
+"topic": "Observance days",
+"subtopic": "KYC and AML days",
+"level": 2,
+"type": "match",
+"q": "AML-CFT Day is observed on which date, and when was it first observed?",
+"options": [
+"1 August, first observed 2015",
+"2 November, first observed 2 November 2015",
+"1 September, first observed 2015",
+"1 July, first observed 2005"
+],
+"answer": 1,
+"explain": "AML-CFT Day is observed on 2 November and was first observed on 2 November 2015. KYC Compliance and Fraud Prevention Day is 1 August, Risk Awareness Day (Jokhim Jagrukta Diwas) is 1 September, and RBI reviews the KYC Policy on 1 July.",
+"why": [
+"1 August is KYC Compliance and Fraud Prevention Day.",
+"Correct — AML-CFT Day, 2 November, first observed 2 November 2015.",
+"1 September is Risk Awareness Day / Jokhim Jagrukta Diwas.",
+"1 July is the RBI KYC Policy review date."
+],
+"trick": "July RBI review, August KYC/Fraud, September Risk Awareness, November AML-CFT. One a month, four months running.",
+"takeaway": "1 Jul RBI KYC Policy review · 1 Aug KYC Compliance & Fraud Prevention Day · 1 Sep Risk Awareness Day · 2 Nov AML-CFT Day (first in 2015).",
+"src": "pp. 121-160",
+"retest": {
+"q": "Risk Awareness Day (Jokhim Jagrukta Diwas) is observed on:",
+"options": [
+"1 July",
+"1 August",
+"1 September",
+"2 November"
+],
+"answer": 2,
+"explain": "Risk Awareness Day / Jokhim Jagrukta Diwas falls on 1 September."
+}
+},
+{
+"id": "c05-q002",
+"ch": 5,
+"topic": "PMLA",
+"subtopic": "Commencement",
+"level": 2,
+"type": "rapidfire",
+"q": "The Prevention of Money Laundering Act, 2002 came into force on:",
+"options": [
+"1 July 2002",
+"1 July 2005",
+"2 November 2015",
+"1 April 2004"
+],
+"answer": 1,
+"explain": "Although enacted in 2002, the PMLA came into force on 1 July 2005. It applies to all Reporting Entities.",
+"why": [
+"2002 is the year of enactment, not of coming into force.",
+"Correct — PMLA came into force on 1 July 2005.",
+"2 November 2015 is the first AML-CFT Day.",
+"2004 is the year FIU-IND was set up."
+],
+"trick": "Enacted 2002, enforced 2005 — a three-year gap worth remembering.",
+"takeaway": "PMLA 2002 in force from 1 July 2005, applicable to all Reporting Entities.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q003",
+"ch": 5,
+"topic": "PMLA",
+"subtopic": "Sections",
+"level": 3,
+"type": "match",
+"q": "Under the PMLA, which section deals with the maintenance of records?",
+"options": [
+"Section 3",
+"Section 4",
+"Section 12",
+"Section 9"
+],
+"answer": 2,
+"explain": "Section 12 deals with the maintenance of records. Section 3 defines the offence of money laundering and Section 4 prescribes the punishment. Rule 2(g) defines suspicious transactions and Rule 3 governs reports to FIU-IND.",
+"why": [
+"Section 3 defines the OFFENCE of money laundering.",
+"Section 4 prescribes the PUNISHMENT.",
+"Correct — Section 12 covers maintenance of records.",
+"Section 9 is not the record-maintenance provision."
+],
+"trick": "3 = offence, 4 = punishment, 12 = records. Crime, consequence, carbon copy.",
+"takeaway": "Sec 3 offence · Sec 4 punishment · Sec 12 records · Rule 2(g) suspicious transactions · Rule 3 reports to FIU-IND · Rule 9(1A) CKYCR filing.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q004",
+"ch": 5,
+"topic": "PMLA",
+"subtopic": "Record retention",
+"level": 4,
+"type": "numerical",
+"q": "Under Section 12(4), identity records must be retained for:",
+"options": [
+"5 years from the date of the transaction",
+"5 years after the relationship ends or the account is closed, whichever is later",
+"10 years from account opening",
+"3 years after the account is closed"
+],
+"answer": 1,
+"explain": "Section 12(2) and 12(3) require 5 years from the transaction, while Section 12(4) requires 5 years after the business relationship ends or the account is closed, whichever is LATER. The Central Government may grant exemptions under Section 12(5).",
+"why": [
+"That is the Section 12(2)/(3) requirement for transaction records.",
+"Correct — 5 years after the relationship ends or the account closes, whichever is later.",
+"10 years is not prescribed.",
+"The period is 5 years, not 3."
+],
+"trick": "Transactions run 5 years from the transaction; identity runs 5 years from the END of the relationship.",
+"takeaway": "Sec 12(2)/(3): 5 yrs from transaction. Sec 12(4): 5 yrs after relationship ends/account closed, whichever later. Sec 12(5): Central Govt may exempt.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q005",
+"ch": 5,
+"topic": "Architecture",
+"subtopic": "Key officers",
+"level": 3,
+"type": "direct",
+"q": "Who is the Designated Director and who is the Principal Officer for AML-CFT purposes?",
+"options": [
+"Designated Director is the Chairman; Principal Officer is the CVO",
+"Designated Director is the Managing Director; Principal Officer is the GM (AML-CFT), Jaipur",
+"Designated Director is the GM (AML-CFT); Principal Officer is the Managing Director",
+"Both roles are held by the Chief Compliance Officer"
+],
+"answer": 1,
+"explain": "The Designated Director is the Managing Director, responsible for Chapter IV compliance. The Principal Officer is the GM (AML-CFT) at Jaipur, who files STRs and handles all communication with FIU-IND. The Principal Officer's name, designation and address are communicated to FIU-IND.",
+"why": [
+"The Chairman is not the Designated Director for this purpose.",
+"Correct — MD is Designated Director; GM (AML-CFT) Jaipur is Principal Officer.",
+"This reverses the two roles.",
+"Neither role sits with the Chief Compliance Officer."
+],
+"trick": "Designated Director sits at the TOP (MD); Principal Officer sits at JAIPUR and does the actual filing.",
+"takeaway": "Designated Director = Managing Director (Chapter IV compliance). Principal Officer = GM (AML-CFT), Jaipur — files STRs, all FIU-IND communication.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q006",
+"ch": 5,
+"topic": "Bodies",
+"subtopic": "FATF",
+"level": 2,
+"type": "direct",
+"q": "The Financial Action Task Force (FATF) was founded in which year, by whom, and is headquartered where?",
+"options": [
+"1989, by the G7, headquartered in Paris",
+"1989, by the G20, headquartered in Basel",
+"2004, by the United Nations, headquartered in Vienna",
+"1995, by the G7, headquartered in London"
+],
+"answer": 0,
+"explain": "FATF is an inter-governmental body founded in 1989 by the G7 — Canada, France, Germany, Italy, Japan, the UK and the USA — and is headquartered in Paris. It is the global watchdog for money laundering and terrorist financing.",
+"why": [
+"Correct — 1989, G7, Paris.",
+"FATF was founded by the G7, not the G20, and sits in Paris, not Basel.",
+"2004 is when FIU-IND was set up; FATF is older and not a UN body.",
+"FATF was founded in 1989, not 1995, and is based in Paris."
+],
+"trick": "FATF: 1989, G7, Paris. The Basel Committee is the other body — do not confuse the two.",
+"takeaway": "FATF — inter-governmental, founded 1989 by G7 (Canada, France, Germany, Italy, Japan, UK, USA), HQ Paris.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q007",
+"ch": 5,
+"topic": "Bodies",
+"subtopic": "FIU-IND",
+"level": 3,
+"type": "conceptual",
+"q": "Which statement about FIU-IND is correct?",
+"options": [
+"It is a regulatory authority that can penalise banks directly",
+"It was set up in 2004 and reports to the Economic Intelligence Council headed by the Finance Minister, and is NOT a regulatory authority",
+"It reports to the RBI Governor",
+"It was set up in 2002 along with the PMLA"
+],
+"answer": 1,
+"explain": "FIU-IND was set up in 2004 by the Government of India as the central national agency for receiving and analysing financial intelligence. It reports to the Economic Intelligence Council headed by the Finance Minister and is expressly NOT a regulatory authority. It shares intelligence with RBI, SEBI and IRDA.",
+"why": [
+"FIU-IND is expressly not a regulatory authority.",
+"Correct — set up 2004, reports to EIC headed by the Finance Minister, not a regulator.",
+"It reports to the Economic Intelligence Council, not to the RBI Governor.",
+"It was set up in 2004, two years after the PMLA was enacted."
+],
+"trick": "FIU-IND collects and shares intelligence; it does not regulate. The regulators are RBI, SEBI and IRDA, with whom it shares.",
+"takeaway": "FIU-IND: set up 2004, central national agency, reports to EIC headed by Finance Minister, NOT a regulator, shares with RBI/SEBI/IRDA.",
+"src": "pp. 121-160",
+"retest": {
+"q": "FIU-IND reports to which body?",
+"options": [
+"The Reserve Bank of India",
+"The Economic Intelligence Council, headed by the Finance Minister",
+"The Ministry of Home Affairs",
+"FATF"
+],
+"answer": 1,
+"explain": "FIU-IND reports to the Economic Intelligence Council (EIC), which is headed by the Finance Minister."
+}
+},
+{
+"id": "c05-q008",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "CTR and STR",
+"level": 3,
+"type": "numerical",
+"q": "The Cash Transaction Report threshold and the Suspicious Transaction Report timeline are:",
+"options": [
+"Above Rs. 10 lakh; STR within 7 working days of detection",
+"Above Rs. 5 lakh; STR within 15 days of detection",
+"Above Rs. 10 lakh; STR by the 15th of the succeeding month",
+"Above Rs. 20 lakh; STR within 7 working days"
+],
+"answer": 0,
+"explain": "CTR covers cash transactions, or a series within a month, above Rs. 10 lakh, and is filed monthly by the 15th of the succeeding month. An STR, by contrast, must be filed as and when detected, within 7 WORKING days — whether or not the transaction is in cash.",
+"why": [
+"Correct — CTR above Rs. 10 lakh; STR within 7 working days of detection.",
+"Rs. 5 lakh is the CBWTR threshold, not CTR.",
+"The monthly 15th deadline applies to CTR, CCR, NTR and CBWTR — NOT to STR.",
+"The CTR threshold is Rs. 10 lakh, not Rs. 20 lakh."
+],
+"trick": "Four reports go monthly by the 15th. Only the STR runs on its own clock — 7 working days from detection.",
+"takeaway": "CTR >Rs. 10 lakh · CCR forged notes (no threshold) · NTR NPO receipts >Rs. 10 lakh · CBWTR >Rs. 5 lakh — all monthly by the 15th. STR: 7 working days from detection, cash or not.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q009",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "Penalty",
+"level": 4,
+"type": "numerical",
+"q": "The penalty for a deficiency in filing reports to FIU-IND is:",
+"options": [
+"A flat Rs. 1 lakh per instance",
+"Minimum Rs. 10,000 up to Rs. 1,00,000 per instance per day",
+"Minimum Rs. 1,000 up to Rs. 10,000 per instance",
+"Rs. 50,000 per instance, one time"
+],
+"answer": 1,
+"explain": "The penalty ranges from a minimum of Rs. 10,000 up to Rs. 1,00,000 PER INSTANCE PER DAY. The per-day element means delay compounds the exposure rapidly.",
+"why": [
+"The penalty is a range, not a flat amount, and accrues per day.",
+"Correct — Rs. 10,000 to Rs. 1,00,000 per instance per day.",
+"The range is ten times higher than this.",
+"It is not a one-time penalty; it accrues daily."
+],
+"trick": "Per instance PER DAY — the daily accrual is what makes delay expensive.",
+"takeaway": "Filing deficiency: minimum Rs. 10,000 up to Rs. 1,00,000 per instance per day.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q010",
+"ch": 5,
+"topic": "OVD",
+"subtopic": "Officially Valid Documents",
+"level": 2,
+"type": "incorrect",
+"q": "Which of the following is NOT an Officially Valid Document (OVD)?",
+"options": [
+"Passport",
+"PAN card",
+"NREGA Job Card signed by a State Government officer",
+"Voter's Identity Card issued by the Election Commission"
+],
+"answer": 1,
+"explain": "PAN is NOT an OVD because it does not carry a valid address. The six OVDs are Passport, Driving Licence, Proof of possession of Aadhaar Number, Voter's Identity Card, NREGA Job Card signed by a State Government officer, and the NPR letter containing name and address.",
+"why": [
+"Passport is one of the six OVDs.",
+"Correct answer — PAN is not an OVD as it carries no valid address.",
+"The NREGA Job Card, when signed by a State Government officer, is an OVD.",
+"The Voter's Identity Card issued by the ECI is an OVD."
+],
+"trick": "An OVD must prove ADDRESS. PAN has no address, so it cannot be an OVD however official it looks.",
+"takeaway": "Six OVDs: Passport · Driving Licence · Proof of possession of Aadhaar · Voter's ID (ECI) · NREGA Job Card signed by State Govt officer · NPR letter. PAN is NOT an OVD.",
+"src": "pp. 121-160",
+"retest": {
+"q": "A utility bill qualifies as a deemed OVD if it is not older than:",
+"options": [
+"1 month",
+"2 months",
+"3 months",
+"6 months"
+],
+"answer": 1,
+"explain": "A utility bill (electricity, telephone, post-paid mobile, piped gas or water) is a deemed OVD if it is not more than 2 months old."
+}
+},
+{
+"id": "c05-q011",
+"ch": 5,
+"topic": "Beneficial ownership",
+"subtopic": "Thresholds",
+"level": 4,
+"type": "numerical",
+"q": "The beneficial ownership thresholds for a Company, a Trust, a Partnership and an unincorporated association respectively are:",
+"options": [
+"More than 10%, 10% or more, more than 10%, more than 15%",
+"10%, 10%, 10%, 10%",
+"More than 25%, 15%, 15%, 15%",
+"More than 15%, 15%, 10%, 10%"
+],
+"answer": 0,
+"explain": "Company: more than 10%. Trust: 10% or more. Partnership: more than 10%. Unincorporated association or body of individuals: more than 15%. The Trust threshold uses 'or more' while the others use 'more than' — a fine but testable distinction.",
+"why": [
+"Correct — Company >10%, Trust 10% or more, Partnership >10%, Unincorporated/BOI >15%.",
+"The unincorporated association threshold is 15%, not 10%.",
+"These thresholds are too high.",
+"The company and trust thresholds are 10%, not 15%."
+],
+"trick": "Three tens and a fifteen. The odd one out is the unincorporated association at 15%.",
+"takeaway": "Company >10% · Trust 10% or more · Partnership >10% · Unincorporated association/BOI >15%.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q012",
+"ch": 5,
+"topic": "Definitions",
+"subtopic": "PEP",
+"level": 3,
+"type": "conceptual",
+"q": "A Politically Exposed Person (PEP) is defined as an individual entrusted with prominent public functions:",
+"options": [
+"In India",
+"In a foreign country",
+"In any country including India",
+"Only in a FATF member country"
+],
+"answer": 1,
+"explain": "A PEP is an individual entrusted with prominent public functions in a FOREIGN country — Heads of State or Government, senior politicians, senior government, judicial or military officers, senior executives of state-owned corporations and important political party officials.",
+"why": [
+"The definition expressly refers to a foreign country.",
+"Correct — prominent public functions in a FOREIGN country.",
+"The definition is limited to foreign countries.",
+"It is not limited to FATF member countries."
+],
+"trick": "PEP looks OUTWARD — the definition is about foreign public functions.",
+"takeaway": "PEP = prominent public functions in a FOREIGN country, including heads of state, senior politicians, senior judicial/military officers, senior state-owned corporation executives and important political party officials.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q013",
+"ch": 5,
+"topic": "Architecture",
+"subtopic": "Three lines of defence",
+"level": 3,
+"type": "sequence",
+"q": "Under the Three Lines of Defence model for AML-CFT, the second line is:",
+"options": [
+"Operational managers",
+"The AML/CFT Department",
+"Internal Audit",
+"The Central Board"
+],
+"answer": 1,
+"explain": "The first line is operational managers, the second line is the AML/CFT Department, and the third line is Internal Audit. Quarterly audit notes go to the Audit Committee.",
+"why": [
+"Operational managers form the FIRST line.",
+"Correct — the AML/CFT Department is the second line.",
+"Internal Audit is the THIRD line.",
+"The Central Board is not one of the three lines."
+],
+"trick": "Do it (operations) → Oversee it (AML/CFT Dept) → Check it (Internal Audit).",
+"takeaway": "1st line operational managers · 2nd line AML/CFT Department · 3rd line Internal Audit; quarterly audit notes to the Audit Committee.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q014",
+"ch": 5,
+"topic": "Definitions",
+"subtopic": "Customer types",
+"level": 2,
+"type": "difference",
+"q": "What distinguishes a 'walk-in customer' from a 'Non-Face-to-Face (NFTF)' customer?",
+"options": [
+"A walk-in customer has no account-based relationship but transacts; an NFTF customer opens an account without visiting the branch or meeting officials",
+"A walk-in customer opens an account in person; an NFTF customer has no account",
+"Both mean the same thing",
+"A walk-in customer is always a PEP"
+],
+"answer": 0,
+"explain": "A walk-in customer has NO account-based relationship with the Bank but carries out a transaction. An NFTF customer does open an account, but does so without visiting a branch or meeting an official — for example through Video KYC.",
+"why": [
+"Correct — walk-in has no account relationship; NFTF opens an account remotely.",
+"This reverses the two concepts.",
+"They are distinct categories with different risk profiles.",
+"There is no connection between walk-in status and PEP status."
+],
+"trick": "Walk-in = no account, but transacts. NFTF = has an account, but never walked in.",
+"takeaway": "Walk-in: no account-based relationship but transacts. NFTF: opens an account without visiting a branch or meeting officials.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q015",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "Sole proprietary firms",
+"level": 4,
+"type": "direct",
+"q": "For opening the account of a sole proprietary firm, the requirement is:",
+"options": [
+"OVD of the proprietor only",
+"OVD of the proprietor plus any TWO of the eight prescribed documents",
+"Any two of the eight prescribed documents, without an OVD",
+"Three of the eight prescribed documents"
+],
+"answer": 1,
+"explain": "A sole proprietary firm requires the OVD of the proprietor PLUS any two of the eight prescribed activity-proof documents. The OVD establishes the individual; the two further documents establish the existence of the business.",
+"why": [
+"The OVD alone is not sufficient for a proprietary firm.",
+"Correct — OVD of the proprietor plus any TWO of the eight documents.",
+"The proprietor's OVD is also required.",
+"The requirement is two of the eight, not three."
+],
+"trick": "One OVD for the person, two documents for the business. 1 + 2.",
+"takeaway": "Sole proprietary firm: OVD of proprietor + any TWO of the eight prescribed documents.",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q016",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "Counterfeit notes",
+"level": 3,
+"type": "application",
+"q": "A branch detects forged notes. Which report is filed, and is there a threshold?",
+"options": [
+"CTR, above Rs. 10 lakh",
+"CCR, with no threshold",
+"STR, above Rs. 5 lakh",
+"NTR, with no threshold"
+],
+"answer": 1,
+"explain": "A Counterfeit Currency Report (CCR) is filed for forged or counterfeit notes, and there is NO threshold — even a single forged note must be reported. CCRs are filed monthly by the 15th of the succeeding month.",
+"why": [
+"CTR relates to cash transactions above Rs. 10 lakh, not counterfeit notes.",
+"Correct — CCR, with no threshold at all.",
+"STR relates to suspicious transactions and has its own 7-working-day timeline.",
+"NTR relates to non-profit organisation receipts above Rs. 10 lakh."
+],
+"trick": "CCR has NO threshold — one fake note is enough.",
+"takeaway": "CCR: forged or counterfeit notes, no threshold, filed monthly by the 15th. Reported via https://ccr.statebanktimes.in and processed at ABD (BOD).",
+"src": "pp. 121-160"
+},
+{
+"id": "c05-q101",
+"ch": 5,
+"topic": "Observance days",
+"subtopic": "KYC Policy review",
+"level": 2,
+"type": "direct",
+"q": "The KYC Policy is reviewed by RBI every year on:",
+"options": [
+"01st July",
+"01st August",
+"01st September",
+"02nd November"
+],
+"answer": 0,
+"explain": "The chapter opens with the fact that KYC Policy is reviewed by RBI every year on 01st July. The other dates belong to the observance days: 1st August is KYC Compliance and Fraud Prevention Day, 1st September is Risk Awareness Day, and 2nd November is AML-CFT Day.",
+"why": [
+"Correct - RBI reviews the KYC Policy every year on 01st July.",
+"1st August is 'KYC compliance and Fraud Prevention Day'.",
+"1st September is Risk Awareness Day / Jokhim Jagrukta Diwas.",
+"2nd November is AML-CFT Day."
+],
+"trick": "RBI's review day 01 July is the same day PMLA came into force (1st July 2005).",
+"takeaway": "KYC Policy reviewed by RBI every year on 01 JULY; PMLA 2002 came into force w.e.f. 1 JULY 2005; Bank's own KYC Policy is reviewed ONCE IN ONE YEAR.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q102",
+"ch": 5,
+"topic": "Observance days",
+"subtopic": "Fraud Prevention Day",
+"level": 2,
+"type": "direct",
+"q": "'KYC compliance and Fraud Prevention Day' is celebrated on:",
+"options": [
+"1st July",
+"1st August",
+"1st September",
+"2nd November"
+],
+"answer": 1,
+"explain": "'KYC compliance and Fraud Prevention Day' is celebrated on 1st August. Do not confuse it with Risk Awareness Day (1st September) or AML-CFT Day (2nd November).",
+"why": [
+"1st July is the date RBI reviews the KYC Policy.",
+"Correct - KYC compliance and Fraud Prevention Day falls on 1st August.",
+"1st September is Risk Awareness Day / Jokhim Jagrukta Diwas.",
+"2nd November is AML-CFT Day, first observed on 2nd November 2015."
+],
+"trick": "July-August-September-November = Review, Fraud Prevention, Risk Awareness, AML-CFT.",
+"takeaway": "OBSERVANCE CALENDAR: 01 JULY - KYC Policy reviewed by RBI; 1 AUGUST - KYC Compliance and Fraud Prevention Day; 1 SEPTEMBER - Risk Awareness Day / Jokhim Jagrukta Diwas; 2 NOVEMBER - AML-CFT Day (first observed 2 November 2015).",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q103",
+"ch": 5,
+"topic": "Observance days",
+"subtopic": "Risk Awareness Day",
+"level": 2,
+"type": "direct",
+"q": "'Risk Awareness Day / Jokhim Jagrukta Diwas' is observed every year on:",
+"options": [
+"1st August",
+"2nd November",
+"1st September",
+"1st July"
+],
+"answer": 2,
+"explain": "Risk Awareness Day, also called Jokhim Jagrukta Diwas, is observed every year on 1st September.",
+"why": [
+"1st August is KYC compliance and Fraud Prevention Day.",
+"2nd November is AML-CFT Day.",
+"Correct - Risk Awareness Day / Jokhim Jagrukta Diwas is observed on 1st September.",
+"1st July is the annual RBI review date for the KYC Policy."
+],
+"trick": "Jokhim Jagrukta = Risk Awareness, on 1 September (the 9th month).",
+"takeaway": "RISK AWARENESS DAY / JOKHIM JAGRUKTA DIWAS = 1 SEPTEMBER every year. Also: 1 Aug = KYC Compliance & Fraud Prevention Day, 2 Nov = AML-CFT Day.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q104",
+"ch": 5,
+"topic": "PMLA sections",
+"subtopic": "Offence and punishment",
+"level": 3,
+"type": "direct",
+"q": "Under the PMLA, 2002, the OFFENCE of money laundering and the PUNISHMENT for money laundering are defined under which sections respectively?",
+"options": [
+"Section 12 and Section 3",
+"Section 4 and Section 3",
+"Section 11(A) and Section 12",
+"Section 3 and Section 4"
+],
+"answer": 3,
+"explain": "Section 3 defines the offence: 'Whosoever directly or indirectly attempts to indulge or knowingly assists or knowingly is a party or is involved in any process or activity connected with the proceeds of crime and projecting it as untainted property shall be guilty of offence of Money-laundering.' Section 4 prescribes the punishment, and Section 12 deals with maintenance of records.",
+"why": [
+"Section 12 is maintenance of records, not the offence; the order is also reversed.",
+"The two are swapped - Section 3 is the offence and Section 4 the punishment.",
+"Section 11(A) and Section 12 are the Bank's obligation sections under Chapter IV.",
+"Correct - Section 3 defines the offence of money laundering and Section 4 prescribes the punishment."
+],
+"trick": "Count up: 3 = offence, 4 = punishment, 12 = records.",
+"takeaway": "PMLA 2002: SEC 3 = offence of money laundering (proceeds of crime projected as untainted property); SEC 4 = punishment; SEC 12 = maintenance of records; Bank's obligations under SEC 11(A)-1 and SEC 12(1) of CHAPTER IV read with PML (Maintenance of Records) Rules 2005.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q105",
+"ch": 5,
+"topic": "PML Rules",
+"subtopic": "Definition of suspicious transaction",
+"level": 3,
+"type": "direct",
+"q": "'Suspicious Transactions' is defined under which Rule of the PML Rules?",
+"options": [
+"Rule 3",
+"Rule 7",
+"Rule 2(g)",
+"Rule 9(1A)"
+],
+"answer": 2,
+"explain": "Suspicious Transactions is defined under Rule 2(g) of the PML Rules. Rule 3 lists the reports to be filed with FIU-IND, Rule 7 governs the manner of furnishing them, and Rule 9(1A) requires filing of electronic KYC records with CKYCR.",
+"why": [
+"Rule 3 prescribes the reports (CTR, CCR, NTR, CBWTR, STR) to be filed with FIU-IND.",
+"Rule 7 is the rule under which information referred to in Rule 3 is furnished to the Director, FIU-IND.",
+"Correct - Rule 2(g) of the PML Rules defines Suspicious Transactions.",
+"Rule 9(1A) requires every Reporting Entity to file electronic copies of customers' KYC records with CKYCR."
+],
+"trick": "Definitions sit early: Rule 2(g). Reports sit at Rule 3. CKYCR filing at Rule 9(1A).",
+"takeaway": "PML RULES map: RULE 2(g) = definition of Suspicious Transactions; RULE 3 = reports to FIU-IND; RULE 7 = manner of furnishing; RULE 9(1A) = filing electronic KYC records with CKYCR.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q106",
+"ch": 5,
+"topic": "Record retention",
+"subtopic": "Retention periods",
+"level": 4,
+"type": "numerical",
+"q": "Where a matter relating to a suspicious transaction is pending in a court, the relevant records should be retained for:",
+"options": [
+"5 years from the date of the final verdict of the court",
+"10 years from the date the STR was filed",
+"5 years from the date of opening of the account",
+"3 years from the date of the final verdict"
+],
+"answer": 0,
+"explain": "The record retention policy states: records of regulatory reporting - 5 years from the date of filing; records relating to investigations and transactions subject to a disclosure - 5 years from the time the STR is filed with FIU-IND; and where the matter is pending in a court, 5 years from the date of the final verdict of the court. Section 12(3) separately requires 5 years from the date of the transaction.",
+"why": [
+"Correct - 5 years from the date of the final verdict of the court.",
+"The period is 5 years, not 10; 5 years from STR filing applies to investigation records generally, not to court-pending matters.",
+"Account-opening date is not the trigger; the final verdict date is.",
+"The period is 5 years, not 3."
+],
+"trick": "Everything in PMLA retention is FIVE years - only the starting point changes.",
+"takeaway": "RETENTION - all FIVE YEARS, different triggers: SEC 12(3) 5 yrs from DATE OF TRANSACTION; SEC 12(4) 5 yrs after business relationship ends / account closed, WHICHEVER IS LATER; regulatory reporting 5 yrs from DATE OF FILING; investigation records 5 yrs from TIME STR FILED with FIU-IND; court-pending matters 5 yrs from DATE OF FINAL VERDICT. RBI/FIU-IND may ask for longer in specific cases.",
+"src": "pp. 47-67",
+"retest": {
+"q": "Under Section 12(5) of the PMLA, who may exempt a reporting entity from an obligation under Chapter IV?",
+"options": [
+"The Reserve Bank of India",
+"The Central Government, by notification",
+"FIU-IND",
+"The Bank's Board"
+],
+"answer": 1,
+"explain": "Section 12(5) provides that the Central Government may, by notification, exempt any reporting entity from any obligation under that Chapter."
+}
+},
+{
+"id": "c05-q107",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "Reports under Rule 3",
+"level": 3,
+"type": "direct",
+"q": "In terms of Rule 3 of the PML (Maintenance of Records) Rules, 2005, which set of reports must the Bank file with FIU-IND?",
+"options": [
+"STR, CTR, NTR, CKYCR and CCR",
+"CTR, STR, OTMS, CCR and EDD",
+"CTR, CCR, CBWTR, PEP and CDD",
+"CTR, CCR, NTR, CBWTR and STR"
+],
+"answer": 3,
+"explain": "Rule 3 requires the Bank to file Cash Transaction Reports (CTRs), Counterfeit Currency Reports (CCRs), Non-Profit Organisations Transactions Reports (NTRs), Cross Border Wire Transaction Reports (CBWTR) and Suspicious Transactions Reports (STRs) with the Financial Intelligence Unit-India.",
+"why": [
+"CKYCR is the Central KYC Registry, not a report.",
+"OTMS is an internal transaction monitoring tool and EDD is a due diligence process - neither is a report to FIU-IND.",
+"PEP and CDD are due-diligence concepts, not reports.",
+"Correct - the five reports are CTR, CCR, NTR, CBWTR and STR."
+],
+"trick": "FIVE reports: Cash, Counterfeit, NPO, Cross-border Wire, Suspicious.",
+"takeaway": "RULE 3 reports to FIU-IND: CTR (cash), CCR (counterfeit currency), NTR (NPO receipts), CBWTR (cross border wire), STR (suspicious). Furnished to the DIRECTOR, FIU-IND in terms of RULE 7.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q108",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "NTR and CBWTR thresholds",
+"level": 4,
+"type": "numerical",
+"q": "The reporting thresholds for NTR and CBWTR respectively are:",
+"options": [
+"Receipts by NPOs above Rs.5 lakh; wire value above Rs.10 lakh",
+"Receipts by NPOs above Rs.50,000; wire value above Rs.5 lakh",
+"Receipts by NPOs above Rs.10 lakh; wire value above Rs.10 lakh",
+"Receipts by NPOs above Rs.10 lakh; wire value above Rs.5 lakh"
+],
+"answer": 3,
+"explain": "NTR covers all transactions involving receipts by NPOs of more than Rs.10 lakhs or its equivalent in foreign currency. CBWTR covers cross border wire transactions of value more than Rs.5 lakh or its equivalent in foreign currency. CTR uses the same Rs.10 lakh threshold as NTR, but for cash transactions in a month.",
+"why": [
+"The two figures are swapped - NPO receipts use Rs.10 lakh and cross border wires use Rs.5 lakh.",
+"Rs.50,000 is the Customer Identification Procedure threshold for walk-in customers, not an NTR threshold.",
+"The CBWTR threshold is Rs.5 lakh, not Rs.10 lakh.",
+"Correct - NTR above Rs.10 lakh of NPO receipts; CBWTR above Rs.5 lakh in value."
+],
+"trick": "Cash and NPO both at Rs.10 lakh; only the cross-border WIRE is lower, at Rs.5 lakh.",
+"takeaway": "THRESHOLDS: CTR - cash transactions / series within a month ABOVE RS.10 LAKH; NTR - NPO receipts ABOVE RS.10 LAKH; CBWTR - value ABOVE RS.5 LAKH; CCR - every counterfeit note detection (NO threshold); STR - any suspicious transaction whether or not in cash (NO threshold).",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q109",
+"ch": 5,
+"topic": "Reporting",
+"subtopic": "Periodicity and due dates",
+"level": 3,
+"type": "numerical",
+"q": "CTR, CCR, NTR and CBWTR are filed monthly. By when must they reach FIU-IND, and what is the STR timeline?",
+"options": [
+"By the 7th day of the succeeding month; STR within 15 working days",
+"By the end of the succeeding month; STR within 30 days",
+"By the 15th day of the succeeding month; STR within 7 working days of being satisfied the transaction is suspicious",
+"By the 10th day of the succeeding month; STR within 7 calendar days of detection"
+],
+"answer": 2,
+"explain": "The summary table gives CTR, CCR, NTR and CBWTR as monthly reports due by the 15th day of the succeeding month. STR is filed 'as and when detected' - within 7 working days on being satisfied that the transaction is suspicious. Elsewhere the chapter states the AML/CFT Department will submit STRs within 7 days of finalisation of such transactions as suspicious by the Principal Officer.",
+"why": [
+"The monthly due date is the 15th, and the STR window is 7 working days, not 15.",
+"Neither figure matches the table.",
+"Correct - 15th day of the succeeding month for the monthly reports; STR within 7 working days of being satisfied the transaction is suspicious.",
+"The due date is the 15th, not the 10th."
+],
+"trick": "Monthly reports by the 15th; suspicious ones in 7 working days.",
+"takeaway": "PERIODICITY: CTR, CCR, NTR, CBWTR = MONTHLY, due by the 15TH DAY OF THE SUCCEEDING MONTH. STR = AS AND WHEN DETECTED, within 7 WORKING DAYS of being satisfied the transaction is suspicious. Deficiency in filing attracts penalty of MIN Rs.10,000 up to Rs.1,00,000 PER INSTANCE PER DAY.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q110",
+"ch": 5,
+"topic": "Bodies",
+"subtopic": "FIU-IND reporting line",
+"level": 3,
+"type": "direct",
+"q": "FIU-IND was set up by the Government of India in 2004 and reports to:",
+"options": [
+"The Reserve Bank of India",
+"The Ministry of Home Affairs",
+"The Financial Action Task Force",
+"The Economic Intelligence Council (EIC), headed by the Finance Minister"
+],
+"answer": 3,
+"explain": "The Financial Intelligence Unit-India was set up by the Government of India in 2004 as the central national agency and reports to the Economic Intelligence Council (EIC), headed by the Finance Minister. FIU-IND is NOT a regulatory authority; its prime responsibility is to gather and share financial intelligence in close cooperation with regulators including RBI, SEBI and IRDA.",
+"why": [
+"RBI is one of the regulators FIU-IND cooperates with, not the body it reports to.",
+"MHA runs the cybercrime helpline 155260, but FIU-IND does not report to it.",
+"FATF is the global AML/CFT watchdog, founded 1989 by the G7, headquartered in Paris - it is not FIU-IND's reporting authority.",
+"Correct - FIU-IND reports to the Economic Intelligence Council (EIC), headed by the Finance Minister."
+],
+"trick": "FIU-IND: born 2004, answers to the EIC under the Finance Minister, and is NOT a regulator.",
+"takeaway": "FIU-IND: set up by GOVERNMENT OF INDIA IN 2004, central national agency, reports to the ECONOMIC INTELLIGENCE COUNCIL (EIC) HEADED BY THE FINANCE MINISTER, is NOT A REGULATORY AUTHORITY, and shares financial intelligence with RBI, SEBI and IRDA.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q111",
+"ch": 5,
+"topic": "STR",
+"subtopic": "Confidentiality and tipping off",
+"level": 4,
+"type": "statement",
+"q": "Which statement about accounts in respect of which an STR has been filed is CORRECT?",
+"options": [
+"Debits must be frozen immediately after the STR is filed",
+"The customer must be informed so that an explanation can be obtained",
+"REs shall not put any restriction on operations in the account, and the fact of furnishing the STR must be kept strictly confidential with no tipping off at any level",
+"The account must be closed within 7 working days of filing the STR"
+],
+"answer": 2,
+"explain": "'REs shall not put any restriction on operations in the accounts where an STR has been filed. REs shall keep the fact of furnishing of STR strictly confidential. It shall be ensured that there is no tipping off to the customer at any level.' Freezing is a consequence of KYC non-compliance, not of an STR.",
+"why": [
+"No restriction may be placed on operations merely because an STR has been filed.",
+"Informing the customer is exactly the tipping off that is prohibited at any level.",
+"Correct - no restriction on operations, strict confidentiality, and no tipping off at any level.",
+"There is no requirement to close the account; the 7-working-day timeline is for filing the STR itself."
+],
+"trick": "File the STR, say nothing, change nothing - no freeze, no tipping off.",
+"takeaway": "STR RULES: file within 7 WORKING DAYS of satisfaction; NO RESTRICTION on account operations; fact of filing STRICTLY CONFIDENTIAL; NO TIPPING OFF at any level. The PRINCIPAL OFFICER, GM (AML-CFT), is the authority to FILE, EDIT or REJECT an STR.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q112",
+"ch": 5,
+"topic": "OVD",
+"subtopic": "Deemed OVD",
+"level": 4,
+"type": "numerical",
+"q": "A utility bill accepted as a Deemed OVD must not be more than:",
+"options": [
+"One month old",
+"Two months old",
+"Three months old",
+"Six months old"
+],
+"answer": 1,
+"explain": "Deemed OVDs apply where the OVD furnished does not carry an updated address. They include a utility bill which is not more than two months old of any service provider (electricity, telephone, post-paid mobile phone, piped gas, water bill), a property or Municipal tax receipt, pension or family pension payment orders (PPOs), and a letter of allotment of accommodation from the employer.",
+"why": [
+"The limit is two months, not one.",
+"Correct - a utility bill must not be more than TWO months old.",
+"Three months is the period within which an updated OVD must be supplied after an account is opened on a Deemed OVD, not the age of the bill.",
+"Six months is not used here."
+],
+"trick": "Utility bill age = 2 months; but you then have 3 months to bring the real OVD.",
+"takeaway": "DEEMED OVD (when the OVD has no updated address): UTILITY BILL NOT MORE THAN 2 MONTHS OLD (electricity, telephone, post-paid mobile, piped gas, water), PROPERTY/MUNICIPAL TAX RECEIPT, PENSION or FAMILY PENSION PAYMENT ORDERS (PPOs), LETTER OF ALLOTMENT of accommodation from employer. Updated OVD must follow WITHIN 3 MONTHS.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q113",
+"ch": 5,
+"topic": "OVD",
+"subtopic": "Deemed OVD list",
+"level": 3,
+"type": "exception",
+"q": "Which of the following is NOT listed as a Deemed OVD?",
+"options": [
+"Property or Municipal tax receipt",
+"Pension or family pension payment orders (PPOs)",
+"Job Card issued by NREGA",
+"Letter of allotment of accommodation from employer"
+],
+"answer": 2,
+"explain": "The NREGA Job Card, duly signed by an officer of the State Government, is a full Officially Valid Document (OVD), not a Deemed OVD. The Deemed OVD list is: utility bill not more than two months old, property or Municipal tax receipt, pension or family pension payment orders (PPOs), and letter of allotment of accommodation from employer.",
+"why": [
+"A property or Municipal tax receipt is a listed Deemed OVD.",
+"PPOs are listed Deemed OVDs.",
+"Correct - the NREGA Job Card is a full OVD, not a Deemed OVD.",
+"A letter of allotment of accommodation from the employer is a listed Deemed OVD."
+],
+"trick": "OVDs are identity documents; Deemed OVDs are address proofs that plug an address gap.",
+"takeaway": "OVD LIST (SIX): Passport, Driving Licence, Proof of possession of AADHAAR number, VOTER'S ID issued by Election Commission of India, NREGA JOB CARD signed by a State Government officer, and letter from the NATIONAL POPULATION REGISTER with name and address. PAN IS NOT AN OVD because it carries no valid address. DEEMED OVDs are the four address proofs (utility bill up to 2 months old, property/municipal tax receipt, PPOs, employer allotment letter).",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q114",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "Individuals",
+"level": 3,
+"type": "direct",
+"q": "In the CDD procedure for individuals, PAN may be substituted by:",
+"options": [
+"Form No. 97 (earlier Form No. 60)",
+"Form No. 15G",
+"Form No. 61 only",
+"A self-declaration on plain paper"
+],
+"answer": 0,
+"explain": "The CDD procedure for individuals requires PAN or Form No. 97 (earlier Form No. 60), a recent photograph, and the Aadhaar number where the customer wants a benefit or subsidy under a scheme notified under section 7 of the Aadhaar Act or decides to submit it voluntarily, or any OVD.",
+"why": [
+"Correct - PAN or Form No. 97, which was earlier Form No. 60.",
+"Form 15G relates to tax deduction at source, not CDD.",
+"The current form is Form No. 97, which replaced Form No. 60.",
+"A plain-paper declaration is not a substitute for PAN/Form No. 97."
+],
+"trick": "Old Form 60 is now Form 97 - remember 60 became 97.",
+"takeaway": "CDD FOR INDIVIDUALS: PAN or FORM NO. 97 (EARLIER FORM NO. 60) + RECENT PHOTOGRAPH + AADHAAR (where a benefit/subsidy under a SECTION 7 Aadhaar scheme is sought or it is submitted voluntarily) or any OVD.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q115",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "Companies",
+"level": 4,
+"type": "tricky",
+"q": "For the CDD of COMPANIES, the position on PAN is that:",
+"options": [
+"PAN or Form No. 97 may be submitted, as for individuals",
+"PAN is mandatory and Form No. 97 is NOT acceptable",
+"Neither PAN nor Form No. 97 is required if the company is listed",
+"Only Form No. 97 is accepted, since PAN is not an OVD"
+],
+"answer": 1,
+"explain": "The chapter states under the non-individual CDD requirements that 'PAN is mandatory for CDD of companies. Form No. 97 (Earlier Form No: 60) is not acceptable.' By contrast, a Trust, an HUF and an unincorporated association or body of individuals may submit PAN OR Form No. 97.",
+"why": [
+"The individual concession does not extend to companies.",
+"Correct - PAN is MANDATORY for companies and Form No. 97 is NOT acceptable.",
+"No listing-based exemption is provided.",
+"The reverse - PAN is the mandatory document for companies."
+],
+"trick": "Companies must have PAN - no Form 97 escape. Trust, HUF and unincorporated bodies may use PAN or Form 97.",
+"takeaway": "PAN IS MANDATORY FOR CDD OF COMPANIES - FORM NO. 97 NOT ACCEPTABLE. TRUST: registration certificate + trust deed + PAN or Form 97 + OVD of BOs/managers/officers holding attorney. HUF: Karta's declaration + PAN or Form 97 of HUF + OVD of Karta + Joint Hindu Family Letter signed by ALL ADULT COPARCENERS. UNINCORPORATED ASSOCIATION/BOI: resolution of managing body + PAN or Form 97 + power of attorney + OVD of BOs + proof of legal existence.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q116",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "Partnership firms",
+"level": 4,
+"type": "eligibility",
+"q": "For a partnership firm, the Registration Certificate is:",
+"options": [
+"Never required if the partnership deed is produced",
+"Required only for firms with more than 10 partners",
+"Compulsory if a loan is sanctioned",
+"Compulsory in every case, whether or not credit is extended"
+],
+"answer": 2,
+"explain": "The partnership firm CDD list reads: Registration Certificate (compulsory if loan is sanctioned); Partnership deed; PAN of the Partnership firm; and OVDs of Beneficial Owners, managers, officers or employees holding an attorney to transact on its behalf.",
+"why": [
+"The deed does not displace the Registration Certificate where a loan is sanctioned.",
+"No partner-count condition is stated in the chapter.",
+"Correct - the Registration Certificate is compulsory if a loan is sanctioned.",
+"The chapter qualifies the requirement with the loan condition rather than making it absolute."
+],
+"trick": "No loan - deed may do; loan sanctioned - registration certificate becomes compulsory.",
+"takeaway": "PARTNERSHIP FIRM CDD: REGISTRATION CERTIFICATE (COMPULSORY IF LOAN IS SANCTIONED), PARTNERSHIP DEED, PAN OF THE FIRM, and OVDs of BENEFICIAL OWNERS / managers / officers / employees holding an attorney to transact.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q117",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "Self Help Groups",
+"level": 3,
+"type": "exception",
+"q": "Which statement correctly describes the CDD requirement for Self Help Groups (SHGs)?",
+"options": [
+"CDD must be completed for every member of the SHG before the account is opened",
+"SHGs are exempt from CDD altogether",
+"CDD of office bearers suffices, but fresh CDD of all members is required at credit linking",
+"CDD of the office bearers suffices, and separate CDD at the time of credit linking is not required"
+],
+"answer": 3,
+"explain": "For Self Help Groups: (a) CDD procedure need not be done for all the members of the SHG; (b) CDD procedure of the office bearers would suffice; (c) separate CDD at the time of credit linking of SHGs is not required.",
+"why": [
+"CDD need not be done for all members.",
+"SHGs are not exempt - CDD of the office bearers is still required.",
+"The chapter expressly says separate CDD at the time of credit linking is NOT required.",
+"Correct - CDD of office bearers suffices and no separate CDD is needed at credit linking."
+],
+"trick": "SHG: office bearers only, once - not again at credit linking.",
+"takeaway": "SHG CDD: NOT required for ALL MEMBERS; CDD OF OFFICE BEARERS SUFFICES; SEPARATE CDD AT CREDIT LINKING IS NOT REQUIRED.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q118",
+"ch": 5,
+"topic": "Accounts of foreign students",
+"subtopic": "Local address declaration",
+"level": 3,
+"type": "numerical",
+"q": "For an NRO account of a foreign student, a declaration about the local address must be obtained and verified within:",
+"options": [
+"7 days of opening the account",
+"15 days of opening the account",
+"30 days of opening the account",
+"60 days of opening the account"
+],
+"answer": 2,
+"explain": "'A declaration should be obtained about the local address within a period of 30 days of opening the account and the said local address shall be verified.' The NRO account itself is opened on the basis of the passport bearing proof of identity and address in the home country (with appropriate visa and immigration endorsement), a photograph, and a letter offering admission from the educational institution in India.",
+"why": [
+"7 days is not the stated period.",
+"15 days is not the stated period.",
+"Correct - the local address declaration must be obtained within 30 days of opening the account and then verified.",
+"60 days is not the stated period."
+],
+"trick": "Foreign student: 30 days to declare the local address, with a capped account meanwhile.",
+"takeaway": "FOREIGN STUDENTS: NRO account on PASSPORT (with visa & immigration endorsement) showing identity and HOME COUNTRY address + PHOTOGRAPH + ADMISSION LETTER from the Indian educational institution; LOCAL ADDRESS declaration within 30 DAYS and then verified.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q119",
+"ch": 5,
+"topic": "Accounts of foreign students",
+"subtopic": "Operating limits pending verification",
+"level": 4,
+"type": "numerical",
+"q": "Pending verification of the local address during the 30-day period, a foreign student's account may be operated subject to:",
+"options": [
+"Foreign remittances not exceeding USD 1,000 and an aggregate cap of Rupees fifty thousand",
+"Foreign remittances not exceeding USD 5,000 and an aggregate cap of Rupees one lakh",
+"No credits at all until the address is verified",
+"Foreign remittances not exceeding USD 1,000 with no aggregate cap"
+],
+"answer": 0,
+"explain": "'Pending verification of address, during the 30 days period, the account may be operated with a condition of allowing foreign remittances not exceeding USD 1,000 or equivalent into the account and cap of Rupees fifty thousand on aggregate in the same.'",
+"why": [
+"Correct - USD 1,000 or equivalent in foreign remittances with an aggregate cap of Rs. fifty thousand.",
+"Both figures are overstated - the limits are USD 1,000 and Rs.50,000.",
+"The account may be operated within limits; it is not blocked entirely.",
+"There IS an aggregate cap of Rs. fifty thousand."
+],
+"trick": "One thousand dollars in, fifty thousand rupees aggregate - for 30 days only.",
+"takeaway": "FOREIGN STUDENT, address pending for 30 DAYS: foreign remittances NOT EXCEEDING USD 1,000 (or equivalent) and an AGGREGATE CAP OF RS. FIFTY THOUSAND.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q120",
+"ch": 5,
+"topic": "Accounts of foreign students",
+"subtopic": "Pakistani nationals",
+"level": 3,
+"type": "eligibility",
+"q": "Students of which nationality require prior approval of the Reserve Bank of India for opening the account?",
+"options": [
+"Bangladeshi",
+"Nepalese",
+"Sri Lankan",
+"Pakistani"
+],
+"answer": 3,
+"explain": "'Students with Pakistani nationality will need prior approval of Reserve Bank of India for opening the account.' No other nationality is singled out in this chapter.",
+"why": [
+"Bangladeshi nationality is not named in the chapter for this requirement.",
+"Nepalese nationality is not named in the chapter for this requirement.",
+"Sri Lankan nationality is not named in the chapter for this requirement.",
+"Correct - students with Pakistani nationality need prior RBI approval."
+],
+"trick": "Only PAKISTANI nationality is flagged for prior RBI approval in this chapter.",
+"takeaway": "Students with PAKISTANI NATIONALITY need PRIOR APPROVAL OF RBI to open an account. NRI customers who open accounts WITHOUT VISITING the branch are treated as NON-FACE-TO-FACE customers and need the applicable due diligence.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q121",
+"ch": 5,
+"topic": "CDD",
+"subtopic": "HUF",
+"level": 3,
+"type": "direct",
+"q": "For a Hindu Undivided Family (HUF) account, the prescribed Joint Hindu Family Letter must be signed by:",
+"options": [
+"The Karta alone",
+"The Karta and any one coparcener",
+"All the adult coparceners",
+"All coparceners including minors, through guardians"
+],
+"answer": 2,
+"explain": "The HUF CDD requirements are: a declaration from the Karta; PAN or Form No. 97 of the HUF; documents of OVD in respect of the Karta; and the prescribed Joint Hindu Family Letter signed by all the adult coparceners.",
+"why": [
+"The Karta gives the declaration, but the Joint Hindu Family Letter needs all adult coparceners.",
+"Not one coparcener - all the adult coparceners must sign.",
+"Correct - the Joint Hindu Family Letter is signed by ALL the ADULT coparceners.",
+"The requirement is limited to adult coparceners."
+],
+"trick": "Karta declares; ALL ADULT coparceners sign the Joint Hindu Family Letter.",
+"takeaway": "HUF CDD: DECLARATION FROM THE KARTA + PAN or FORM NO. 97 of the HUF + OVD OF THE KARTA + prescribed JOINT HINDU FAMILY LETTER SIGNED BY ALL THE ADULT COPARCENERS.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q122",
+"ch": 5,
+"topic": "Enhanced Due Diligence",
+"subtopic": "EDD categories",
+"level": 3,
+"type": "direct",
+"q": "Branches must ensure Enhanced Due Diligence (EDD) while opening a CIF for which three categories?",
+"options": [
+"Non face-to-face customers, Politically Exposed Persons, and client accounts opened by professional intermediaries",
+"Salaried employees, pensioners and students",
+"Self Help Groups, HUFs and partnership firms",
+"Walk-in customers, minors and NRO account holders"
+],
+"answer": 0,
+"explain": "Enhanced Due Diligence is prescribed for: (a) accounts of non face-to-face customers, (b) accounts of Politically Exposed Persons (PEP), and (c) client accounts opened by professional intermediaries.",
+"why": [
+"Correct - NFTF customers, PEPs and client accounts opened by professional intermediaries.",
+"These are low-risk categories, not EDD categories.",
+"These entity types follow normal CDD, not automatic EDD.",
+"Walk-in customers trigger Customer Identification at Rs.50,000, not automatic EDD."
+],
+"trick": "EDD trio: you cannot see them (NFTF), they hold power (PEP), or someone else fronts for them (professional intermediaries).",
+"takeaway": "EDD REQUIRED FOR: (a) NON FACE-TO-FACE CUSTOMERS, (b) POLITICALLY EXPOSED PERSONS (PEP), (c) CLIENT ACCOUNTS OPENED BY PROFESSIONAL INTERMEDIARIES. PEPs are individuals entrusted with prominent public functions IN A FOREIGN COUNTRY.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q123",
+"ch": 5,
+"topic": "Customer Acceptance Policy",
+"subtopic": "Prohibitions",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT a requirement of the Customer Acceptance Policy (CAP)?",
+"options": [
+"No account is to be opened in anonymous, fictitious or benami name",
+"No account is to be opened for dealing in Virtual currency",
+"CDD is to be followed for all joint account holders and for guarantors in loan accounts",
+"Accounts of Politically Exposed Persons may not be opened under any circumstances"
+],
+"answer": 3,
+"explain": "CAP prohibits anonymous/fictitious/benami accounts, accounts matching names in RBI-circulated sanctions lists, accounts of persons having relationships with banned entities such as individual terrorists or terrorist organisations, and accounts for dealing in Virtual currency. PEP accounts are NOT banned - they merely attract Enhanced Due Diligence.",
+"why": [
+"This is an express CAP requirement.",
+"This is an express CAP requirement - no account for dealing in Virtual currency.",
+"This is an express CAP requirement, covering joint holders and loan guarantors.",
+"Correct - PEP accounts are not prohibited; they require ENHANCED DUE DILIGENCE."
+],
+"trick": "CAP bans the anonymous, the sanctioned, the terror-linked and virtual currency dealings - PEPs are only escalated, not barred.",
+"takeaway": "CAP: NO anonymous/fictitious/BENAMI accounts; CDD for ALL JOINT HOLDERS and for GUARANTORS of loan accounts; identity must not match RBI-circulated SANCTIONS LISTS; no accounts for persons linked to BANNED ENTITIES (individual terrorists / terrorist organisations); NO ACCOUNT FOR DEALING IN VIRTUAL CURRENCY. PEPs get EDD, not a ban.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q124",
+"ch": 5,
+"topic": "Risk management",
+"subtopic": "Review of risk categorisation",
+"level": 3,
+"type": "numerical",
+"q": "Review of customers' Risk Categorisation is carried out:",
+"options": [
+"Quarterly, as on 31 March, 30 June, 30 September and 31 December",
+"Half yearly, as on 30th June and 31st December",
+"Annually, as on 31st March",
+"Half yearly, as on 31st March and 30th September"
+],
+"answer": 3,
+"explain": "Under Risk Management, there is a 'Half yearly review of customers Risk Categorisation as on 31st March and 30th September'. Detailed instructions on risk categorisation are issued by the AML CFT Department, Jaipur, and other information collected relating to perceived risk must be non-intrusive.",
+"why": [
+"The review is half yearly, not quarterly.",
+"The reference dates are 31 March and 30 September, not 30 June and 31 December.",
+"It is half yearly, not annual.",
+"Correct - half yearly, as on 31st March and 30th September."
+],
+"trick": "Risk review on the two half-year ends: 31 March and 30 September.",
+"takeaway": "RISK CATEGORISATION: customers classed LOW, MEDIUM, HIGH on identity, occupation, financial status, nature of business activity, business information and location; HALF YEARLY REVIEW AS ON 31 MARCH AND 30 SEPTEMBER; instructions issued by AML CFT DEPARTMENT, JAIPUR; other information collected must be NON-INTRUSIVE.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q125",
+"ch": 5,
+"topic": "Risk management",
+"subtopic": "High Net worth Individuals",
+"level": 4,
+"type": "numerical",
+"q": "For risk categorisation, a High Net worth Individual is classed as HIGH risk where total deposits are:",
+"options": [
+"Rs.50 lakh or more",
+"Rs.1.00 crore or more",
+"Rs.1.50 crores or more",
+"Rs.2.00 crores or more"
+],
+"answer": 2,
+"explain": "The risk table classifies as High Risk 'High Net worth Individuals - Individuals with total deposits Rs.1.50 Crores or more'. Rs.2.00 crore is the credit/debit summation threshold for high-risk individuals, which is a different parameter.",
+"why": [
+"Rs.50 lakh is the boundary between low and medium risk for individual credit/debit summations.",
+"Rs.1.00 crore does not appear in the risk table.",
+"Correct - HNIs with total deposits of Rs.1.50 crores or more are High risk.",
+"Rs.2.00 crore is the annual credit/debit summation threshold for high-risk individuals, not the HNI deposit threshold."
+],
+"trick": "HNI by DEPOSITS = Rs.1.50 crore; high risk by TURNOVER = Rs.2.00 crore. Two different numbers.",
+"takeaway": "HIGH RISK: HNIs with TOTAL DEPOSITS RS.1.50 CRORE OR MORE; individuals with credit/debit summations RS.2.00 CRORE & MORE p.a.; non-individuals with summations RS.10.00 CRORE & MORE p.a.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q126",
+"ch": 5,
+"topic": "Risk management",
+"subtopic": "Individual summation bands",
+"level": 4,
+"type": "match",
+"q": "For INDIVIDUAL account holders, the annual credit/debit summation bands for High, Medium and Low risk respectively are:",
+"options": [
+"Rs.2 crore & more; Rs.50 lakh to below Rs.2 crore; below Rs.50 lakh",
+"Rs.10 crore & more; Rs.2 crore to below Rs.10 crore; below Rs.2 crore",
+"Rs.1.50 crore & more; Rs.50 lakh to below Rs.1.50 crore; below Rs.50 lakh",
+"Rs.2 crore & more; Rs.1 crore to below Rs.2 crore; below Rs.1 crore"
+],
+"answer": 0,
+"explain": "The risk table for individual account holders gives: High - credit/debit summations of Rs.2.00 crores and more per annum; Medium - Rs.50.00 lac to below Rs.2.00 crores per annum; Low - below Rs.50 lac per annum. The Rs.10 crore / Rs.2 crore bands belong to NON-individual account holders.",
+"why": [
+"Correct - High Rs.2 crore & more, Medium Rs.50 lakh to below Rs.2 crore, Low below Rs.50 lakh.",
+"These are the NON-individual bands.",
+"Rs.1.50 crore is the HNI deposit threshold, not a summation band.",
+"The medium band starts at Rs.50 lakh, not Rs.1 crore."
+],
+"trick": "Individuals: 50 lakh and 2 crore are the two cut-offs. Non-individuals: 2 crore and 10 crore.",
+"takeaway": "INDIVIDUAL summation bands: HIGH RS.2.00 CRORE & MORE p.a.; MEDIUM RS.50 LAKH TO BELOW RS.2.00 CRORE p.a.; LOW BELOW RS.50 LAKH p.a. Occupation markers: MEDIUM = legal profession, CA/ICWA/Taxation/Finance; LOW = salaried employees.",
+"src": "pp. 47-67",
+"retest": {
+"q": "Under the risk table, salaried employees and the legal profession/CA/ICWA are classed as:",
+"options": [
+"Both high risk",
+"Salaried low risk; legal profession/CA/ICWA medium risk",
+"Salaried medium risk; legal profession high risk",
+"Both low risk"
+],
+"answer": 1,
+"explain": "The table places salaried employees in the LOW risk column and the legal profession / CA / ICWA / Taxation / Finance in the MEDIUM risk column."
+}
+},
+{
+"id": "c05-q127",
+"ch": 5,
+"topic": "Risk management",
+"subtopic": "Non-individual summation bands",
+"level": 4,
+"type": "numerical",
+"q": "A NON-individual account holder with annual credit/debit summations of Rs.6 crore falls in which risk category?",
+"options": [
+"Low risk",
+"Medium risk",
+"High risk",
+"It cannot be categorised on summations alone"
+],
+"answer": 1,
+"explain": "For non-individual account holders the bands are: High - Rs.10.00 crores and more per annum; Medium - Rs.2.00 crores to below Rs.10.00 crores per annum; Low - below Rs.2 crore per annum. Rs.6 crore therefore falls squarely in the Medium band.",
+"why": [
+"Low risk requires summations below Rs.2 crore.",
+"Correct - Rs.6 crore lies in the Rs.2.00 crore to below Rs.10.00 crore Medium band.",
+"High risk begins at Rs.10.00 crore and more per annum.",
+"The table does categorise non-individuals by credit/debit summations."
+],
+"trick": "Non-individuals: under 2 crore low, 2 to under 10 crore medium, 10 crore and above high.",
+"takeaway": "NON-INDIVIDUAL summation bands: HIGH RS.10.00 CRORE & MORE p.a.; MEDIUM RS.2.00 CRORE TO BELOW RS.10.00 CRORE p.a.; LOW BELOW RS.2 CRORE p.a.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q128",
+"ch": 5,
+"topic": "Customer Identification Procedure",
+"subtopic": "Rs.50,000 threshold",
+"level": 4,
+"type": "numerical",
+"q": "Customer Identification must be undertaken for a walk-in (non-account based) customer where the amount involved is:",
+"options": [
+"Above Rs.10,000",
+"Above Rs.20,000",
+"Equal to or exceeds Rs.50,000, whether a single transaction or several connected transactions",
+"Equal to or exceeds Rs.1,00,000 in a single transaction only"
+],
+"answer": 2,
+"explain": "Customer Identification is undertaken for transactions for a non-account based (walk-in) customer where the amount involved is equal to or exceeds Rupees fifty thousand, whether conducted as a single transaction or several transactions that appear to be connected. The same Rs.50,000 threshold applies to selling third party products as agents, selling own products, payment of dues of credit cards, and sale/reloading of prepaid or travel cards.",
+"why": [
+"Rs.10,000 is the minimum penalty for a filing deficiency, not the CIP threshold.",
+"Rs.20,000 is not used in this chapter.",
+"Correct - equal to or exceeding Rs.50,000, whether a single transaction or several connected transactions.",
+"The threshold is Rs.50,000 and expressly covers connected transactions, not only single ones."
+],
+"trick": "Rs.50,000 is the walk-in line - and splitting it into connected parts does not help.",
+"takeaway": "CIP TRIGGERS: (i) establishing an ACCOUNT-BASED RELATIONSHIP; (ii) any INTERNATIONAL MONEY TRANSFER for a non-account holder; (iii) selling third party products as agents, own products, credit card dues, sale/reload of PREPAID or TRAVEL CARDS and any other product for MORE THAN RS.50,000; (iv) walk-in customer transactions EQUAL TO OR EXCEEDING RS.50,000, single OR SEVERAL CONNECTED transactions.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q129",
+"ch": 5,
+"topic": "Reporting system",
+"subtopic": "Escalation chain",
+"level": 3,
+"type": "sequence",
+"q": "The responsibility for reporting STRs/CCRs lies with the Assistant MLROs. What is the correct escalation chain?",
+"options": [
+"Assistant MLRO -> Dy. MLRO -> MLRO of the Circle/Business Group/Business Unit -> Principal Officer (AML/CFT), Corporate Centre",
+"Assistant MLRO -> Branch Manager -> Principal Officer -> FIU-IND",
+"MLRO -> Dy. MLRO -> Assistant MLRO -> Principal Officer",
+"Assistant MLRO -> Principal Officer -> MLRO -> Designated Director"
+],
+"answer": 0,
+"explain": "'The responsibility for reporting STRs/CCRs lie with the Assistant MLROs. They shall report through their respective Dy. MLROs to the MLRO of the Circle/Business Group/Business Unit, who in turn, will escalate the matter to the Principal Officer (AML/CFT) at Corporate Centre, if required.'",
+"why": [
+"Correct - Assistant MLRO, then Dy. MLRO, then MLRO of the Circle/Business Group/Business Unit, then the Principal Officer at Corporate Centre if required.",
+"The Branch Manager is not a step in this STR/CCR chain.",
+"The chain runs upward from Assistant MLRO, not downward from MLRO.",
+"The Principal Officer sits at the top of the chain, after the MLRO, not before."
+],
+"trick": "Assistant -> Deputy -> MLRO -> Principal Officer. Always bottom-up.",
+"takeaway": "STR/CCR CHAIN: ASSISTANT MLRO -> DY. MLRO -> MLRO of Circle/Business Group/Business Unit -> PRINCIPAL OFFICER (AML/CFT), CORPORATE CENTRE if required. For monthly report anomalies: Branch Manager -> CHIEF MANAGER (COMPLIANCE) at RBO -> DY. MLRO (DGM B&O of Module) -> MLRO (CIRCLE CFO) -> AML/CFT CELL JAIPUR.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q130",
+"ch": 5,
+"topic": "Periodic updation",
+"subtopic": "Frequency by risk",
+"level": 3,
+"type": "numerical",
+"q": "Periodic updation of KYC must be carried out at least once in every:",
+"options": [
+"2 years for high risk, 8 years for medium risk and 12 years for low risk customers",
+"2 years for high risk, 5 years for medium risk and 10 years for low risk customers",
+"1 year for high risk, 8 years for medium risk and 10 years for low risk customers",
+"2 years for high risk, 8 years for medium risk and 10 years for low risk customers"
+],
+"answer": 3,
+"explain": "'PERIODIC UPDATION OF KYC: shall be carried out at least once in every two years for high risk Customers, once in every eight years for medium risk customers and once in every ten years for low risk customers.'",
+"why": [
+"The low-risk cycle is 10 years, not 12.",
+"The medium-risk cycle is 8 years, not 5.",
+"The high-risk cycle is 2 years, not 1.",
+"Correct - 2 years high risk, 8 years medium risk, 10 years low risk."
+],
+"trick": "2-8-10: the riskier the customer, the shorter the leash.",
+"takeaway": "PERIODIC UPDATION: HIGH RISK every 2 YEARS, MEDIUM RISK every 8 YEARS, LOW RISK every 10 YEARS. Records at the Bank's end must be updated WITHIN 30 DAYS of the update to the documents.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q131",
+"ch": 5,
+"topic": "Periodic updation",
+"subtopic": "Annexures A to E",
+"level": 4,
+"type": "match",
+"q": "Under the five KYC updation annexures, which mapping is CORRECT?",
+"options": [
+"Annexure-A: individual with change in KYC information, OVD and photograph required",
+"Annexure-C: individual with change only in address details, OVD with current address required",
+"Annexure-D: non-individual with change in KYC information, OVD and photograph required",
+"Annexure-E: minor becoming major, OVD and photograph required"
+],
+"answer": 1,
+"explain": "The mapping is: Individual with no change - Annexure-A, NIL documents; Individual with change in KYC information - Annexure-B, OVD and photograph; Minor becoming major - Annexure-B, OVD and photograph; Change only in address details - Annexure-C, OVD with current address; Non-individual with no change - Annexure-D, NIL; Non-individual with change - Annexure-E, OVD and photograph.",
+"why": [
+"Annexure-A is for NO change in KYC information, with NIL documents.",
+"Correct - Annexure-C covers a change only in address details, with an OVD carrying the current address.",
+"Annexure-D is for a non-individual with NO change, requiring NIL documents; Annexure-E covers the change case.",
+"Minor becoming major uses Annexure-B, not Annexure-E."
+],
+"trick": "A and D = no change, NIL docs (A individual, D non-individual). B and E = change, OVD + photo. C = address only.",
+"takeaway": "KYC UPDATION ANNEXURES: A - individual, NO CHANGE, NIL docs; B - individual, CHANGE IN KYC INFO or MINOR BECOMING MAJOR, OVD + PHOTOGRAPH; C - CHANGE ONLY IN ADDRESS, OVD WITH CURRENT ADDRESS; D - non-individual, NO CHANGE, NIL; E - non-individual, CHANGE, OVD + PHOTOGRAPH. For self-declaration cases (Annexure A or C) a VALID CKYCR NUMBER must be on record, verified via CBS SCREEN 70660.",
+"src": "pp. 47-67",
+"retest": {
+"q": "For self-declaration cases such as Annexure-A or Annexure-C, the valid CKYCR number is verified via which CBS screen?",
+"options": [
+"70660",
+"7799022129",
+"155260",
+"38(a)(iia)"
+],
+"answer": 0,
+"explain": "A valid CKYCR number must be available in the bank's records, verified via CBS Screen 70660. The number 7799022129 is the missed-call number for obtaining a CKYCR number, and 155260 is the MHA cyber-fraud helpline."
+}
+},
+{
+"id": "c05-q132",
+"ch": 5,
+"topic": "KYC non-compliant accounts",
+"subtopic": "Deemed OVD and small accounts",
+"level": 4,
+"type": "numerical",
+"q": "An account becomes KYC discrepant where an account opened with a Deemed OVD does not receive an updated OVD within ___, and where a small account does not receive an OVD within ___:",
+"options": [
+"1 month; 12 months",
+"6 months; 24 months",
+"2 months; 12 months",
+"3 months; 24 months"
+],
+"answer": 3,
+"explain": "Accounts become KYC discrepant where: (a) accounts opened with a Deemed OVD do not receive an updated OVD within 3 months; (b) small accounts where OVD is not provided within a period of 24 months, subject to relaxations by RBI/Government of India. Other triggers are overdue KYC updation, legacy accounts found non-compliant on re-examination/audit/inspection, and non-cooperation including on beneficial ownership information.",
+"why": [
+"Neither figure matches.",
+"The Deemed OVD window is 3 months, not 6.",
+"2 months is the maximum age of a utility bill used as a Deemed OVD, not the compliance window.",
+"Correct - 3 months for the updated OVD after a Deemed OVD, and 24 months for a small account."
+],
+"trick": "Deemed OVD: 2-month-old bill, 3 months to fix. Small account: 24 months.",
+"takeaway": "KYC DISCREPANT triggers: Deemed OVD account without updated OVD WITHIN 3 MONTHS; SMALL ACCOUNT without OVD WITHIN 24 MONTHS (subject to RBI/GoI relaxations); KYC UPDATION OVERDUE; LEGACY ACCOUNTS found non-compliant on re-examination/audit/inspection; customer NOT CO-OPERATING on CDD or beneficial ownership information.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q133",
+"ch": 5,
+"topic": "Freezing of accounts",
+"subtopic": "Partial and full freeze",
+"level": 4,
+"type": "sequence",
+"q": "Which statement about freezing KYC non-compliant accounts is CORRECT?",
+"options": [
+"Partial freeze stops credits but allows debits; full freeze follows after one month",
+"Partial freeze restricts debits through all channels but allows credits; full freeze stops all credits if non-compliance continues three months after the partial freeze",
+"Partial freeze stops both debits and credits; full freeze means closure of the account",
+"Partial freeze applies only to digital channels; branch transactions continue unrestricted"
+],
+"answer": 1,
+"explain": "'PARTIAL FREEZE means restricting debits in the account through all channels, but allowing Credits.' 'FULL FREEZE: If the account remains KYC non-compliant after three months of imposing partial freeze, all credits to the account may be stopped, leading to full freeze.' Removal is by submitting the KYC documents, and the Branch Manager is the designated officer for authorising removal. The Bank may close a fully frozen account after issuing 3 notices explaining the reasons.",
+"why": [
+"Reversed - it is debits that are restricted while credits are allowed, and the full freeze comes after three months.",
+"Correct - debits restricted through all channels with credits allowed, escalating to a full freeze three months later.",
+"Partial freeze allows credits, and full freeze is not the same as closure.",
+"Partial freeze applies through ALL channels, not just digital ones."
+],
+"trick": "Partial = money can come IN but not go OUT. Three months later, nothing moves at all.",
+"takeaway": "PARTIAL FREEZE = debits restricted through ALL CHANNELS, CREDITS ALLOWED. FULL FREEZE = all credits also stopped if still non-compliant AFTER 3 MONTHS of partial freeze. REMOVAL on submitting KYC documents - BRANCH MANAGER is the designated officer authorising removal. CLOSURE possible after issuing 3 NOTICES explaining the reasons.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q134",
+"ch": 5,
+"topic": "Money laundering",
+"subtopic": "Stages",
+"level": 3,
+"type": "sequence",
+"q": "A launderer channels funds through the purchase and sale of investment instruments and wires them through a series of accounts at banks across the globe. This is which stage of money laundering?",
+"options": [
+"Placement",
+"Layering",
+"Integration",
+"Structuring"
+],
+"answer": 1,
+"explain": "Layering is where 'the launderer engages in a series of conversions or movements of the funds to distance them from their source', for example channelling funds through the purchase and sale of investment instruments, payments for goods and services, or wiring through a series of accounts at banks across the globe. Placement is the introduction of illegal profits into the financial system, and Integration is the reintroduction of laundered funds into the legitimate economy.",
+"why": [
+"Placement is the first stage - breaking up large cash sums and depositing them, e.g. buying cheques, demand drafts or money orders.",
+"Correct - moving and converting funds repeatedly to distance them from their source is Layering.",
+"Integration is the final stage - investing in real estate, luxury assets or business ventures.",
+"Structuring is not one of the three named stages in the chapter."
+],
+"trick": "Place it, Layer it, Integrate it - P-L-I in that order.",
+"takeaway": "THREE STAGES: PLACEMENT - illegal profits introduced into the financial system by breaking large cash into smaller sums (cheques, demand drafts, money orders); LAYERING - series of conversions/movements to distance funds from their source (investments, payments, wires across global accounts); INTEGRATION - laundered funds reintroduced into the legitimate economy (real estate, luxury assets, business ventures).",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q135",
+"ch": 5,
+"topic": "Cyber fraud",
+"subtopic": "MHA helpline",
+"level": 3,
+"type": "numerical",
+"q": "The Ministry of Home Affairs national helpline number for reporting financial cybercrime frauds is:",
+"options": [
+"1930",
+"1800-11-2211",
+"7799022129",
+"155260"
+],
+"answer": 3,
+"explain": "'Cyber-frauds: Ministry of Home Affairs (MHA) has launched a national helpline number 155260 and rolled out https://cybercrime.gov.in portal for reporting the financial cybercrime frauds by the victims.'",
+"why": [
+"1930 is not the number given in this chapter.",
+"Not a number used in this chapter.",
+"7799022129 is the missed-call number for obtaining a CKYCR number.",
+"Correct - the MHA national helpline for financial cybercrime frauds is 155260, alongside the cybercrime.gov.in portal."
+],
+"trick": "155260 for cyber fraud victims; 7799022129 for your CKYC number. Do not mix them up.",
+"takeaway": "CYBER FRAUD: MHA national helpline 155260 and portal HTTPS://CYBERCRIME.GOV.IN for victims to report financial cybercrime. Separately, a MISSED CALL ON 7799022129 or WWW.CKYCINDIA.IN gets the customer their CKYCR number / KYC card.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q136",
+"ch": 5,
+"topic": "Cyber fraud",
+"subtopic": "Cyber Cells",
+"level": 4,
+"type": "direct",
+"q": "Cyber Cells at LHO level were made operational from which date, and are headed by whom as Nodal Officer?",
+"options": [
+"01.07.2021, headed by AGM (Surveillance)",
+"01.03.2025, headed by DGM (B&O)",
+"01.07.2005, headed by the Principal Officer",
+"10.04.2026, headed by GM (AML-CFT)"
+],
+"answer": 0,
+"explain": "'Cyber Crime portal and Bank's role: Cyber Cells at LHO level have been made operational from 01.07.2021 to ensure focused monitoring. These Cells are headed by AGM (Surveillance) as a Nodal Officer.'",
+"why": [
+"Correct - operational from 01.07.2021 and headed by AGM (Surveillance) as Nodal Officer.",
+"01.03.2025 is the date the inoperative-account re-activation functionality was rolled out.",
+"01.07.2005 is the date PMLA came into force.",
+"10.04.2026 is the rollout date of the Digital Pre Login Web-Based KYC Updation Journey."
+],
+"trick": "Cyber Cells: 1 July 2021, AGM (Surveillance) at the helm.",
+"takeaway": "CYBER CELLS at LHO level operational from 01.07.2021 for focused monitoring, headed by AGM (SURVEILLANCE) as NODAL OFFICER. Money mules are typically 'a money transfer agent or smuggler' paid with a small part of the money transferred; HOAX CALLERS seek account details and passwords to defraud.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q137",
+"ch": 5,
+"topic": "Money laundering methods",
+"subtopic": "Hawala",
+"level": 3,
+"type": "direct",
+"q": "Hawala is defined by Interpol as:",
+"options": [
+"Trade mis-invoicing across borders",
+"Money transfer without (physical) movement of money",
+"Rotation of funds through shell companies",
+"Transfer of value through correspondent bank accounts"
+],
+"answer": 1,
+"explain": "'Money Laundering through Hawala Transactions: Defined by Interpol as money transfer without (physical) movement of money. The remittance made without using formal banking channel and the money did not physically cross any borders.'",
+"why": [
+"Trade mis-invoicing is TBML, a separate method.",
+"Correct - Interpol defines hawala as money transfer without (physical) movement of money, outside formal banking channels and without money physically crossing borders.",
+"Rotation and siphoning of funds describes shell company activity.",
+"Correspondent bank accounts are listed as a separate laundering route."
+],
+"trick": "Hawala = value moves, money does not. Interpol's own words.",
+"takeaway": "HAWALA (Interpol): 'MONEY TRANSFER WITHOUT (PHYSICAL) MOVEMENT OF MONEY' - no formal banking channel and money never physically crosses borders. SHELL COMPANY objectives: rotation, misappropriation and siphoning of funds; creation of equity; holding real estate / capital market trading / market manipulation; converting unaccounted money through PLACEMENT, LAYERING and ROUND TRIPPING; TAX EVASION.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q138",
+"ch": 5,
+"topic": "Trade based money laundering",
+"subtopic": "Over and under invoicing",
+"level": 4,
+"type": "difference",
+"q": "In Trade Based Money Laundering, OVER-invoicing (short-shipping) and UNDER-invoicing (over-shipping) differ in that:",
+"options": [
+"Over-invoicing lets the exporter receive additional value from the importer; under-invoicing lets the exporter transfer additional value to the importer",
+"Over-invoicing lets the exporter transfer value to the importer; under-invoicing lets the exporter receive value from the importer",
+"Both move value from the importer to the exporter",
+"Both involve shipments that never existed"
+],
+"answer": 0,
+"explain": "'Over-invoicing (Short-shipping): through which exporter is able to receive additional value from the importer and also gains significant export tax credit rebate benefit. Under-invoicing (Over-shipping): through which exporter is able to transfer additional value to the importer and also gains significant tax benefit.' Shipments that never existed are Phantom or Ghost Shipments, a separate technique.",
+"why": [
+"Correct - over-invoicing brings value IN to the exporter; under-invoicing sends value OUT to the importer.",
+"The directions are reversed.",
+"Only over-invoicing moves value to the exporter; under-invoicing moves it the other way.",
+"Non-existent shipments are Phantom or Ghost Shipments, not invoicing manipulations."
+],
+"trick": "Over-invoice = over-charge = exporter gains. Under-invoice = under-charge = importer gains.",
+"takeaway": "TBML TECHNIQUES: OVER-INVOICING (SHORT-SHIPPING) - exporter RECEIVES additional value plus export tax credit rebate; UNDER-INVOICING (OVER-SHIPPING) - exporter TRANSFERS additional value to the importer plus tax benefit; MULTIPLE INVOICING/FINANCING - multiple payments to multiple accounts on the same documents; PHANTOM/GHOST SHIPMENT - documents for a non-existent shipment; VARIABLE/TRANSFER PRICING - adjusting documented pricing rather than physical volume or weight.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q139",
+"ch": 5,
+"topic": "Transaction monitoring",
+"subtopic": "AMLOCK timelines",
+"level": 4,
+"type": "numerical",
+"q": "At what stage and on what basis does the AML/CFT Cell, Jaipur monitor transactions, and when are AMLOCK alerts generated?",
+"options": [
+"Pre-transaction stage on T+0 basis; alerts on day T",
+"Pre-transaction stage on T+1 basis; alerts at CERSAI on day T+2",
+"Post-transaction stage on T+2 basis; alerts on day T+1 at Jaipur",
+"Post-transaction stage on T+1 basis through AMLOCK; alerts generated in the AMLOCK server at GITC Belapur on day T+2"
+],
+"answer": 3,
+"explain": "Transaction monitoring is conducted at two stages - Pre-Transaction and Post-Transaction. 'The AML/CFT Cell Jaipur, monitors all transactions captured in the Core Banking System of the Bank at Post-Transaction Stage on T+1 basis, through an IT Platform (AMLOCK).' Separately, 'For the transactions done on day T, alerts are generated in AMLOCK server at GITC Belapur on day T+2.'",
+"why": [
+"Monitoring by the Jaipur cell is at the POST-transaction stage, not pre-transaction.",
+"The monitoring is post-transaction and the server sits at GITC Belapur, not CERSAI.",
+"The two timelines are swapped - monitoring is T+1 and alert generation is T+2.",
+"Correct - post-transaction monitoring on T+1 through AMLOCK, with alerts generated at GITC Belapur on T+2."
+],
+"trick": "Monitor on T+1, alert on T+2 - and the server lives at GITC Belapur.",
+"takeaway": "TRANSACTION MONITORING has TWO STAGES: PRE-TRANSACTION and POST-TRANSACTION. AML/CFT CELL JAIPUR monitors all CBS transactions POST-TRANSACTION ON T+1 through the IT platform AMLOCK; alerts for day T transactions are generated in the AMLOCK SERVER AT GITC BELAPUR ON DAY T+2. STRs arise from system alerts on PRE-DEFINED RED FLAG INDICATORS in AMLOCK, or subjective alerts/information from branches, staff, media and law enforcement agencies.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q140",
+"ch": 5,
+"topic": "Systems",
+"subtopic": "AMLOCK vendor",
+"level": 3,
+"type": "direct",
+"q": "The AMLOCK software has been acquired from:",
+"options": [
+"M/s 3i-Infotech",
+"M/s TCS",
+"CERSAI",
+"M/s Infosys"
+],
+"answer": 0,
+"explain": "The chapter's rapid-fire section records that AMLOCK software has been acquired from M/s 3i-Infotech. AMLOCK is the Bank's transaction monitoring IT platform used by the AML/CFT Cell, Jaipur.",
+"why": [
+"Correct - AMLOCK was acquired from M/s 3i-Infotech.",
+"Not the vendor named in the chapter.",
+"CERSAI performs the functions of the Central KYC Records Registry; it is not a software vendor here.",
+"Not the vendor named in the chapter."
+],
+"trick": "AMLOCK locks transactions, and it came from 3i-Infotech.",
+"takeaway": "AMLOCK (Transaction Monitoring System) acquired from M/S 3i-INFOTECH. PRM (PROACTIVE RISK MANAGER), the fraud monitoring software, analyses alerts based on ATM, POS and e-COM transactions.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q141",
+"ch": 5,
+"topic": "Systems",
+"subtopic": "Proactive Risk Manager",
+"level": 3,
+"type": "direct",
+"q": "PRM (Proactive Risk Manager), the fraud monitoring software, analyses alerts based on:",
+"options": [
+"Cash deposits above Rs.10 lakh",
+"Cross border wire transfers",
+"ATM, POS and e-Com transactions",
+"NPO receipts above Rs.10 lakh"
+],
+"answer": 2,
+"explain": "PRM (Proactive Risk Manager) is a fraud monitoring software that analyses alerts based on ATM, POS and e-Com transactions. It is distinct from AMLOCK, which is the AML transaction monitoring platform.",
+"why": [
+"Cash deposits above Rs.10 lakh drive the CTR, not PRM alerts.",
+"Cross border wire transfers above Rs.5 lakh drive the CBWTR.",
+"Correct - PRM analyses alerts based on ATM, POS and e-Com transactions.",
+"NPO receipts above Rs.10 lakh drive the NTR."
+],
+"trick": "PRM watches the cards: ATM, POS, e-Com. AMLOCK watches the accounts.",
+"takeaway": "PRM = PROACTIVE RISK MANAGER, a FRAUD monitoring software analysing alerts on ATM, POS AND e-COM. AMLOCK = the AML/CFT TRANSACTION MONITORING platform (from M/s 3i-Infotech). LCPC = LIABILITY CENTRALIZED PROCESSING CENTRE.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q142",
+"ch": 5,
+"topic": "OTMS",
+"subtopic": "Exceptions",
+"level": 4,
+"type": "numerical",
+"q": "The OTMS functionality available to branches for monitoring transactions from an ML/TF perspective was rolled out by which department, and how many OTMS exceptions are there?",
+"options": [
+"By IAD, with 11 OTMS exceptions",
+"By the AML/CFT Cell Jaipur, with 7 OTMS exceptions",
+"By IAD, with 5 OTMS exceptions",
+"By GITC Belapur, with 11 OTMS exceptions"
+],
+"answer": 0,
+"explain": "'OTMS functionality rolled out by IAD is one such tool available with the branches for monitoring of transaction from ML/TF perspective. There are 11 OTMS exceptions which lend to a possibility of suspicious transactions from ML/TF perspective.' The branch must certify either that the transactions are non-suspicious, or that they are suspicious and the matter reported to Controllers with an STR submitted to AML-CFT, CC, Jaipur.",
+"why": [
+"Correct - rolled out by IAD, with 11 OTMS exceptions.",
+"OTMS was rolled out by IAD, and the count is 11, not 7.",
+"The count is 11, not 5.",
+"GITC Belapur hosts the AMLOCK server; OTMS was rolled out by IAD."
+],
+"trick": "OTMS: 11 exceptions, from IAD, used at the branch counter.",
+"takeaway": "OTMS rolled out by IAD for branch-level ML/TF transaction monitoring, with 11 OTMS EXCEPTIONS flagging possible suspicious transactions. Branch certifies either 'transaction(s) is/are non-suspicious' or reports to Controllers with an STR to AML-CFT, CC, JAIPUR.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q143",
+"ch": 5,
+"topic": "Three Lines of Defence",
+"subtopic": "First and third lines",
+"level": 3,
+"type": "difference",
+"q": "In the AML/CFT 'Three Lines of Defence' model, the FIRST and THIRD lines respectively are:",
+"options": [
+"The AML/CFT Department and Internal Audit",
+"The Board and the Statutory Auditors",
+"Internal Audit and the Principal Officer",
+"Operational managers who own and manage risks, and Internal Audit"
+],
+"answer": 3,
+"explain": "The First Line of Defence is operational managers, who own and manage risks. The Second Line is the AML/CFT Department acting on behalf of the Principal Officer. The Third Line is Internal Audit, whose auditors give the Board and Senior Management comprehensive assurance based on an assessment of the effectiveness of governance, risk management and internal controls.",
+"why": [
+"The AML/CFT Department is the SECOND line, not the first.",
+"Neither the Board nor the Statutory Auditors are named as a line of defence in this model.",
+"Internal Audit is the third line, and the Principal Officer sits behind the second line.",
+"Correct - operational managers own and manage risks (first line) and Internal Audit provides assurance (third line)."
+],
+"trick": "Own it (operations) -> Oversee it (AML/CFT Dept) -> Assure it (Internal Audit).",
+"takeaway": "THREE LINES OF DEFENCE: FIRST - OPERATIONAL MANAGERS own and manage risks; SECOND - the AML/CFT DEPARTMENT acting on behalf of the PRINCIPAL OFFICER; THIRD - INTERNAL AUDIT, giving the Board and Senior Management assurance on governance, risk management and internal controls.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q144",
+"ch": 5,
+"topic": "CKYCR",
+"subtopic": "CERSAI and Rule 9(1A)",
+"level": 4,
+"type": "direct",
+"q": "Which entity has been notified to perform the functions of the Central KYC Records Registry (CKYCR), and under which rule must the Bank file electronic KYC records with it?",
+"options": [
+"CERSAI, under Rule 9(1A) of the PML Rules",
+"FIU-IND, under Rule 3 of the PML Rules",
+"UIDAI, under Rule 2(g) of the PML Rules",
+"CIBIL, under Rule 7 of the PML Rules"
+],
+"answer": 0,
+"explain": "'Central Registry of Securitisation, Asset Reconstruction and Security Interest of India (CERSAI) has been notified to act as an entity to perform the functions of the CKYCR.' 'In terms of provision of Rule 9 (1A) of PML Rules, every Reporting Entity (which includes the Bank) is required to file the electronic copy of the Customer's KYC records/data (Customer information, Photograph, Signature, KYC Documents) with the Central KYC Records registry (CKYCR).'",
+"why": [
+"Correct - CERSAI performs the CKYCR functions, and filing is under Rule 9(1A).",
+"FIU-IND receives the CTR/CCR/NTR/CBWTR/STR reports under Rule 3, not KYC records.",
+"UIDAI maintains the Central Identities Data Repository, not the CKYCR; Rule 2(g) defines suspicious transactions.",
+"CIBIL is a credit bureau, and Rule 7 concerns the manner of furnishing information to FIU-IND."
+],
+"trick": "CKYCR is run by CERSAI; the filing rule is 9(1A).",
+"takeaway": "CKYCR set up by the GOVERNMENT OF INDIA to store data and allot a uniform KYC number (CKYC IDENTIFIER); CERSAI notified to perform its functions; RULE 9(1A) of PML Rules requires every RE to file the electronic copy of CUSTOMER INFORMATION, PHOTOGRAPH, SIGNATURE and KYC DOCUMENTS. The KYC IDENTIFIER is the FIRST REFERENCE POINT for establishing a relationship or verifying identity - download records from CKYCR with the CUSTOMER'S CONSENT.",
+"src": "pp. 47-67",
+"retest": {
+"q": "Operating functionaries must NOT collect fresh KYC documents from an existing customer where the customer is KYC compliant AND:",
+"options": [
+"The account has been dormant for over two years",
+"Updated KYC document images are available digitally in EDMS and are consistent with current records, OR the customer's CKYC number is on record",
+"The customer signs Annexure-E",
+"The customer is categorised as high risk"
+],
+"answer": 1,
+"explain": "Fresh KYC documents are not to be collected where the customer is KYC compliant and either updated KYC document images are digitally available in EDMS consistent with the current data on record, or the customer's CKYC number is available on record."
+}
+},
+{
+"id": "c05-q145",
+"ch": 5,
+"topic": "RBI Amendment Directions 2025",
+"subtopic": "Low risk customers",
+"level": 4,
+"type": "numerical",
+"q": "Under the RBI (KYC) (Amendment) Directions dated 12 June 2025, for a LOW RISK individual customer the RE shall allow all transactions and ensure updation of KYC within:",
+"options": [
+"Six months of its falling due",
+"One year of its falling due, or upto June 30, 2026, whichever is later",
+"One year of its falling due, or upto January 01, 2026, whichever is earlier",
+"Two years of its falling due"
+],
+"answer": 1,
+"explain": "The Amendment Directions of 12 June 2025 provide that for an individual customer categorised as low risk, the RE shall allow all transactions and ensure updation of KYC within one year of its falling due for KYC or upto June 30, 2026, whichever is later, with such accounts subject to regular monitoring. This also applies to low-risk individual customers whose periodic updation has already fallen due.",
+"why": [
+"Six months is not the period given.",
+"Correct - within one year of falling due or upto June 30, 2026, whichever is LATER, with regular monitoring.",
+"The test is 'whichever is LATER', and January 01, 2026 is the deadline for implementing the due-notice process, not this one.",
+"Two years is the high-risk periodic updation cycle, not this relaxation."
+],
+"trick": "Low risk: one year from due date OR 30 June 2026, whichever is LATER - the customer gets the longer runway.",
+"takeaway": "RBI (KYC) (AMENDMENT) DIRECTIONS, 12 JUNE 2025: for LOW RISK individuals, allow ALL TRANSACTIONS and update KYC within ONE YEAR of falling due or UPTO JUNE 30, 2026, WHICHEVER IS LATER, with REGULAR MONITORING - also applicable where periodic updation has already fallen due. New para 38(a)(iia) permits use of an AUTHORIZED BC for self-declaration of no change or address-only change after successful BIOMETRIC BASED e-KYC AUTHENTICATION, with ULTIMATE RESPONSIBILITY remaining with the bank.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q146",
+"ch": 5,
+"topic": "RBI Amendment Directions 2025",
+"subtopic": "Due notices",
+"level": 4,
+"type": "numerical",
+"q": "For periodic updation of KYC, the RE must give how many advance intimations and how many subsequent reminders, and by when must this process be implemented?",
+"options": [
+"At least two intimations and two reminders; by June 30, 2026",
+"Three intimations only, with no reminders; by March 31, 2026",
+"One intimation and three reminders, all digital; by January 01, 2026",
+"At least three advance intimations and three reminders, including at least one by letter in each case; not later than January 01, 2026"
+],
+"answer": 3,
+"explain": "Prior to the due date the RE must give at least three advance intimations, including at least one intimation by letter. Subsequent to the due date it must give at least three reminders, including at least one reminder by letter. Issue of each must be recorded in the RE's system for audit trail, and the RE shall implement this expeditiously but not later than January 01, 2026.",
+"why": [
+"The counts are three and three, and the deadline is January 01, 2026.",
+"Reminders after the due date are also required.",
+"There must be at least three advance intimations, and at least one of each set must be by letter.",
+"Correct - at least three advance intimations and at least three reminders, each set including at least one by letter, implemented not later than January 01, 2026."
+],
+"trick": "3 before, 3 after, at least one letter each time, live by 1 January 2026.",
+"takeaway": "DUE NOTICES FOR PERIODIC UPDATION: at least 3 ADVANCE INTIMATIONS before the due date (at least ONE BY LETTER) and at least 3 REMINDERS after it (at least ONE BY LETTER), containing instructions, the ESCALATION MECHANISM and the CONSEQUENCES of failure; each recorded in the system for AUDIT TRAIL; implemented NOT LATER THAN JANUARY 01, 2026.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q147",
+"ch": 5,
+"topic": "Inoperative accounts",
+"subtopic": "Re-activation",
+"level": 4,
+"type": "numerical",
+"q": "The functionality to re-activate inoperative accounts on the basis of KYC updation alone, dispensing with a mandatory debit transaction, was rolled out with effect from:",
+"options": [
+"01.07.2021",
+"01.03.2025",
+"10.04.2026",
+"01.01.2026"
+],
+"answer": 1,
+"explain": "'Accordingly, functionality has been rolled out w.e.f. 01.03.2025 to re-activate inoperative accounts with KYC updation only.' The status of all inoperative accounts under the CIF whose KYC details are updated during the day is changed to operative by the system during the EOD, and recording of the first debit transaction in the Cheques Referred and Returned Register is no longer required.",
+"why": [
+"01.07.2021 is the date Cyber Cells at LHO level became operational.",
+"Correct - the functionality was rolled out w.e.f. 01.03.2025.",
+"10.04.2026 is the rollout date of the Digital Pre Login Web-Based KYC Updation Journey.",
+"01.01.2026 is the deadline for implementing the due-notice process for periodic updation."
+],
+"trick": "1 March 2025: KYC update alone wakes the account up - no debit needed.",
+"takeaway": "RE-ACTIVATION OF INOPERATIVE ACCOUNTS w.e.f. 01.03.2025 on KYC UPDATION ONLY - NO MANDATORY DEBIT TRANSACTION. Status changes to operative during EOD for all accounts under the CIF updated that day; recording the first debit in the CHEQUES REFERRED AND RETURNED REGISTER is no longer required.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q148",
+"ch": 5,
+"topic": "Inoperative accounts",
+"subtopic": "Closure of nil-balance RSB accounts",
+"level": 4,
+"type": "numerical",
+"q": "Savings Bank accounts are treated as inoperative after no customer induced transactions for over two years. Closure has been approved for nil-balance RSB accounts inoperative for more than ___, and the number found eligible was:",
+"options": [
+"Two years; 1.69 lakh accounts",
+"Six months; 16.9 crore accounts",
+"One year; 1.69 crore accounts",
+"Three years; 1.69 crore accounts"
+],
+"answer": 2,
+"explain": "Savings Bank accounts are treated as inoperative if there are no customer induced transactions (financial, non-financial or KYC updation) for a period of over two years. The competent authority approved closure of inoperative RSB accounts having NIL balances and inoperative for more than 01 year, and 1.69 crore such accounts were found eligible for closure from the backend.",
+"why": [
+"The closure trigger is more than one year of being inoperative with nil balance, and the count is 1.69 crore.",
+"Neither figure matches the chapter.",
+"Correct - more than 01 year for nil-balance RSB accounts, with 1.69 crore accounts found eligible.",
+"The period is more than one year, not three."
+],
+"trick": "Inoperative at 2 years; nil-balance closure at 1 year; 1.69 crore accounts in scope.",
+"takeaway": "INOPERATIVE = no CUSTOMER INDUCED transactions (financial / non-financial / KYC UPDATION) for OVER TWO YEARS. Closure approved for NIL BALANCE RSB accounts inoperative MORE THAN 01 YEAR - 1.69 CRORE accounts eligible. EXCLUDED: accounts linked to active DBT schemes; hold/stop/LIEN marked per Government/LEA/Courts; enquiry or investigation in progress; accounts with TERM DEPOSITS or CREDIT FACILITY in the same CIF; any other category approved by the VERTICAL HEAD.",
+"src": "pp. 47-67",
+"retest": {
+"q": "Before closure, notices were published in Aug'25 through which channels, with back-end closure by GITC Belapur starting when?",
+"options": [
+"Only the corporate website; closure from 1 April 2026",
+"Corporate website bank.sbi, print media, SMS and email; closure from the 4th week of Sep'25",
+"Only SMS and email; closure from the 1st week of Oct'25",
+"Print media alone; closure from the 4th week of Aug'25"
+],
+"answer": 1,
+"explain": "Notices were published one month before closure through the Bank's corporate website 'bank.sbi', print media (national and local newspapers), SMS to all customers with mobile numbers and email to all customers with email IDs; back-end closure by GITC, Belapur starts from the 4th week of Sep'25."
+}
+},
+{
+"id": "c05-q149",
+"ch": 5,
+"topic": "Project Saral",
+"subtopic": "Digital KYC updation journey",
+"level": 4,
+"type": "application",
+"q": "The Digital Pre Login Web-Based KYC Updation Journey under Project Saral was rolled out on which date, and can be initiated through which channels?",
+"options": [
+"10.04.2026; WhatsApp, ATM, Contact Centre, Bank Website and QR Code displayed at branches",
+"01.03.2025; only YONO and Internet Banking",
+"12.06.2025; only the Bank Website and branches",
+"01.01.2026; WhatsApp, email and post only"
+],
+"answer": 0,
+"explain": "'The Digital Pre Login Web-Based Journey has been developed and rolled out on 10.04.2026.' Its features include no registration required, start using mobile OTP, a simple Do It Yourself (DIY) interface, seamless address update through Aadhaar based e-KYC and DigiLocker integration, prefilled details with minimal input, and initiation through WhatsApp, ATM, Contact Centre, Bank Website and a QR Code displayed at branches.",
+"why": [
+"Correct - rolled out on 10.04.2026 and initiable through WhatsApp, ATM, Contact Centre, Bank Website and branch QR Code.",
+"01.03.2025 is the inoperative-account re-activation rollout date.",
+"12.06.2025 is the date of the RBI KYC (Amendment) Directions.",
+"01.01.2026 is the due-notice implementation deadline, and the channel list is wrong."
+],
+"trick": "Saral = simple: no registration, mobile OTP, DIY, DigiLocker - live from 10 April 2026.",
+"takeaway": "PROJECT SARAL: DIGITAL PRE LOGIN WEB-BASED KYC UPDATION JOURNEY rolled out 10.04.2026 - NO REGISTRATION, start by MOBILE OTP, DIY flow, address update via AADHAAR e-KYC and DIGILOCKER, prefilled details; channels = WHATSAPP, ATM, CONTACT CENTRE, BANK WEBSITE, BRANCH QR CODE. Also BRANCH KYC UPDATE JOURNEY (YONO BRANCH PORTAL 2.0) for teller-assisted cases: prefilled forms, AUTO-FLOW of documents to the RIA PORTAL, seamless e-KYC, NO LCPC SCRUTINY for e-KYC cases, CKYC compliant.",
+"src": "pp. 47-67"
+},
+{
+"id": "c05-q150",
+"ch": 5,
+"topic": "NRI KYC updation",
+"subtopic": "Address change verification",
+"level": 4,
+"type": "numerical",
+"q": "Where an NRI customer reports a change in address only, the declared address must be verified through positive confirmation within:",
+"options": [
+"30 days",
+"Two months",
+"Three months",
+"Six months"
+],
+"answer": 1,
+"explain": "For NRI customers with a change in address only, a self-declaration as per Annexure-II is submitted with self-attested PAN/Form 97 and GDPR/non-GDPR consent, and 'the declared address to be verified through positive confirmation within two months, by respective branch or GLOBAL NRI CENTRE through means such as address verification letter, contact point verification, deliverables, etc.'",
+"why": [
+"30 days is the local-address declaration period for foreign students, not NRI address verification.",
+"Correct - positive confirmation within two months, by the branch or the Global NRI Centre.",
+"Three months is the Deemed OVD window for producing an updated OVD.",
+"Six months is not used here."
+],
+"trick": "NRI address change: Annexure-II, then positive confirmation in TWO months.",
+"takeaway": "NRI PERIODIC UPDATION: NO CHANGE - self-declaration in ANNEXURE-I with GDPR/non-GDPR consent and PAN/Form 97; ADDRESS CHANGE - ANNEXURE-II, with POSITIVE CONFIRMATION WITHIN TWO MONTHS via address verification letter, contact point verification or deliverables; VISA CHANGE - self-attested latest valid Visa, PAN/Form 97 and consent. Submitted by registered email or hardcopy to the HOME BRANCH or GLOBAL NRI CENTRE; records to be registered under CKYCR. Other changes need documents certified by overseas branches of Indian SCBs, overseas banks with relationships, NOTARY PUBLIC ABROAD, COURT MAGISTRATE, JUDGE or the INDIAN EMBASSY/CONSULATE GENERAL.",
+"src": "pp. 47-67",
+"retest": {
+"q": "For Re-KYC and account authorisation opened through the BC channel, the minimum capability levels for Maker and Checker (Officer) respectively are:",
+"options": [
+"1 and 5",
+"5 and 1",
+"2 and 4",
+"1 and 3"
+],
+"answer": 0,
+"explain": "After the launch of e-Sign functionality the journey is end-to-end digital, and the minimum capability level is Maker 1 and Checker (Officer) 5."
+}
+}
 ]

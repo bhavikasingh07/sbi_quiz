@@ -1,0 +1,1390 @@
+[
+{
+"id": "c35-q101",
+"ch": 35,
+"topic": "Days Celebrated in Banks",
+"subtopic": "KYC / Fraud Prevention Day",
+"level": 1,
+"type": "direct",
+"q": "On which date is KYC Compliance and Fraud Prevention Day observed in banks?",
+"options": [
+"1st September",
+"1st August",
+"2nd November",
+"15th September"
+],
+"answer": 1,
+"explain": "The source lists KYC compliance and Fraud Prevention Day = 1st August. The other dates in the same list belong to different observances: 1st September is Risk Awareness Day, 2nd November is AML-CFT Day and 15th September is Hindi Diwas.",
+"why": [
+"1st September is Risk Awareness Day / Jokhim Jagrukta Diwas, not KYC Day.",
+"Correct - the source states KYC compliance and Fraud Prevention Day = 1st AUGUST.",
+"2nd November is AML-CFT Day.",
+"15th September is Hindi Diwas."
+],
+"trick": "AUG for A-ware of yoUr customer - KYC on 1 August, the first of the three compliance days.",
+"takeaway": "BANK OBSERVANCE DAYS: KYC Compliance and Fraud Prevention Day = 1 AUGUST; Risk Awareness Day (Jokhim Jagrukta Diwas) = 1 SEPTEMBER; AML-CFT Day = 2 NOVEMBER; Vigilance Awareness Week = 28 OCTOBER to 3 NOVEMBER 2024; Yoga Day = 21 JUNE; Hindi Diwas = 15 SEPTEMBER; Environment Day = 5 JUNE.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q102",
+"ch": 35,
+"topic": "Days Celebrated in Banks",
+"subtopic": "Risk Awareness Day",
+"level": 2,
+"type": "direct",
+"q": "Risk Awareness Day, also called Jokhim Jagrukta Diwas, falls on which date?",
+"options": [
+"2nd November",
+"5th June",
+"1st September",
+"21st June"
+],
+"answer": 2,
+"explain": "The source gives Risk Awareness Day / Jokhim Jagrukta Diwas = 1st September. Note the trap: KYC Day is 1st August and AML-CFT Day is 2nd November, so only the month changes between the first two.",
+"why": [
+"2nd November is AML-CFT Day.",
+"5th June is Environment Day.",
+"Correct - the source states Risk Awareness Day / Jokhim Jagrukta Diwas = 1st SEPTEMBER.",
+"21st June is Yoga Day."
+],
+"trick": "Risk = Sep-tember (S for Safety). KYC in August, Risk in September - consecutive 1sts.",
+"takeaway": "Risk Awareness Day / JOKHIM JAGRUKTA DIWAS = 1 SEPTEMBER. It sits between KYC and Fraud Prevention Day (1 AUGUST) and AML-CFT Day (2 NOVEMBER).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q103",
+"ch": 35,
+"topic": "Days Celebrated in Banks",
+"subtopic": "AML-CFT Day",
+"level": 2,
+"type": "direct",
+"q": "AML-CFT Day is observed on which of the following dates?",
+"options": [
+"2nd November",
+"1st August",
+"28th October",
+"15th September"
+],
+"answer": 0,
+"explain": "The source lists AML-CFT Day = 2nd November. This is the only one of the three bank compliance days that is not on the 1st of a month.",
+"why": [
+"Correct - the source states AML-CFT Day = 2nd NOVEMBER.",
+"1st August is KYC Compliance and Fraud Prevention Day.",
+"28th October is the start of Vigilance Awareness Week 2024, not AML-CFT Day.",
+"15th September is Hindi Diwas."
+],
+"trick": "AML-CFT has 2 parts (AML + CFT) so it is on the 2nd - of November.",
+"takeaway": "AML-CFT Day = 2 NOVEMBER. Vigilance Awareness Week 2024 = 28 OCTOBER to 3 NOVEMBER 2024, so AML-CFT Day falls inside Vigilance Awareness Week.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q104",
+"ch": 35,
+"topic": "Days Celebrated in Banks",
+"subtopic": "Vigilance Awareness Week",
+"level": 3,
+"type": "numerical",
+"q": "As per the source, Vigilance Awareness Week 2024 was observed during which period?",
+"options": [
+"1 August to 7 August 2024",
+"1 September to 7 September 2024",
+"21 June to 27 June 2024",
+"28 October to 3 November 2024"
+],
+"answer": 3,
+"explain": "The source states Vigilance awareness week: October 28 to November 3, 2024. That is a seven-day window that straddles two months and contains AML-CFT Day (2 November).",
+"why": [
+"1-7 August is not given; 1 August alone is KYC and Fraud Prevention Day.",
+"1-7 September is not given; 1 September alone is Risk Awareness Day.",
+"21 June is Yoga Day, a single day, not Vigilance Week.",
+"Correct - the source gives Vigilance Awareness Week as 28 OCTOBER to 3 NOVEMBER 2024."
+],
+"trick": "Vigilance Week bridges the months: 28 Oct -> 3 Nov, and swallows AML-CFT Day on 2 Nov.",
+"takeaway": "VIGILANCE AWARENESS WEEK 2024 = 28 OCTOBER to 3 NOVEMBER 2024 (7 days, spans two months, includes AML-CFT Day on 2 NOVEMBER).",
+"src": "pp. 583-610",
+"retest": {
+"q": "Which bank observance day falls inside Vigilance Awareness Week 2024?",
+"options": [
+"KYC Compliance and Fraud Prevention Day",
+"AML-CFT Day",
+"Risk Awareness Day",
+"Hindi Diwas"
+],
+"answer": 1,
+"explain": "AML-CFT Day is 2 November, which lies within 28 October to 3 November 2024."
+}
+},
+{
+"id": "c35-q105",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "Lead Bank Scheme",
+"level": 3,
+"type": "match",
+"q": "Which committee is associated with the LEAD BANK SCHEME?",
+"options": [
+"Ojha Committee",
+"Ghosh Committee",
+"Gadgil Committee",
+"Bhandari Committee"
+],
+"answer": 2,
+"explain": "The committee table lists Gadgil Committee against LEAD BANK SCHEME. Ojha is linked to the Service Area Approach, Ghosh to weaker sections under PSL and Bhandari to reconstruction of the RRBs.",
+"why": [
+"Ojha Committee is linked to the Service Area Approach.",
+"Ghosh Committee is linked to weaker sections (PSL).",
+"Correct - the source maps Gadgil Committee to the LEAD BANK SCHEME.",
+"Bhandari Committee dealt with reconstruction of the RRBs."
+],
+"trick": "GADGIL leads - G for Gadgil, G for Guiding / Lead Bank.",
+"takeaway": "COMMITTEES: GADGIL = Lead Bank Scheme; OJHA = Service Area Approach; GHOSH = Weaker sections (PSL); MV NAIR = Priority Sector Lending; USHA THORAT = NBFCs and Lead Bank Scheme; KALIA = SHG (Self Help Group).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q106",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "Renaming of Imperial Bank",
+"level": 3,
+"type": "match",
+"q": "On the recommendation of which committee was the Imperial Bank of India renamed as the State Bank of India?",
+"options": [
+"Narasimham Committee",
+"Gorwala Committee",
+"Nayak Committee",
+"RV Gupta Committee"
+],
+"answer": 1,
+"explain": "The source maps the Gorwala Committee to: Imperial Bank of India was renamed as State Bank of India. Narasimham is linked to the DRT and to banking sector reforms, Nayak to the credit scoring model and RV Gupta to simplified and uniform documents.",
+"why": [
+"Narasimham Committee is linked to the Debt Recovery Tribunal (DRT) and to banking sector reforms.",
+"Correct - the source maps GORWALA Committee to the renaming of Imperial Bank of India as STATE BANK OF INDIA.",
+"Nayak Committee is linked to the CREDIT SCORING MODEL.",
+"RV Gupta Committee is linked to simplified and uniform documents."
+],
+"trick": "GORWALA gave the bank its new name - Gor-WALA renamed the Imperial WALA.",
+"takeaway": "GORWALA Committee = Imperial Bank of India renamed STATE BANK OF INDIA. Other name-linked committees: NARASIMHAM = DRT and banking sector reforms; NAYAK = Credit Scoring Model; RV GUPTA = simplified and uniform documents.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q107",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "Revised KCC",
+"level": 4,
+"type": "match",
+"q": "The Revised Kisan Credit Card (KCC) is associated with which committee?",
+"options": [
+"Bhasin Committee",
+"Bhandari Committee",
+"Kalia Committee",
+"Basant Seth Committee"
+],
+"answer": 0,
+"explain": "The committee table maps Bhasin Committee to Revised KCC. Do not confuse Bhasin with Bhandari (reconstruction of RRBs) - both begin with Bh.",
+"why": [
+"Correct - the source maps BHASIN Committee to the REVISED KCC.",
+"Bhandari Committee dealt with reconstruction of the RRBs.",
+"Kalia Committee is linked to SHG (Self Help Group).",
+"Basant Seth Committee gave guidelines on audit systems in public sector banks."
+],
+"trick": "BhaSIN -> kiSAN. Bhasin for the farmer's card; Bhandari for the RRBs.",
+"takeaway": "BHASIN = Revised KCC; BHANDARI = Reconstruction of the RRBs; KALIA = SHG (Self Help Group); BASANT SETH = Guidelines on audit systems in public sector banks.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q108",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "Debt Recovery Tribunal",
+"level": 3,
+"type": "match",
+"q": "The setting up of the Debt Recovery Tribunal (DRT) was recommended by which committee?",
+"options": [
+"Gadgil Committee",
+"Basel Committee",
+"Nachiket Mor Committee",
+"Narasimham Committee"
+],
+"answer": 3,
+"explain": "The source lists the Narasimham Committee against Debt Recovery Tribunal (DRT), and separately lists a Narasimham Committee for reforms related to the Banking Sector. The Basel Committee relates to supervision of banks, not recovery.",
+"why": [
+"Gadgil Committee is linked to the Lead Bank Scheme.",
+"Basel Committee relates to supervision of banks.",
+"Nachiket Mor Committee dealt with financial services for low-income households and small businesses.",
+"Correct - the source maps NARASIMHAM Committee to the DEBT RECOVERY TRIBUNAL (DRT)."
+],
+"trick": "Narasimham appears twice - DRT and Banking Sector reforms. Both are about cleaning up bad loans and the banking system.",
+"takeaway": "NARASIMHAM Committee appears TWICE in the list: (1) Debt Recovery Tribunal (DRT) and (2) reforms related to the Banking Sector. BASEL Committee = Supervision of banks.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q109",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "Audit systems in PSBs",
+"level": 4,
+"type": "match",
+"q": "Guidelines on Audit Systems in Public Sector Banks were given by which committee?",
+"options": [
+"Ojha Committee",
+"Basant Seth Committee",
+"MV Nair Committee",
+"Usha Thorat Committee"
+],
+"answer": 1,
+"explain": "The source lists the Basant Seth committee against Guidelines on Audit Systems in Public Sector Banks - it is the first entry in the committee table.",
+"why": [
+"Ojha Committee is linked to the Service Area Approach.",
+"Correct - the source maps BASANT SETH Committee to GUIDELINES ON AUDIT SYSTEMS IN PUBLIC SECTOR BANKS.",
+"MV Nair Committee is linked to Priority Sector Lending.",
+"Usha Thorat Committee dealt with NBFCs and the Lead Bank Scheme."
+],
+"trick": "SETH checks the accounts - a Seth keeps the ledger, so Basant Seth on audit.",
+"takeaway": "BASANT SETH = Audit Systems in Public Sector Banks; MV NAIR = Priority Sector Lending; USHA THORAT = NBFCs and Lead Bank Scheme; OJHA = Service Area Approach.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q110",
+"ch": 35,
+"topic": "Banking Committees",
+"subtopic": "RRB reconstruction",
+"level": 4,
+"type": "match",
+"q": "Reconstruction of the Regional Rural Banks (RRBs) was the subject of which committee?",
+"options": [
+"Nachiket Mor Committee",
+"Nayak Committee",
+"Bhandari Committee",
+"Kalia Committee"
+],
+"answer": 2,
+"explain": "The source maps the Bhandari Committee to Reconstruction of the RRBs. The Nachiket Mor Committee dealt instead with providing financial services for low-income households and small businesses.",
+"why": [
+"Nachiket Mor Committee dealt with providing financial services for low-income households and small businesses.",
+"Nayak Committee is linked to the Credit Scoring Model.",
+"Correct - the source maps BHANDARI Committee to RECONSTRUCTION OF THE RRBs.",
+"Kalia Committee is linked to SHG (Self Help Group)."
+],
+"trick": "BHANDARI rebuilds the Rural banks - Bh for Bhandari and for re-Building.",
+"takeaway": "BHANDARI = Reconstruction of the RRBs; NACHIKET MOR = financial services for LOW-INCOME HOUSEHOLDS and SMALL BUSINESSES; NAYAK = Credit Scoring Model; KALIA = SHG.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q111",
+"ch": 35,
+"topic": "Banking Chatbots",
+"subtopic": "SBI group chatbots",
+"level": 2,
+"type": "direct",
+"q": "What is the name of the AI chatbot of State Bank of India?",
+"options": [
+"SIA",
+"EVA",
+"ILA",
+"RIA"
+],
+"answer": 0,
+"explain": "The chatbot table gives STATE BANK OF INDIA = SIA. Within the SBI group, SBI Life has RIA, SBI Card has ILA, SBI Mutual Fund has YUVA and SBI General has SAKHI. EVA belongs to HDFC Bank.",
+"why": [
+"Correct - the source maps STATE BANK OF INDIA to the chatbot SIA.",
+"EVA is the chatbot of HDFC BANK.",
+"ILA is the chatbot of SBI CARD.",
+"RIA is the chatbot of SBI LIFE."
+],
+"trick": "SBI -> SIA (swap the B for an A). The SBI family: SIA bank, RIA life, ILA card, YUVA mutual fund, SAKHI general.",
+"takeaway": "SBI GROUP CHATBOTS: SBI = SIA; SBI LIFE = RIA; SBI CARD = ILA; SBI MUTUAL FUND = YUVA; SBI GENERAL = SAKHI. HDFC BANK = EVA.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q112",
+"ch": 35,
+"topic": "Banking Chatbots",
+"subtopic": "Bank-chatbot pairs",
+"level": 4,
+"type": "incorrect",
+"q": "Which of the following bank-chatbot pairs is INCORRECTLY matched as per the source?",
+"options": [
+"Punjab National Bank - PIHU",
+"ICICI Bank - IPAL",
+"Kotak Mahindra Bank - KEYA",
+"Axis Bank - ABHI"
+],
+"answer": 3,
+"explain": "The source maps AXIS BANK to AHA, while ABHI is the chatbot of ANDHRA BANK. The other three pairs - PNB-PIHU, ICICI Bank-IPAL and Kotak Mahindra Bank-KEYA - are all correct in the table.",
+"why": [
+"Correctly matched - the source gives Punjab National Bank = PIHU.",
+"Correctly matched - the source gives ICICI Bank = IPAL.",
+"Correctly matched - the source gives Kotak Mahindra Banks = KEYA.",
+"Correct answer - this pair is WRONG. Axis Bank's chatbot is AHA; ABHI belongs to ANDHRA BANK."
+],
+"trick": "A-x-i-s says AHA; A-ndhra says ABHI. Both start with A, so fix the second letter.",
+"takeaway": "CHATBOTS: AXIS BANK = AHA; ANDHRA BANK = ABHI; PNB = PIHU; ICICI BANK = IPAL; KOTAK MAHINDRA = KEYA; INDUSIND = INDUS ASSIST; YES BANK = YES RO-BOT; BANK OF BARODA = Assisted Digital Interaction.",
+"src": "pp. 583-610",
+"retest": {
+"q": "Which organisation launched the chatbot SEVA?",
+"options": [
+"UIDAI",
+"SEBI",
+"Amazon India",
+"Reliance Industries"
+],
+"answer": 1,
+"explain": "The source maps SEBI to SEVA. UIDAI has AADHAR MITRA, Amazon India has RUFUS and Reliance Industries has HANOOMAN."
+}
+},
+{
+"id": "c35-q113",
+"ch": 35,
+"topic": "Bank Mergers",
+"subtopic": "Canara Bank",
+"level": 2,
+"type": "direct",
+"q": "Which bank was acquired by Canara Bank?",
+"options": [
+"Vijaya Bank",
+"Corporation Bank",
+"Syndicate Bank",
+"United Bank of India"
+],
+"answer": 2,
+"explain": "The merger table lists Canara Bank as the acquiring bank and Syndicate bank as the acquired bank. Vijaya Bank and Dena Bank went to Bank of Baroda; Corporation Bank and Andhra Bank went to Union Bank of India; United Bank of India went to Punjab National Bank.",
+"why": [
+"Vijaya Bank was acquired by Bank of Baroda, along with Dena Bank.",
+"Corporation Bank was acquired by Union Bank of India, along with Andhra Bank.",
+"Correct - the source shows CANARA BANK acquiring SYNDICATE BANK.",
+"United Bank of India was acquired by Punjab National Bank, along with Oriental Bank of Commerce."
+],
+"trick": "Both are southern Karnataka-rooted banks - CANara took SYNdicate.",
+"takeaway": "MERGERS: CANARA BANK <- SYNDICATE BANK; BANK OF BARODA <- VIJAYA BANK + DENA BANK; UNION BANK OF INDIA <- ANDHRA BANK + CORPORATION BANK; PNB <- ORIENTAL BANK OF COMMERCE + UNITED BANK OF INDIA; INDIAN BANK <- ALLAHABAD BANK.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q114",
+"ch": 35,
+"topic": "Bank Mergers",
+"subtopic": "SBI acquisitions",
+"level": 3,
+"type": "direct",
+"q": "Apart from its associate banks, which bank was merged into the State Bank of India as per the source?",
+"options": [
+"Bharat Overseas Bank",
+"Bhartiya Mahila Bank",
+"Centurion Bank of Punjab",
+"Bank of Rajasthan"
+],
+"answer": 1,
+"explain": "The source lists State Bank of India as the acquiring bank for Bhartiya Mahila Bank (BMB) along with the associate banks SBBJ, SBH, SBM, SBP and SBT. Bharat Overseas Bank went to Indian Overseas Bank, Centurion Bank of Punjab to HDFC Bank and Bank of Rajasthan to ICICI Bank.",
+"why": [
+"Bharat Overseas Bank was acquired by Indian Overseas Bank.",
+"Correct - the source shows STATE BANK OF INDIA acquiring BHARTIYA MAHILA BANK (BMB), plus the five associate banks SBBJ, SBH, SBM, SBP and SBT.",
+"Centurion Bank of Punjab was acquired by HDFC Bank.",
+"Bank of Rajasthan was acquired by ICICI Bank."
+],
+"trick": "SBI swallowed 5 State Bank associates plus the Mahila bank: BJ, H, M, P, T + BMB.",
+"takeaway": "SBI ACQUIRED: BHARTIYA MAHILA BANK (BMB) and the five associates - State Bank of BIKANER AND JAIPUR (SBBJ), HYDERABAD (SBH), MYSORE (SBM), PATIALA (SBP) and TRAVANCORE (SBT).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q115",
+"ch": 35,
+"topic": "Bank Mergers",
+"subtopic": "Private bank acquisitions",
+"level": 3,
+"type": "match",
+"q": "Which bank acquired ING Vysya Bank?",
+"options": [
+"Kotak Mahindra Bank",
+"ICICI Bank",
+"HDFC Bank",
+"Indian Overseas Bank"
+],
+"answer": 0,
+"explain": "The source lists Kotak Mahindra bank as the acquirer of ING Vysya bank. ICICI Bank took Bank of Rajasthan, HDFC Bank took Centurion Bank of Punjab and Indian Overseas Bank took Bharat Overseas Bank.",
+"why": [
+"Correct - the source shows KOTAK MAHINDRA BANK acquiring ING VYSYA BANK.",
+"ICICI Bank acquired Bank of Rajasthan.",
+"HDFC Bank acquired Centurion Bank of Punjab.",
+"Indian Overseas Bank acquired Bharat Overseas Bank."
+],
+"trick": "KING = Kotak + ING. ICICI took Rajasthan, HDFC took Centurion, IOB took the other Overseas bank.",
+"takeaway": "PRIVATE-SECTOR DEALS: KOTAK MAHINDRA <- ING VYSYA; ICICI BANK <- BANK OF RAJASTHAN; HDFC BANK <- CENTURION BANK OF PUNJAB; INDIAN OVERSEAS BANK <- BHARAT OVERSEAS BANK.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q116",
+"ch": 35,
+"topic": "Bank Taglines",
+"subtopic": "SBI",
+"level": 1,
+"type": "direct",
+"q": "Which bank uses the tagline The Banker To Every Indian?",
+"options": [
+"Punjab National Bank",
+"Union Bank of India",
+"Bank of India",
+"State Bank of India"
+],
+"answer": 3,
+"explain": "The source gives State Bank of India, headquartered in Mumbai, the tagline The Banker To Every Indian. PNB's tagline is The Name You Can Bank Upon, Union Bank of India's is Good People to Bank With and Bank of India's is Relationship Beyond Banking.",
+"why": [
+"Punjab National Bank (New Delhi) uses The Name You Can Bank Upon.",
+"Union Bank of India (Mumbai) uses Good People to Bank With.",
+"Bank of India (Mumbai) uses Relationship Beyond Banking.",
+"Correct - the source gives STATE BANK OF INDIA, Mumbai, the tagline THE BANKER TO EVERY INDIAN."
+],
+"trick": "Largest public sector bank = banker to EVERY Indian.",
+"takeaway": "TAGLINES: SBI (Mumbai) = The Banker To Every Indian; PNB (New Delhi) = The Name You Can Bank Upon; UNION BANK (Mumbai) = Good People to Bank With; BANK OF INDIA (Mumbai) = Relationship Beyond Banking; INDIAN OVERSEAS BANK (Chennai) = Good People to Grow With.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q117",
+"ch": 35,
+"topic": "Bank Taglines",
+"subtopic": "Central Bank of India",
+"level": 3,
+"type": "match",
+"q": "The tagline Central to You Since 1911 belongs to which bank?",
+"options": [
+"City Union Bank",
+"Central Bank of India",
+"Canara Bank",
+"Karnataka Bank"
+],
+"answer": 1,
+"explain": "The source gives Central Bank of India, Mumbai, the tagline Central to You Since 1911. City Union Bank's tagline is Trust and Excellence since 1904, Canara Bank's is Together We Can and Karnataka Bank's is Your Family Bank Across India.",
+"why": [
+"City Union Bank (Tamil Nadu) uses Trust and Excellence since 1904 - note the different year.",
+"Correct - the source gives CENTRAL BANK OF INDIA, Mumbai, the tagline CENTRAL TO YOU SINCE 1911.",
+"Canara Bank (Bangalore) uses Together We Can.",
+"Karnataka Bank (Mangaluru) uses Your Family Bank Across India."
+],
+"trick": "Two taglines carry years: CENTRAL Bank = 1911, CITY UNION Bank = 1904.",
+"takeaway": "YEAR-BEARING TAGLINES: CENTRAL BANK OF INDIA = Central to You Since 1911; CITY UNION BANK = Trust and Excellence since 1904. Central Bank of India is also the FIRST bank established and managed by an INDIAN BOARD and the FIRST truly SWADESHI bank.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q118",
+"ch": 35,
+"topic": "Bank Headquarters",
+"subtopic": "Bank of Baroda",
+"level": 2,
+"type": "match",
+"q": "Which bank is headquartered at Vadodara and carries the tagline Indias International Bank?",
+"options": [
+"Bank of Maharashtra",
+"Bandhan Bank",
+"Bank of Baroda",
+"Bank of India"
+],
+"answer": 2,
+"explain": "The source lists Bank of Baroda with headquarters in Vadodara and the tagline Indias International Bank. Bank of Maharashtra is at Pune (Ek Parivar Ek Bank), Bandhan Bank at Kolkata (Aapka Bhala, Sabki Bhalai) and Bank of India at Mumbai (Relationship Beyond Banking).",
+"why": [
+"Bank of Maharashtra is headquartered at Pune with the tagline One Family One Bank / Ek Parivar Ek Bank.",
+"Bandhan Bank is headquartered at Kolkata with the tagline Aapka Bhala, Sabki Bhalai.",
+"Correct - the source gives BANK OF BARODA headquarters as VADODARA and its tagline as INDIAS INTERNATIONAL BANK.",
+"Bank of India is headquartered at Mumbai with the tagline Relationship Beyond Banking."
+],
+"trick": "BARODA is the old name of VADODARA - the bank kept the old name, the city changed.",
+"takeaway": "HEADQUARTERS: BANK OF BARODA = VADODARA (Indias International Bank); BANK OF MAHARASHTRA = PUNE (Ek Parivar Ek Bank); BANDHAN BANK, UCO BANK and ALLAHABAD BANK = KOLKATA; INDIAN BANK and INDIAN OVERSEAS BANK = CHENNAI; J&K BANK = SRINAGAR; CANARA BANK = BANGALORE.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q119",
+"ch": 35,
+"topic": "Banking Products and Launches",
+"subtopic": "MSME Sahaj",
+"level": 3,
+"type": "direct",
+"q": "MSME Sahaj was launched by which institution?",
+"options": [
+"SBI",
+"Bank of Baroda",
+"Axis Bank",
+"RBL Bank"
+],
+"answer": 0,
+"explain": "The product table maps MSME Sahaj to SBI. Bank of Baroda launched BoB 360 Term Deposit Scheme, Bob LITE Savings Account and the Corporate Credit Card; Axis Bank launched the MyBiz credit card; RBL Bank launched Xtra Credit Card and Vijay Fixed Deposits.",
+"why": [
+"Correct - the source maps MSME SAHAJ to SBI.",
+"Bank of Baroda launched BoB 360 Term Deposit Scheme, Bob LITE Savings Account and a Corporate Credit Card.",
+"Axis Bank launched the MyBiz credit card.",
+"RBL Bank launched the Xtra Credit Card and Vijay Fixed Deposits."
+],
+"trick": "SBI keeps it Sahaj (simple) for MSMEs.",
+"takeaway": "LAUNCHES: MSME SAHAJ = SBI; MyBIZ CREDIT CARD = AXIS BANK; XTRA CREDIT CARD and VIJAY FIXED DEPOSITS = RBL BANK; BoB 360 TERM DEPOSIT, Bob LITE SAVINGS and CORPORATE CREDIT CARD = BANK OF BARODA; BIZ KHATA = AIRTEL PAYMENT BANK; UPISetu = PINE LABS.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q120",
+"ch": 35,
+"topic": "Banking Products and Launches",
+"subtopic": "MAHABANK NAKSHATRA",
+"level": 4,
+"type": "direct",
+"q": "MAHABANK NAKSHATRA is the private cloud platform of which bank?",
+"options": [
+"Federal Bank",
+"IndusInd Bank",
+"Karnataka Vikas Grameena Bank",
+"Bank of Maharashtra"
+],
+"answer": 3,
+"explain": "The source describes MAHABANK NAKSHATRA as the Private Cloud Platform by Bank of Maharashtra. Federal Bank launched Flash Pey and the Stellar Savings account with the Stellar Debit Card; IndusInd Bank launched eSwarna and Indus PayWear; Karnataka Vikas Grameena Bank launched Vikas Spoorty.",
+"why": [
+"Federal Bank launched Flash Pey and the Stellar Savings account with the Stellar Debit Card.",
+"IndusInd Bank launched eSwarna and Indus PayWear.",
+"Karnataka Vikas Grameena Bank launched Vikas Spoorty.",
+"Correct - the source describes MAHABANK NAKSHATRA as the PRIVATE CLOUD PLATFORM by BANK OF MAHARASHTRA."
+],
+"trick": "MAHAbank = Bank of MAHArashtra. Nakshatra (star) in its own private cloud.",
+"takeaway": "MAHABANK NAKSHATRA = PRIVATE CLOUD PLATFORM of BANK OF MAHARASHTRA. Also: FLASH PEY and STELLAR SAVINGS / DEBIT CARD = FEDERAL BANK; eSWARNA and INDUS PAYWEAR = INDUSIND BANK; VIKAS SPOORTY = KARNATAKA VIKAS GRAMEENA BANK; GIGA = HDFC BANK; PIXEL PLAY and PIXEL GO = HDFC virtual credit cards; SMART CHOICE GOLD LOAN = KOTAK MAHINDRA BANK.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q121",
+"ch": 35,
+"topic": "International Organisations",
+"subtopic": "Asian Development Bank",
+"level": 3,
+"type": "numerical",
+"q": "The Asian Development Bank (ADB) is headquartered at Metro Manila, Philippines and has how many members?",
+"options": [
+"63",
+"68",
+"106",
+"189"
+],
+"answer": 1,
+"explain": "The source lists the Asian Development Bank (ADB) with headquarters at Metro Manila, Philippines and 68 members. ADB launched the Asian Development Fund (ADF) with a view to providing concessional credits to needy members.",
+"why": [
+"63 is the number of central banks in the Bank for International Settlements (BIS), Basel.",
+"Correct - the source gives ADB, Metro Manila, Philippines, 68 MEMBERS, and notes it launched the ASIAN DEVELOPMENT FUND (ADF) for concessional credits.",
+"106 is the membership of the Asian Infrastructure Investment Bank (AIIB), Beijing.",
+"189 is the membership of IBRD."
+],
+"trick": "ADB = 68 in Manila; AIIB = 106 in Beijing; BIS = 63 central banks in Basel.",
+"takeaway": "ADB: HQ METRO MANILA (Philippines), 68 MEMBERS, launched the ASIAN DEVELOPMENT FUND (ADF) for concessional credit. AIIB: BEIJING, 106 MEMBERS. BIS: BASEL, 63 CENTRAL BANKS. NDB: SHANGHAI, 9 MEMBERS.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q122",
+"ch": 35,
+"topic": "International Organisations",
+"subtopic": "Bank for International Settlements",
+"level": 3,
+"type": "numerical",
+"q": "The Bank for International Settlements (BIS) has its headquarters at Basel, Switzerland. How many central banks are its members?",
+"options": [
+"38",
+"55",
+"63",
+"190"
+],
+"answer": 2,
+"explain": "The source lists BIS at Basel, Switzerland with 63 Central Banks as members, existing to provide banking services to central banks and other international organizations and to foster international monetary and financial cooperation.",
+"why": [
+"38 is the membership of the OECD, Paris.",
+"55 is the number of countries in the African Union, Addis Ababa.",
+"Correct - the source gives BIS, BASEL, Switzerland, 63 CENTRAL BANKS, which provides banking services to central banks and fosters international monetary and financial cooperation.",
+"190 countries is the membership of the IMF."
+],
+"trick": "BIS is the central bankers' bank - 63 central banks in Basel, the same city as the Basel Committee on bank supervision.",
+"takeaway": "BIS: HQ BASEL (Switzerland), 63 CENTRAL BANKS, the bank for central banks. The BASEL COMMITTEE in the same city handles SUPERVISION OF BANKS. OECD: PARIS, 38 members (formerly OEEC, formed 16 APRIL 1948). AFRICAN UNION: ADDIS ABABA, 55 countries.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q123",
+"ch": 35,
+"topic": "International Organisations",
+"subtopic": "AIIB",
+"level": 3,
+"type": "direct",
+"q": "The Asian Infrastructure Investment Bank (AIIB), which finances infrastructure projects in the Asia region, is headquartered at:",
+"options": [
+"Beijing, China",
+"Shanghai, China",
+"Singapore",
+"Metro Manila, Philippines"
+],
+"answer": 0,
+"explain": "The source gives AIIB headquarters as Beijing, China with 106 members, describing it as an international multilateral development institution to provide finance to infrastructure projects in the Asia region. Shanghai hosts BRICS and the New Development Bank, Singapore hosts APEC and Metro Manila hosts ADB.",
+"why": [
+"Correct - the source gives AIIB headquarters as BEIJING, CHINA with 106 MEMBERS.",
+"Shanghai is the headquarters of BRICS and of the New Development Bank (NDB).",
+"Singapore is the headquarters of Asia Pacific Economic Cooperation (APEC), 21 members.",
+"Metro Manila, Philippines is the headquarters of the Asian Development Bank (ADB), 68 members."
+],
+"trick": "China hosts four: AIIB and SCO in BEIJING, NDB and BRICS in SHANGHAI.",
+"takeaway": "IN CHINA: AIIB = BEIJING (106 members); SCO = BEIJING (8 member states, 4 observer states, 9 dialogue partners, 4 guest attendances); NDB = SHANGHAI (9 members); BRICS = SHANGHAI (5). APEC = SINGAPORE (21 members).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q124",
+"ch": 35,
+"topic": "International Organisations",
+"subtopic": "IMF",
+"level": 2,
+"type": "numerical",
+"q": "As per the source, the International Monetary Fund (IMF), headquartered at Washington D.C., has how many member countries?",
+"options": [
+"164",
+"175",
+"185",
+"190"
+],
+"answer": 3,
+"explain": "The source states the IMF, Washington D.C. (U.S.A.), has 190 countries (189 UN countries and Kosovo) and promotes international economic cooperation.",
+"why": [
+"164 is the membership of the World Trade Organization (WTO), Geneva.",
+"175 is the membership of the International Atomic Energy Agency (IAEA), Vienna.",
+"185 is the membership of the International Finance Corporation (IFC), Washington D.C.",
+"Correct - the source gives IMF, WASHINGTON D.C., 190 COUNTRIES (189 UN countries and KOSOVO)."
+],
+"trick": "189 UN members + Kosovo = 190 at the IMF. IBRD stops at 189.",
+"takeaway": "WASHINGTON D.C. BODIES: IMF = 190 (189 UN + KOSOVO); IBRD = 189 (development assistance, poverty reduction); IFC = 185 (private sector development); MIGA = 182 (political risk insurance, FDI); ICSID = 163 (international arbitration); WORLD BANK = 189 countries (IBRD) and 174 countries (IDA).",
+"src": "pp. 583-610",
+"retest": {
+"q": "Which Washington D.C. based body handles Political Risk Insurance and Foreign Direct Investment with 182 members?",
+"options": [
+"ICSID",
+"IFC",
+"MIGA",
+"IBRD"
+],
+"answer": 2,
+"explain": "The source lists the Multilateral Investment Guarantee Agency (MIGA), Washington D.C., 182 members, for Political Risk Insurance and Foreign Direct Investment."
+}
+},
+{
+"id": "c35-q125",
+"ch": 35,
+"topic": "International Organisations",
+"subtopic": "SAARC and ASEAN",
+"level": 2,
+"type": "match",
+"q": "SAARC is headquartered at Kathmandu with how many members, and ASEAN at Jakarta with how many?",
+"options": [
+"SAARC 10 and ASEAN 8",
+"SAARC 8 and ASEAN 10",
+"SAARC 7 and ASEAN 11",
+"SAARC 9 and ASEAN 6"
+],
+"answer": 1,
+"explain": "The source lists SAARC (South Asian Association for Regional Cooperation) at Kathmandu with 8 members, and The Association of South-East Asian Nations (ASEAN) at Jakarta, Indonesia with 10 members.",
+"why": [
+"The figures are swapped - 10 belongs to ASEAN and 8 to SAARC.",
+"Correct - the source gives SAARC = KATHMANDU, 8 MEMBERS and ASEAN = JAKARTA, INDONESIA, 10 MEMBERS.",
+"7 is the membership of the G7 (UK, with no headquarters, budget or permanent staff); 11 is the OAPEC membership (Kuwait).",
+"9 is the membership of CIS (Minsk) and of the NDB; 6 is the GCC membership (Riyadh)."
+],
+"trick": "SAARC 8 is the smaller club, ASEAN 10 the larger - South Asia is smaller than South-East Asia.",
+"takeaway": "SAARC = KATHMANDU, 8 MEMBERS. ASEAN = JAKARTA (Indonesia), 10 MEMBERS. GCC = RIYADH, 6. OAPEC = KUWAIT, 11. OPEC = VIENNA, 13. G20 = CANCUN (Mexico), 20. G7 = UK, 7, with NO headquarters, budget or permanent staff. ARAB LEAGUE = CAIRO, 22. OIC = JEDDAH, 57.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q126",
+"ch": 35,
+"topic": "Banking History - Firsts",
+"subtopic": "First bank in India",
+"level": 1,
+"type": "direct",
+"q": "Which was the first bank in India, and in which year was it set up?",
+"options": [
+"Bank of Hindustan, 1770",
+"Bengal Bank, 1833",
+"Presidency Bank, 1833",
+"Allahabad Bank, 1865"
+],
+"answer": 0,
+"explain": "The source states: First bank in India - Bank of Hindustan (1770). The year 1833 belongs to two other firsts: Presidency Bank introduced the saving account and Bengal Bank introduced the cheque system.",
+"why": [
+"Correct - the source states the FIRST BANK IN INDIA was BANK OF HINDUSTAN, founded in 1770.",
+"Bengal Bank (1833) was the first bank to introduce the CHEQUE SYSTEM, not the first bank in India.",
+"Presidency Bank (1833) was the first bank to introduce the SAVING ACCOUNT.",
+"Allahabad Bank is listed as the first joint-stock public bank (oldest), and no year is given for it in the source."
+],
+"trick": "1770 Hindustan came first; the twin 1833s are Presidency (savings) and Bengal (cheque).",
+"takeaway": "FIRSTS WITH YEARS: BANK OF HINDUSTAN (1770) = first bank in India; PRESIDENCY BANK (1833) = first savings account; BENGAL BANK (1833) = first cheque system; HSBC (1987, MUMBAI) = first ATM.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q127",
+"ch": 35,
+"topic": "Banking History - Firsts",
+"subtopic": "Punjab National Bank",
+"level": 2,
+"type": "direct",
+"q": "Which bank was the first bank with Indian capital, founded by Lala Lajpat Rai?",
+"options": [
+"Central Bank of India",
+"Oudh Commercial Bank",
+"Punjab National Bank",
+"Allahabad Bank"
+],
+"answer": 2,
+"explain": "The source states: First Bank with Indian Capital - Punjab National Bank (Founder of the Bank is Lala Lajpat Rai), and also that PNB was the first bank purely managed by Indians. Oudh Commercial Bank was the first bank managed by Indians.",
+"why": [
+"Central Bank of India was the first bank established and managed by an Indian Board, the first truly Swadeshi bank, and the first to issue credit cards.",
+"Oudh Commercial Bank was the FIRST BANK MANAGED BY INDIANS - a different first.",
+"Correct - the source states PUNJAB NATIONAL BANK was the first bank with INDIAN CAPITAL, founded by LALA LAJPAT RAI, and also the first bank purely managed by Indians.",
+"Allahabad Bank is listed as the first joint-stock public bank (oldest)."
+],
+"trick": "Capital -> PNB (Lala Lajpat Rai); Managed by Indians -> Oudh Commercial; Indian BOARD and Swadeshi -> Central Bank of India.",
+"takeaway": "PNB = first bank with INDIAN CAPITAL (founder LALA LAJPAT RAI) and first PURELY MANAGED BY INDIANS. OUDH COMMERCIAL BANK = first bank MANAGED BY INDIANS. CENTRAL BANK OF INDIA = first managed by an INDIAN BOARD, first truly SWADESHI bank, first to issue CREDIT CARDS. ALLAHABAD BANK = first joint-stock public bank (oldest).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q128",
+"ch": 35,
+"topic": "Banking History - Firsts",
+"subtopic": "First ATM",
+"level": 3,
+"type": "direct",
+"q": "Which bank introduced the first ATM in India, and where?",
+"options": [
+"ICICI Bank, 1996, Chennai",
+"Canara Bank, 1990, Bangalore",
+"Citi Bank, 1985, Delhi",
+"HSBC, 1987, Mumbai"
+],
+"answer": 3,
+"explain": "The source states: First Bank to introduce ATM - HSBC (1987, Mumbai). ICICI is credited with internet banking, blockchain technology and being the first universal bank; Canara Bank was the first to get an ISO certificate; Citi Bank was the first to introduce voice biometrics.",
+"why": [
+"ICICI is credited with internet banking, blockchain technology and being the first universal bank - not the first ATM.",
+"Canara Bank was the first bank to get an ISO certificate.",
+"Citi Bank was the first bank to introduce voice biometric, with no year given in the source.",
+"Correct - the source states the first bank to introduce an ATM was HSBC, in 1987, at MUMBAI."
+],
+"trick": "A foreign bank brought the machine: HSBC, Mumbai, 1987.",
+"takeaway": "TECHNOLOGY FIRSTS: ATM = HSBC (1987, MUMBAI); INTERNET BANKING = ICICI; BLOCKCHAIN = ICICI; UNIVERSAL BANK = ICICI; VOICE BIOMETRIC = CITI BANK; ROBOT in banking service = HDFC; ISO CERTIFICATE = CANARA BANK; DIGITAL BANK = DIGIBANK.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q129",
+"ch": 35,
+"topic": "Banking History - Firsts",
+"subtopic": "First RRB",
+"level": 3,
+"type": "direct",
+"q": "Which was the first Regional Rural Bank (Grameen Bank) in India, and which bank sponsored it?",
+"options": [
+"Prathama Bank, sponsored by Bank of India",
+"Prathama Bank, sponsored by Syndicate Bank",
+"Pragathi Bank, sponsored by Canara Bank",
+"Prathama Bank, sponsored by Punjab National Bank"
+],
+"answer": 1,
+"explain": "The source states: First Rural Regional Bank (Grameen Bank) - Prathama Bank (sponsored by Syndicate Bank). Both the bank's name and its sponsor must be matched.",
+"why": [
+"The bank is right but the sponsor is wrong - Bank of India is credited with being the first Indian bank outside India and the first to open an overseas branch.",
+"Correct - the source states the first Regional Rural Bank was PRATHAMA BANK, SPONSORED BY SYNDICATE BANK.",
+"Pragathi Bank is not named in the source.",
+"The bank is right but the sponsor is wrong - the source names Syndicate Bank, not PNB."
+],
+"trick": "PRATHAMA literally means first - and SYNdicate sponsored it, the same bank Canara later absorbed.",
+"takeaway": "First RRB / GRAMEEN BANK = PRATHAMA BANK, sponsored by SYNDICATE BANK. Other firsts: first Indian bank OUTSIDE INDIA and first to open an OVERSEAS BRANCH = BANK OF INDIA; first FOREIGN BANK in India = GRINDLAYS BANK, which also introduced MERCHANT BANKING; first to get in-principle banking licence = IDFC and BANDHAN BANK.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q130",
+"ch": 35,
+"topic": "Banking History - Firsts",
+"subtopic": "First credit cards",
+"level": 4,
+"type": "tricky",
+"q": "Which bank was the first to issue credit cards in India?",
+"options": [
+"State Bank of India",
+"ICICI Bank",
+"Central Bank of India",
+"HSBC"
+],
+"answer": 2,
+"explain": "The source states: First bank to issue credit cards - Central Bank of India. SBI was the first bank to sell mutual funds; ICICI was the first for internet banking and blockchain; HSBC introduced the first ATM.",
+"why": [
+"SBI was the FIRST BANK TO SELL MUTUAL FUNDS, and is the largest public sector bank with the most branches in India.",
+"ICICI was first for internet banking, blockchain technology and universal banking.",
+"Correct - the source states the first bank to issue CREDIT CARDS was CENTRAL BANK OF INDIA.",
+"HSBC introduced the first ATM in India (1987, Mumbai)."
+],
+"trick": "Central Bank of India collects the Indian-pride firsts: Indian Board, truly Swadeshi, and the first CREDIT CARD.",
+"takeaway": "CENTRAL BANK OF INDIA = first to issue CREDIT CARDS, first established and managed by an INDIAN BOARD, first truly SWADESHI bank. SBI = first to SELL MUTUAL FUNDS, LARGEST PUBLIC SECTOR BANK, MOST BRANCHES. HDFC BANK = LARGEST PRIVATE SECTOR BANK. STANDARD CHARTERED = LARGEST FOREIGN BANK in India.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q131",
+"ch": 35,
+"topic": "Financial Institutions in India",
+"subtopic": "Number of banks",
+"level": 3,
+"type": "rapidfire",
+"q": "As per the IBA website figures in the source, how many Public Sector banks, Private Sector banks and Regional Rural Banks are there in India?",
+"options": [
+"12 Public, 21 Private, 44 RRB",
+"11 Public, 22 Private, 28 RRB",
+"12 Public, 28 Private, 21 RRB",
+"12 Public, 21 Private, 28 RRB"
+],
+"answer": 3,
+"explain": "The source lists Total Numbers of Banks in India as per the IBA Website: Public Sector 12, Private Sector 21, RRB 28, Foreign Banks 44, Small Finance Banks (SFBs) 11.",
+"why": [
+"44 is the number of FOREIGN banks, not RRBs.",
+"Public Sector is 12 (not 11) and Private Sector is 21 (not 22).",
+"The Private and RRB figures are swapped - Private is 21 and RRB is 28.",
+"Correct - the source gives PUBLIC SECTOR 12, PRIVATE SECTOR 21 and RRB 28, plus FOREIGN BANKS 44 and SMALL FINANCE BANKS 11."
+],
+"trick": "12-21-28-44-11: public 12, private 21 (12 reversed), RRB 28, foreign 44, SFB 11.",
+"takeaway": "BANKS IN INDIA (IBA): PUBLIC SECTOR = 12; PRIVATE SECTOR = 21; RRB = 28; FOREIGN BANKS = 44; SMALL FINANCE BANKS (SFBs) = 11.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q132",
+"ch": 35,
+"topic": "Financial Institutions in India",
+"subtopic": "NABARD",
+"level": 3,
+"type": "direct",
+"q": "NABARD was established on 12th July 1982 on the recommendation of which committee?",
+"options": [
+"Malhotra Committee",
+"Narasimham Committee",
+"R H Khan Committee",
+"CRAFICARD / Sivaraman Committee"
+],
+"answer": 3,
+"explain": "The source states NABARD was established on 12th July 1982 on the recommendation of the CRAFICARD committee, which is also known as the Sivaraman Committee, to implement the NABARD Act 1981. Its headquarters is Mumbai and the Chairman is Shaji K.V.",
+"why": [
+"The Malhotra Committee led to the IRDA Act 1999 and the setting up of IRDAI.",
+"Narasimham Committee is linked to the DRT and to banking sector reforms.",
+"The R H Khan committee recommended the concept of Universal Banking.",
+"Correct - the source states NABARD was set up on 12 JULY 1982 on the recommendation of the CRAFICARD committee, also known as the SIVARAMAN COMMITTEE, to implement the NABARD ACT 1981."
+],
+"trick": "CRAFICARD = Sivaraman = NABARD. Act 1981, bank 1982 - the Act comes first.",
+"takeaway": "NABARD: established 12 JULY 1982 on the CRAFICARD / SIVARAMAN COMMITTEE recommendation, to implement the NABARD ACT 1981. HQ MUMBAI, Chairman SHAJI K.V. It is the BIGGEST RURAL DEVELOPMENT BANK, the REGULATOR for COOPERATIVE BANKS and RRBs, and operates the RURAL INFRASTRUCTURE DEVELOPMENT FUND (RIDF).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q133",
+"ch": 35,
+"topic": "Financial Institutions in India",
+"subtopic": "SIDBI",
+"level": 3,
+"type": "numerical",
+"q": "SIDBI was established on which date and under which Act?",
+"options": [
+"1 January 1982, under the EXIM Bank Act 1981",
+"2 April 1990, under the Small Industries Development Bank of India Act 1989",
+"12 July 1982, under the NABARD Act 1981",
+"11 March 2011, under the SARFAESI Act 2002"
+],
+"answer": 1,
+"explain": "The source states SIDBI was established on 2nd April 1990 under the Small Industries Development Bank of India Act 1989 as a subsidiary of Industrial Development Bank of India, with headquarters at Lucknow, Uttar Pradesh and Chairman Shri Manoj Mittal.",
+"why": [
+"1 January 1982 under the EXIM Bank of India Act 1981 is EXIM Bank, not SIDBI.",
+"Correct - the source states SIDBI was established on 2 APRIL 1990 under the SIDBI ACT 1989, as a subsidiary of IDBI, HQ LUCKNOW (Uttar Pradesh).",
+"12 July 1982 under the NABARD Act 1981 is NABARD.",
+"11 March 2011 under the SARFAESI Act 2002 is CERSAI."
+],
+"trick": "SIDBI is the big national institution that is NOT in Mumbai or Delhi - it sits in LUCKNOW. Act 1989, bank 1990.",
+"takeaway": "SIDBI: established 2 APRIL 1990 under the SIDBI ACT 1989, a subsidiary of IDBI. HQ LUCKNOW (Uttar Pradesh), Chairman SHRI MANOJ MITTAL. Its debt fund SMILE (SIDBI Make in India Loan for Enterprises) was announced in the UNION BUDGET 2015 (February) to provide short-term and quasi-equity loans to MSMEs.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q134",
+"ch": 35,
+"topic": "Financial Institutions in India",
+"subtopic": "EXIM Bank capital",
+"level": 4,
+"type": "numerical",
+"q": "What are the authorized capital and paid-up capital of EXIM Bank as per the source?",
+"options": [
+"Authorized Rs. 100 crore, paid-up Rs. 50 crore",
+"Authorized Rs. 1500 crore, paid-up Rs. 500 crore",
+"Authorized Rs. 200 crore, paid-up Rs. 100 crore",
+"Authorized Rs. 500 crore, paid-up Rs. 200 crore"
+],
+"answer": 2,
+"explain": "The source states the authorized capital of the EXIM bank is Rs. 200 crores and the paid-up capital is Rs. 100 crore, wholly subscribed by the central government. EXIM Bank was established on 1 January 1982 under the EXIM Bank of India Act 1981, HQ Mumbai.",
+"why": [
+"These figures are halved - the source gives Rs. 200 crore authorized and Rs. 100 crore paid-up.",
+"Rs. 1500 crore is the AUTHORIZED CAPITAL of AICIL, not EXIM Bank.",
+"Correct - the source gives EXIM Bank AUTHORIZED CAPITAL Rs. 200 CRORES and PAID-UP CAPITAL Rs. 100 CRORE, wholly subscribed by the CENTRAL GOVERNMENT.",
+"Neither of these figures is given for EXIM Bank in the source."
+],
+"trick": "EXIM: 200 authorized, exactly HALF paid up (100), all of it from the central government.",
+"takeaway": "EXIM BANK: established 1 JANUARY 1982 under the EXIM BANK OF INDIA ACT 1981. HQ MUMBAI. AUTHORIZED CAPITAL Rs. 200 CRORE, PAID-UP CAPITAL Rs. 100 CRORE, wholly subscribed by the central government. It extends LINES OF CREDIT (LOCs), BUYERS CREDIT and SUPPLIERS CREDIT. EXIM Bank and ECGC are India's two EXPORT CREDIT AGENCIES; CHINA's export credit agency has the HIGHEST CAPITAL.",
+"src": "pp. 583-610",
+"retest": {
+"q": "ECGC Ltd, established on 30 July 1957, ranks where among world credit insurers by coverage of national exports?",
+"options": [
+"2nd largest",
+"5th largest",
+"7th largest",
+"10th largest"
+],
+"answer": 2,
+"explain": "The source states ECGC Ltd. is the 7th largest credit insurer in the world in terms of the coverage of national exports; it is wholly owned by the Government of India and controlled by the Ministry of Commerce."
+}
+},
+{
+"id": "c35-q135",
+"ch": 35,
+"topic": "Financial Institutions in India",
+"subtopic": "SEBI",
+"level": 4,
+"type": "direct",
+"q": "SEBI was first set up as a non-statutory body in April 1988 and was made an autonomous statutory body on which date?",
+"options": [
+"12 April 1992, via the SEBI Act 1992",
+"1 April 1935, via the RBI Act 1934",
+"23 August 2003, by executive order",
+"15 July 1978, under the DICGC Act 1961"
+],
+"answer": 0,
+"explain": "The source states SEBI was first set up as a non-statutory body in April 1988 to regulate the working of the stock exchange, and was later made an autonomous body on 12 April 1992 via the SEBI Act 1992. The 1st chairman was Dr. S.A. Dave (12 April 1988 to 23 Aug 1990) and the Chairperson is Tuhin Kanta Pandey.",
+"why": [
+"Correct - the source states SEBI became an autonomous body on 12 APRIL 1992 via the SEBI ACT 1992, after being a non-statutory body from APRIL 1988.",
+"1 April 1935 under the RBI Act 1934 is the RBI.",
+"23 August 2003 by executive order is PFRDA.",
+"15 July 1978 under the DICGC Act 1961 is DICGC."
+],
+"trick": "SEBI's two Aprils: born non-statutory April 1988, statutory 12 April 1992 - and its first chairman took charge on 12 April 1988.",
+"takeaway": "SEBI: non-statutory APRIL 1988 -> autonomous statutory body on 12 APRIL 1992 via the SEBI ACT 1992. HQ MUMBAI. 1st Chairman DR. S.A. DAVE (12 APRIL 1988 to 23 AUGUST 1990); Chairperson TUHIN KANTA PANDEY. SEBI runs SCORES, a centralized web-based complaint redress system, and launched the chatbot SEVA.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q136",
+"ch": 35,
+"topic": "SEBI Regulations",
+"subtopic": "Mutual fund risk colour codes",
+"level": 3,
+"type": "conceptual",
+"q": "Under the SEBI colour code for mutual funds effective 1 July 2013, which colour denotes that the principal is at HIGH risk?",
+"options": [
+"Blue",
+"Yellow",
+"Red",
+"Brown"
+],
+"answer": 3,
+"explain": "The source states the SEBI colour code boxes are Blue: Principal at low risk, Yellow: Principal at medium risk, Brown: Principal at high risk, and that the regulation came into effect on 1 July 2013, after which all fund houses labelled their funds on the basis of risk levels.",
+"why": [
+"Blue denotes PRINCIPAL AT LOW RISK.",
+"Yellow denotes PRINCIPAL AT MEDIUM RISK.",
+"Red is not part of the SEBI colour code given in the source - this is the trap option.",
+"Correct - the source states BROWN = PRINCIPAL AT HIGH RISK, under the regulation effective 1 JULY 2013."
+],
+"trick": "Blue (cool) = low, Yellow (warm) = medium, Brown (burnt) = high. There is NO red in this code.",
+"takeaway": "SEBI MUTUAL FUND COLOUR CODE, effective 1 JULY 2013: BLUE = principal at LOW risk; YELLOW = principal at MEDIUM risk; BROWN = principal at HIGH risk. There is NO RED box.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q137",
+"ch": 35,
+"topic": "DICGC",
+"subtopic": "Deposit insurance limit",
+"level": 2,
+"type": "numerical",
+"q": "DICGC insures bank deposits up to a maximum of how much per customer, covering both principal and interest?",
+"options": [
+"Rs. 1,00,000",
+"Rs. 2,00,000",
+"Rs. 5,00,000",
+"Rs. 10,00,000"
+],
+"answer": 2,
+"explain": "The source states DICGC insures up to a maximum of Rs. 5,00,000 for both principal and interest held by a customer, and that even in the case of multiple accounts the maximum insured amount is still Rs. 5 lakh. DICGC was established under the DICGC Act 1961 on 15 July 1978 and is a subsidiary of RBI.",
+"why": [
+"Rs. 1 lakh is not the figure given in the source.",
+"Rs. 2 lakh is not the figure given in the source.",
+"Correct - the source states DICGC insures up to a maximum of Rs. 5,00,000 for both PRINCIPAL AND INTEREST, and for MULTIPLE ACCOUNTS the maximum insured amount is still Rs. 5 LAKH.",
+"Rs. 10 lakh is not the figure given in the source."
+],
+"trick": "FIVE lakh covers principal + interest together, and multiple accounts do NOT multiply the cover.",
+"takeaway": "DICGC: established under the DICGC ACT 1961 on 15 JULY 1978, a SUBSIDIARY OF RBI, head office MUMBAI, Chairman DR. ANUP KUMAR. Insurance cover = Rs. 5,00,000 (Rs. 5 LAKH) for PRINCIPAL AND INTEREST together, unchanged even for MULTIPLE ACCOUNTS. It covers ALL COMMERCIAL BANKS, branches of FOREIGN BANKS in India, RRBs, LOCAL AREA BANKS and CO-OPERATIVE BANKS.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q138",
+"ch": 35,
+"topic": "DICGC",
+"subtopic": "Deposits not insured",
+"level": 4,
+"type": "exception",
+"q": "Which of the following deposits IS insured by DICGC?",
+"options": [
+"Deposits of a foreign Government",
+"Recurring deposit of an individual customer",
+"Interbank deposits",
+"Deposits of the state or central government"
+],
+"answer": 1,
+"explain": "The source states DICGC insures all bank deposits such as saving, fixed, current and recurring, EXCEPT deposits of foreign Governments, deposits of state/central government, interbank deposits, deposits of state land development banks with state cooperative banks, any amount due on the account, and any amount exempted by RBI approval or deposits received outside India.",
+"why": [
+"Deposits of a foreign Government are expressly EXCLUDED from DICGC cover.",
+"Correct - the source states DICGC insures ALL bank deposits as SAVING, FIXED, CURRENT and RECURRING, so an individual's recurring deposit is covered.",
+"Interbank deposits are expressly EXCLUDED from DICGC cover.",
+"Deposits of the state or central government are expressly EXCLUDED from DICGC cover."
+],
+"trick": "DICGC protects the ordinary depositor, not governments and not banks lending to each other: FOREIGN govt, STATE/CENTRAL govt and INTERBANK are all out.",
+"takeaway": "DICGC EXCLUSIONS: deposits of FOREIGN GOVERNMENT; deposits of STATE/CENTRAL GOVERNMENT; INTERBANK DEPOSITS; deposits of STATE LAND DEVELOPMENT BANKS with STATE COOPERATIVE BANKS; any amount due on the account; any amount EXEMPTED BY RBI APPROVAL and deposits RECEIVED OUTSIDE INDIA. COVERED: SAVING, FIXED, CURRENT, RECURRING.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q139",
+"ch": 35,
+"topic": "AICIL",
+"subtopic": "Crop insurance",
+"level": 4,
+"type": "numerical",
+"q": "AICIL (Agriculture Insurance Company of India Limited) was incorporated with an authorized capital of how much?",
+"options": [
+"Rs. 1500 crore",
+"Rs. 200 crore",
+"Rs. 500 crore",
+"Rs. 5 crore"
+],
+"answer": 0,
+"explain": "The source states AICIL was incorporated with an authorized capital of Rs. 1500 Cr. It offers yield-based and weather-based crop insurance in almost 500 districts of India and covers almost 20 million farmers, making it the biggest crop insurer in the world in number of farmers served.",
+"why": [
+"Correct - the source states AICIL was incorporated with an AUTHORIZED CAPITAL of Rs. 1500 CRORE.",
+"Rs. 200 crore is the authorized capital of EXIM Bank.",
+"500 is the number of DISTRICTS AICIL covers, not its capital in crore.",
+"Rs. 5 crore is the initial capital of UTI."
+],
+"trick": "AICIL: 1500 crore capital, 500 districts, 20 million farmers - biggest crop insurer in the world by farmers served.",
+"takeaway": "AICIL: founded 20 DECEMBER 2002 under the Indian Companies Act 1956, commenced business 1 APRIL 2003. HQ NEW DELHI. AUTHORIZED CAPITAL Rs. 1500 CRORE; covers almost 500 DISTRICTS and about 20 MILLION FARMERS - the BIGGEST CROP INSURER IN THE WORLD by number of farmers served. Slogan: Sampann Bharat ki Pehchan, Beemit Phasal Khushaal Kisan. Administrative control: MINISTRY OF FINANCE; operational supervision: MINISTRY OF AGRICULTURE; regulator IRDA, HYDERABAD.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q140",
+"ch": 35,
+"topic": "CERSAI",
+"subtopic": "Mortgage registration",
+"level": 4,
+"type": "numerical",
+"q": "As per government directives quoted in the source, within how many days of its creation must a financial institution register a mortgage with CERSAI?",
+"options": [
+"7 days",
+"14 days",
+"15 days",
+"30 days"
+],
+"answer": 3,
+"explain": "The source states that according to government directives, financial institutions must register a mortgage within 30 days of its creation. CERSAI was founded on 11 March 2011 under the SARFAESI Act 2002 and registered under section 25 of the Companies Act 1956, primarily to check mortgage frauds where people took multiple loans on the same asset from different banks.",
+"why": [
+"7 days is the minimum maturity of Commercial Paper and of a Certificate of Deposit, not the CERSAI window.",
+"14 days is the outer limit of Notice Money, not the CERSAI window.",
+"15 days is where Term Money begins, not the CERSAI window.",
+"Correct - the source states a mortgage must be registered with CERSAI within 30 DAYS of its creation."
+],
+"trick": "One month to register the mortgage - 30 days, or the fraud check fails.",
+"takeaway": "CERSAI: founded 11 MARCH 2011, HQ NEW DELHI, formed under the SARFAESI ACT 2002 and registered under SECTION 25 of the COMPANIES ACT 1956. 51% shareholding by the CENTRAL GOVERNMENT, with selected public sector banks and the National Housing Bank also shareholders. Mortgages must be registered within 30 DAYS of creation. 1st CEO and Registrar: R.V. VERMA (Chairman of National Housing Bank); MD and CEO SHRI UMESH KUMAR SINGH.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q141",
+"ch": 35,
+"topic": "NIBM",
+"subtopic": "Governance and funding",
+"level": 5,
+"type": "numerical",
+"q": "The National Institute of Bank Management (NIBM), Pune generates what share of its own operating budget, and who chairs its board?",
+"options": [
+"More than 50%, chaired by the Union Finance Minister",
+"More than 70%, chaired by the Chairman of SBI",
+"More than 70%, chaired by the Governor of the Reserve Bank of India",
+"100%, chaired by the Chairman of NABARD"
+],
+"answer": 2,
+"explain": "The source states NIBM generates more than 70% of its own operating budget, the rest being funded by the banking industry, and that it is governed by a board chaired by the Governor of the Reserve Bank of India. NIBM was established in 1969 by the RBI in consultation with the GOI and is registered as a society under the Societies Registration Act 1860.",
+"why": [
+"The source gives more than 70%, not 50%, and the board is chaired by the RBI Governor, not the Finance Minister.",
+"The percentage is right but the chair is wrong - the source names the GOVERNOR OF THE RESERVE BANK OF INDIA.",
+"Correct - the source states NIBM generates MORE THAN 70% of its own OPERATING BUDGET, the rest funded by the banking industry, and is governed by a board CHAIRED BY THE GOVERNOR OF THE RBI.",
+"The source says more than 70%, not 100%, and the chair is the RBI Governor."
+],
+"trick": "NIBM: 1969, Pune, RBI's own apex institute - so the RBI GOVERNOR chairs it, and it pays 70%+ of its own way.",
+"takeaway": "NIBM: established 1969 by the RBI in consultation with GOI as an autonomous APEX INSTITUTE, HQ PUNE, registered as a society under the SOCIETIES REGISTRATION ACT 1860. Generates MORE THAN 70% of its own operating budget; board CHAIRED BY THE RBI GOVERNOR. Journals: PRAJNAN (launched 1972) and VINIMAYA (launched 1979). Member banks: RBI, SBI and subsidiaries, 19 NATIONAL BANKS and 2 FOREIGN BANKS - HSBC and BANK OF AMERICA.",
+"src": "pp. 583-610",
+"retest": {
+"q": "Which NIBM quarterly journal was launched in 1972?",
+"options": [
+"Vinimaya",
+"Prajnan",
+"Both were launched in 1972",
+"Neither - both were launched in 1979"
+],
+"answer": 1,
+"explain": "The source states Prajnan: Journal of social and management sciences was launched in 1972, while Vinimaya was launched in 1979."
+}
+},
+{
+"id": "c35-q142",
+"ch": 35,
+"topic": "EPFO",
+"subtopic": "UAN and applicability",
+"level": 4,
+"type": "direct",
+"q": "The Universal Account Number (UAN) for employees covered by EPFO, enabling PF number portability, was launched on which date and by whom?",
+"options": [
+"4 March 1952, by the Union Labour Minister",
+"1 October 2014, by PM Narendra Modi",
+"1 January 2004, by the Government of India",
+"23 August 2003, by the Ministry of Finance"
+],
+"answer": 1,
+"explain": "The source states that on 1 Oct 2014 PM Narendra Modi launched a universal account number for employees covered by EPFO to enable PF number portability. The Employees Provident Fund and Miscellaneous Provisions Act 1952 came into effect on 4 March 1952, and the EPFO board is chaired by the Union Labour Minister.",
+"why": [
+"4 March 1952 is the date the Employees Provident Fund and Miscellaneous Provisions Act 1952 came into effect, not the UAN launch.",
+"Correct - the source states the UNIVERSAL ACCOUNT NUMBER was launched on 1 OCTOBER 2014 by PM NARENDRA MODI, to enable PF NUMBER PORTABILITY.",
+"1 January 2004 is when the NPS was introduced for new government recruits, except the Armed Forces.",
+"23 August 2003 is the establishment date of PFRDA."
+],
+"trick": "EPFO's three dates: Act effective 4 March 1952, UAN 1 Oct 2014 - and the Act is NOT applicable in Jammu and Kashmir.",
+"takeaway": "EPFO: statutory body under the MINISTRY OF LABOUR AND EMPLOYMENT, head office NEW DELHI. The EPF and Miscellaneous Provisions ACT 1952 came into effect 4 MARCH 1952. UAN launched 1 OCTOBER 2014 by PM NARENDRA MODI for PF NUMBER PORTABILITY. The board is CHAIRED BY THE UNION LABOUR MINISTER (chief executive of EPFO). The EPFO Act is NOT APPLICABLE IN JAMMU AND KASHMIR. NPS was introduced for new government recruits, EXCEPT THE ARMED FORCES, joining with effect from 1 JANUARY 2004.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q143",
+"ch": 35,
+"topic": "NPCI Products",
+"subtopic": "IMPS requisites",
+"level": 3,
+"type": "numerical",
+"q": "MMID, the Mobile Money Identifier issued by banks to their customers for IMPS, is a code of how many digits?",
+"options": [
+"7 digits",
+"9 digits",
+"11 digits",
+"12 digits"
+],
+"answer": 0,
+"explain": "The source states MMID (Mobile Money Identifier) is a 7 digit code issued by banks to their customers, and that this number is mandatory for the beneficiary of funds if he wants to enter into a transaction. The other IMPS requisite is the IFSC, the Indian Financial System Code, which identifies a specific bank.",
+"why": [
+"Correct - the source states MMID is a 7 DIGIT code issued by banks to their customers, MANDATORY FOR THE BENEFICIARY of funds.",
+"9 digits is not the figure given in the source.",
+"11 digits is not stated for MMID in the source.",
+"12 digits is not the figure given in the source."
+],
+"trick": "MMID = 7 digits, and IMPS runs 24x7 - both sevens.",
+"takeaway": "IMPS: an over-the-mobile 24x7 INTERBANK ELECTRONIC PAYMENT mechanism usable through mobile, internet banking and ATMs. Requisites: (1) MMID - MOBILE MONEY IDENTIFIER, a 7-DIGIT code issued by banks, MANDATORY FOR THE BENEFICIARY; (2) IFSC - INDIAN FINANCIAL SYSTEM CODE, the identity of a specific bank. NPCI's other products: UPI, USSD, BHIM App, Bharat QR Code, National Financial Switch, CTS, BBPS, RuPay, NACH and AEPS.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q144",
+"ch": 35,
+"topic": "Money Market",
+"subtopic": "Call / Notice / Term money",
+"level": 3,
+"type": "difference",
+"q": "In the Indian money market, Notice Money means deals in funds for what period?",
+"options": [
+"Overnight, that is 1 day",
+"15 days to 1 year",
+"1 year to 3 years",
+"2 to 14 days"
+],
+"answer": 3,
+"explain": "The source defines Call Money as deals in overnight funds (1 day), Notice Money as deals in funds for 2 to 14 days and Term Money as deals in funds for 15 days to 1 year. All three are segments of the Indian money market, which is regulated by RBI.",
+"why": [
+"Overnight, that is 1 day, is CALL MONEY.",
+"15 days to 1 year is TERM MONEY.",
+"1 year to 3 years is beyond the money market - money market instruments are short term.",
+"Correct - the source defines NOTICE MONEY as deals in funds for 2 to 14 DAYS."
+],
+"trick": "1 day Call, 2-14 Notice, 15 days to 1 year Term. The ladder runs 1 / 2-14 / 15-365.",
+"takeaway": "MONEY MARKET SEGMENTS (regulated by RBI): CALL MONEY = OVERNIGHT, 1 DAY; NOTICE MONEY = 2 to 14 DAYS; TERM MONEY = 15 DAYS to 1 YEAR. The key feature of a money market instrument is that it is LIQUID and can be turned into money quickly at LOW COST.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q145",
+"ch": 35,
+"topic": "Commercial Paper",
+"subtopic": "Eligibility and denomination",
+"level": 4,
+"type": "eligibility",
+"q": "A company is eligible to issue Commercial Paper only if its tangible net worth as per the latest audited balance sheet, and its fund-based working capital limit from the banking system, are each not less than:",
+"options": [
+"Rs. 1 crore",
+"Rs. 4 crore",
+"Rs. 5 crore",
+"Rs. 10 crore"
+],
+"answer": 1,
+"explain": "The source states a company shall be eligible to issue CP provided that the tangible net worth of the company as per the latest audited balance sheet is not less than Rs. 4 crore and the working capital (fund-based) limit of the company from the banking system is not less than Rs. 4 crore.",
+"why": [
+"Rs. 1 crore is not the threshold given in the source.",
+"Correct - the source requires BOTH the TANGIBLE NET WORTH and the FUND-BASED WORKING CAPITAL LIMIT to be NOT LESS THAN Rs. 4 CRORE.",
+"Rs. 5 lakh is the CP denomination, but Rs. 5 crore is not an eligibility threshold in the source.",
+"Rs. 10 crore is not the threshold given in the source."
+],
+"trick": "CP needs a double 4: Rs. 4 crore net worth AND Rs. 4 crore working capital limit. Issued in Rs. 5 LAKH lots.",
+"takeaway": "COMMERCIAL PAPER (CP): an UNSECURED money market instrument issued as a PROMISSORY NOTE. Issuers: HIGHLY RATED CORPORATE BORROWERS, PRIMARY DEALERS (PDs), SATELLITE DEALERS (SDs) and ALL-INDIA FINANCIAL INSTITUTIONS. Eligibility: TANGIBLE NET WORTH not less than Rs. 4 CRORE and FUND-BASED WORKING CAPITAL LIMIT not less than Rs. 4 CRORE. Denomination Rs. 5 LAKH and multiples. Issued AT A DISCOUNT to face value. Maturity: minimum 7 DAYS to maximum 1 YEAR from the date of issue.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q146",
+"ch": 35,
+"topic": "Certificate of Deposit",
+"subtopic": "Buyback and loan restrictions",
+"level": 4,
+"type": "direct",
+"q": "Regarding Certificates of Deposit (CDs), which of the following is correct as per the source?",
+"options": [
+"Banks may grant loans against CDs but cannot buy them back",
+"CDs may be issued in physical or dematerialized form at the issuer's option",
+"Buyback of CDs can be made only 7 days after the date of issue",
+"The tenor of a CD at issuance must be at least 30 days"
+],
+"answer": 2,
+"explain": "The source states banks are not allowed to grant loans against CDs, issuing banks are permitted to buy back CDs before maturity, and buyback of CDs can be made only 7 days after the date of issue of the CD. CDs are issued only in dematerialized form with a SEBI-registered depository, and the tenor must not be less than seven days and must not exceed one year.",
+"why": [
+"Reversed - banks are NOT allowed to grant loans against CDs, but issuing banks ARE permitted to buy back CDs before maturity.",
+"Wrong - CDs shall be issued ONLY in DEMATERIALIZED form, held with a depository registered with SEBI.",
+"Correct - the source states BUYBACK of CDs can be made ONLY 7 DAYS AFTER the date of issue of the CD.",
+"Wrong - the tenor of a CD at issuance shall NOT BE LESS THAN SEVEN DAYS and shall not exceed one year."
+],
+"trick": "CD sevens: minimum tenor 7 days, buyback only after 7 days. And NO loans against CDs.",
+"takeaway": "CERTIFICATE OF DEPOSIT (CD): issuers are SCHEDULED COMMERCIAL BANKS, RRBs, SMALL FINANCE BANKS and ALL INDIA FINANCIAL INSTITUTIONS. DEMATERIALIZED FORM ONLY, with a SEBI-registered depository. Minimum denomination Rs. 5 LAKH and in multiples of Rs. 5 LAKH. Tenor at issuance: NOT LESS THAN 7 DAYS, NOT MORE THAN 1 YEAR. Issued on a T+1 BASIS (T = date of closure of the offer period). NO LOANS against CDs. BUYBACK permitted, but only 7 DAYS AFTER the date of issue.",
+"src": "pp. 583-610",
+"retest": {
+"q": "On what basis are CDs issued, where T represents the date of closure of the offer period?",
+"options": [
+"T+0",
+"T+1",
+"T+2",
+"T+3"
+],
+"answer": 1,
+"explain": "The source states CDs shall be issued on a T+1 basis, where T represents the date of closure of the offer period for issuance of the CDs."
+}
+},
+{
+"id": "c35-q147",
+"ch": 35,
+"topic": "Treasury Bills",
+"subtopic": "Tenors",
+"level": 2,
+"type": "direct",
+"q": "Treasury Bills issued by the Government of India are presently issued in which three tenors?",
+"options": [
+"91-day, 182-day and 364-day",
+"30-day, 60-day and 90-day",
+"91-day, 180-day and 360-day",
+"7-day, 14-day and 28-day"
+],
+"answer": 0,
+"explain": "The source states T-bills are short term debt instruments issued by the Government of India and are presently issued in three tenors, namely 91-day, 182-day and 364-day. They are zero coupon securities that pay no interest, are issued at a discount and redeemed at face value at maturity.",
+"why": [
+"Correct - the source gives the three T-Bill tenors as 91-DAY, 182-DAY and 364-DAY.",
+"These are not the tenors given in the source.",
+"A near-miss trap: the source gives 182-day and 364-day, not 180-day and 360-day.",
+"These are not T-Bill tenors; 7 days is the minimum tenor of CP and CD."
+],
+"trick": "91 doubles to 182 and doubles again to 364 - roughly 3, 6 and 12 months, but always quote the exact numbers.",
+"takeaway": "T-BILLS: short-term debt of the GOVERNMENT OF INDIA in three tenors - 91-DAY, 182-DAY and 364-DAY. They are ZERO COUPON securities and PAY NO INTEREST: issued AT A DISCOUNT and redeemed AT FACE VALUE on maturity. Related: FLOATING RATE BONDS (FRBs) were first issued in INDIA in SEPTEMBER 1995; INFLATION INDEXED BONDS protect BOTH coupon flows and principal using WPI or CPI; CAPITAL INDEXED BONDS protect only the PRINCIPAL; MASALA BONDS are RUPEE-DENOMINATED bonds issued OUTSIDE INDIA by Indian entities.",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q148",
+"ch": 35,
+"topic": "ATM Types",
+"subtopic": "Colour labels",
+"level": 3,
+"type": "match",
+"q": "ATMs installed mainly for transactions related to the stock market and share trading are called:",
+"options": [
+"Green Label ATMs",
+"Yellow Label ATMs",
+"Pink Label ATMs",
+"Orange Label ATMs"
+],
+"answer": 3,
+"explain": "The source states Orange Label ATMs are installed mainly for transactions related to the stock market and share trading. Green Label ATMs are for agriculture, Yellow Label ATMs for e-commerce transactions and Pink Label ATMs for women banking.",
+"why": [
+"Green Label ATMs are installed mainly for transactions related to AGRICULTURE.",
+"Yellow Label ATMs are installed mainly for E-COMMERCE transactions.",
+"Pink Label ATMs are installed mainly for WOMEN BANKING.",
+"Correct - the source states ORANGE LABEL ATMs are installed mainly for STOCK MARKET and SHARE TRADING transactions."
+],
+"trick": "Green = Ground (agriculture), Orange = share market, Yellow = online shopping, Pink = women.",
+"takeaway": "ATM TYPES: ON-SITE (inside bank premises, operated and maintained by the bank); OFFSITE (malls, residential societies); WHITE LABEL (owned and operated by an NBFC); GREEN LABEL (AGRICULTURE); ORANGE LABEL (STOCK MARKET / SHARE TRADING); YELLOW LABEL (E-COMMERCE); PINK LABEL (WOMEN BANKING); BROWN LABEL (hardware and machine LEASED BY A BANK from a service provider, while CASH MANAGEMENT and NETWORK CONNECTIVITY are handled by the BANK itself).",
+"src": "pp. 583-610"
+},
+{
+"id": "c35-q149",
+"ch": 35,
+"topic": "Types of Banking",
+"subtopic": "Universal, Chain and Unit banking",
+"level": 4,
+"type": "conceptual",
+"q": "The concept of Universal Banking was recommended by which committee?",
+"options": [
+"Nachiket Mor Committee",
+"R H Khan Committee",
+"Usha Thorat Committee",
+"Basel Committee"
+],
+"answer": 1,
+"explain": "The source states the recommendation of the concept of Universal Banking was done by the R H Khan committee. Universal Banking lets banks undertake all types of financial activities - accepting deposits, issuing credit cards, investing in securities, merchant banking and foreign exchange operations - in accordance with RBI, Government and related legal requirements.",
+"why": [
+"The Nachiket Mor Committee dealt with providing financial services for low-income households and small businesses.",
+"Correct - the source states the concept of UNIVERSAL BANKING was recommended by the R H KHAN COMMITTEE.",
+"The Usha Thorat Committee dealt with NBFCs and the Lead Bank Scheme.",
+"The Basel Committee relates to supervision of banks."
+],
+"trick": "R H KHAN made banking universal; ICICI was India's FIRST universal bank.",
+"takeaway": "TYPES OF BANKING: UNIVERSAL BANKING recommended by the R H KHAN COMMITTEE (ICICI = India's FIRST universal bank). CHAIN BANKING = a group of MINIMUM 3 BANKS held together by a group of people, functioning independently without a holding company. UNIT BANKING was first introduced in the USA - all operations from a SINGLE BRANCH; examples are RRBs and LOCAL AREA BANKS. CORRESPONDENT BANKING is prevalent in MORE THAN 200 COUNTRIES. NARROW BANKING invests mostly in GOVERNMENT BONDS AND SECURITIES to avoid market risk. ISLAMIC BANKING follows SHARIA, better termed SHARIA COMPLIANT FINANCE. MIXED BANKING = deposits and investment activities simultaneously.",
+"src": "pp. 583-610",
+"retest": {
+"q": "Chain banking is a group of a minimum of how many banks held together by a group of people?",
+"options": [
+"2 banks",
+"3 banks",
+"5 banks",
+"7 banks"
+],
+"answer": 1,
+"explain": "The source states chain banking is a type of banking which is a group of minimum 3 banks held together by a group of people, functioning independently instead of having a holding company."
+}
+},
+{
+"id": "c35-q150",
+"ch": 35,
+"topic": "RBI Monetary Policy Tools",
+"subtopic": "Marginal Standing Facility",
+"level": 4,
+"type": "numerical",
+"q": "Under the Marginal Standing Facility, commercial banks can take loans from the RBI for emergency needs only up to what proportion of their liabilities and time deposits?",
+"options": [
+"0.25%",
+"0.5%",
+"1%",
+"3%"
+],
+"answer": 2,
+"explain": "The source states that by this mechanism commercial banks can get loans from RBI for their emergency needs, and commercial banks can take loan only up to 1% of their liabilities and time deposits.",
+"why": [
+"0.25% is not the figure given in the source.",
+"0.5% is not the figure given in the source.",
+"Correct - the source states commercial banks can take loan under the MSF only UP TO 1% of their LIABILITIES AND TIME DEPOSITS.",
+"3% is not the figure given in the source."
+],
+"trick": "MSF is the emergency window - just ONE per cent of liabilities and time deposits.",
+"takeaway": "RBI MONETARY POLICY TOOLS: CRR = minimum percentage of DEPOSITS commercial banks must keep WITH THE RBI. SLR = percentage of LIABILITIES AND TIME DEPOSITS banks keep WITH THEMSELVES as CASH, GOLD or GOVERNMENT APPROVED SECURITIES. REPO RATE = rate at which RBI LENDS to banks AGAINST SECURITIES. REVERSE REPO = rate at which RBI BORROWS from banks. BANK RATE = rate at which RBI lends to banks WITHOUT ANY SECURITY. MSF = emergency loans, capped at 1% of LIABILITIES AND TIME DEPOSITS. OMO = BUYING AND SELLING of government securities and bonds to manage liquidity.",
+"src": "pp. 583-610",
+"retest": {
+"q": "Which RBI tool is the rate at which RBI lends money to commercial banks WITHOUT any security?",
+"options": [
+"Repo rate",
+"Reverse repo rate",
+"Bank rate",
+"Marginal Standing Facility"
+],
+"answer": 2,
+"explain": "The source defines Bank rate as the rate at which RBI lends money to commercial banks without any security, whereas repo lending is against securities."
+}
+}
+]

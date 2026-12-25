@@ -1,22 +1,1866 @@
 [
-{"id":"c25-q001","ch":25,"topic":"Salary packages","subtopic":"The list","level":3,"type":"direct","q":"Which of these is one of the ten salary packages listed?","options":["SBI Rishtey","CSP SBI E.V.A. WOMEN'S SALARY PACKAGE","SBI Premier","Savings Plus"],"answer":1,"explain":"The ten packages are 1 CSP, 2 CGSP, 3 SGSP, 4 RSP, 5 CAPSP, 6 PSP, 7 ICGSP, 8 DSP (Army, Navy, Air Force, GREF/BRO, Assam Rifles, Rashtriya Rifles, Agniveer), 9 SBI Royale and 10 CSP SBI E.V.A. WOMEN'S SALARY PACKAGE, plus the START-UP SALARY PACKAGE (SUSP). SBI Rishtey is the family savings account attached to the packages, not a package itself.","why":["SBI Rishtey is the FAMILY SAVINGS ACCOUNT benefit, not a salary package.","Correct — CSP SBI E.V.A. Women's Salary Package is the tenth.","SBI Premier is a wealth-management offering.","Savings Plus is a MODS-linked savings account."],"trick":"Ten packages plus the Start-Up Salary Package; Rishtey is a benefit, not a package.","takeaway":"THE PACKAGES: 1 CSP · 2 CGSP · 3 SGSP · 4 RSP · 5 CAPSP · 6 PSP · 7 ICGSP · 8 DSP (Army, Navy, Air Force, GREF/BRO, Assam Rifles, Rashtriya Rifles, AGNIVEER) · 9 SBI ROYALE · 10 CSP SBI E.V.A. WOMEN'S SALARY PACKAGE, plus START-UP SALARY PACKAGE (SUSP).","src":"pp. 400-426"},
-{"id":"c25-q002","ch":25,"topic":"Common features","subtopic":"Salary not credited","level":5,"type":"application","q":"If the monthly salary is not credited for more than three consecutive months:","options":["Nothing changes","The account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, all Salary Package features STAND WITHDRAWN and NORMAL SB CHARGES APPLY","The account is closed","Only the insurance lapses"],"answer":1,"explain":"IF MONTHLY SALARY IS NOT CREDITED FOR MORE THAN 3 CONSECUTIVE MONTHS, the account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, ALL SALARY PACKAGE FEATURES STAND WITHDRAWN and NORMAL SB CHARGES APPLY.","why":["The consequences are automatic and significant.","Correct — conversion to normal SB, all features withdrawn, normal charges.","The account is converted, not closed.","All features are withdrawn, not only the insurance."],"trick":"Three missed salary credits and the whole package falls away.","takeaway":"COMMON FEATURES: ZERO BALANCE account and FREE UNLIMITED TRANSACTIONS ACROSS ATMs OF ANY BANK IN INDIA; AUTO-SWEEP to create e-MODs; DEMAT & ONLINE TRADING A/C AT THE TIME OF ON-BOARDING ITSELF; free issuance of DRAFTS, MULTI CITY CHEQUES, SMS ALERTS; FREE ONLINE NEFT/RTGS; OVERDRAFT equivalent to 2 MONTHS NET SALARY (currently for SELECT CUSTOMERS ONLY); SBI Rewardz points; offers on Debit Cards and YONO; SBI RISHTEY family savings account. Benefits are SUBJECT TO CLASSIFICATION of the SB account to the respective package and variant in the Bank's system. Customers must apply with PROOF OF SALARY and PROOF OF EMPLOYMENT to their HOME BRANCH (CONVERSION FORMS); classification is verified from the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT. IF MONTHLY SALARY IS NOT CREDITED FOR MORE THAN 3 CONSECUTIVE MONTHS, the account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, all features STAND WITHDRAWN and NORMAL SB CHARGES APPLY.","src":"pp. 400-426","retest":{"q":"How does a customer verify which Salary Package variant their account is classified under?","options":["By calling the Contact Centre","From the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT","From the debit card number","It cannot be verified by the customer"],"answer":1,"explain":"Classification is verified from the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT. Benefits are subject to this classification in the Bank's system."}},
-{"id":"c25-q003","ch":25,"topic":"CSP","subtopic":"Variants","level":4,"type":"numerical","q":"How many variants does the Corporate Salary Package have, and which is the highest?","options":["Five; Platinum","SEVEN — Contractual Silver, Silver, Contractual Gold, Gold, Diamond, Platinum and RHODIUM","Six; Diamond","Seven; Platinum"],"answer":1,"explain":"CSP has SEVEN VARIANTS: Contractual Silver 1029-1531, Silver 1029-1431, Contractual Gold 1029-1541, Gold 1029-1441, Diamond 1029-1451, Platinum 1029-1461 and RHODIUM 1029-1581. Rhodium is the highest, for a Net Monthly Salary ABOVE RS. 2,00,000.","why":["There are seven variants and Rhodium is the highest.","Correct — seven variants, Rhodium at the top.","There are seven variants.","Rhodium, not Platinum, is the highest."],"trick":"CSP is the only package with the two 'Contractual' variants — hence seven, not five.","takeaway":"CORPORATE SALARY PACKAGE (CSP): for employees of corporate institutions INCLUDING SERVICE ORGANISATIONS such as HOSPITALS, HOTELS and TRANSPORT CORPORATIONS; CUSTOMISABLE depending on the business relationship between the corporate/institution and the Bank. SEVEN VARIANTS — Contractual Silver 1029-1531 · Silver 1029-1431 · Contractual Gold 1029-1541 · Gold 1029-1441 · Diamond 1029-1451 · Platinum 1029-1461 · Rhodium 1029-1581. NMS: Rs. 10K–25K (both Silver variants) · above Rs. 25K–50K (both Gold variants) · above Rs. 50K–100K (Diamond) · above Rs. 100K–200K (Platinum) · ABOVE Rs. 2,00,000 (Rhodium).","src":"pp. 400-426"},
-{"id":"c25-q004","ch":25,"topic":"CSP","subtopic":"Locker concession","level":5,"type":"match","q":"In the CSP table, the locker concession for the Diamond variant is:","options":["Nil","10%","15%","50%"],"answer":2,"explain":"The CSP locker concession runs NIL / NIL / NIL / 10% / 15% / 50% / 50% across Contractual Silver, Silver, Contractual Gold, Gold, Diamond, Platinum and Rhodium. Diamond therefore gets 15%.","why":["Nil applies to Contractual Silver, Silver and Contractual Gold.","10% applies to Gold.","Correct — 15% for Diamond.","50% applies to Platinum and Rhodium."],"trick":"Nil, Nil, Nil, 10, 15, 50, 50 — the concession starts only at Gold.","takeaway":"CSP LOCKER: NIL / NIL / NIL / 10% / 15% / 50% / 50% (Contractual Silver · Silver · Contractual Gold · Gold · Diamond · Platinum · Rhodium). WRM: NOT AVAILABLE up to Contractual Gold and Gold; AVAILABLE FROM DIAMOND. CARDS: RuPay Platinum Silver / Platinum Gold / Platinum Diamond / SELECT Platinum / SELECT Rhodium, ALL FREE AND INTERNATIONAL.","src":"pp. 400-426"},
-{"id":"c25-q005","ch":25,"topic":"CSP","subtopic":"PAI and AAI","level":5,"type":"match","q":"For the CSP Rhodium variant, the PAI (Death) and AAI (Death) covers are:","options":["Rs. 30 lac and Rs. 60 lac","RS. 40 LAC PAI and RS. 100 LAC AAI","Rs. 20 lac and Rs. 30 lac","Rs. 10 lac and Rs. 10 lac"],"answer":1,"explain":"The CSP PAI (Death) runs Rs. 1 / Rs. 1 / Rs. 10 / Rs. 10 / Rs. 20 / Rs. 30 / Rs. 40 LAC and the AAI (Death) runs NA / NA / Rs. 10 / Rs. 10 / Rs. 30 / Rs. 60 / Rs. 100 LAC across the seven variants. Rhodium, the seventh, therefore carries Rs. 40 LAC PAI and Rs. 100 LAC AAI.","why":["These are the Platinum figures.","Correct — Rs. 40 lac PAI, Rs. 100 lac AAI for Rhodium.","These are the Diamond figures.","These are the Contractual Gold and Gold figures."],"trick":"AAI is NA for both Silver variants and climbs to a full crore at Rhodium.","takeaway":"CSP PAI (DEATH): Rs. 1 / Rs. 1 / Rs. 10 / Rs. 10 / Rs. 20 / Rs. 30 / Rs. 40 LAC. AAI (DEATH): NA / NA / Rs. 10 / Rs. 10 / Rs. 30 / Rs. 60 / Rs. 100 LAC — across Contractual Silver · Silver · Contractual Gold · Gold · Diamond · Platinum · Rhodium.","src":"pp. 400-426"},
-{"id":"c25-q006","ch":25,"topic":"CSP","subtopic":"Card activation default","level":5,"type":"tricky","q":"On issuance of a CSP debit card, international and e-Commerce transactions are:","options":["Active by default","KEPT INACTIVE BY DEFAULT, to be activated through YONO/INB","Permanently disabled","Active only for Platinum and Rhodium"],"answer":1,"explain":"International and e-Commerce transactions are KEPT INACTIVE BY DEFAULT AT ISSUANCE, and must be ACTIVATED THROUGH YONO/INB. An ADD-ON CARD FOR THE SPOUSE is FREE for a joint account holder, and there are NO ISSUANCE OR AMC CHARGES.","why":["They are inactive by default — a security measure.","Correct — inactive by default, activated through YONO/INB.","They can be activated by the customer.","The default applies to all variants."],"trick":"The risky channels start switched off; the customer turns them on.","takeaway":"CSP: MIN BALANCE NIL; NO ISSUANCE OR AMC CHARGES; ADD-ON CARD FOR SPOUSE FREE for a joint account holder; INTERNATIONAL/e-COMMERCE TRANSACTIONS KEPT INACTIVE BY DEFAULT AT ISSUANCE, to be activated through YONO/INB; UNLIMITED FREE transactions at ANY BANK'S ATM IN INDIA; DD WAIVED for UNLIMITED DRAFTS; SIs FREE; MULTI CITY CHEQUES NIL — 25 LEAVES PER MONTH; EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024; NEFT/RTGS WAIVED through the ONLINE channel for ALL VARIANTS, OFFLINE WAIVED ONLY FOR DIAMOND, PLATINUM AND RHODIUM; SMS alerts free; AUTO SWEEP threshold Rs. 50,000 with TDRs/STDRs minimum Rs. 15,000 in multiples of Rs. 5,000; REIMBURSEMENT CURRENT ACCOUNT available.","src":"pp. 400-426"},
-{"id":"c25-q007","ch":25,"topic":"CSP","subtopic":"Easy Overdraft","level":4,"type":"direct","q":"The Easy Overdraft facility in CSP and CGSP was:","options":["Introduced w.e.f. 04.11.2024","WITHDRAWN W.E.F. 04.11.2024","Enhanced to three months' salary","Restricted to Rhodium only"],"answer":1,"explain":"The EASY OVERDRAFT was WITHDRAWN W.E.F. 04.11.2024 in both CSP and CGSP. The common-features overdraft equivalent to 2 MONTHS NET SALARY remains, but CURRENTLY FOR SELECT CUSTOMERS ONLY.","why":["It was withdrawn, not introduced, on that date.","Correct — withdrawn with effect from 04.11.2024.","It was withdrawn, not enhanced.","It was withdrawn across the board."],"trick":"04.11.2024 is a withdrawal date, not a launch date.","takeaway":"EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024 (CSP and CGSP). The common-features OVERDRAFT equivalent to 2 MONTHS NET SALARY is CURRENTLY FOR SELECT CUSTOMERS ONLY.","src":"pp. 400-426"},
-{"id":"c25-q008","ch":25,"topic":"CSP RuPay benefits","subtopic":"Amazon and Swiggy offer","level":5,"type":"tricky","q":"The Amazon Offer and Swiggy Offer of Rs. 100 per month per card is available for:","options":["All variants","SILVER, GOLD and DIAMOND — but NOT AVAILABLE for Platinum & Rhodium","Platinum and Rhodium only","Diamond only"],"answer":1,"explain":"The AMAZON OFFER and SWIGGY OFFER of Rs. 100 PER MONTH PER CARD is for SILVER, GOLD and DIAMOND but is NOT AVAILABLE for PLATINUM & RHODIUM — an unusual inversion, since the top variants normally get more.","why":["Platinum and Rhodium are excluded.","Correct — Silver, Gold and Diamond only.","These two are precisely the ones excluded.","Silver and Gold also get it."],"trick":"The one benefit the top two variants do NOT get — they receive the Select-card perks instead.","takeaway":"CSP RUPAY CARD BENEFITS: base card PLATINUM for Silver/Gold/Diamond, SELECT for Platinum & Rhodium. HEALTH CHECKUP, GYM (1 month offline or 3-month online), SPA, GOLF and CAB AGGREGATOR — PLATINUM & RHODIUM ONLY, once in a year. MAKEMYTRIP flat 10% up to INR 1500, no min purchase — ONCE A YEAR for Gold, ONCE A QUARTER for Diamond and Platinum/Rhodium. AMAZON PRIME full year subscription FROM GOLD UP. LOUNGE 1 / 1 / 2 / 3 free visits a quarter. SWIGGY ONE 3-month membership once in a year FROM GOLD UP. BOOKMYSHOW INR 250 off on min 2 tickets, once in a quarter, FROM GOLD UP. PA & PTD INSURANCE Rs. 2 / Rs. 2 / Rs. 10 / Rs. 10 LAC. AIR ACCIDENT INSURANCE NA / Rs. 50 / Rs. 50 LAC / Rs. 1 CRORE. PURCHASE PROTECTION Rs. 2 LAC for all four. AMAZON OFFER and SWIGGY OFFER Rs. 100 per month per card — SILVER, GOLD and DIAMOND, NOT AVAILABLE for PLATINUM & RHODIUM.","src":"pp. 400-426"},
-{"id":"c25-q009","ch":25,"topic":"Card insurance","subtopic":"Qualifying transaction","level":5,"type":"numerical","q":"The CSP card insurance condition requires at least one successful RuPay-card-induced transaction within:","options":["90 days prior to the accident","45 DAYS PRIOR to the date of accident, INCLUDING the accident date","30 days prior","It requires no transaction"],"answer":1,"explain":"The condition is at least ONE SUCCESSFUL RUPAY-CARD-INDUCED domestic/international FINANCIAL transaction at any PoS (CONTACTLESS OR CONTACT) or e-COM, INTRA AND INTER-BANK (ON-US OR OFF-US), WITHIN 45 DAYS PRIOR TO THE DATE OF ACCIDENT INCLUDING THE ACCIDENT DATE.","why":["90 days applies to VISA/MasterCard debit card insurance.","Correct — 45 days prior, including the accident date.","30 days applies to RuPay Platinum PAI in Unit 21.","A qualifying transaction is required for the CARD insurance."],"trick":"Card insurance needs a transaction; the CGSP Salary Package PAI does not.","takeaway":"CARD INSURANCE CONDITION: at least ONE SUCCESSFUL RUPAY-CARD-INDUCED DOMESTIC/INTERNATIONAL FINANCIAL transaction at ANY PoS (CONTACTLESS OR CONTACT) or e-COM, INTRA AND INTER-BANK (ON-US OR OFF-US), WITHIN 45 DAYS PRIOR TO THE DATE OF ACCIDENT INCLUDING THE ACCIDENT DATE. DEBIT CARD and SALARY PACKAGE INSURANCE ARE SEPARATE POLICIES; claims go DIRECTLY TO THE INSURANCE COMPANY, settled independently under IRDA guidelines — THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.","src":"pp. 400-426"},
-{"id":"c25-q010","ch":25,"topic":"Card insurance","subtopic":"Bank's role in claims","level":5,"type":"conceptual","q":"In the settlement of a Salary Package insurance claim, the Bank's position is that:","options":["The Bank settles the claim","THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT — claims go DIRECTLY to the insurance company under IRDA guidelines","The Bank guarantees the claim amount","The Bank adjudicates disputes"],"answer":1,"explain":"Debit card and Salary Package insurance are SEPARATE POLICIES. Claims go DIRECTLY TO THE INSURANCE COMPANY and are settled independently under IRDA guidelines. THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.","why":["The insurance company settles, not the Bank.","Correct — the Bank buys the policy but is not a party to settlement.","The Bank gives no guarantee of the claim amount.","Adjudication is not the Bank's role."],"trick":"The Bank pays the premium, not the claim.","takeaway":"Debit card and Salary Package insurance are SEPARATE POLICIES; claims go DIRECTLY to the insurance company, settled independently under IRDA guidelines — the Bank, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.","src":"pp. 400-426"},
-{"id":"c25-q011","ch":25,"topic":"Add-on covers","subtopic":"Death in coma","level":5,"type":"numerical","q":"Among the standard add-on covers, death in coma after an accident is covered at Rs. 5 lakh provided the coma lasts:","options":["More than 24 hours","MORE THAN 48 HOURS","More than 72 hours","Any duration"],"answer":1,"explain":"Death in coma MORE THAN 48 HOURS after an accident is covered at Rs. 5 LAKH. All the add-on covers come WITH THE PAI DEATH COVER and apply ONLY IF THE PAI CLAIM IS ADMISSIBLE.","why":["The threshold is 48 hours.","Correct — more than 48 hours.","The threshold is 48 hours.","There is a stated duration threshold."],"trick":"Forty-eight hours in coma — two full days.","takeaway":"STANDARD ADD-ON COVERS (with PAI Death cover, ONLY IF THE PAI CLAIM IS ADMISSIBLE): (i) COST OF PLASTIC SURGERY IN BURN CASES max Rs. 10 LAKH · (ii) TRANSPORTATION OF IMPORTED MEDICINE max Rs. 5 LAKH · (iii) DEATH IN COMA (MORE THAN 48 HOURS) after accident Rs. 5 LAKH · (iv) AIR AMBULANCE max Rs. 10 LAKH · (v) CHILD HIGHER EDUCATION COVER (for Graduation) age 18–25, 25% OF ENTITLED PAI COVER, up to Rs. 8 LAKH (GIRL CHILD UP TO Rs. 10 LAKH) · (vi) GIRL CHILD COVER FOR MARRIAGE age 18–25, 20% OF ENTITLED PAI COVER, max Rs. 10 LAKH FOR TWO GIRL CHILDREN (Rs. 5 LAKH EACH) · (vii) FAMILY TRANSPORTATION — travel cost of 2 IMMEDIATE FAMILY MEMBERS to reach the place of accident, max Rs. 50,000 · (viii) REPATRIATION OF MORTAL REMAINS max Rs. 50,000 · (ix) AMBULANCE CHARGES max Rs. 50,000 · (x) ADDITIONAL COVER for all Salary Packages, DEATH WHILE PERFORMING DUTIES ON FOREIGN SOIL Rs. 10 LAKH.","src":"pp. 400-426","retest":{"q":"The Child Higher Education Cover (for Graduation), age 18–25, is what percentage of the entitled PAI cover?","options":["20%","25% OF ENTITLED PAI COVER, up to Rs. 8 lakh (girl child up to Rs. 10 lakh)","50%","10%"],"answer":1,"explain":"Child Higher Education Cover is 25% OF ENTITLED PAI COVER, up to Rs. 8 lakh, and up to Rs. 10 lakh for a girl child. The Girl Child Cover for Marriage, by contrast, is 20% of entitled PAI cover, max Rs. 10 lakh for two girl children at Rs. 5 lakh each."}},
-{"id":"c25-q012","ch":25,"topic":"Add-on covers","subtopic":"Girl child marriage","level":5,"type":"numerical","q":"The Girl Child Cover for Marriage (age 18–25) is 20% of the entitled PAI cover, up to a maximum of:","options":["Rs. 5 lakh for one girl child","RS. 10 LAKH FOR TWO GIRL CHILDREN — Rs. 5 LAKH EACH","Rs. 8 lakh","Rs. 20 lakh"],"answer":1,"explain":"The Girl Child Cover for Marriage, for ages 18–25, is 20% OF THE ENTITLED PAI COVER, with a MAXIMUM OF RS. 10 LAKH FOR TWO GIRL CHILDREN — that is RS. 5 LAKH EACH.","why":["The cap covers two girl children at Rs. 5 lakh each.","Correct — Rs. 10 lakh for two, Rs. 5 lakh each.","Rs. 8 lakh is the Child Higher Education cap.","Not the prescribed figure."],"trick":"Education 25% / Rs. 8 lakh; marriage 20% / Rs. 10 lakh for two.","takeaway":"GIRL CHILD COVER FOR MARRIAGE: age 18–25, 20% OF ENTITLED PAI COVER, MAX Rs. 10 LAKH FOR TWO GIRL CHILDREN (Rs. 5 LAKH EACH).","src":"pp. 400-426"},
-{"id":"c25-q013","ch":25,"topic":"CGSP","subtopic":"Eligibility","level":4,"type":"direct","q":"The Central Government Salary Package covers employees of:","options":["Only Central Ministries","Various Ministries and Departments under the Central Government, RBI and NABARD; also NABARD, RBI, DEFENCE CIVILIANS and CGDA","State Corporations","Railways"],"answer":1,"explain":"CGSP covers employees of VARIOUS MINISTRIES AND DEPARTMENTS under the Central Government, RBI and NABARD. Employees of NABARD, RBI, DEFENCE CIVILIANS, CGDA and the like are categorised the same way.","why":["RBI, NABARD, Defence Civilians and CGDA are also covered.","Correct — Ministries and Departments, plus RBI, NABARD, Defence Civilians and CGDA.","State Corporations fall under SGSP.","Railways has its own package, RSP."],"trick":"CGSP stretches beyond Ministries — RBI, NABARD, Defence Civilians and CGDA come in too.","takeaway":"CENTRAL GOVERNMENT SALARY PACKAGE (CGSP): for employees of VARIOUS MINISTRIES AND DEPARTMENTS under the Central Government, RBI and NABARD; employees of NABARD, RBI, DEFENCE CIVILIANS, CGDA etc. categorised the same way. CODES 10981431 / 10981441 / 10981451 / 10981461 / 10981471 for Silver / Gold / Diamond / Platinum / Rhodium. NMS Rs. 10K–25K · >Rs. 25K–50K · >Rs. 50K–1,00K · Rs. 100K–200K · above Rs. 2,00,000. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.01.2025. VISA/MASTER cards: Domestic Classic · International Gold · International Gold · International Platinum · International Platinum. RUPAY: International PLATINUM for Silver–Diamond, International SELECT for Platinum–Rhodium.","src":"pp. 400-426"},
-{"id":"c25-q014","ch":25,"topic":"CGSP","subtopic":"ATM transactions","level":5,"type":"difference","q":"At other banks' and white-labelled ATMs, a CGSP account holder gets:","options":["Unlimited free transactions","TOTAL 10 FREE TRANSACTIONS (financial and non-financial) PER MONTH","5 free transactions","No free transactions"],"answer":1,"explain":"CGSP gives UNLIMITED FREE transactions ON SBI NETWORK ATMs, but a TOTAL OF 10 FREE TRANSACTIONS (FINANCIAL AND NON-FINANCIAL) PER MONTH at other banks' and white-labelled ATMs. This differs from SGSP, which gives UNLIMITED FREE AT ANY BANK'S ATM IN INDIA.","why":["Unlimited applies only on the SBI network for CGSP.","Correct — 10 free per month, financial and non-financial combined.","The figure is 10, not 5.","There are 10 free transactions a month."],"trick":"CGSP caps other banks at ten a month; SGSP does not cap at all.","takeaway":"CGSP ATM: UNLIMITED FREE ON SBI NETWORK ATMs; TOTAL 10 FREE TRANSACTIONS (FINANCIAL AND NON-FINANCIAL) PER MONTH at other banks' and WHITE-LABELLED ATMs. DD UNLIMITED FREE by debit to the Salary Account; SIs free; MCC NIL except BULK IN EXCESS OF 25 LEAVES at a single instance in a month; EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024; NEFT/RTGS FREE THROUGH ANY CHANNEL; SMS free; AUTO SWEEP Rs. 50,000 / Rs. 15,000 / Rs. 5,000.","src":"pp. 400-426"},
-{"id":"c25-q015","ch":25,"topic":"CGSP","subtopic":"Insurance amounts","level":5,"type":"numerical","q":"For CGSP (all variants other than SBI Royale), the PAI and AAI covers are:","options":["Rs. 40 lac and Rs. 100 lac","RS. 100 LAC PAI and RS. 160 LAC AAI","Rs. 50 lac and Rs. 80 lac","Rs. 20 lac and Rs. 30 lac"],"answer":1,"explain":"CGSP insurance, for all variants other than SBI Royale, is PAI RS. 100 LAC and AAI RS. 160 LAC, with PERMANENT TOTAL DISABILITY up to Rs. 100 LAC, PERMANENT PARTIAL DISABILITY up to Rs. 80 LAC, GROUP TERM LIFE Rs. 10 LAC, and TOP-UP HEALTH INSURANCE of Rs. 15 lac with a Rs. 2 lac deductible and Rs. 30 lac with a Rs. 3 lac deductible under the MoU with BAJAJ GIC, cost borne by the customer and purchased voluntarily.","why":["These are the CSP Rhodium figures.","Correct — Rs. 100 lac PAI, Rs. 160 lac AAI.","Rs. 80 lac is the Permanent Partial Disability cap.","These are CSP Diamond-level figures."],"trick":"Government packages carry a flat Rs. 100 lac PAI across variants; CSP grades it by variant.","takeaway":"CGSP INSURANCE (all variants other than SBI Royale): PAI Rs. 100 LAC · AAI Rs. 160 LAC · PERMANENT TOTAL DISABILITY up to Rs. 100 LAC · PERMANENT PARTIAL DISABILITY up to Rs. 80 LAC · GROUP TERM LIFE Rs. 10 LAC · TOP-UP HEALTH INSURANCE Rs. 15 LAC with Rs. 2 LAC DEDUCTIBLE and Rs. 30 LAC with Rs. 3 LAC DEDUCTIBLE, per the MoU with BAJAJ GIC, COST BORNE BY THE CUSTOMER, PURCHASED VOLUNTARILY.","src":"pp. 400-426"},
-{"id":"c25-q016","ch":25,"topic":"CGSP","subtopic":"PAI conditions","level":5,"type":"tricky","q":"CGSP PAI is available for active salary accounts:","options":["Only if the balance is positive and a POS transaction has been made","EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION; TERRORIST ATTACK IS ALSO COVERED","Only with a transaction within 45 days","Only for Platinum and Rhodium"],"answer":1,"explain":"CGSP PAI is available for ACTIVE SALARY ACCOUNTS EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION, and TERRORIST ATTACK IS ALSO COVERED. This is the key difference from CARD insurance, which does require a qualifying transaction within 45 days.","why":["Neither a positive balance nor a POS transaction is required.","Correct — zero balance is fine, no transaction needed, terrorist attack covered.","That 45-day condition applies to CARD insurance, not the Salary Package PAI.","It applies to all variants other than SBI Royale."],"trick":"Salary Package PAI asks nothing of the account; card insurance asks for a transaction.","takeaway":"CGSP PAI is available for ACTIVE SALARY ACCOUNTS EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION, and TERRORIST ATTACK IS ALSO COVERED.","src":"pp. 400-426"},
-{"id":"c25-q017","ch":25,"topic":"CGSP","subtopic":"AAI validity","level":5,"type":"exception","q":"CGSP Air Accident Insurance is valid where death occurs on a journey by airline/aircraft AND:","options":["The ticket was bought in cash","The ticket was PURCHASED BY DEBIT TO THE SALARY PACKAGE using Cheque / State Bank Debit Card / Internet Banking — OR the ticket need not be purchased by the account holder for service/combat/chartered aircraft of Defence/Paramilitary/Police forces — OR it is provided by the department for official duty","Only for international flights","Only if the ticket was bought through YONO"],"answer":1,"explain":"AAI is valid only where death occurs on a journey by Airline/Aircraft AND the TICKET WAS PURCHASED BY DEBIT TO THE SALARY PACKAGE using CHEQUE / STATE BANK DEBIT CARD / INTERNET BANKING; OR the TICKET NEED NOT BE PURCHASED BY THE ACCOUNT HOLDER where it is a SERVICE/COMBAT/CHARTERED AIRCRAFT of Defence/Paramilitary/Police forces; OR it is PROVIDED BY THE DEPARTMENT FOR OFFICIAL DUTY.","why":["A cash purchase does not satisfy the condition.","Correct — all three alternative routes to validity.","Domestic flights are not excluded.","Internet Banking, cheque and debit card all qualify."],"trick":"Either the salary account paid for the ticket, or the uniformed service provided the aircraft, or the department provided the ticket.","takeaway":"CGSP AAI is valid only where DEATH OCCURS ON A JOURNEY BY AIRLINE/AIRCRAFT AND the TICKET WAS PURCHASED BY DEBIT TO THE SALARY PACKAGE using CHEQUE / STATE BANK DEBIT CARD / INTERNET BANKING; OR the ticket NEED NOT BE PURCHASED BY THE ACCOUNT HOLDER (SERVICE/COMBAT/CHARTERED AIRCRAFT of Defence/Paramilitary/Police forces); OR is PROVIDED BY THE DEPARTMENT FOR OFFICIAL DUTY.","src":"pp. 400-426"},
-{"id":"c25-q018","ch":25,"topic":"SGSP","subtopic":"Eligibility and NEFT","level":5,"type":"exception","q":"Under SGSP, NEFT/RTGS is waived except for:","options":["All online transactions","TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS","Diamond variant holders","Nothing — it is waived entirely"],"answer":1,"explain":"Under SGSP, NEFT/RTGS is WAIVED EXCEPT TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS. SGSP covers employees of State Govt. and Union Territories, permanent employees of Corporations/Boards in States and UTs, INCLUDING TEACHERS/PROFESSORS OF AIDED SCHOOLS, COLLEGES AND UNIVERSITIES.","why":["Online transactions are waived.","Correct — branch-channel transactions by Silver and Gold variant holders are not waived.","Diamond and above are waived through any channel.","There is an exception for Silver and Gold at the branch."],"trick":"Walk into a branch as a Silver or Gold SGSP holder and you pay; everyone else, and every online route, is free.","takeaway":"STATE GOVERNMENT SALARY PACKAGE (SGSP): for employees of STATE GOVT. and UNION TERRITORIES, PERMANENT EMPLOYEES OF CORPORATIONS/BOARDS in States and UTs, INCLUDING TEACHERS/PROFESSORS OF AIDED SCHOOLS, COLLEGES AND UNIVERSITIES. Variants and NMS as for CGSP. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.01.2025. ATM: UNLIMITED FREE AT ANY BANK'S ATM IN INDIA. DD UNLIMITED FREE. NEFT/RTGS WAIVED EXCEPT TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS. PAI Rs. 1 / Rs. 5 / Rs. 15 / Rs. 20 LAC. AAI — / Rs. 5 / Rs. 20 / Rs. 30 LAC. Same TEN ADD-ON COVERS.","src":"pp. 400-426"},
-{"id":"c25-q019","ch":25,"topic":"RSP","subtopic":"Inclusions and exclusions","level":5,"type":"exception","q":"Which organisation is ELIGIBLE for the Railway Salary Package?","options":["Delhi Metro Rail Corporation Ltd","KONKAN RAILWAY CORPORATION","Mumbai Metro","Bangalore Metro Rail Corporation"],"answer":1,"explain":"RSP covers INDIAN RAILWAYS, KOLKATA METRO RAIL CORPORATION and KONKAN RAILWAY CORPORATION. EXCLUDED are MUMBAI METRO, DELHI METRO RAIL CORPORATION LTD and BANGALORE METRO RAIL CORPORATION. Employees of all OTHER Metro Rail Corporations and DFCCL are classified under CSP, with existing accounts converted.","why":["DMRC is expressly excluded.","Correct — Konkan Railway Corporation is eligible.","Mumbai Metro is expressly excluded.","Bangalore Metro Rail Corporation is expressly excluded."],"trick":"Only KOLKATA Metro is in; Mumbai, Delhi and Bangalore Metro are out.","takeaway":"RAILWAY SALARY PACKAGE (RSP): ELIGIBLE — INDIAN RAILWAYS, KOLKATA METRO RAIL CORPORATION and KONKAN RAILWAY CORPORATION. EXCLUDED — MUMBAI METRO, DELHI METRO RAIL CORPORATION LTD and BANGALORE METRO RAIL CORPORATION; employees of all OTHER Metro Rail Corporations and DFCCL are classified under CSP and existing accounts converted. CODES 10951431 / 10951441 / 10951451 / 10951461 / 10951471. NMS Rs. 10,000–25,000 · Rs. 25,001–50,000 · Rs. 50,001–1,00,000 · Rs. 1,00,000–2,00,000 · above Rs. 2,00,000. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.09.2024. INSURANCE: PAI Rs. 100 LAC · AAI Rs. 160 LAC · PTD up to Rs. 100 LAKHS · PPD up to Rs. 80 LAKHS · GTL Rs. 10 LAKH · TOP-UP HEALTH Rs. 15/Rs. 2 and Rs. 30/Rs. 3 with BAJAJ GIC. Other benefits as CGSP. Insurance cover available 04.04.2025 to 03.04.2026.","src":"pp. 400-426","retest":{"q":"Employees of Delhi Metro Rail Corporation are classified under which package?","options":["RSP","CSP — with existing accounts converted","CGSP","SGSP"],"answer":1,"explain":"DMRC is excluded from RSP. Employees of all Metro Rail Corporations other than Kolkata Metro, and of DFCCL, are classified under CSP, with existing accounts converted."}},
-{"id":"c25-q020","ch":25,"topic":"RSP","subtopic":"Locker concession date","level":4,"type":"match","q":"The RSP locker concession of Nil / Nil / 50% / 50% / 50% took effect from:","options":["01.01.2025","01.09.2024","04.11.2024","04.04.2025"],"answer":1,"explain":"The RSP locker concession took effect W.E.F. 01.09.2024. The CGSP and SGSP locker concessions, with the same Nil / Nil / 50% / 50% / 50% pattern, took effect W.E.F. 01.01.2025. 04.11.2024 is the Easy Overdraft withdrawal date, and 04.04.2025 is the start of the RSP insurance cover period.","why":["01.01.2025 applies to CGSP and SGSP.","Correct — 01.09.2024 for RSP.","04.11.2024 is the Easy Overdraft withdrawal date.","04.04.2025 is the start of the RSP insurance cover period."],"trick":"Railways got the locker concession four months before the government packages.","takeaway":"LOCKER CONCESSION DATES: RSP Nil / Nil / 50% / 50% / 50% W.E.F. 01.09.2024 · CGSP and SGSP same pattern W.E.F. 01.01.2025. Other dates: EASY OVERDRAFT WITHDRAWN 04.11.2024 · RSP INSURANCE COVER 04.04.2025 to 03.04.2026 · GTL per e-circular NBG/PB/C-ITU-SP/9/2025-26 dated 26.05.2025.","src":"pp. 400-426"}
+{
+"id": "c25-q001",
+"ch": 25,
+"topic": "Salary packages",
+"subtopic": "The list",
+"level": 3,
+"type": "direct",
+"q": "Which of these is one of the ten salary packages listed?",
+"options": [
+"SBI Rishtey",
+"CSP SBI E.V.A. WOMEN'S SALARY PACKAGE",
+"SBI Premier",
+"Savings Plus"
+],
+"answer": 1,
+"explain": "The ten packages are 1 CSP, 2 CGSP, 3 SGSP, 4 RSP, 5 CAPSP, 6 PSP, 7 ICGSP, 8 DSP (Army, Navy, Air Force, GREF/BRO, Assam Rifles, Rashtriya Rifles, Agniveer), 9 SBI Royale and 10 CSP SBI E.V.A. WOMEN'S SALARY PACKAGE, plus the START-UP SALARY PACKAGE (SUSP). SBI Rishtey is the family savings account attached to the packages, not a package itself.",
+"why": [
+"SBI Rishtey is the FAMILY SAVINGS ACCOUNT benefit, not a salary package.",
+"Correct — CSP SBI E.V.A. Women's Salary Package is the tenth.",
+"SBI Premier is a wealth-management offering.",
+"Savings Plus is a MODS-linked savings account."
+],
+"trick": "Ten packages plus the Start-Up Salary Package; Rishtey is a benefit, not a package.",
+"takeaway": "THE PACKAGES: 1 CSP · 2 CGSP · 3 SGSP · 4 RSP · 5 CAPSP · 6 PSP · 7 ICGSP · 8 DSP (Army, Navy, Air Force, GREF/BRO, Assam Rifles, Rashtriya Rifles, AGNIVEER) · 9 SBI ROYALE · 10 CSP SBI E.V.A. WOMEN'S SALARY PACKAGE, plus START-UP SALARY PACKAGE (SUSP).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q002",
+"ch": 25,
+"topic": "Common features",
+"subtopic": "Salary not credited",
+"level": 5,
+"type": "application",
+"q": "If the monthly salary is not credited for more than three consecutive months:",
+"options": [
+"Nothing changes",
+"The account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, all Salary Package features STAND WITHDRAWN and NORMAL SB CHARGES APPLY",
+"The account is closed",
+"Only the insurance lapses"
+],
+"answer": 1,
+"explain": "IF MONTHLY SALARY IS NOT CREDITED FOR MORE THAN 3 CONSECUTIVE MONTHS, the account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, ALL SALARY PACKAGE FEATURES STAND WITHDRAWN and NORMAL SB CHARGES APPLY.",
+"why": [
+"The consequences are automatic and significant.",
+"Correct — conversion to normal SB, all features withdrawn, normal charges.",
+"The account is converted, not closed.",
+"All features are withdrawn, not only the insurance."
+],
+"trick": "Three missed salary credits and the whole package falls away.",
+"takeaway": "COMMON FEATURES: ZERO BALANCE account and FREE UNLIMITED TRANSACTIONS ACROSS ATMs OF ANY BANK IN INDIA; AUTO-SWEEP to create e-MODs; DEMAT & ONLINE TRADING A/C AT THE TIME OF ON-BOARDING ITSELF; free issuance of DRAFTS, MULTI CITY CHEQUES, SMS ALERTS; FREE ONLINE NEFT/RTGS; OVERDRAFT equivalent to 2 MONTHS NET SALARY (currently for SELECT CUSTOMERS ONLY); SBI Rewardz points; offers on Debit Cards and YONO; SBI RISHTEY family savings account. Benefits are SUBJECT TO CLASSIFICATION of the SB account to the respective package and variant in the Bank's system. Customers must apply with PROOF OF SALARY and PROOF OF EMPLOYMENT to their HOME BRANCH (CONVERSION FORMS); classification is verified from the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT. IF MONTHLY SALARY IS NOT CREDITED FOR MORE THAN 3 CONSECUTIVE MONTHS, the account is CONVERTED TO A NORMAL SAVINGS ACCOUNT, all features STAND WITHDRAWN and NORMAL SB CHARGES APPLY.",
+"src": "pp. 400-426",
+"retest": {
+"q": "How does a customer verify which Salary Package variant their account is classified under?",
+"options": [
+"By calling the Contact Centre",
+"From the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT",
+"From the debit card number",
+"It cannot be verified by the customer"
+],
+"answer": 1,
+"explain": "Classification is verified from the NAME OF THE PACKAGE/VARIANT PRINTED ON THE FIRST PAGE OF THE PASSBOOK/STATEMENT. Benefits are subject to this classification in the Bank's system."
+}
+},
+{
+"id": "c25-q003",
+"ch": 25,
+"topic": "CSP",
+"subtopic": "Variants",
+"level": 4,
+"type": "numerical",
+"q": "How many variants does the Corporate Salary Package have, and which is the highest?",
+"options": [
+"Five; Platinum",
+"SEVEN — Contractual Silver, Silver, Contractual Gold, Gold, Diamond, Platinum and RHODIUM",
+"Six; Diamond",
+"Seven; Platinum"
+],
+"answer": 1,
+"explain": "CSP has SEVEN VARIANTS: Contractual Silver 1029-1531, Silver 1029-1431, Contractual Gold 1029-1541, Gold 1029-1441, Diamond 1029-1451, Platinum 1029-1461 and RHODIUM 1029-1581. Rhodium is the highest, for a Net Monthly Salary ABOVE RS. 2,00,000.",
+"why": [
+"There are seven variants and Rhodium is the highest.",
+"Correct — seven variants, Rhodium at the top.",
+"There are seven variants.",
+"Rhodium, not Platinum, is the highest."
+],
+"trick": "CSP is the only package with the two 'Contractual' variants — hence seven, not five.",
+"takeaway": "CORPORATE SALARY PACKAGE (CSP): for employees of corporate institutions INCLUDING SERVICE ORGANISATIONS such as HOSPITALS, HOTELS and TRANSPORT CORPORATIONS; CUSTOMISABLE depending on the business relationship between the corporate/institution and the Bank. SEVEN VARIANTS — Contractual Silver 1029-1531 · Silver 1029-1431 · Contractual Gold 1029-1541 · Gold 1029-1441 · Diamond 1029-1451 · Platinum 1029-1461 · Rhodium 1029-1581. NMS: Rs. 10K–25K (both Silver variants) · above Rs. 25K–50K (both Gold variants) · above Rs. 50K–100K (Diamond) · above Rs. 100K–200K (Platinum) · ABOVE Rs. 2,00,000 (Rhodium).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q004",
+"ch": 25,
+"topic": "CSP",
+"subtopic": "Locker concession",
+"level": 5,
+"type": "match",
+"q": "In the CSP table, the locker concession for the Diamond variant is:",
+"options": [
+"Nil",
+"10%",
+"15%",
+"50%"
+],
+"answer": 2,
+"explain": "The CSP locker concession runs NIL / NIL / NIL / 10% / 15% / 50% / 50% across Contractual Silver, Silver, Contractual Gold, Gold, Diamond, Platinum and Rhodium. Diamond therefore gets 15%.",
+"why": [
+"Nil applies to Contractual Silver, Silver and Contractual Gold.",
+"10% applies to Gold.",
+"Correct — 15% for Diamond.",
+"50% applies to Platinum and Rhodium."
+],
+"trick": "Nil, Nil, Nil, 10, 15, 50, 50 — the concession starts only at Gold.",
+"takeaway": "CSP LOCKER: NIL / NIL / NIL / 10% / 15% / 50% / 50% (Contractual Silver · Silver · Contractual Gold · Gold · Diamond · Platinum · Rhodium). WRM: NOT AVAILABLE up to Contractual Gold and Gold; AVAILABLE FROM DIAMOND. CARDS: RuPay Platinum Silver / Platinum Gold / Platinum Diamond / SELECT Platinum / SELECT Rhodium, ALL FREE AND INTERNATIONAL.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q005",
+"ch": 25,
+"topic": "CSP",
+"subtopic": "PAI and AAI",
+"level": 5,
+"type": "match",
+"q": "For the CSP Rhodium variant, the PAI (Death) and AAI (Death) covers are:",
+"options": [
+"Rs. 30 lac and Rs. 60 lac",
+"RS. 40 LAC PAI and RS. 100 LAC AAI",
+"Rs. 20 lac and Rs. 30 lac",
+"Rs. 10 lac and Rs. 10 lac"
+],
+"answer": 1,
+"explain": "The CSP PAI (Death) runs Rs. 1 / Rs. 1 / Rs. 10 / Rs. 10 / Rs. 20 / Rs. 30 / Rs. 40 LAC and the AAI (Death) runs NA / NA / Rs. 10 / Rs. 10 / Rs. 30 / Rs. 60 / Rs. 100 LAC across the seven variants. Rhodium, the seventh, therefore carries Rs. 40 LAC PAI and Rs. 100 LAC AAI.",
+"why": [
+"These are the Platinum figures.",
+"Correct — Rs. 40 lac PAI, Rs. 100 lac AAI for Rhodium.",
+"These are the Diamond figures.",
+"These are the Contractual Gold and Gold figures."
+],
+"trick": "AAI is NA for both Silver variants and climbs to a full crore at Rhodium.",
+"takeaway": "CSP PAI (DEATH): Rs. 1 / Rs. 1 / Rs. 10 / Rs. 10 / Rs. 20 / Rs. 30 / Rs. 40 LAC. AAI (DEATH): NA / NA / Rs. 10 / Rs. 10 / Rs. 30 / Rs. 60 / Rs. 100 LAC — across Contractual Silver · Silver · Contractual Gold · Gold · Diamond · Platinum · Rhodium.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q006",
+"ch": 25,
+"topic": "CSP",
+"subtopic": "Card activation default",
+"level": 5,
+"type": "tricky",
+"q": "On issuance of a CSP debit card, international and e-Commerce transactions are:",
+"options": [
+"Active by default",
+"KEPT INACTIVE BY DEFAULT, to be activated through YONO/INB",
+"Permanently disabled",
+"Active only for Platinum and Rhodium"
+],
+"answer": 1,
+"explain": "International and e-Commerce transactions are KEPT INACTIVE BY DEFAULT AT ISSUANCE, and must be ACTIVATED THROUGH YONO/INB. An ADD-ON CARD FOR THE SPOUSE is FREE for a joint account holder, and there are NO ISSUANCE OR AMC CHARGES.",
+"why": [
+"They are inactive by default — a security measure.",
+"Correct — inactive by default, activated through YONO/INB.",
+"They can be activated by the customer.",
+"The default applies to all variants."
+],
+"trick": "The risky channels start switched off; the customer turns them on.",
+"takeaway": "CSP: MIN BALANCE NIL; NO ISSUANCE OR AMC CHARGES; ADD-ON CARD FOR SPOUSE FREE for a joint account holder; INTERNATIONAL/e-COMMERCE TRANSACTIONS KEPT INACTIVE BY DEFAULT AT ISSUANCE, to be activated through YONO/INB; UNLIMITED FREE transactions at ANY BANK'S ATM IN INDIA; DD WAIVED for UNLIMITED DRAFTS; SIs FREE; MULTI CITY CHEQUES NIL — 25 LEAVES PER MONTH; EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024; NEFT/RTGS WAIVED through the ONLINE channel for ALL VARIANTS, OFFLINE WAIVED ONLY FOR DIAMOND, PLATINUM AND RHODIUM; SMS alerts free; AUTO SWEEP threshold Rs. 50,000 with TDRs/STDRs minimum Rs. 15,000 in multiples of Rs. 5,000; REIMBURSEMENT CURRENT ACCOUNT available.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q007",
+"ch": 25,
+"topic": "CSP",
+"subtopic": "Easy Overdraft",
+"level": 4,
+"type": "direct",
+"q": "The Easy Overdraft facility in CSP and CGSP was:",
+"options": [
+"Introduced w.e.f. 04.11.2024",
+"WITHDRAWN W.E.F. 04.11.2024",
+"Enhanced to three months' salary",
+"Restricted to Rhodium only"
+],
+"answer": 1,
+"explain": "The EASY OVERDRAFT was WITHDRAWN W.E.F. 04.11.2024 in both CSP and CGSP. The common-features overdraft equivalent to 2 MONTHS NET SALARY remains, but CURRENTLY FOR SELECT CUSTOMERS ONLY.",
+"why": [
+"It was withdrawn, not introduced, on that date.",
+"Correct — withdrawn with effect from 04.11.2024.",
+"It was withdrawn, not enhanced.",
+"It was withdrawn across the board."
+],
+"trick": "04.11.2024 is a withdrawal date, not a launch date.",
+"takeaway": "EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024 (CSP and CGSP). The common-features OVERDRAFT equivalent to 2 MONTHS NET SALARY is CURRENTLY FOR SELECT CUSTOMERS ONLY.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q008",
+"ch": 25,
+"topic": "CSP RuPay benefits",
+"subtopic": "Amazon and Swiggy offer",
+"level": 5,
+"type": "tricky",
+"q": "The Amazon Offer and Swiggy Offer of Rs. 100 per month per card is available for:",
+"options": [
+"All variants",
+"SILVER, GOLD and DIAMOND — but NOT AVAILABLE for Platinum & Rhodium",
+"Platinum and Rhodium only",
+"Diamond only"
+],
+"answer": 1,
+"explain": "The AMAZON OFFER and SWIGGY OFFER of Rs. 100 PER MONTH PER CARD is for SILVER, GOLD and DIAMOND but is NOT AVAILABLE for PLATINUM & RHODIUM — an unusual inversion, since the top variants normally get more.",
+"why": [
+"Platinum and Rhodium are excluded.",
+"Correct — Silver, Gold and Diamond only.",
+"These two are precisely the ones excluded.",
+"Silver and Gold also get it."
+],
+"trick": "The one benefit the top two variants do NOT get — they receive the Select-card perks instead.",
+"takeaway": "CSP RUPAY CARD BENEFITS: base card PLATINUM for Silver/Gold/Diamond, SELECT for Platinum & Rhodium. HEALTH CHECKUP, GYM (1 month offline or 3-month online), SPA, GOLF and CAB AGGREGATOR — PLATINUM & RHODIUM ONLY, once in a year. MAKEMYTRIP flat 10% up to INR 1500, no min purchase — ONCE A YEAR for Gold, ONCE A QUARTER for Diamond and Platinum/Rhodium. AMAZON PRIME full year subscription FROM GOLD UP. LOUNGE 1 / 1 / 2 / 3 free visits a quarter. SWIGGY ONE 3-month membership once in a year FROM GOLD UP. BOOKMYSHOW INR 250 off on min 2 tickets, once in a quarter, FROM GOLD UP. PA & PTD INSURANCE Rs. 2 / Rs. 2 / Rs. 10 / Rs. 10 LAC. AIR ACCIDENT INSURANCE NA / Rs. 50 / Rs. 50 LAC / Rs. 1 CRORE. PURCHASE PROTECTION Rs. 2 LAC for all four. AMAZON OFFER and SWIGGY OFFER Rs. 100 per month per card — SILVER, GOLD and DIAMOND, NOT AVAILABLE for PLATINUM & RHODIUM.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q009",
+"ch": 25,
+"topic": "Card insurance",
+"subtopic": "Qualifying transaction",
+"level": 5,
+"type": "numerical",
+"q": "The CSP card insurance condition requires at least one successful RuPay-card-induced transaction within:",
+"options": [
+"90 days prior to the accident",
+"45 DAYS PRIOR to the date of accident, INCLUDING the accident date",
+"30 days prior",
+"It requires no transaction"
+],
+"answer": 1,
+"explain": "The condition is at least ONE SUCCESSFUL RUPAY-CARD-INDUCED domestic/international FINANCIAL transaction at any PoS (CONTACTLESS OR CONTACT) or e-COM, INTRA AND INTER-BANK (ON-US OR OFF-US), WITHIN 45 DAYS PRIOR TO THE DATE OF ACCIDENT INCLUDING THE ACCIDENT DATE.",
+"why": [
+"90 days applies to VISA/MasterCard debit card insurance.",
+"Correct — 45 days prior, including the accident date.",
+"30 days applies to RuPay Platinum PAI in Unit 21.",
+"A qualifying transaction is required for the CARD insurance."
+],
+"trick": "Card insurance needs a transaction; the CGSP Salary Package PAI does not.",
+"takeaway": "CARD INSURANCE CONDITION: at least ONE SUCCESSFUL RUPAY-CARD-INDUCED DOMESTIC/INTERNATIONAL FINANCIAL transaction at ANY PoS (CONTACTLESS OR CONTACT) or e-COM, INTRA AND INTER-BANK (ON-US OR OFF-US), WITHIN 45 DAYS PRIOR TO THE DATE OF ACCIDENT INCLUDING THE ACCIDENT DATE. DEBIT CARD and SALARY PACKAGE INSURANCE ARE SEPARATE POLICIES; claims go DIRECTLY TO THE INSURANCE COMPANY, settled independently under IRDA guidelines — THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q010",
+"ch": 25,
+"topic": "Card insurance",
+"subtopic": "Bank's role in claims",
+"level": 5,
+"type": "conceptual",
+"q": "In the settlement of a Salary Package insurance claim, the Bank's position is that:",
+"options": [
+"The Bank settles the claim",
+"THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT — claims go DIRECTLY to the insurance company under IRDA guidelines",
+"The Bank guarantees the claim amount",
+"The Bank adjudicates disputes"
+],
+"answer": 1,
+"explain": "Debit card and Salary Package insurance are SEPARATE POLICIES. Claims go DIRECTLY TO THE INSURANCE COMPANY and are settled independently under IRDA guidelines. THE BANK, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.",
+"why": [
+"The insurance company settles, not the Bank.",
+"Correct — the Bank buys the policy but is not a party to settlement.",
+"The Bank gives no guarantee of the claim amount.",
+"Adjudication is not the Bank's role."
+],
+"trick": "The Bank pays the premium, not the claim.",
+"takeaway": "Debit card and Salary Package insurance are SEPARATE POLICIES; claims go DIRECTLY to the insurance company, settled independently under IRDA guidelines — the Bank, THOUGH THE BUYER OF THE POLICY AT ITS OWN COST, IS NOT A PARTY TO CLAIM SETTLEMENT.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q011",
+"ch": 25,
+"topic": "Add-on covers",
+"subtopic": "Death in coma",
+"level": 5,
+"type": "numerical",
+"q": "Among the standard add-on covers, death in coma after an accident is covered at Rs. 5 lakh provided the coma lasts:",
+"options": [
+"More than 24 hours",
+"MORE THAN 48 HOURS",
+"More than 72 hours",
+"Any duration"
+],
+"answer": 1,
+"explain": "Death in coma MORE THAN 48 HOURS after an accident is covered at Rs. 5 LAKH. All the add-on covers come WITH THE PAI DEATH COVER and apply ONLY IF THE PAI CLAIM IS ADMISSIBLE.",
+"why": [
+"The threshold is 48 hours.",
+"Correct — more than 48 hours.",
+"The threshold is 48 hours.",
+"There is a stated duration threshold."
+],
+"trick": "Forty-eight hours in coma — two full days.",
+"takeaway": "STANDARD ADD-ON COVERS (with PAI Death cover, ONLY IF THE PAI CLAIM IS ADMISSIBLE): (i) COST OF PLASTIC SURGERY IN BURN CASES max Rs. 10 LAKH · (ii) TRANSPORTATION OF IMPORTED MEDICINE max Rs. 5 LAKH · (iii) DEATH IN COMA (MORE THAN 48 HOURS) after accident Rs. 5 LAKH · (iv) AIR AMBULANCE max Rs. 10 LAKH · (v) CHILD HIGHER EDUCATION COVER (for Graduation) age 18–25, 25% OF ENTITLED PAI COVER, up to Rs. 8 LAKH (GIRL CHILD UP TO Rs. 10 LAKH) · (vi) GIRL CHILD COVER FOR MARRIAGE age 18–25, 20% OF ENTITLED PAI COVER, max Rs. 10 LAKH FOR TWO GIRL CHILDREN (Rs. 5 LAKH EACH) · (vii) FAMILY TRANSPORTATION — travel cost of 2 IMMEDIATE FAMILY MEMBERS to reach the place of accident, max Rs. 50,000 · (viii) REPATRIATION OF MORTAL REMAINS max Rs. 50,000 · (ix) AMBULANCE CHARGES max Rs. 50,000 · (x) ADDITIONAL COVER for all Salary Packages, DEATH WHILE PERFORMING DUTIES ON FOREIGN SOIL Rs. 10 LAKH.",
+"src": "pp. 400-426",
+"retest": {
+"q": "The Child Higher Education Cover (for Graduation), age 18–25, is what percentage of the entitled PAI cover?",
+"options": [
+"20%",
+"25% OF ENTITLED PAI COVER, up to Rs. 8 lakh (girl child up to Rs. 10 lakh)",
+"50%",
+"10%"
+],
+"answer": 1,
+"explain": "Child Higher Education Cover is 25% OF ENTITLED PAI COVER, up to Rs. 8 lakh, and up to Rs. 10 lakh for a girl child. The Girl Child Cover for Marriage, by contrast, is 20% of entitled PAI cover, max Rs. 10 lakh for two girl children at Rs. 5 lakh each."
+}
+},
+{
+"id": "c25-q012",
+"ch": 25,
+"topic": "Add-on covers",
+"subtopic": "Girl child marriage",
+"level": 5,
+"type": "numerical",
+"q": "The Girl Child Cover for Marriage (age 18–25) is 20% of the entitled PAI cover, up to a maximum of:",
+"options": [
+"Rs. 5 lakh for one girl child",
+"RS. 10 LAKH FOR TWO GIRL CHILDREN — Rs. 5 LAKH EACH",
+"Rs. 8 lakh",
+"Rs. 20 lakh"
+],
+"answer": 1,
+"explain": "The Girl Child Cover for Marriage, for ages 18–25, is 20% OF THE ENTITLED PAI COVER, with a MAXIMUM OF RS. 10 LAKH FOR TWO GIRL CHILDREN — that is RS. 5 LAKH EACH.",
+"why": [
+"The cap covers two girl children at Rs. 5 lakh each.",
+"Correct — Rs. 10 lakh for two, Rs. 5 lakh each.",
+"Rs. 8 lakh is the Child Higher Education cap.",
+"Not the prescribed figure."
+],
+"trick": "Education 25% / Rs. 8 lakh; marriage 20% / Rs. 10 lakh for two.",
+"takeaway": "GIRL CHILD COVER FOR MARRIAGE: age 18–25, 20% OF ENTITLED PAI COVER, MAX Rs. 10 LAKH FOR TWO GIRL CHILDREN (Rs. 5 LAKH EACH).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q013",
+"ch": 25,
+"topic": "CGSP",
+"subtopic": "Eligibility",
+"level": 4,
+"type": "direct",
+"q": "The Central Government Salary Package covers employees of:",
+"options": [
+"Only Central Ministries",
+"Various Ministries and Departments under the Central Government, RBI and NABARD; also NABARD, RBI, DEFENCE CIVILIANS and CGDA",
+"State Corporations",
+"Railways"
+],
+"answer": 1,
+"explain": "CGSP covers employees of VARIOUS MINISTRIES AND DEPARTMENTS under the Central Government, RBI and NABARD. Employees of NABARD, RBI, DEFENCE CIVILIANS, CGDA and the like are categorised the same way.",
+"why": [
+"RBI, NABARD, Defence Civilians and CGDA are also covered.",
+"Correct — Ministries and Departments, plus RBI, NABARD, Defence Civilians and CGDA.",
+"State Corporations fall under SGSP.",
+"Railways has its own package, RSP."
+],
+"trick": "CGSP stretches beyond Ministries — RBI, NABARD, Defence Civilians and CGDA come in too.",
+"takeaway": "CENTRAL GOVERNMENT SALARY PACKAGE (CGSP): for employees of VARIOUS MINISTRIES AND DEPARTMENTS under the Central Government, RBI and NABARD; employees of NABARD, RBI, DEFENCE CIVILIANS, CGDA etc. categorised the same way. CODES 10981431 / 10981441 / 10981451 / 10981461 / 10981471 for Silver / Gold / Diamond / Platinum / Rhodium. NMS Rs. 10K–25K · >Rs. 25K–50K · >Rs. 50K–1,00K · Rs. 100K–200K · above Rs. 2,00,000. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.01.2025. VISA/MASTER cards: Domestic Classic · International Gold · International Gold · International Platinum · International Platinum. RUPAY: International PLATINUM for Silver–Diamond, International SELECT for Platinum–Rhodium.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q014",
+"ch": 25,
+"topic": "CGSP",
+"subtopic": "ATM transactions",
+"level": 5,
+"type": "difference",
+"q": "At other banks' and white-labelled ATMs, a CGSP account holder gets:",
+"options": [
+"Unlimited free transactions",
+"TOTAL 10 FREE TRANSACTIONS (financial and non-financial) PER MONTH",
+"5 free transactions",
+"No free transactions"
+],
+"answer": 1,
+"explain": "CGSP gives UNLIMITED FREE transactions ON SBI NETWORK ATMs, but a TOTAL OF 10 FREE TRANSACTIONS (FINANCIAL AND NON-FINANCIAL) PER MONTH at other banks' and white-labelled ATMs. This differs from SGSP, which gives UNLIMITED FREE AT ANY BANK'S ATM IN INDIA.",
+"why": [
+"Unlimited applies only on the SBI network for CGSP.",
+"Correct — 10 free per month, financial and non-financial combined.",
+"The figure is 10, not 5.",
+"There are 10 free transactions a month."
+],
+"trick": "CGSP caps other banks at ten a month; SGSP does not cap at all.",
+"takeaway": "CGSP ATM: UNLIMITED FREE ON SBI NETWORK ATMs; TOTAL 10 FREE TRANSACTIONS (FINANCIAL AND NON-FINANCIAL) PER MONTH at other banks' and WHITE-LABELLED ATMs. DD UNLIMITED FREE by debit to the Salary Account; SIs free; MCC NIL except BULK IN EXCESS OF 25 LEAVES at a single instance in a month; EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024; NEFT/RTGS FREE THROUGH ANY CHANNEL; SMS free; AUTO SWEEP Rs. 50,000 / Rs. 15,000 / Rs. 5,000.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q015",
+"ch": 25,
+"topic": "CGSP",
+"subtopic": "Insurance amounts",
+"level": 5,
+"type": "numerical",
+"q": "For CGSP (all variants other than SBI Royale), the PAI and AAI covers are:",
+"options": [
+"Rs. 40 lac and Rs. 100 lac",
+"RS. 100 LAC PAI and RS. 160 LAC AAI",
+"Rs. 50 lac and Rs. 80 lac",
+"Rs. 20 lac and Rs. 30 lac"
+],
+"answer": 1,
+"explain": "CGSP insurance, for all variants other than SBI Royale, is PAI RS. 100 LAC and AAI RS. 160 LAC, with PERMANENT TOTAL DISABILITY up to Rs. 100 LAC, PERMANENT PARTIAL DISABILITY up to Rs. 80 LAC, GROUP TERM LIFE Rs. 10 LAC, and TOP-UP HEALTH INSURANCE of Rs. 15 lac with a Rs. 2 lac deductible and Rs. 30 lac with a Rs. 3 lac deductible under the MoU with BAJAJ GIC, cost borne by the customer and purchased voluntarily.",
+"why": [
+"These are the CSP Rhodium figures.",
+"Correct — Rs. 100 lac PAI, Rs. 160 lac AAI.",
+"Rs. 80 lac is the Permanent Partial Disability cap.",
+"These are CSP Diamond-level figures."
+],
+"trick": "Government packages carry a flat Rs. 100 lac PAI across variants; CSP grades it by variant.",
+"takeaway": "CGSP INSURANCE (all variants other than SBI Royale): PAI Rs. 100 LAC · AAI Rs. 160 LAC · PERMANENT TOTAL DISABILITY up to Rs. 100 LAC · PERMANENT PARTIAL DISABILITY up to Rs. 80 LAC · GROUP TERM LIFE Rs. 10 LAC · TOP-UP HEALTH INSURANCE Rs. 15 LAC with Rs. 2 LAC DEDUCTIBLE and Rs. 30 LAC with Rs. 3 LAC DEDUCTIBLE, per the MoU with BAJAJ GIC, COST BORNE BY THE CUSTOMER, PURCHASED VOLUNTARILY.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q016",
+"ch": 25,
+"topic": "CGSP",
+"subtopic": "PAI conditions",
+"level": 5,
+"type": "tricky",
+"q": "CGSP PAI is available for active salary accounts:",
+"options": [
+"Only if the balance is positive and a POS transaction has been made",
+"EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION; TERRORIST ATTACK IS ALSO COVERED",
+"Only with a transaction within 45 days",
+"Only for Platinum and Rhodium"
+],
+"answer": 1,
+"explain": "CGSP PAI is available for ACTIVE SALARY ACCOUNTS EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION, and TERRORIST ATTACK IS ALSO COVERED. This is the key difference from CARD insurance, which does require a qualifying transaction within 45 days.",
+"why": [
+"Neither a positive balance nor a POS transaction is required.",
+"Correct — zero balance is fine, no transaction needed, terrorist attack covered.",
+"That 45-day condition applies to CARD insurance, not the Salary Package PAI.",
+"It applies to all variants other than SBI Royale."
+],
+"trick": "Salary Package PAI asks nothing of the account; card insurance asks for a transaction.",
+"takeaway": "CGSP PAI is available for ACTIVE SALARY ACCOUNTS EVEN IF THE BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION, and TERRORIST ATTACK IS ALSO COVERED.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q017",
+"ch": 25,
+"topic": "CGSP",
+"subtopic": "AAI validity",
+"level": 5,
+"type": "exception",
+"q": "CGSP Air Accident Insurance is valid where death occurs on a journey by airline/aircraft AND:",
+"options": [
+"The ticket was bought in cash",
+"The ticket was PURCHASED BY DEBIT TO THE SALARY PACKAGE using Cheque / State Bank Debit Card / Internet Banking — OR the ticket need not be purchased by the account holder for service/combat/chartered aircraft of Defence/Paramilitary/Police forces — OR it is provided by the department for official duty",
+"Only for international flights",
+"Only if the ticket was bought through YONO"
+],
+"answer": 1,
+"explain": "AAI is valid only where death occurs on a journey by Airline/Aircraft AND the TICKET WAS PURCHASED BY DEBIT TO THE SALARY PACKAGE using CHEQUE / STATE BANK DEBIT CARD / INTERNET BANKING; OR the TICKET NEED NOT BE PURCHASED BY THE ACCOUNT HOLDER where it is a SERVICE/COMBAT/CHARTERED AIRCRAFT of Defence/Paramilitary/Police forces; OR it is PROVIDED BY THE DEPARTMENT FOR OFFICIAL DUTY.",
+"why": [
+"A cash purchase does not satisfy the condition.",
+"Correct — all three alternative routes to validity.",
+"Domestic flights are not excluded.",
+"Internet Banking, cheque and debit card all qualify."
+],
+"trick": "Either the salary account paid for the ticket, or the uniformed service provided the aircraft, or the department provided the ticket.",
+"takeaway": "CGSP AAI is valid only where DEATH OCCURS ON A JOURNEY BY AIRLINE/AIRCRAFT AND the TICKET WAS PURCHASED BY DEBIT TO THE SALARY PACKAGE using CHEQUE / STATE BANK DEBIT CARD / INTERNET BANKING; OR the ticket NEED NOT BE PURCHASED BY THE ACCOUNT HOLDER (SERVICE/COMBAT/CHARTERED AIRCRAFT of Defence/Paramilitary/Police forces); OR is PROVIDED BY THE DEPARTMENT FOR OFFICIAL DUTY.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q018",
+"ch": 25,
+"topic": "SGSP",
+"subtopic": "Eligibility and NEFT",
+"level": 5,
+"type": "exception",
+"q": "Under SGSP, NEFT/RTGS is waived except for:",
+"options": [
+"All online transactions",
+"TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS",
+"Diamond variant holders",
+"Nothing — it is waived entirely"
+],
+"answer": 1,
+"explain": "Under SGSP, NEFT/RTGS is WAIVED EXCEPT TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS. SGSP covers employees of State Govt. and Union Territories, permanent employees of Corporations/Boards in States and UTs, INCLUDING TEACHERS/PROFESSORS OF AIDED SCHOOLS, COLLEGES AND UNIVERSITIES.",
+"why": [
+"Online transactions are waived.",
+"Correct — branch-channel transactions by Silver and Gold variant holders are not waived.",
+"Diamond and above are waived through any channel.",
+"There is an exception for Silver and Gold at the branch."
+],
+"trick": "Walk into a branch as a Silver or Gold SGSP holder and you pay; everyone else, and every online route, is free.",
+"takeaway": "STATE GOVERNMENT SALARY PACKAGE (SGSP): for employees of STATE GOVT. and UNION TERRITORIES, PERMANENT EMPLOYEES OF CORPORATIONS/BOARDS in States and UTs, INCLUDING TEACHERS/PROFESSORS OF AIDED SCHOOLS, COLLEGES AND UNIVERSITIES. Variants and NMS as for CGSP. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.01.2025. ATM: UNLIMITED FREE AT ANY BANK'S ATM IN INDIA. DD UNLIMITED FREE. NEFT/RTGS WAIVED EXCEPT TRANSACTIONS ORIGINATED THROUGH THE BRANCH CHANNEL BY SILVER AND GOLD VARIANT SGSP ACCOUNT HOLDERS. PAI Rs. 1 / Rs. 5 / Rs. 15 / Rs. 20 LAC. AAI — / Rs. 5 / Rs. 20 / Rs. 30 LAC. Same TEN ADD-ON COVERS.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q019",
+"ch": 25,
+"topic": "RSP",
+"subtopic": "Inclusions and exclusions",
+"level": 5,
+"type": "exception",
+"q": "Which organisation is ELIGIBLE for the Railway Salary Package?",
+"options": [
+"Delhi Metro Rail Corporation Ltd",
+"KONKAN RAILWAY CORPORATION",
+"Mumbai Metro",
+"Bangalore Metro Rail Corporation"
+],
+"answer": 1,
+"explain": "RSP covers INDIAN RAILWAYS, KOLKATA METRO RAIL CORPORATION and KONKAN RAILWAY CORPORATION. EXCLUDED are MUMBAI METRO, DELHI METRO RAIL CORPORATION LTD and BANGALORE METRO RAIL CORPORATION. Employees of all OTHER Metro Rail Corporations and DFCCL are classified under CSP, with existing accounts converted.",
+"why": [
+"DMRC is expressly excluded.",
+"Correct — Konkan Railway Corporation is eligible.",
+"Mumbai Metro is expressly excluded.",
+"Bangalore Metro Rail Corporation is expressly excluded."
+],
+"trick": "Only KOLKATA Metro is in; Mumbai, Delhi and Bangalore Metro are out.",
+"takeaway": "RAILWAY SALARY PACKAGE (RSP): ELIGIBLE — INDIAN RAILWAYS, KOLKATA METRO RAIL CORPORATION and KONKAN RAILWAY CORPORATION. EXCLUDED — MUMBAI METRO, DELHI METRO RAIL CORPORATION LTD and BANGALORE METRO RAIL CORPORATION; employees of all OTHER Metro Rail Corporations and DFCCL are classified under CSP and existing accounts converted. CODES 10951431 / 10951441 / 10951451 / 10951461 / 10951471. NMS Rs. 10,000–25,000 · Rs. 25,001–50,000 · Rs. 50,001–1,00,000 · Rs. 1,00,000–2,00,000 · above Rs. 2,00,000. LOCKER Nil / Nil / 50% / 50% / 50% W.E.F. 01.09.2024. INSURANCE: PAI Rs. 100 LAC · AAI Rs. 160 LAC · PTD up to Rs. 100 LAKHS · PPD up to Rs. 80 LAKHS · GTL Rs. 10 LAKH · TOP-UP HEALTH Rs. 15/Rs. 2 and Rs. 30/Rs. 3 with BAJAJ GIC. Other benefits as CGSP. Insurance cover available 04.04.2025 to 03.04.2026.",
+"src": "pp. 400-426",
+"retest": {
+"q": "Employees of Delhi Metro Rail Corporation are classified under which package?",
+"options": [
+"RSP",
+"CSP — with existing accounts converted",
+"CGSP",
+"SGSP"
+],
+"answer": 1,
+"explain": "DMRC is excluded from RSP. Employees of all Metro Rail Corporations other than Kolkata Metro, and of DFCCL, are classified under CSP, with existing accounts converted."
+}
+},
+{
+"id": "c25-q020",
+"ch": 25,
+"topic": "RSP",
+"subtopic": "Locker concession date",
+"level": 4,
+"type": "match",
+"q": "The RSP locker concession of Nil / Nil / 50% / 50% / 50% took effect from:",
+"options": [
+"01.01.2025",
+"01.09.2024",
+"04.11.2024",
+"04.04.2025"
+],
+"answer": 1,
+"explain": "The RSP locker concession took effect W.E.F. 01.09.2024. The CGSP and SGSP locker concessions, with the same Nil / Nil / 50% / 50% / 50% pattern, took effect W.E.F. 01.01.2025. 04.11.2024 is the Easy Overdraft withdrawal date, and 04.04.2025 is the start of the RSP insurance cover period.",
+"why": [
+"01.01.2025 applies to CGSP and SGSP.",
+"Correct — 01.09.2024 for RSP.",
+"04.11.2024 is the Easy Overdraft withdrawal date.",
+"04.04.2025 is the start of the RSP insurance cover period."
+],
+"trick": "Railways got the locker concession four months before the government packages.",
+"takeaway": "LOCKER CONCESSION DATES: RSP Nil / Nil / 50% / 50% / 50% W.E.F. 01.09.2024 · CGSP and SGSP same pattern W.E.F. 01.01.2025. Other dates: EASY OVERDRAFT WITHDRAWN 04.11.2024 · RSP INSURANCE COVER 04.04.2025 to 03.04.2026 · GTL per e-circular NBG/PB/C-ITU-SP/9/2025-26 dated 26.05.2025.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q101",
+"ch": 25,
+"topic": "Salary Packages",
+"subtopic": "Common features",
+"level": 3,
+"type": "direct",
+"q": "Among the features common to all salary package variants, the overdraft offered is:",
+"options": [
+"Equivalent to 1 month gross salary for all customers",
+"Equivalent to 3 months net salary subject to 12 months residual service",
+"Equivalent to 2 months net salary, currently available for select customers only",
+"No overdraft is offered under any salary package"
+],
+"answer": 2,
+"explain": "The common features list states 'Overdraft equivalent to 2 Months Net Salary (Currently available for select customers only)'. The separately tabulated 'Easy Overdraft up to 2 months' Net salary, subject to min. residual service of 6 months' was withdrawn w.e.f. 04.11.2024.",
+"why": [
+"The benchmark is 2 months NET salary, not 1 month gross.",
+"3 months and 12 months residual service are not the stated figures; the Easy OD condition was 6 months residual service.",
+"Correct - overdraft equivalent to 2 months net salary, currently for select customers only.",
+"An overdraft feature is listed among the common features."
+],
+"trick": "2 months NET salary, select customers only - and Easy OD itself went away on 04.11.2024.",
+"takeaway": "SALARY PACKAGE COMMON FEATURES: ZERO BALANCE account, UNLIMITED FREE transactions across ANY BANK'S ATMs in India, AUTO-SWEEP to create e-MODs, DEMAT and ONLINE TRADING account at ON-BOARDING itself, FREE issuance of DRAFTS, MULTI CITY CHEQUES and SMS ALERTS, FREE ONLINE NEFT/RTGS, OVERDRAFT equivalent to 2 MONTHS NET SALARY (select customers only), SBI REWARDZ loyalty points, offers on debit cards and YONO, and SBI RISHTEY family savings accounts.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q102",
+"ch": 25,
+"topic": "Salary Packages",
+"subtopic": "Conversion and classification",
+"level": 3,
+"type": "application",
+"q": "What must a customer drawing salary through an SBI account do to get the account classified under a salary package, and how can the classification be verified?",
+"options": [
+"Apply with proof of salary and proof of employment to the home branch using Conversion Forms, and verify from the name of the package/variant printed on the first page of the passbook or statement",
+"Apply online only through YONO, and verify by calling the contact centre",
+"No application is needed; the system classifies the account automatically on the third salary credit",
+"Apply to any branch with only an employer letter, and verify from the debit card design"
+],
+"answer": 0,
+"explain": "The source states that 'All Customers Drawing Salary through SBI Accounts are required to apply along with proof of Salary and Proof of employment to their home branch for conversion of savings account to respective Salary Package/Variant ((Conversion Forms)' and that 'Account holders are required to verify classification of their accounts under respective package/variant from the name of package / variant printed on first page of their bank passbook / statement'.",
+"why": [
+"Correct - apply with proof of salary and employment to the HOME branch with Conversion Forms, and verify from the name printed on the first page of the passbook/statement.",
+"The source prescribes an application to the home branch, not an online-only route.",
+"Classification is not automatic; benefits are subject to classification in the bank's system.",
+"The application must go to the HOME branch with both proofs, and verification is from the passbook/statement, not card design."
+],
+"trick": "Two proofs + HOME branch; check page one of the passbook for the variant name.",
+"takeaway": "SALARY PACKAGE CLASSIFICATION: apply with PROOF OF SALARY and PROOF OF EMPLOYMENT to the HOME BRANCH using CONVERSION FORMS; verify from the PACKAGE/VARIANT NAME PRINTED ON THE FIRST PAGE of the passbook/statement; benefits are subject to classification in the bank's system; if salary is NOT credited for MORE THAN 3 CONSECUTIVE MONTHS the account reverts to a NORMAL SAVINGS ACCOUNT and all package features stand withdrawn.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q103",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "Product codes",
+"level": 4,
+"type": "direct",
+"q": "The product code of the CSP Rhodium variant is:",
+"options": [
+"1029-1461",
+"1029-1451",
+"1029-1541",
+"1029-1581"
+],
+"answer": 3,
+"explain": "The CSP table gives product codes: Contractual Silver 1029-1531, Silver 1029-1431, Contractual Gold 1029-1541, Gold 1029-1441, Diamond 1029-1451, Platinum 1029-1461 and Rhodium 1029-1581.",
+"why": [
+"1029-1461 is the PLATINUM variant code.",
+"1029-1451 is the DIAMOND variant code.",
+"1029-1541 is the CONTRACTUAL GOLD variant code.",
+"Correct - Rhodium carries product code 1029-1581."
+],
+"trick": "CSP codes run 1431/1441/1451/1461 for Silver-Gold-Diamond-Platinum, with the CONTRACTUALS at 1531/1541 and RHODIUM at 1581.",
+"takeaway": "CSP PRODUCT CODES: CONTRACTUAL SILVER 1029-1531, SILVER 1029-1431, CONTRACTUAL GOLD 1029-1541, GOLD 1029-1441, DIAMOND 1029-1451, PLATINUM 1029-1461, RHODIUM 1029-1581 - the same codes are reused for SBI E.V.A. Women's Salary Package with the FEMALE GENDER FLAG in CBS.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q104",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "Locker concession",
+"level": 4,
+"type": "sequence",
+"q": "In the CSP one-pager, the concession in annual locker rental across Contractual Silver, Silver, Contractual Gold, Gold, Diamond, Platinum and Rhodium runs:",
+"options": [
+"Nil, Nil, 10%, 10%, 15%, 25%, 50%",
+"Nil, Nil, Nil, 10%, 15%, 50%, 50%",
+"Nil, 10%, 10%, 15%, 25%, 50%, 50%",
+"10%, 10%, 15%, 15%, 25%, 50%, 50%"
+],
+"answer": 1,
+"explain": "The CSP grid gives the locker rental concession as Nil for Contractual Silver, Nil for Silver, Nil for Contractual Gold, 10% of applicable rate for Gold, 15% for Diamond, and 50% for both Platinum and Rhodium.",
+"why": [
+"Contractual Gold gets NIL, not 10%, and Platinum gets 50%, not 25%.",
+"Correct - Nil, Nil, Nil, 10%, 15%, 50%, 50%.",
+"Silver and Contractual Gold both get Nil in the CSP grid.",
+"The first three variants get no concession at all."
+],
+"trick": "CSP locker: the first three get nothing, Gold 10, Diamond 15, then 50-50 at the top.",
+"takeaway": "CSP LOCKER CONCESSION: Contractual Silver NIL, Silver NIL, Contractual Gold NIL, GOLD 10%, DIAMOND 15%, PLATINUM 50%, RHODIUM 50% of the applicable rate. Compare: CGSP and SGSP give NIL/NIL then 50% from Diamond upward (w.e.f. 01.01.2025); DSP/CAPSP/ICGSP give 10%/15%/25% for Gold/Diamond/Platinum.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q105",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "Debit card variants",
+"level": 4,
+"type": "match",
+"q": "Match the CSP account variant with the free international RuPay debit card issued:",
+"options": [
+"Diamond - RuPay Select Platinum Debit Card",
+"Platinum - RuPay Platinum Diamond Debit Card",
+"Diamond - RuPay Platinum Diamond Debit Card; Platinum - RuPay Select Platinum Debit Card; Rhodium - RuPay Select Rhodium Debit Card",
+"Rhodium - RuPay Platinum Silver Debit Card"
+],
+"answer": 2,
+"explain": "The CSP debit card row gives: Contractual Silver and Silver - Free, International RuPay Platinum Silver Debit Card; Contractual Gold and Gold - RuPay Platinum Gold Debit Card; Diamond - RuPay Platinum Diamond Debit Card; Platinum - RuPay Select Platinum Debit Card; Rhodium - RuPay Select Rhodium Debit Card, all subject to written consent of the customer.",
+"why": [
+"Diamond gets the RuPay PLATINUM Diamond card, not the Select Platinum card.",
+"Platinum gets the RuPay SELECT Platinum card, not the Platinum Diamond card.",
+"Correct - Diamond on Platinum base, Platinum and Rhodium on Select base.",
+"Rhodium gets the RuPay Select Rhodium card, the top of the range."
+],
+"trick": "PLATINUM base up to Diamond; SELECT base from the Platinum variant upward.",
+"takeaway": "CSP DEBIT CARDS (all free, international, subject to WRITTEN CONSENT, NO ISSUANCE or ANNUAL MAINTENANCE CHARGES, free ADD-ON CARD FOR SPOUSE for joint account holders): Contractual Silver/Silver - RUPAY PLATINUM SILVER; Contractual Gold/Gold - RUPAY PLATINUM GOLD; Diamond - RUPAY PLATINUM DIAMOND; Platinum - RUPAY SELECT PLATINUM; Rhodium - RUPAY SELECT RHODIUM.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q106",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "NEFT/RTGS charges",
+"level": 4,
+"type": "exception",
+"q": "Under CSP, NEFT/RTGS charges are waived through the online channel for all variants. For which variants are OFFLINE transactions also waived?",
+"options": [
+"All seven variants",
+"Gold, Diamond and Platinum only",
+"Silver, Gold and Diamond only",
+"Diamond, Platinum and Rhodium only"
+],
+"answer": 3,
+"explain": "The CSP table states NEFT/RTGS charges are 'Waived through online channel for all variants, Offline transactions waived for Diamond, Platinum, and Rhodium Variants'.",
+"why": [
+"Only the ONLINE waiver applies to all variants.",
+"Gold is not in the offline-waiver set; Rhodium is.",
+"Silver and Gold are excluded from the offline waiver.",
+"Correct - offline NEFT/RTGS is waived only for Diamond, Platinum and Rhodium."
+],
+"trick": "Online free for everyone; offline free only from Diamond upward.",
+"takeaway": "CSP NEFT/RTGS: WAIVED THROUGH ONLINE CHANNEL FOR ALL VARIANTS; OFFLINE transactions waived only for DIAMOND, PLATINUM and RHODIUM. Compare CGSP and RSP - 'Free, where transactions are originated through any channel'; SGSP - waived EXCEPT branch channel transactions by SILVER and GOLD variant holders.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q107",
+"ch": 25,
+"topic": "Salary Packages",
+"subtopic": "Auto sweep facility",
+"level": 3,
+"type": "numerical",
+"q": "The standard auto sweep facility under CSP, CGSP, SGSP and RSP (available only on the customer's request) operates with:",
+"options": [
+"Threshold Rs. 50,000; TDRs/STDRs created for a minimum of Rs. 15,000 and in multiples of Rs. 5,000 in any one instance",
+"Threshold Rs. 35,000; minimum Rs. 10,000 in multiples of Rs. 1,000",
+"Threshold Rs. 20,000; minimum Rs. 10,000 in multiples of Rs. 1,000",
+"Threshold Rs. 50,000; minimum Rs. 10,000 in multiples of Rs. 5,000"
+],
+"answer": 0,
+"explain": "CSP, CGSP, SGSP and RSP all state: 'Threshold Amount: Rs.50,000/-; TDRs/ STDRs to be created for a minimum amount of Rs,15,000/- (and in multiples of Rs.5,000/-) in any one instance', available only on the customer's request.",
+"why": [
+"Correct - threshold Rs. 50,000, minimum Rs. 15,000, multiples of Rs. 5,000.",
+"Rs. 35,000 / Rs. 10,000 / Rs. 1,000 is the SBI ROYALE auto sweep structure, not the standard one.",
+"Rs. 20,000 / Rs. 10,000 / Rs. 1,000 is the minor-account (Pehla Kadam) sweep, not a salary package.",
+"The minimum TDR/STDR amount is Rs. 15,000, not Rs. 10,000."
+],
+"trick": "Standard sweep 50-15-5; SBI ROYALE sweep 35-10-1.",
+"takeaway": "AUTO SWEEP (on customer's request only): STANDARD for CSP/CGSP/SGSP/RSP - THRESHOLD Rs. 50,000, TDRs/STDRs for a MINIMUM Rs. 15,000 in MULTIPLES OF Rs. 5,000 in any one instance. SBI ROYALE - THRESHOLD Rs. 35,000, minimum Rs. 10,000 in MULTIPLES OF Rs. 1,000.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q108",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "PAI cover ladder",
+"level": 4,
+"type": "sequence",
+"q": "The CSP Personal Accident Insurance (Death) cover across Contractual Silver / Silver / Contractual Gold / Gold / Diamond / Platinum / Rhodium is:",
+"options": [
+"Rs. 1 lac, 1 lac, 5 lac, 5 lac, 20 lac, 30 lac, 40 lac",
+"Rs. 1 lac, 1 lac, 10 lac, 10 lac, 20 lac, 30 lac, 40 lac",
+"Rs. 1 lac, 5 lac, 10 lac, 15 lac, 20 lac, 30 lac, 40 lac",
+"Rs. 10 lac for all variants"
+],
+"answer": 1,
+"explain": "The CSP complimentary insurance row gives PAI (Death) cover of Rs. 1 lac for Contractual Silver, Rs. 1 lac for Silver, Rs. 10 lac for Contractual Gold, Rs. 10 lac for Gold, Rs. 20 lac for Diamond, Rs. 30 lac for Platinum and Rs. 40 lac for Rhodium. The cover is available for active salary accounts even if the balance is zero and without any ATM/POS transaction, and terrorist attack is also covered.",
+"why": [
+"The Contractual Gold and Gold figure is Rs. 10 lac, not Rs. 5 lac.",
+"Correct - 1, 1, 10, 10, 20, 30, 40 lac.",
+"Silver carries Rs. 1 lac and Gold Rs. 10 lac, so this ladder is wrong.",
+"CSP PAI is tiered, not flat; Rs. 10 lakh flat is the debit-card PA and PTD cover under RSP."
+],
+"trick": "CSP PAI jumps 1-1-10-10-20-30-40.",
+"takeaway": "CSP PAI (DEATH): Contractual Silver Rs. 1 LAC, Silver Rs. 1 LAC, Contractual Gold Rs. 10 LAC, Gold Rs. 10 LAC, Diamond Rs. 20 LAC, Platinum Rs. 30 LAC, Rhodium Rs. 40 LAC - available for ACTIVE salary accounts EVEN IF BALANCE IS ZERO and WITHOUT ANY ATM/POS TRANSACTION, with TERRORIST ATTACK also covered.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q109",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "Air Accident Insurance",
+"level": 4,
+"type": "tricky",
+"q": "Under CSP, for which variants is the Air Accident Insurance (Death) cover 'Not Available'?",
+"options": [
+"Rhodium only",
+"Diamond and Platinum",
+"Contractual Gold and Gold",
+"Contractual Silver and Silver"
+],
+"answer": 3,
+"explain": "The CSP AAI row shows 'Not Available' for Contractual Silver and Silver, then Rs. 10 lac for Contractual Gold, Rs. 10 lac for Gold, Rs. 30 lac for Diamond, Rs. 60 lac for Platinum and Rs. 100 lac for Rhodium.",
+"why": [
+"Rhodium carries the highest AAI cover of Rs. 100 lac.",
+"Diamond carries Rs. 30 lac and Platinum Rs. 60 lac.",
+"Contractual Gold and Gold both carry Rs. 10 lac.",
+"Correct - AAI is Not Available for Contractual Silver and Silver."
+],
+"trick": "No air cover at the Silver level - AAI starts only at Gold with Rs. 10 lac.",
+"takeaway": "CSP AIR ACCIDENT INSURANCE (DEATH): Contractual Silver NOT AVAILABLE, Silver NOT AVAILABLE, Contractual Gold Rs. 10 LAC, Gold Rs. 10 LAC, Diamond Rs. 30 LAC, Platinum Rs. 60 LAC, Rhodium Rs. 100 LAC - valid only where death occurs on a journey by AIRLINE/AIRCRAFT and the ticket was bought by DEBIT TO THE SALARY PACKAGE (cheque/State Bank debit card/internet banking), or no ticket purchase was required (service/combat/chartered aircraft of Defence/Paramilitary/Police), or the ticket was provided by the department for official duty.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q110",
+"ch": 25,
+"topic": "Add-on Covers",
+"subtopic": "Medical add-ons",
+"level": 3,
+"type": "direct",
+"q": "Among the add-on covers applicable with the PAI (Death) cover, the maximum amounts for Cost of Plastic Surgery in Burn cases, Transportation of Imported Medicine and Air Ambulance are respectively:",
+"options": [
+"Rs. 5 lakh, Rs. 10 lakh and Rs. 5 lakh",
+"Rs. 10 lakh, Rs. 10 lakh and Rs. 5 lakh",
+"Rs. 10 lakh, Rs. 5 lakh and Rs. 10 lakh",
+"Rs. 8 lakh, Rs. 5 lakh and Rs. 10 lakh"
+],
+"answer": 2,
+"explain": "The add-on cover list (applicable with the PAI Death cover only if the PAI claim is found admissible) gives: Cost of Plastic Surgery in Burn cases maximum Rs. 10 Lakh, Transportation of Imported Medicine maximum Rs. 5 Lakh, Death in coma (more than 48 hours) after accident Rs. 5 lakh, and Air Ambulance maximum Rs. 10 Lakh.",
+"why": [
+"Plastic surgery is Rs. 10 lakh and imported medicine Rs. 5 lakh, so the figures are misplaced.",
+"Imported medicine is Rs. 5 lakh, not Rs. 10 lakh.",
+"Correct - plastic surgery Rs. 10 lakh, imported medicine Rs. 5 lakh, air ambulance Rs. 10 lakh.",
+"Rs. 8 lakh is the child higher education cover, not the plastic surgery cover."
+],
+"trick": "Surgery 10, Medicine 5, Air Ambulance 10 - the imported medicine is the cheap one.",
+"takeaway": "ADD-ON COVERS (only if the PAI DEATH claim is found admissible): PLASTIC SURGERY in burn cases max Rs. 10 LAKH, TRANSPORTATION OF IMPORTED MEDICINE max Rs. 5 LAKH, DEATH IN COMA (MORE THAN 48 HOURS) after accident Rs. 5 LAKH, AIR AMBULANCE max Rs. 10 LAKH.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q111",
+"ch": 25,
+"topic": "Add-on Covers",
+"subtopic": "Child Higher Education Cover",
+"level": 4,
+"type": "numerical",
+"q": "The Child Higher Education Cover (for Graduation) under the add-on covers is:",
+"options": [
+"25% of the entitled PAI cover for age 18-25 years, up to Rs. 8 lakh, and up to Rs. 10 lakh for a girl child",
+"20% of the entitled PAI cover for age 18-25 years, up to Rs. 10 lakh",
+"25% of the entitled PAI cover for any age, up to Rs. 5 lakh",
+"50% of the entitled PAI cover for age 18-21 years, up to Rs. 8 lakh"
+],
+"answer": 0,
+"explain": "The add-on list gives 'Child Higher Education Cover (for Graduation) age between 18-25 Year - 25% of entitled PAI cover: Up to Rs. 8 lakh (For Girl child up to Rs. 10 lakhs)'. For DSP/CAPSP/ICGSP PENSIONERS, however, it is limited to only one child up to Rs. 5 lakh.",
+"why": [
+"Correct - 25% of the entitled PAI cover, age 18-25, up to Rs. 8 lakh and Rs. 10 lakh for a girl child.",
+"20% of the entitled PAI cover is the GIRL CHILD COVER FOR MARRIAGE, not the education cover.",
+"The age band is 18-25 years, and Rs. 5 lakh for one child is the PENSIONER limit.",
+"The percentage is 25%, not 50%, and the band runs to 25 years."
+],
+"trick": "EDUCATION 25% (8 / 10 lakh), MARRIAGE 20% (10 lakh for two girls). Both run 18-25 years.",
+"takeaway": "CHILD HIGHER EDUCATION COVER (graduation, age 18-25): 25% OF ENTITLED PAI COVER, UP TO Rs. 8 LAKH (GIRL CHILD UP TO Rs. 10 LAKH). GIRL CHILD COVER FOR MARRIAGE (age 18-25): 20% OF ENTITLED PAI COVER, MAX Rs. 10 LAKH FOR TWO GIRL CHILDREN (Rs. 5 LAKH EACH) or Rs. 5 LAKH FOR ONE GIRL CHILD. For DSP/CAPSP/ICGSP PENSIONERS both are limited to ONLY ONE CHILD up to Rs. 5 LAKH.",
+"src": "pp. 400-426",
+"retest": {
+"q": "Under the DSP/CAPSP/ICGSP PENSIONER add-on covers, the Child Higher Education Cover is limited to:",
+"options": [
+"Two children up to Rs. 8 lakh each",
+"Only one child, maximum up to Rs. 5 lakh",
+"Only a girl child, up to Rs. 10 lakh",
+"It is not available to pensioners at all"
+],
+"answer": 1,
+"explain": "For pensioners the source states 'Child Higher Education Cover (for Graduation) age between 18-25 Year - 25% of entitled PAI cover: Only one child maximum up to Rs. 5 lakh.'"
+}
+},
+{
+"id": "c25-q112",
+"ch": 25,
+"topic": "Add-on Covers",
+"subtopic": "Logistics add-ons",
+"level": 3,
+"type": "direct",
+"q": "In the standard add-on cover list, Family Transportation, Repatriation of mortal remains and Ambulance charges each carry a maximum of:",
+"options": [
+"Rs. 20,000",
+"Rs. 50,000",
+"Rs. 15,000",
+"Rs. 1,00,000"
+],
+"answer": 1,
+"explain": "The standard add-on list gives 'Family Transportation (cost of travel incurred by immediate 2 family members to reach place of accident): Maximum Rs. 50,000', 'Repatriation of mortal remains: Maximum Rs. 50,000' and 'Ambulance charges: Maximum Rs. 50,000'. The CSP one-pager summary, however, shows the lower legacy figures of Rs. 20,000, Rs. 20,000 and Rs. 15,000.",
+"why": [
+"Rs. 20,000 is the family transportation and repatriation figure shown in the CSP one-pager summary, not the standard list.",
+"Correct - Rs. 50,000 each for family transportation, repatriation and ambulance charges.",
+"Rs. 15,000 is the ambulance figure in the CSP one-pager summary.",
+"No add-on in this list is capped at Rs. 1,00,000."
+],
+"trick": "Three fifties: transport, repatriation, ambulance - all Rs. 50,000, and family transportation covers exactly 2 immediate family members.",
+"takeaway": "STANDARD ADD-ON LOGISTICS COVERS: FAMILY TRANSPORTATION (travel of IMMEDIATE 2 FAMILY MEMBERS to the place of accident) max Rs. 50,000, REPATRIATION OF MORTAL REMAINS max Rs. 50,000, AMBULANCE CHARGES max Rs. 50,000. CSP one-pager legacy figures: Rs. 20,000 / Rs. 20,000 / Rs. 15,000.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q113",
+"ch": 25,
+"topic": "Add-on Covers",
+"subtopic": "Death on foreign soil",
+"level": 4,
+"type": "conceptual",
+"q": "The Additional Cover for death while performing duties on foreign soil, available for all Salary Packages, is Rs. 10 lakh. In the DSP/CAPSP/ICGSP list, how does it interact with the Additional PAI cover for death in action against anti-national activities?",
+"options": [
+"Both covers are payable together, giving Rs. 20 lakh",
+"The foreign soil cover is payable only if the action cover is not claimed within 48 hours",
+"Only the higher of the two is payable, and both are Rs. 10 lakh so it makes no difference",
+"The two covers are exclusive to each other and both will not be available together"
+],
+"answer": 3,
+"explain": "The DSP add-on list states for items (xi) Additional PAI cover for death in action against Anti National Activities/Terrorist/Naxalite/Ambush/Foreign enemy Rs. 10 lakh and (xii) Additional Cover for all Salary Packages, death while performing duties on foreign soil Rs. 10 lakh that 'Covers at Serial No (xi) or (xii) are exclusive to each other and both will not be available together'. The SBI Royale list repeats this for its items 11 and 12.",
+"why": [
+"The source expressly bars both being available together.",
+"No such 48-hour condition attaches; the 48-hour rule relates to death in coma.",
+"The source does not frame it as a higher-of rule; it states the two are exclusive to each other.",
+"Correct - the two covers are exclusive to each other and both will not be available together."
+],
+"trick": "Action cover OR foreign-soil cover - one or the other, never both.",
+"takeaway": "ADDITIONAL COVERS Rs. 10 LAKH EACH: (i) ADDITIONAL PAI for DEATH IN ACTION against ANTI-NATIONAL ACTIVITIES/TERRORIST/NAXALITE/AMBUSH/FOREIGN ENEMY, and (ii) DEATH WHILE PERFORMING DUTIES ON FOREIGN SOIL (available for ALL salary packages) - the two are EXCLUSIVE TO EACH OTHER and are NEVER AVAILABLE TOGETHER. The XPRESS CREDIT personal loan insurance cover for death in such action is also up to Rs. 10 LAKH.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q114",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "One-pager add-on figures",
+"level": 5,
+"type": "difference",
+"q": "In the CSP one-pager summary of add-on covers, which set of figures is shown?",
+"options": [
+"Death in coma Rs. 5 lac; Girl Child Marriage 20% max Rs. 10 lac; Ambulance Rs. 50,000",
+"Death in coma Rs. 2 lac; Girl Child Marriage 10% of entitled PAI cover max Rs. 5 lac; Ambulance charges max Rs. 15,000",
+"Death in coma Rs. 2 lac; Girl Child Marriage 25% max Rs. 8 lac; Ambulance Rs. 20,000",
+"Death in coma Rs. 10 lac; Girl Child Marriage 20% max Rs. 5 lac; Ambulance Rs. 15,000"
+],
+"answer": 1,
+"explain": "The CSP one-pager summary lists: Death in Coma (more than 48 hours) after accident maximum Rs. 2 lac; Child Higher Education Cover 25% of entitled PAI cover maximum Rs. 5 lac; Girl Child Cover for Marriage (age 18-25) 10% of entitled PAI Cover maximum Rs. 5 lac; Family Transportation maximum Rs. 20,000; Repatriation of mortal remains maximum Rs. 20,000; Ambulance charges maximum Rs. 15,000.",
+"why": [
+"Those are the figures in the detailed CSP/CGSP/SGSP add-on list, not the CSP one-pager.",
+"Correct - the CSP one-pager shows coma Rs. 2 lac, Girl Child Marriage at 10% capped at Rs. 5 lac, and ambulance charges of Rs. 15,000.",
+"The Girl Child Marriage percentage in the one-pager is 10%, not 25% (25% is the education cover).",
+"Death in coma is Rs. 2 lac in the one-pager, not Rs. 10 lac."
+],
+"trick": "The CSP one-pager is the stingy table: coma 2 lac, girl-marriage 10%, ambulance only 15,000.",
+"takeaway": "CSP ONE-PAGER ADD-ON FIGURES: plastic surgery max Rs. 10 LAC, imported medicine max Rs. 5 LAC, DEATH IN COMA (over 48 hours) max Rs. 2 LAC, air ambulance max Rs. 10 LAC, CHILD HIGHER EDUCATION 25% of entitled PAI max Rs. 5 LAC, GIRL CHILD MARRIAGE 10% of entitled PAI max Rs. 5 LAC, FAMILY TRANSPORTATION max Rs. 20,000, REPATRIATION max Rs. 20,000, AMBULANCE max Rs. 15,000.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q115",
+"ch": 25,
+"topic": "Corporate Salary Package",
+"subtopic": "Debit card insurance",
+"level": 4,
+"type": "numerical",
+"q": "On the CSP RuPay debit cards, the Personal Accident and Permanent Total Disability Insurance across Silver / Gold / Diamond / Platinum and Rhodium, and the Purchase Protection, are:",
+"options": [
+"Rs. 2 lac, 2 lac, 10 lac, 10 lac; Purchase Protection Rs. 2 lac",
+"Rs. 10 lac for all four; Purchase Protection Rs. 2 lac",
+"Rs. 2 lac, 10 lac, 10 lac, 20 lac; Purchase Protection Rs. 5 lac",
+"Rs. 1 lac, 2 lac, 10 lac, 10 lac; Purchase Protection Rs. 1 lac"
+],
+"answer": 0,
+"explain": "The CSP debit card features table gives Personal Accident & Permanent Total Disability Insurance of 2 lac (Silver), 2 lac (Gold), 10 lac (Diamond) and 10 lac (Platinum and Rhodium), with Purchase Protection of 2 lac. The Air Accident Insurance on the card is Not Available for Silver, 50 lac for Gold and Diamond, and 1 crore for Platinum and Rhodium.",
+"why": [
+"Correct - 2, 2, 10, 10 lac for PA and PTD, with Purchase Protection of Rs. 2 lac.",
+"A flat Rs. 10 lakh PA and PD cover across all four variants is the RSP new-age card position, not the CSP one.",
+"Gold carries Rs. 2 lac on the CSP card, and Purchase Protection is Rs. 2 lac.",
+"Silver carries Rs. 2 lac, not Rs. 1 lac."
+],
+"trick": "CSP card: 2-2-10-10 for PA/PTD; RSP card: flat 10 lakh for all four.",
+"takeaway": "CSP DEBIT CARD BENEFITS: PA and PTD insurance 2 LAC (Silver), 2 LAC (Gold), 10 LAC (Diamond), 10 LAC (Platinum and Rhodium); AIR ACCIDENT INSURANCE on the card - Silver NOT AVAILABLE, Gold and Diamond 50 LAC, Platinum and Rhodium 1 CRORE; PURCHASE PROTECTION 2 LAC; LOUNGE 1 free visit a quarter (Silver and Gold), 2 (Diamond), 3 (Platinum and Rhodium); HEALTH CHECKUP, GYM, SPA, GOLF and CAB AGGREGATOR only from the higher variants.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q116",
+"ch": 25,
+"topic": "Central Government Salary Package",
+"subtopic": "Product codes",
+"level": 4,
+"type": "direct",
+"q": "The CGSP product codes for Silver, Gold, Diamond, Platinum and Rhodium are:",
+"options": [
+"1029-1431 to 1029-1471",
+"10981431, 10981441, 10981451, 10981461 and 10981471",
+"10951431, 10951441, 10951451, 10951461 and 10951471",
+"10971511 to 10971551"
+],
+"answer": 1,
+"explain": "The CGSP table gives product codes 10981431 (Silver), 10981441 (Gold), 10981451 (Diamond), 10981461 (Platinum) and 10981471 (Rhodium). RSP uses the 1095 series and the SBI Royale variants are 10981481 (CGSP IAS) and 10971511 (PSP IPS).",
+"why": [
+"The 1029 series belongs to the Corporate Salary Package.",
+"Correct - the CGSP series runs 10981431 to 10981471.",
+"The 1095 series is the RAILWAY Salary Package.",
+"10971511 is the SBI ROYALE (PSP) product code for IPS officers."
+],
+"trick": "1029 = Corporate, 1098 = Central Govt, 1095 = Railway, 1097 = Police.",
+"takeaway": "PRODUCT CODE SERIES: CSP 1029-xxxx, CGSP 10981431/41/51/61/71 (Silver to Rhodium), RSP 10951431/41/51/61/71, SBI ROYALE 10981481 (CGSP - IAS) and 10971511 (PSP - IPS).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q117",
+"ch": 25,
+"topic": "Central Government Salary Package",
+"subtopic": "Locker concession",
+"level": 4,
+"type": "direct",
+"q": "Under CGSP, the 50% concession in annual locker rental for Diamond, Platinum and Rhodium is applicable with effect from:",
+"options": [
+"04.11.2024",
+"01.09.2024",
+"04.04.2025",
+"01.01.2025"
+],
+"answer": 3,
+"explain": "The CGSP table shows locker rental concession of Nil for Silver, Nil for Gold and 50% of applicable rate for Diamond, Platinum and Rhodium, marked 'Applicable w.e.f. 01.01.2025'. The SGSP table carries the identical date, while RSP's 50% concession is applicable w.e.f. 01.09.2024.",
+"why": [
+"04.11.2024 is the date on which the Easy Overdraft facility was withdrawn.",
+"01.09.2024 is the effective date of the RAILWAY Salary Package locker concession.",
+"04.04.2025 is the start of the insurance policy period (to 03.04.2026).",
+"Correct - the CGSP 50% locker concession applies w.e.f. 01.01.2025."
+],
+"trick": "Railways went first (01.09.2024); Central and State Govt followed on 01.01.2025.",
+"takeaway": "LOCKER CONCESSION DATES: RSP 50% w.e.f. 01.09.2024; CGSP 50% w.e.f. 01.01.2025; SGSP 50% w.e.f. 01.01.2025 - in each case NIL for SILVER and GOLD and 50% from DIAMOND upward. Easy Overdraft WITHDRAWN w.e.f. 04.11.2024 across packages.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q118",
+"ch": 25,
+"topic": "Central Government Salary Package",
+"subtopic": "GTL and top-up health",
+"level": 4,
+"type": "direct",
+"q": "Under CGSP, the Group Term Life (GTL) insurance cover and the Top-Up Health Insurance options are:",
+"options": [
+"GTL Rs. 20 lac; top-up of Rs. 15 lac / Rs. 30 lac with no deductible",
+"GTL Rs. 10 lac; top-up of Rs. 10 lac with Rs. 1 lac deductible only",
+"GTL Rs. 10 lac; top-up of Rs. 15 lac with a Rs. 2 lac deductible or Rs. 30 lac with a Rs. 3 lac deductible, as per the MoU with Bajaj GIC, cost borne by the customer and purchased voluntarily",
+"GTL Rs. 100 lac; top-up of Rs. 15 lac with a Rs. 3 lac deductible"
+],
+"answer": 2,
+"explain": "The CGSP table gives 'Group Term Life (GTL) insurance Cover - Rs. 10 lac (for all variants other than SBI Royale)' and Top-Up Health Insurance of 'Rs. 15 lac / with Rs. 2 lac deductible' and 'Rs. 30 lac / with Rs. 3 lac deductible' as per the extant terms of the MoU with Bajaj GIC, the cost to be borne by the customer and purchased voluntarily.",
+"why": [
+"Rs. 20 lac GTL belongs to SBI Royale, and the top-ups do carry deductibles.",
+"The top-up options are Rs. 15 lac and Rs. 30 lac with Rs. 2 lac and Rs. 3 lac deductibles.",
+"Correct - GTL Rs. 10 lac, top-ups of Rs. 15 lac / Rs. 2 lac deductible and Rs. 30 lac / Rs. 3 lac deductible under the Bajaj GIC MoU, voluntary and at the customer's cost.",
+"Rs. 100 lac is the CGSP PAI cover, not the GTL cover."
+],
+"trick": "GTL 10 lakh (20 lakh only for Royale); top-ups 15/2 and 30/3 with Bajaj GIC, paid by the customer.",
+"takeaway": "CGSP and RSP: GROUP TERM LIFE Rs. 10 LAC (Rs. 20 LAKH under SBI ROYALE); TOP-UP HEALTH INSURANCE Rs. 15 LAC with Rs. 2 LAC DEDUCTIBLE or Rs. 30 LAC with Rs. 3 LAC DEDUCTIBLE, as per the MoU with BAJAJ GIC, COST BORNE BY THE CUSTOMER and PURCHASED VOLUNTARILY.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q119",
+"ch": 25,
+"topic": "Central Government Salary Package",
+"subtopic": "Disability covers",
+"level": 4,
+"type": "difference",
+"q": "Under CGSP (all variants other than SBI Royale), the Permanent Total Disability and Permanent Partial Disability covers are:",
+"options": [
+"Up to Rs. 100 lac and up to Rs. 80 lac respectively",
+"Up to Rs. 100 lac and up to Rs. 100 lac respectively",
+"Up to Rs. 130 lac and up to Rs. 110 lac respectively",
+"Up to Rs. 80 lac and up to Rs. 100 lac respectively"
+],
+"answer": 0,
+"explain": "The CGSP table gives Permanent Total Disability Cover 'Up to Rs. 100 lac' and Permanent Partial Disability Cover 'Up to Rs. 80 lac', both for all variants other than SBI Royale. RSP carries the same 100/80 pair, while DSP/CAPSP/ICGSP serving personnel get Rs. 100 lakh for BOTH PTD and PPD.",
+"why": [
+"Correct - PTD up to Rs. 100 lac and PPD up to Rs. 80 lac under CGSP.",
+"100/100 is the DSP/CAPSP/ICGSP serving-personnel position, not CGSP.",
+"130/110 are the SBI ROYALE figures.",
+"The figures are reversed; PTD is the larger cover."
+],
+"trick": "CGSP and RSP: 100 / 80. Defence (serving): 100 / 100. Royale: 130 / 110.",
+"takeaway": "DISABILITY COVERS: CGSP and RSP - PTD up to Rs. 100 LAC, PPD up to Rs. 80 LAC (all variants other than SBI Royale); DSP/CAPSP/ICGSP SERVING - PTD up to Rs. 100 LAKH and PPD up to Rs. 100 LAKH; SBI ROYALE - PTD Rs. 130 LAKH and PPD Rs. 110 LAKH; DSP-AGNIVEER - PTD and PPD up to Rs. 100 LAKH each.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q120",
+"ch": 25,
+"topic": "State Government Salary Package",
+"subtopic": "Eligibility",
+"level": 3,
+"type": "eligibility",
+"q": "Who can avail of Salary Accounts under the State Government Salary Package (SGSP)?",
+"options": [
+"Only employees of State Governments",
+"Employees of State Govt. and Union Territories and permanent employees of Corporations/Boards etc. in States and Union Territories, including teachers and professors of aided schools, colleges and universities",
+"Employees of RBI, NABARD and Defence Civilians",
+"Employees of Indian Railways, Kolkata Metro and Konkan Railway Corporation"
+],
+"answer": 1,
+"explain": "The source states that 'Employees of State Govt. and Union Territories and permanent employee of Corporations/Boards, etc. in States in Union Territories, Including Teachers/Professors of aided School, Colleges, Universities, etc. can avail of Salary Accounts under State Government Salary Package (SGSP)'.",
+"why": [
+"The coverage extends well beyond State Government staff to UTs, corporations/boards and aided institutions' teachers.",
+"Correct - State Govt and UT employees, permanent employees of corporations/boards, and teachers/professors of aided schools, colleges and universities.",
+"RBI, NABARD and Defence Civilians are categorised under the CENTRAL Government Salary Package.",
+"Those railway bodies fall under the RAILWAY Salary Package."
+],
+"trick": "SGSP reaches the aided-institution teacher; CGSP catches RBI and NABARD.",
+"takeaway": "SGSP ELIGIBILITY: employees of STATE GOVERNMENTS and UNION TERRITORIES, PERMANENT employees of CORPORATIONS/BOARDS in States and UTs, INCLUDING TEACHERS/PROFESSORS of AIDED SCHOOLS, COLLEGES and UNIVERSITIES. CGSP covers Ministries and Departments of the Central Government plus RBI, NABARD, Defence Civilians and CGDA.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q121",
+"ch": 25,
+"topic": "State Government Salary Package",
+"subtopic": "PAI cover ladder",
+"level": 4,
+"type": "sequence",
+"q": "The SGSP Personal Accident Insurance (Death) cover across the four tiers shown runs:",
+"options": [
+"Rs. 5 lac, 5 lac, 15 lac, 20 lac",
+"Rs. 1 lac, 10 lac, 20 lac, 30 lac",
+"Rs. 1 lac, 5 lac, 20 lac, 30 lac",
+"Rs. 1 lac, 5 lac, 15 lac, 20 lac"
+],
+"answer": 3,
+"explain": "The SGSP insurance row gives PAI (Death) covers of Rs. 1 lac, Rs. 5 lac, Rs. 15 lac and Rs. 20 lac, available for active salary accounts even if the balance is zero and without any ATM/POS transaction, with terrorist attack also covered.",
+"why": [
+"Rs. 5 lac, 5 lac, 15 lac, 20 lac is the POLICE Salary Package PAI ladder.",
+"Rs. 10 lac and Rs. 30 lac are CSP figures, not SGSP ones.",
+"Rs. 20 lac is the top of the SGSP ladder, and the third tier is Rs. 15 lac.",
+"Correct - Rs. 1 lac, Rs. 5 lac, Rs. 15 lac and Rs. 20 lac."
+],
+"trick": "SGSP PAI 1-5-15-20; PSP PAI 5-5-15-20 - only the first tier differs.",
+"takeaway": "SGSP PAI (DEATH): Rs. 1 LAC, Rs. 5 LAC, Rs. 15 LAC, Rs. 20 LAC. PSP PAI (including PSP Home Guard): Rs. 5 LAKH, Rs. 5 LAKH, Rs. 15 LAKH, Rs. 20 LAKH. START-UP SALARY PACKAGE PAI: Rs. 20 LAKH (Platinum), Rs. 15 LAKH (Diamond), Rs. 5 LAKH (Gold), Rs. 1 LAKH (Silver).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q122",
+"ch": 25,
+"topic": "State Government Salary Package",
+"subtopic": "Air Accident Insurance",
+"level": 4,
+"type": "numerical",
+"q": "The SGSP Air Accident Insurance (Death) cover across the four tiers is:",
+"options": [
+"Not available for any SGSP variant",
+"Rs. 5 lac, 5 lac, 20 lac, 30 lac",
+"Not available for the first tier, then Rs. 5 lac, Rs. 20 lac and Rs. 30 lac",
+"Rs. 10 lac, 20 lac, 30 lac, 60 lac"
+],
+"answer": 2,
+"explain": "The SGSP AAI row shows a dash (not available) for the lowest tier, then Rs. 5 lac, Rs. 20 lac and Rs. 30 lac. The Police Salary Package one-pager shows the identical AAI pattern of '-', Rs. 5 Lakh, Rs. 20 Lakh and Rs. 30 Lakh.",
+"why": [
+"AAI is available from the second tier upward under SGSP.",
+"The lowest tier carries no AAI cover at all.",
+"Correct - no cover for the lowest tier, then Rs. 5 lac, Rs. 20 lac and Rs. 30 lac.",
+"Rs. 10/30/60 lac are CSP AAI figures, not SGSP ones."
+],
+"trick": "SGSP and PSP share the air ladder: nil, 5, 20, 30 lakh.",
+"takeaway": "SGSP AIR ACCIDENT INSURANCE: NOT AVAILABLE for the lowest tier, then Rs. 5 LAC, Rs. 20 LAC and Rs. 30 LAC. POLICE SALARY PACKAGE AAI: '-', Rs. 5 LAKH, Rs. 20 LAKH and Rs. 30 LAKH. START-UP SALARY PACKAGE AAI: Rs. 30 LAKH for PLATINUM and NIL for Diamond, Gold and Silver.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q123",
+"ch": 25,
+"topic": "Salary Packages",
+"subtopic": "ATM transaction entitlement",
+"level": 4,
+"type": "difference",
+"q": "Which packages give UNLIMITED free transactions at ANY bank's ATM in India, as against unlimited free on SBI ATMs plus only 10 free per month at other banks' and white-labelled ATMs?",
+"options": [
+"CSP and SGSP give unlimited at any bank's ATM; CGSP, RSP and DSP/CAPSP/ICGSP give unlimited on SBI ATMs plus 10 free per month elsewhere",
+"All packages give unlimited free transactions at any bank's ATM",
+"Only DSP gives unlimited at any bank's ATM",
+"CGSP and RSP give unlimited at any bank's ATM; CSP and SGSP give only 10 free per month"
+],
+"answer": 0,
+"explain": "CSP states 'Unlimited number of free transactions at any Bank's ATM in India' and SGSP states the same. CGSP, RSP and the DSP/CAPSP/ICGSP tables state 'Unlimited number of free transactions on SBI Network ATMs' plus 'Total 10 free transactions (including financial and non-financial) per month, at other bank's ATM network and white labelled ATM Networks'. SBI Royale and E.V.A. also follow the SBI-unlimited-plus-10 pattern.",
+"why": [
+"Correct - CSP and SGSP are unlimited at any bank's ATM, while CGSP, RSP and the Defence/CAPF/Coast Guard packages cap other-bank use at 10 free per month.",
+"The entitlement differs by package, so this is wrong.",
+"DSP caps other-bank transactions at 10 free per month.",
+"The grouping is reversed."
+],
+"trick": "Corporate and State Govt roam free anywhere; Central Govt, Railways and the uniformed packages get 10 outside SBI.",
+"takeaway": "ATM ENTITLEMENT: CSP and SGSP - UNLIMITED FREE at ANY BANK'S ATM IN INDIA; CGSP, RSP, DSP/CAPSP/ICGSP, SBI ROYALE and SBI E.V.A. - UNLIMITED FREE on SBI NETWORK ATMs plus TOTAL 10 FREE TRANSACTIONS PER MONTH (financial and non-financial) at OTHER BANKS' and WHITE LABELLED ATM networks.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q124",
+"ch": 25,
+"topic": "Railway Salary Package",
+"subtopic": "Target group",
+"level": 4,
+"type": "exception",
+"q": "Which organisations are EXCLUDED from the Railway Salary Package, and how are their employees classified?",
+"options": [
+"Konkan Railway Corporation and Kolkata Metro; classified under SGSP",
+"Mumbai Metro, Delhi Metro Rail Corporation Ltd. and Bangalore Metro Rail Corporation; employees of all other Metro Rail Corporations and DFCCL are classified under the Corporate Salary Package",
+"Indian Railways workshops only; classified under CGSP",
+"Railway Protection Force; classified under the Police Salary Package"
+],
+"answer": 1,
+"explain": "The source states that employees of Indian Railways, Kolkata Metro and Konkan Railway Corporation are eligible under RSP, with '(Mumbai Metro, Delhi Metro Rail Corporation Ltd. & Bangalore Metro Rail Corporation EXCLUDED)', and that 'Employees of all other Metro Rail Corporations and DFCCL will be classified under Corporate Salary Package (CSP) as per eligibility, accordingly existing accounts of all such employees to be converted to CSP'.",
+"why": [
+"Konkan Railway Corporation and Kolkata Metro are ELIGIBLE under RSP, not excluded.",
+"Correct - Mumbai Metro, DMRC and Bangalore Metro Rail Corporation are excluded, and other Metro Rail Corporations and DFCCL go to CSP.",
+"Indian Railways employees are the core RSP target group.",
+"RPF is covered under the CENTRAL ARMED POLICE Salary Package, with variants as per equivalent CAPF rank."
+],
+"trick": "Only Kolkata Metro and Konkan ride the Railway package; Mumbai, Delhi and Bangalore Metros plus DFCCL go Corporate.",
+"takeaway": "RSP TARGET GROUP: employees of INDIAN RAILWAYS, KOLKATA METRO RAIL CORPORATION and KONKAN RAILWAY CORPORATION. EXCLUDED: MUMBAI METRO, DELHI METRO RAIL CORPORATION LTD. and BANGALORE METRO RAIL CORPORATION - employees of ALL OTHER METRO RAIL CORPORATIONS and DFCCL are classified under the CORPORATE SALARY PACKAGE and existing accounts are to be converted to CSP.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q125",
+"ch": 25,
+"topic": "Railway Salary Package",
+"subtopic": "Insurance covers",
+"level": 4,
+"type": "numerical",
+"q": "Under the Railway Salary Package, the PAI (Death) cover and the Air Accident Insurance (Death) cover are:",
+"options": [
+"Rs. 20 lac and Rs. 30 lac",
+"Rs. 130 lac and Rs. 190 lac",
+"Rs. 50 lac and Rs. 100 lac",
+"Rs. 100 lac and Rs. 160 lac"
+],
+"answer": 3,
+"explain": "The RSP table gives PAI (Death) cover of Rs. 100 lac, available for active salary accounts even if the balance is zero and without any ATM/POS transaction with terrorist attack covered, and Air Accident Insurance (Death) cover of Rs. 160 lac, with PTD up to Rs. 100 lakh and PPD up to Rs. 80 lakh. CGSP carries exactly the same 100/160 pair.",
+"why": [
+"Rs. 20 lac / Rs. 30 lac are top-tier SGSP figures.",
+"Rs. 130 lac / Rs. 190 lac are the SBI ROYALE figures for IAS and IPS officers.",
+"Rs. 50 lakh is the DSP/CAPSP/ICGSP PENSIONER PAI cover.",
+"Correct - RSP gives PAI Rs. 100 lac and AAI Rs. 160 lac."
+],
+"trick": "Central Govt and Railways share 100 / 160; Royale is 130 / 190; Defence serving is 100 / 150.",
+"takeaway": "PAI / AAI PAIRS: CGSP Rs. 100 LAC / Rs. 160 LAC; RSP Rs. 100 LAC / Rs. 160 LAC; DSP-CAPSP-ICGSP SERVING Rs. 100 LAKH / Rs. 150 LAKH (Rs. 1.50 CRORE); DSP/CAPSP/ICGSP PENSIONER Rs. 50 LAKH; SBI ROYALE Rs. 130 LAKH / Rs. 190 LAKH; DSP-AGNIVEER Rs. 100 LAKH / Rs. 150 LAKH.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q126",
+"ch": 25,
+"topic": "Railway Salary Package",
+"subtopic": "New age RuPay card codes",
+"level": 5,
+"type": "match",
+"q": "In the RSP new age RuPay debit card table, the CBS card product code for the PLATINUM account variant is:",
+"options": [
+"RSP",
+"RSD",
+"RST",
+"RRS"
+],
+"answer": 2,
+"explain": "Table A gives the RuPay card products in CBS as RSS (Silver), RSG (Gold), RSD (Diamond), RST (Platinum) and RRS (Rhodium). The trap noted in the source is that the code for the Platinum variant is RST, NOT RSP. Note also that Silver, Gold and Diamond account variants carry a PLATINUM card while Platinum and Rhodium variants carry a SELECT card.",
+"why": [
+"RSP is the trap answer; the source warns the Platinum variant code is RST, not RSP.",
+"RSD is the DIAMOND variant code.",
+"Correct - the Platinum account variant carries card product code RST (RUPAY JCB SELECT - RSP PLATINUM_DI).",
+"RRS is the RHODIUM variant code."
+],
+"trick": "RSS-RSG-RSD then RST and RRS. The Platinum code is RST - never RSP.",
+"takeaway": "RSP NEW AGE RUPAY CARD CODES: SILVER RSS, GOLD RSG, DIAMOND RSD, PLATINUM RST, RHODIUM RRS - all INTERNATIONAL. Account variants SILVER/GOLD/DIAMOND carry a RUPAY JCB PLATINUM card; PLATINUM/RHODIUM carry a RUPAY JCB SELECT card.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q127",
+"ch": 25,
+"topic": "Railway Salary Package",
+"subtopic": "Card benefits exception",
+"level": 5,
+"type": "exception",
+"q": "In the RSP new age RuPay debit card benefits table, which is the ONE benefit that Silver, Gold and Diamond variants receive but Platinum and Rhodium do NOT?",
+"options": [
+"The Amazon Offer of Rs. 100 every Friday, once in a month",
+"The Swiggy Offer of Rs. 100 every Friday, once in a month",
+"Purchase Protection of Rs. 2 lakh",
+"24x7 Concierge service"
+],
+"answer": 0,
+"explain": "The source expressly flags that the Amazon Offer (Rs. 100 every Friday - once in month) is available to Silver, Gold and Diamond but is marked 'NA' for Platinum and Rhodium, making it the only benefit where the lower variants get something the top variants do not. Every other benefit improves or stays equal as the variant rises.",
+"why": [
+"Correct - the Amazon Offer is the single benefit that Platinum and Rhodium do not get.",
+"The Swiggy Offer is NA for Silver but available to Gold, Diamond and Platinum/Rhodium.",
+"Purchase Protection of Rs. 2 lakh is NA for Silver and available to Gold, Diamond and Platinum/Rhodium.",
+"Concierge service is available across all variants, 24x7."
+],
+"trick": "Go up the ladder and you lose only one thing - the Amazon Friday offer.",
+"takeaway": "RSP CARD BENEFITS: AMAZON OFFER (Rs. 100 every Friday, once in a month) available to SILVER, GOLD and DIAMOND but NOT AVAILABLE to PLATINUM and RHODIUM - the only benefit that falls away at the top. SILVER otherwise gets only: domestic LOUNGE 1 free visit a quarter, PA and PD insurance Rs. 10 LAKH, the Amazon Offer and CONCIERGE; everything else is NA. PA and PD insurance is a FLAT Rs. 10 LAKH for all four variants with the 45-DAY PoS condition.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q128",
+"ch": 25,
+"topic": "Railway Salary Package",
+"subtopic": "Lounge access",
+"level": 4,
+"type": "numerical",
+"q": "In the RSP card benefits table, the domestic lounge ladder across Silver / Gold / Diamond / Platinum and Rhodium, and the international lounge entitlement, are:",
+"options": [
+"1 / 2 / 3 / 4 free visits a quarter; international 3 free visits a quarter for all",
+"1 / 1 / 2 / 3 free visits a quarter; international 3 free visits a YEAR, only for Platinum and Rhodium",
+"2 / 2 / 3 / 3 free visits a quarter; international 1 free visit a year for all",
+"1 / 1 / 1 / 3 free visits a year; international not available at all"
+],
+"answer": 1,
+"explain": "The table gives domestic lounge access of 1 free visit a quarter (Silver), 1 free visit a quarter (Gold), 2 free visits a quarter (Diamond) and 3 free domestic visits a quarter (Platinum and Rhodium), with Lounge - International marked NA for Silver, Gold and Diamond and '3 free international visits a year' for Platinum and Rhodium.",
+"why": [
+"Gold gets 1 visit a quarter, not 2, and the international entitlement is per year.",
+"Correct - 1/1/2/3 domestic per quarter, with 3 free international visits a YEAR only for Platinum and Rhodium.",
+"Silver and Gold get 1 visit a quarter each and international access is confined to Platinum and Rhodium.",
+"International lounge access IS available, to Platinum and Rhodium."
+],
+"trick": "Domestic lounge 1-1-2-3 per QUARTER; international 3 per YEAR, top two variants only.",
+"takeaway": "RSP LOUNGE: DOMESTIC 1 free visit a QUARTER (Silver), 1 (Gold), 2 (Diamond), 3 (Platinum and Rhodium); INTERNATIONAL - NA for Silver/Gold/Diamond and 3 FREE VISITS A YEAR for PLATINUM and RHODIUM. SBI ROYALE: 3 free DOMESTIC visits PER QUARTER and 3 free INTERNATIONAL visits PER YEAR. SBI E.V.A.: Silver 1 free visit PER YEAR; Diamond and above 3 free domestic a quarter and 1 free international a quarter.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q129",
+"ch": 25,
+"topic": "Salary Packages",
+"subtopic": "Insurance policy period",
+"level": 3,
+"type": "direct",
+"q": "The complimentary insurance cover under the salary packages is stated to be available for which period, with continuation thereafter subject to review or renewal?",
+"options": [
+"01.04.2025 to 31.03.2026",
+"01.01.2025 to 31.12.2025",
+"04.11.2024 to 03.11.2025",
+"04.04.2025 to 03.04.2026"
+],
+"answer": 3,
+"explain": "The footnote repeated under RSP, DSP, CAPSP, ICGSP, the pensioner tables and SUSP states: 'Insurance cover available from 04.04.2025 to 03.04.2026 and continuation thereafter will be subject to review / renewal. Terms and Conditions apply.' For Agniveers the Personal Accidental Insurance cover is currently available from 04.11.25 till 03.04.2026.",
+"why": [
+"The financial-year dates are not the policy dates used in the source.",
+"The calendar-year dates match the CGSP/SGSP locker concession date, not the insurance period.",
+"04.11.2024 is the date the Easy Overdraft was withdrawn.",
+"Correct - the insurance cover runs from 04.04.2025 to 03.04.2026, subject to review/renewal thereafter."
+],
+"trick": "Policy year runs 4 April to 3 April; the Agniveer PAI cover starts later, on 04.11.25.",
+"takeaway": "INSURANCE POLICY PERIOD: 04.04.2025 TO 03.04.2026, continuation subject to REVIEW/RENEWAL; DSP-AGNIVEER PAI cover currently 04.11.25 TILL 03.04.2026. RSP GTL is available per e-circular NBG/PB/C^ITU-SP/9/2025-26 DATED 26.05.2025. Claims go DIRECTLY to the insurance company and the BANK IS NOT A PARTY to claim settlement.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q130",
+"ch": 25,
+"topic": "Central Armed Police Salary Package",
+"subtopic": "Eligible forces",
+"level": 4,
+"type": "exception",
+"q": "Which of the following is NOT among the Central Armed Police Forces listed as eligible for CAPSP?",
+"options": [
+"Sashastra Seema Bal (SSB)",
+"Railway Protection Special Force (RPSF)",
+"Government Railway Police (GRP)",
+"National Security Guard (NSG)"
+],
+"answer": 2,
+"explain": "The CAPSP list comprises CRPF, BSF, CISF, SSB, ITBP, NSG, RPF and RPSF. Government Railway Police (GRP) is expressly listed under the POLICE SALARY PACKAGE as part of the State Police Force.",
+"why": [
+"SSB is listed among the eligible CAPFs.",
+"RPSF is listed among the eligible CAPFs.",
+"Correct - GRP is part of the State Police Force and is covered under the Police Salary Package, not CAPSP.",
+"NSG is listed among the eligible CAPFs."
+],
+"trick": "CAPSP = CRPF, BSF, CISF, SSB, ITBP, NSG, RPF, RPSF. The GRP is State police - it belongs to PSP.",
+"takeaway": "CAPSP FORCES: CRPF, BSF, CISF, SSB, ITBP, NSG, RPF and RPSF - for RPF the variants are categorised as per the EQUIVALENT RANK IN CENTRAL ARMED POLICE FORCES. PSP covers CENTRAL POLICE ORGANISATIONS OTHER THAN CAPFs AND RPF, CIVIL POLICE, ARMED POLICE and RESERVE POLICE of all STATES, police forces of UNION TERRITORIES under Central Government control, and the GOVERNMENT RAILWAY POLICE (GRP), which is part of the State Police Force.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q131",
+"ch": 25,
+"topic": "Pension Variants",
+"subtopic": "Excluded benefits",
+"level": 4,
+"type": "exception",
+"q": "Retired personnel who open or convert accounts into CAPSP-Pension or ICGSP-Pension are eligible for all the listed benefits EXCEPT:",
+"options": [
+"Insurance, Overdraft and Xpress Credit",
+"Locker concession, free drafts and free NEFT/RTGS",
+"Debit card issuance and auto sweep",
+"Free standing instructions and multi-city cheques"
+],
+"answer": 0,
+"explain": "Both the CAPSP and ICGSP sections state that 'Retired Personnels can also open / convert their accounts in CAPSP - Pension and will be eligible for all benefits mentioned below except Insurance, Overdraft and Xpress Credit'. Pensioners do, however, get their own PAI (Death) cover of Rs. 50 Lakhs under the separate pensioner table.",
+"why": [
+"Correct - Insurance, Overdraft and Xpress Credit are the three excluded benefits.",
+"Locker concession, free drafts and free RTGS/NEFT are all retained by pensioners.",
+"Debit card issuance and auto sweep on request are available to pensioners.",
+"Free standing instructions within SBI and 25 free multi-city cheque leaves a month are retained."
+],
+"trick": "Pension accounts lose the three big-money items: Insurance, Overdraft, Xpress Credit.",
+"takeaway": "PENSION VARIANTS (CAPSP-Pension, ICGSP-Pension, DSP-Pension): all listed benefits EXCEPT INSURANCE, OVERDRAFT and XPRESS CREDIT; the separate pensioner table still gives PAI (DEATH) COVER Rs. 50 LAKHS with add-ons limited to ONE CHILD up to Rs. 5 LAKH for education and ONE GIRL CHILD up to Rs. 5 LAKH for marriage; PENSION LOAN processing fee 100% WAIVED w.e.f. 01.07.2023.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q132",
+"ch": 25,
+"topic": "Uniformed Salary Packages",
+"subtopic": "Variant structure",
+"level": 3,
+"type": "conceptual",
+"q": "CAPSP, ICGSP and DSP are available in three variants. How are personnel categorised across them?",
+"options": [
+"Silver, Gold and Diamond, categorised on net monthly salary",
+"Gold, Diamond and Platinum, categorised on the rank of the personnel - Personnel Below Officer Rank under Gold and Officers under Diamond and Platinum",
+"Gold, Platinum and Rhodium, categorised on length of service",
+"Silver, Diamond and Platinum, categorised on the force to which the person belongs"
+],
+"answer": 1,
+"explain": "CAPSP is 'Available in three variants, namely Gold, Diamond and Platinum categorised on the rank of the personnel'. ICGSP is available in 'Gold, Diamond and Platinum depending upon the rank of personnel. Gold is for PBORs, Diamond and Platinum for Officers'. DSP states 'Personnel Below Officer Rank (PBOR) are categorised under Gold Variant; Officers are categorised under Diamond and Platinum variants'.",
+"why": [
+"There is no Silver variant in these packages, and categorisation is by rank, not salary.",
+"Correct - Gold, Diamond and Platinum by RANK, with PBORs in Gold and Officers in Diamond and Platinum.",
+"There is no Rhodium variant in these packages and service length is not the criterion.",
+"The variants are Gold, Diamond and Platinum and the criterion is rank, not force."
+],
+"trick": "Uniformed packages go by RANK not salary: PBOR = Gold, Officers = Diamond/Platinum.",
+"takeaway": "CAPSP / ICGSP / DSP: THREE VARIANTS - GOLD, DIAMOND, PLATINUM, categorised on RANK. PBOR = GOLD; OFFICERS = DIAMOND and PLATINUM. CAPSP Diamond = DEPUTY COMMANDANT and ASSISTANT COMMANDANT; CAPSP Platinum = COMMANDANT, SECOND-IN-COMMAND, DG, SPECIAL DG, ADDITIONAL DG, IG and DIG. DSP-Army Diamond = LIEUTENANT, CAPTAIN, MAJOR; Platinum = LT COLONEL to GENERAL. DSP-Air Force Diamond = FLYING OFFICER, FLIGHT LIEUTENANT, SQUADRON LEADER.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q133",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Navy ranks",
+"level": 4,
+"type": "match",
+"q": "Under DSP-Navy, which ranks fall in the DIAMOND variant?",
+"options": [
+"Commander, Captain, Commodore, Rear Admiral, Vice Admiral and Admiral",
+"Sea II, Sea I, Leading Seaman and Petty Officer",
+"Master Chief Petty Officer-II and Master Chief Petty Officer-I",
+"Sub Lieutenant, Lieutenant and Lieutenant Commander"
+],
+"answer": 3,
+"explain": "DSP-Navy gives Gold for Sea II, Sea I, Leading Seaman, Petty Officer, Chief Petty Officer, Master Chief Petty Officer-II and Master Chief Petty Officer-I; Diamond for Sub Lieutenant, Lieutenant and Lieutenant Commander; and Platinum for Commander, Captain, Commodore, Rear Admiral, Vice Admiral and Admiral.",
+"why": [
+"Those are the PLATINUM variant ranks in DSP-Navy.",
+"Those are GOLD variant (PBOR) ranks.",
+"Both Master Chief Petty Officer ranks sit in the GOLD variant.",
+"Correct - Sub Lieutenant, Lieutenant and Lieutenant Commander form the Diamond variant."
+],
+"trick": "Navy Diamond stops at Lieutenant Commander; Commander and above are Platinum.",
+"takeaway": "DSP-NAVY: GOLD - SEA II, SEA I, LEADING SEAMAN, PETTY OFFICER, CHIEF PETTY OFFICER, MASTER CHIEF PETTY OFFICER-II and -I; DIAMOND - SUB LIEUTENANT, LIEUTENANT, LIEUTENANT COMMANDER; PLATINUM - COMMANDER, CAPTAIN, COMMODORE, REAR ADMIRAL, VICE ADMIRAL, ADMIRAL.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q134",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Minor sailors",
+"level": 4,
+"type": "situation",
+"q": "A sailor joins the Indian Navy before attaining majority. How is his DSP account opened?",
+"options": [
+"It cannot be opened until he attains majority",
+"It is opened as a Pehli Udaan minor account and converted later",
+"It is opened without insurance and overdraft facility",
+"It is opened with full benefits, the guardian signing on his behalf"
+],
+"answer": 2,
+"explain": "The source notes under DSP-Navy: 'DSP Accounts of Sailors joining Navy before they attain majority, will be opened without Insurance and Overdraft facility'.",
+"why": [
+"The account IS opened; only two facilities are withheld.",
+"The source prescribes a DSP account, not a minor savings product.",
+"Correct - the account is opened without insurance and overdraft facility.",
+"Insurance and overdraft are expressly withheld, so full benefits are not given."
+],
+"trick": "Under-age sailor: account yes, insurance and OD no.",
+"takeaway": "DSP-NAVY SPECIAL RULE: DSP accounts of SAILORS JOINING THE NAVY BEFORE ATTAINING MAJORITY are opened WITHOUT INSURANCE and WITHOUT OVERDRAFT facility. Compare the pension variants, which lose INSURANCE, OVERDRAFT and XPRESS CREDIT.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q135",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Rashtriya Rifles",
+"level": 3,
+"type": "conceptual",
+"q": "How are the accounts of Rashtriya Rifles personnel classified?",
+"options": [
+"Personnel of Rashtriya Rifles are on deputation from the Indian Army and are therefore covered under DSP-Army, with accounts classified as per ranks in the Indian Army",
+"They are covered under CAPSP as an eighth Central Armed Police Force",
+"They form a standalone DSP-Rashtriya Rifles variant with its own rank table",
+"They are covered under the Police Salary Package"
+],
+"answer": 0,
+"explain": "The source states under DSP-Rashtriya Rifles: 'Personnel in Rashtriya Rifles are on deputation from Indian Army and hence covered under DSP Army. Accounts are classified as per Ranks in Indian Army.' A similar deputation note appears for Assam Rifles Platinum-level personnel, who are deputed from the Indian Army and are offered DSP-Army.",
+"why": [
+"Correct - on deputation from the Indian Army, hence DSP-Army with Indian Army ranks.",
+"Rashtriya Rifles is not in the CAPSP list of forces.",
+"DSP-Rashtriya Rifles is listed as a sub-package but its rank classification follows the Indian Army under DSP-Army.",
+"Rashtriya Rifles is a Defence, not a Police, package."
+],
+"trick": "On deputation from the Army, so you bank as the Army.",
+"takeaway": "DSP SUB-PACKAGES: DSP-ARMY, DSP-NAVY, DSP-AIR FORCE, DSP-GREF/BRO, DSP-ASSAM RIFLES, DSP-RASHTRIYA RIFLES and DSP-AGNIVEER. RASHTRIYA RIFLES personnel are ON DEPUTATION FROM THE INDIAN ARMY and are COVERED UNDER DSP-ARMY with accounts classified AS PER INDIAN ARMY RANKS; ASSAM RIFLES PLATINUM-level personnel (Commandant, Second-In-Command) are also deputed from the Indian Army and are offered DSP-Army.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q136",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Locker and cheque benefits",
+"level": 3,
+"type": "direct",
+"q": "For DSP, CAPSP and ICGSP serving personnel, the concession in annual locker rent for Gold, Diamond and Platinum and the multi-city cheque entitlement are:",
+"options": [
+"Nil, 15% and 50%; 25 cheque leaves free per year",
+"10%, 15% and 25%; 25 cheque leaves free per month",
+"10%, 25% and 50%; 10 cheque leaves free per month",
+"15%, 25% and 50%; unlimited free cheque leaves"
+],
+"answer": 1,
+"explain": "The DSP/CAPSP/ICGSP table gives concession in annual locker rent of 10% of applicable rate (Gold), 15% (Diamond) and 25% (Platinum), with Multi City Cheques at 'Issuance of 25 cheque leaves free per month', RTGS/NEFT unlimited free, and drafts free with no restriction on number or amount if issued through the salary package account.",
+"why": [
+"Gold does receive a 10% concession and the cheque entitlement is per month.",
+"Correct - 10% / 15% / 25% locker concession and 25 free cheque leaves per month.",
+"The Diamond concession is 15% and Platinum 25%, and 25 leaves are free each month.",
+"Gold gets 10%, not 15%, and the free cheque entitlement is capped at 25 leaves a month."
+],
+"trick": "Uniformed locker ladder 10-15-25; 25 free leaves every month.",
+"takeaway": "DSP/CAPSP/ICGSP (SERVING and PENSIONER): MIN BALANCE NIL, passbook with FREE UPDATION, AUTO SWEEP on request, GOLD gets an INTERNATIONAL GOLD DEBIT CARD while DIAMOND and PLATINUM get an INTERNATIONAL PLATINUM DEBIT CARD (free issue, NO AMC, free add-on card for joint holder), LOCKER CONCESSION 10% / 15% / 25%, 25 FREE MULTI CITY CHEQUE LEAVES PER MONTH, FREE standing instructions, RTGS/NEFT UNLIMITED FREE, DRAFTS FREE with no restriction on number or amount.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q137",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "SBI Rishtey under DSP",
+"level": 3,
+"type": "eligibility",
+"q": "Under the Defence Salary Package family savings account (SBI Rishtey), who is eligible, how many accounts may be opened, and what accidental cover applies?",
+"options": [
+"Only spouse and children; maximum 2 accounts; Rs. 10 lakh cover",
+"Spouse, children, parents and siblings; maximum 6 accounts; Rs. 1 lakh cover",
+"Spouse, children, parents and siblings; maximum 4 accounts; Rs. 5 lakh Personal Accidental (Death) Insurance cover, except minors",
+"Any relative; unlimited accounts; Rs. 5 lakh cover including minors"
+],
+"answer": 2,
+"explain": "The DSP table states 'Spouse, Children, Parents and Sibling are eligible to open SBI Rishtey - Family Savings Bank Account. Maximum 4 accounts may be opened under this facility', with benefits of zero balance, free debit card issuance and AMC, unlimited free transactions at any bank's ATM in India, free DD issuance, auto sweep on request, 10% concession in annual locker rent and 'Rs. 5 lakh Personal Accidental (Death) Insurance cover (Except minors)'.",
+"why": [
+"Parents and siblings are also eligible and the cap is 4 accounts.",
+"The cap is 4 accounts and the cover is Rs. 5 lakh.",
+"Correct - spouse, children, parents and siblings, maximum 4 accounts, Rs. 5 lakh PAI (death) cover excluding minors.",
+"The eligible relatives are specified and minors are expressly excluded from the cover."
+],
+"trick": "Rishtey = 4 accounts, Rs. 5 lakh each, minors excluded from the cover.",
+"takeaway": "SBI RISHTEY UNDER DSP: SPOUSE, CHILDREN, PARENTS and SIBLINGS, MAXIMUM 4 ACCOUNTS; benefits - ZERO BALANCE, FREE debit card issue and AMC, UNLIMITED free transactions at ANY BANK'S ATM in India, FREE DD issuance, AUTO SWEEP on request, 10% LOCKER RENT concession and Rs. 5 LAKH PAI (DEATH) COVER EXCEPT MINORS. Under SBI ROYALE, Rishtey covers UP TO 4 FAMILY MEMBERS at Rs. 5 LAKH each (5 x 4 = Rs. 20 LAKH) with 25 FREE CHEQUE LEAVES PER MONTH.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q138",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Serving personnel covers",
+"level": 4,
+"type": "numerical",
+"q": "For DSP, CAPSP and ICGSP SERVING personnel, the PAI (Death), Permanent Total Disability, Permanent Partial Disability and Air Accidental Insurance covers are:",
+"options": [
+"Rs. 50 lakh, Rs. 50 lakh, Rs. 50 lakh and Rs. 100 lakh",
+"Rs. 100 lakh, Rs. 100 lakh, Rs. 80 lakh and Rs. 160 lakh",
+"Rs. 100 lakh, up to Rs. 100 lakh, up to Rs. 100 lakh and Rs. 1.50 crore",
+"Rs. 130 lakh, Rs. 130 lakh, Rs. 110 lakh and Rs. 190 lakh"
+],
+"answer": 2,
+"explain": "The DSP/CAPSP/ICGSP serving-personnel table gives PAI (Death) Rs. 100 Lakhs, Permanent Total Disability up to Rs. 100 Lakhs, Permanent Partial Disability up to Rs. 100 Lakhs, Group Term Life Rs. 10 Lakh and Air Accidental Insurance (Death) of Rs. 150 Lakh, shown in the one-pager as Rs. 1.50 Crore.",
+"why": [
+"Rs. 50 lakh each was the EXISTING Agniveer offering before revision; the pensioner PAI is Rs. 50 lakh.",
+"Rs. 100 / 100 / 80 / 160 lakh is the CGSP and RSP combination, where PPD is only Rs. 80 lakh.",
+"Correct - PAI Rs. 100 lakh, PTD up to Rs. 100 lakh, PPD up to Rs. 100 lakh and AAI Rs. 1.50 crore.",
+"Rs. 130 / 130 / 110 / 190 lakh are the SBI ROYALE figures."
+],
+"trick": "Defence serving: PPD is the full Rs. 100 lakh (unlike CGSP's 80) and the air cover is a crore and a half.",
+"takeaway": "DSP/CAPSP/ICGSP SERVING: GROUP TERM LIFE Rs. 10 LAKH, PAI (DEATH) Rs. 100 LAKHS, PTD up to Rs. 100 LAKHS, PPD up to Rs. 100 LAKHS, AIR ACCIDENTAL INSURANCE Rs. 150 LAKH (Rs. 1.50 CRORE), ADDITIONAL PAI for on-duty death in action against TERRORISTS/NAXALITES/FOREIGN ENEMY Rs. 10 LAKHS. PENSIONER PAI is Rs. 50 LAKHS.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q139",
+"ch": 25,
+"topic": "Defence Salary Package",
+"subtopic": "Loan concessions",
+"level": 4,
+"type": "direct",
+"q": "The concession in processing charges and relaxation in margin on loans to DSP/CAPSP/ICGSP serving personnel is valid up to which date, and what is waived?",
+"options": [
+"Valid up to 30.06.2027; 100% processing fee waived on Home Loan (property search and valuation fee still payable), Car Loan and Xpress Credit",
+"Valid up to 31.03.2026; 50% processing fee waived on all three loans",
+"Valid up to 30.06.2027; 100% waived on Home Loan only",
+"Valid up to 01.07.2023; 100% waived on Pension Loan only"
+],
+"answer": 0,
+"explain": "The source states 'Concession in Processing Charges and Relaxation in margin on Loan to DSP/CAPSP/ICGSP Account holders (Serving Personnel) - valid up to 30.06.2027' with Home Loan '100% processing fee waived (Property search and valuation fee etc. will be payable)', Car Loan '100% processing fee waived' and Xpress Credit '100% processing fee waived'. For pensioners, the same date applies and Pension Loan processing fee is 100% waived w.e.f. 01.07.2023.",
+"why": [
+"Correct - valid up to 30.06.2027 with 100% processing fee waiver on Home Loan (search and valuation fees still payable), Car Loan and Xpress Credit.",
+"The waiver is 100%, not 50%; the 50% concessions belong to SBI Royale.",
+"Car Loan and Xpress Credit also get a 100% waiver.",
+"01.07.2023 is the effective date of the Pension Loan waiver, not the validity end date."
+],
+"trick": "Serving: Home, Car and Xpress Credit all 100% off, until 30.06.2027. Pensioners add Pension Loan from 01.07.2023.",
+"takeaway": "LOAN CONCESSIONS (valid up to 30.06.2027): SERVING DSP/CAPSP/ICGSP - HOME LOAN 100% processing fee waived (PROPERTY SEARCH and VALUATION FEE STILL PAYABLE), CAR LOAN 100% waived, XPRESS CREDIT 100% waived. PENSIONERS - HOME LOAN 100%, CAR LOAN 100%, PENSION LOAN 100% W.E.F. 01.07.2023. SBI ROYALE - SBI PERSONAL LOAN (erstwhile Xpress Credit) 50%, HOME LOAN 100% (TIR/valuation applicable), CAR LOAN 50% or MIN Rs. 500 whichever is HIGHER, EDUCATION LOAN NO COLLATERAL UP TO Rs. 7.50 LAKH in India.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q140",
+"ch": 25,
+"topic": "Police Salary Package",
+"subtopic": "Home Guards variants",
+"level": 4,
+"type": "match",
+"q": "Under the Home Guards classification within PSP, which designations fall in the PLATINUM variant?",
+"options": [
+"Junior Staff Officer and District Commandant",
+"DG, IG, Addl. Commandant General and Senior Staff Officer",
+"Registrar (Lekha Adhikari), MTI, MTO, Asst. Quarter Master, Office Supdt. and Asst. Supdt.",
+"Steno, Clerical Staff, Asst. Grade-2, Driver, Hawaldar and Arakshak"
+],
+"answer": 1,
+"explain": "The Home Guards classification gives Silver for Steno, Clerical Staff, Asst. Grade-2, Driver, Hawaldar, Arakshak, Peon, Sepoy, Aradali and Follower; Gold for Registrar (Lekha Adhikari), MTI, MTO, Asst. Quarter Master, Office Supdt. and Asst. Supdt.; Diamond for Junior Staff Officer and District Commandant; and Platinum for DG, IG, Addl. Commandant General and Senior Staff Officer.",
+"why": [
+"Junior Staff Officer and District Commandant make up the DIAMOND variant.",
+"Correct - DG, IG, Addl. Commandant General and Senior Staff Officer form the Platinum variant.",
+"Those designations form the GOLD variant.",
+"Those designations form the SILVER variant."
+],
+"trick": "Home Guards Platinum = the Directors General and the Senior Staff Officer; Diamond = District Commandant.",
+"takeaway": "HOME GUARDS (under PSP): SILVER - STENO, CLERICAL STAFF, ASST. GRADE-2, DRIVER, HAWALDAR, ARAKSHAK, PEON, SEPOY, ARADALI, FOLLOWER; GOLD - REGISTRAR (LEKHA ADHIKARI), MTI, MTO, ASST. QUARTER MASTER, OFFICE SUPDT., ASST. SUPDT.; DIAMOND - JUNIOR STAFF OFFICER, DISTRICT COMMANDANT; PLATINUM - DG, IG, ADDL. COMMANDANT GENERAL, SENIOR STAFF OFFICER. PSP locker concession: NIL, NIL, 15%, 25%.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q141",
+"ch": 25,
+"topic": "DSP - Agniveer",
+"subtopic": "Revision in benefits",
+"level": 4,
+"type": "difference",
+"q": "In the revision of benefits to Agniveers under the Defence Salary Package, the PAI, PTD and PPD covers and the Air Accident (Death) Insurance were revised from:",
+"options": [
+"Rs. 100 lakh to Rs. 130 lakh, and Rs. 150 lakh to Rs. 190 lakh",
+"Rs. 20 lakh to Rs. 50 lakh, and Rs. 50 lakh to Rs. 100 lakh",
+"Rs. 50 lakh to Rs. 100 lakh for PAI only, with AAI unchanged",
+"Rs. 50 lakh to Rs. 100 lakh each for PAI, PTD and PPD, and Rs. 100 lakh to Rs. 150 lakh for Air Accident Insurance"
+],
+"answer": 3,
+"explain": "The revision table shows Personal Accident (Death) Insurance from Rs. 50 lakh to Rs. 100 lakh, Permanent Total Disability from Rs. 50 lakh to Rs. 100 lakh, Permanent Partial Disability from Rs. 50 lakh to Rs. 100 lakh, and Air Accident (Death) Insurance from Rs. 100 lakh to Rs. 150 lakh.",
+"why": [
+"Rs. 130 lakh and Rs. 190 lakh are the SBI Royale figures, not the Agniveer revision.",
+"Rs. 20 lakh does not appear in the Agniveer revision table.",
+"All three of PAI, PTD and PPD were doubled, and the AAI cover also rose from Rs. 100 lakh to Rs. 150 lakh.",
+"Correct - PAI, PTD and PPD each moved from Rs. 50 lakh to Rs. 100 lakh, and AAI from Rs. 100 lakh to Rs. 150 lakh."
+],
+"trick": "Agniveer covers doubled: 50 -> 100 three times over, and the air cover 100 -> 150.",
+"takeaway": "AGNIVEER REVISION: PAI Rs. 50 LAKH -> Rs. 100 LAKH, PTD Rs. 50 LAKH -> Rs. 100 LAKH, PPD Rs. 50 LAKH -> Rs. 100 LAKH, AIR ACCIDENT (DEATH) Rs. 100 LAKH -> Rs. 150 LAKH (Rs. 1.50 CRORE). DSP-AGNIVEER is for AGNIVEERS OF THE INDIAN ARMY, INDIAN NAVY and INDIAN AIR FORCE, on DSP-GOLD variant terms, with PAI cover currently available 04.11.25 TILL 03.04.2026.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q142",
+"ch": 25,
+"topic": "DSP - Agniveer",
+"subtopic": "Account features",
+"level": 3,
+"type": "direct",
+"q": "Which statement about the DSP - Agniveer account features is CORRECT?",
+"options": [
+"A RuPay Select Debit Card is issued automatically with international lounge access",
+"The locker rent concession is 25% of the applicable rate",
+"An International Gold Debit Card is issued on request, free of issuance and annual maintenance charges, with 25 cheque leaves free per month and a 10% locker rent concession",
+"A minimum monthly average balance of Rs. 1,000 must be maintained"
+],
+"answer": 2,
+"explain": "The DSP-Agniveer table gives the same features as all DSP-Gold variant accounts: minimum balance NIL with no monthly average balance required, 'International Gold Debit Card on request', 'Issue without charge (Free)', 'No Annual Maintenance charges', free debit card to the joint account holder, unlimited free transactions across SBI ATMs, 25 cheque leaves free per month, 10% concession in annual locker rent, free standing instructions, free RTGS/NEFT and unlimited free drafts.",
+"why": [
+"Agniveers get a DSP-Gold variant International Gold Debit Card on request, not a Select card.",
+"10% is the Gold-variant locker concession; 25% belongs to the Platinum variant.",
+"Correct - International Gold Debit Card on request, free issue and no AMC, 25 free cheque leaves per month and a 10% locker concession.",
+"Minimum balance is NIL with no monthly average balance requirement."
+],
+"trick": "Agniveer rides on DSP-GOLD terms: Gold card, 25 leaves, 10% locker.",
+"takeaway": "DSP-AGNIVEER (DSP-Gold variant terms): MIN BALANCE NIL, INTERNATIONAL GOLD DEBIT CARD ON REQUEST, FREE ISSUE with NO AMC, FREE card for the JOINT HOLDER, UNLIMITED FREE transactions across SBI ATMs, 25 FREE CHEQUE LEAVES PER MONTH, 10% LOCKER RENT CONCESSION, FREE standing instructions, FREE RTGS/NEFT, UNLIMITED FREE DRAFTS at all SBI branches; PAI Rs. 100 LAKH, AAI Rs. 150 LAKH / Rs. 1.50 CRORE, PTD and PPD up to Rs. 100 LAKHS each.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q143",
+"ch": 25,
+"topic": "SBI Royale",
+"subtopic": "Eligibility and product codes",
+"level": 4,
+"type": "direct",
+"q": "SBI Royale is a special salary package for whom, and under which product codes?",
+"options": [
+"All IAS and IPS officers - product code 10981481 under CGSP for IAS and 10971511 under PSP for IPS",
+"All Group A central services officers - product codes 10981431 and 10971431",
+"Only IAS officers - product code 10981481",
+"All IAS, IPS and IFS officers - product codes 10981481, 10971511 and 10951511"
+],
+"answer": 0,
+"explain": "The source heads the table 'SBI ROYALE UNDER CGSP AND PSP - SPECIAL SALARY PACKAGE BENEFITS FOR ALL IAS AND IPS OFFICERS' and gives Product Code 10981481 for SBI ROYALE (CGSP) IAS and 10971511 for SBI ROYALE (PSP) IPS, with minimum average balance NIL.",
+"why": [
+"Correct - for all IAS and IPS officers, under CGSP code 10981481 and PSP code 10971511.",
+"The codes quoted are the ordinary Silver variant codes, not the Royale codes.",
+"IPS officers are equally covered, under the PSP Royale code.",
+"The source names only IAS and IPS officers for SBI Royale."
+],
+"trick": "Royale = IAS under 1098-1481 and IPS under 1097-1511.",
+"takeaway": "SBI ROYALE (under CGSP and PSP) for ALL IAS and IPS OFFICERS: product codes 10981481 (CGSP - IAS) and 10971511 (PSP - IPS), MINIMUM AVERAGE BALANCE NIL, PAI Rs. 130 LAKHS, AAI Rs. 190 LAKHS, PTD Rs. 130 LAKHS, PPD Rs. 110 LAKH, GROUP TERM LIFE Rs. 20 LAKHS, LOCKER CONCESSION 50%, PURCHASE PROTECTION up to Rs. 2 LAKHS.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q144",
+"ch": 25,
+"topic": "SBI Royale",
+"subtopic": "Debit card add-on covers",
+"level": 5,
+"type": "numerical",
+"q": "Under SBI Royale, the additional PAI cover and the additional Air Accident Insurance cover on the RuPay ATM-Debit Card are:",
+"options": [
+"Rs. 2 lakh and Rs. 50 lakh, with a 30-day POS condition",
+"Rs. 10 lakh and Rs. 100 lakh, each with a POS condition of 45 days",
+"Rs. 10 lakh and Rs. 190 lakh, with no POS condition",
+"Rs. 20 lakh and Rs. 130 lakh, with a 45-day POS condition"
+],
+"answer": 1,
+"explain": "The SBI Royale table gives 'Additional PAI Cover on ATM-Debit Card (RuPay Card) - Rs. 10 lakh (with POS condition 45 days)' and 'Additional Air Accident Insurance Cover on ATM-Debit Card (RuPay Card) - Rs. 100 lakh (with POS condition 45 days)'. The 45-day POS requirement means at least one successful RuPay-card-induced transaction within 45 days prior to the date of accident, including the accident date.",
+"why": [
+"Rs. 2 lakh is the Royale purchase protection figure and the POS condition is 45 days, not 30.",
+"Correct - Rs. 10 lakh additional PAI and Rs. 100 lakh additional AAI on the card, each with a 45-day POS condition.",
+"The card AAI is Rs. 100 lakh and a 45-day POS condition does apply; Rs. 190 lakh is the base AAI cover.",
+"Rs. 20 lakh is the Royale GTL cover and Rs. 130 lakh the base PAI cover."
+],
+"trick": "Card add-ons: 10 lakh PAI and 100 lakh air cover, both gated by the 45-day POS rule.",
+"takeaway": "SBI ROYALE CARD ADD-ONS: ADDITIONAL PAI on the RuPay card Rs. 10 LAKH and ADDITIONAL AIR ACCIDENT INSURANCE on the RuPay card Rs. 100 LAKH, both WITH THE 45-DAY POS CONDITION (one successful RuPay-card-induced domestic/international financial transaction at any POS, contactless or contact, or e-com, within 45 DAYS PRIOR TO THE DATE OF ACCIDENT including the accident date). The XPRESS CREDIT personal loan cover and additional PAI for death in action are up to Rs. 10 LAKH each and apply to PSP SBI ROYALE ONLY.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q145",
+"ch": 25,
+"topic": "SBI Royale",
+"subtopic": "Auto sweep and other benefits",
+"level": 5,
+"type": "difference",
+"q": "The SBI Royale auto sweep facility (on the customer's request) differs from the standard salary package sweep. Its threshold, minimum TDR/STDR amount and multiples are:",
+"options": [
+"Rs. 50,000, Rs. 15,000 and multiples of Rs. 5,000",
+"Rs. 50,000, Rs. 10,000 and multiples of Rs. 1,000",
+"Rs. 20,000, Rs. 10,000 and multiples of Rs. 1,000",
+"Rs. 35,000, Rs. 10,000 and multiples of Rs. 1,000"
+],
+"answer": 3,
+"explain": "The SBI Royale table gives 'Threshold Amount: Rs. 35,000/-; TDRs/STDRs to be created for a minimum amount of Rs. 10,000/- (and in multiples of Rs. 1,000) in any one instance. Available only on customers request.' This is distinctly lower than the standard Rs. 50,000 / Rs. 15,000 / Rs. 5,000 structure used by CSP, CGSP, SGSP, RSP and E.V.A.",
+"why": [
+"Rs. 50,000 / Rs. 15,000 / Rs. 5,000 is the STANDARD sweep for the other packages.",
+"The Royale threshold is Rs. 35,000, not Rs. 50,000.",
+"Rs. 20,000 is the minor-account sweep threshold, not Royale's.",
+"Correct - Royale sweeps above Rs. 35,000 in minimum units of Rs. 10,000 and multiples of Rs. 1,000."
+],
+"trick": "Royale sweeps earlier and in smaller units: 35-10-1 against the standard 50-15-5.",
+"takeaway": "SBI ROYALE OTHER BENEFITS: AUTO SWEEP THRESHOLD Rs. 35,000 with TDRs/STDRs of MINIMUM Rs. 10,000 in MULTIPLES OF Rs. 1,000, on request only; ZERO BALANCE, NEFT/RTGS COMPLETELY FREE, 25 FREE CHEQUE LEAVES PER MONTH, FREE standing instructions, unlimited free DDs if debited to the salary account, new-age RUPAY SELECT card, full-year AMAZON PRIME, SWIGGY ONE 3-month membership once a year, 3 free DOMESTIC lounge visits PER QUARTER and 3 free INTERNATIONAL visits PER YEAR, BOOKMYSHOW Rs. 250 off on min 2 tickets per quarter, MAKEMYTRIP flat 10% up to Rs. 1,500 once a quarter, GYM 1 month offline or 3 months online, GOLF, SPA and HEALTH CHECK-UP once a year, and a CREDIT CARD with NIL JOINING FEES.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q146",
+"ch": 25,
+"topic": "SBI E.V.A. Women's Salary Package",
+"subtopic": "Introduction",
+"level": 4,
+"type": "direct",
+"q": "The CSP SBI E.V.A. Women's Salary Package is introduced with effect from which date, and on what basis?",
+"options": [
+"01.01.2025; on new product codes created exclusively for women",
+"16.03.2026; built on the existing Corporate Salary Package product codes and on the basis of the female gender flag in CBS, with only ONE feature-rich RuPay debit card to be issued",
+"04.04.2025; as a standalone package outside CSP",
+"16.03.2026; available to all CSP customers irrespective of gender"
+],
+"answer": 1,
+"explain": "The source states the package is 'built on the existing Corporate Salary Package (CSP) product codes is being introduced w.e.f. 16.03.2026', that 'Benefits are being introduced on the existing CSP product codes and on the basis of female gender flag in CBS exclusively for women CSP customers', and that 'Only 1 feature-rich RuPay debit card to be issued to the customer, i.e. either the existing RuPay feature-rich debit card or SBI E.V.A. - Women's Salary Package RuPay debit card'.",
+"why": [
+"No new product codes are created; the existing CSP codes are reused.",
+"Correct - w.e.f. 16.03.2026 on the existing CSP product codes using the female gender flag in CBS, with only one feature-rich RuPay card.",
+"It is built on CSP, not outside it.",
+"It is exclusively for women CSP customers, identified by the female gender flag."
+],
+"trick": "EVA = CSP codes + female gender flag, from 16.03.2026, and only ONE feature-rich card.",
+"takeaway": "SBI E.V.A. WOMEN'S SALARY PACKAGE: introduced W.E.F. 16.03.2026 on the EXISTING CSP PRODUCT CODES using the FEMALE GENDER FLAG IN CBS, exclusively for WOMEN CSP CUSTOMERS; ONLY 1 FEATURE-RICH RUPAY DEBIT CARD is issued (either the existing one or the E.V.A. card); CUSTOMISED PERSONALISED CHEQUE BOOK with E.V.A. branding; all other variant benefits continue; new women CSP accounts open with the E.V.A. bundle and existing/converted accounts can get the customised card/cheque book ON REQUEST.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q147",
+"ch": 25,
+"topic": "SBI E.V.A. Women's Salary Package",
+"subtopic": "Insurance covers",
+"level": 5,
+"type": "numerical",
+"q": "Under SBI E.V.A., the modified Accident Insurance (Death) PAI/AAI cover across Contractual Silver / Silver / Contractual Gold / Gold / Diamond / Platinum / Rhodium is:",
+"options": [
+"Rs. 30, 30, 50, 50, 80, 100 and 100 lakh",
+"Rs. 1, 1, 10, 10, 20, 30 and 40 lakh",
+"Rs. 15, 15, 25, 25, 40, 50 and 50 lakh",
+"Rs. 30, 30, 50, 50, 80, 130 and 130 lakh"
+],
+"answer": 0,
+"explain": "The E.V.A. complimentary insurance table (modified) gives Accident Insurance (Death) PAI/AAI of Rs. 30 lakh, Rs. 30 lakh, Rs. 50 lakh, Rs. 50 lakh, Rs. 80 lakh, Rs. 100 lakh and Rs. 100 lakh, with Permanent Total Disability mirroring those figures and Permanent Partial Disability at Rs. 15, 15, 25, 25, 40, 50 and 50 lakh.",
+"why": [
+"Correct - Rs. 30, 30, 50, 50, 80, 100 and 100 lakh.",
+"Rs. 1 to 40 lakh is the ordinary CSP PAI ladder, which E.V.A. modifies upward.",
+"Rs. 15 to 50 lakh is the E.V.A. PERMANENT PARTIAL DISABILITY ladder, exactly half of the PAI ladder.",
+"Rs. 130 lakh belongs to SBI Royale, not E.V.A."
+],
+"trick": "EVA's PPD is exactly half its PAI at every tier: 30/15, 50/25, 80/40, 100/50.",
+"takeaway": "SBI E.V.A. INSURANCE: PAI/AAI (death) Rs. 30, 30, 50, 50, 80, 100, 100 LAKH; PERMANENT TOTAL DISABILITY identical at Rs. 30, 30, 50, 50, 80, 100, 100 LAKH; PERMANENT PARTIAL DISABILITY Rs. 15, 15, 25, 25, 40, 50, 50 LAKH; on the card, PERSONAL ACCIDENT and PTD insurance is a FLAT Rs. 10 LAKH and AIR ACCIDENT INSURANCE is NA (Silver), Rs. 50 LAKH (Gold and Diamond) and Rs. 1 CRORE (Platinum and Rhodium).",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q148",
+"ch": 25,
+"topic": "SBI E.V.A. Women's Salary Package",
+"subtopic": "Card benefits",
+"level": 5,
+"type": "tricky",
+"q": "Which set of E.V.A. card benefits is available to the DIAMOND variant but marked 'Not Available' for PLATINUM and RHODIUM?",
+"options": [
+"Amazon Prime, MakeMyTrip and Gym membership",
+"Zee 5 subscription, Gaana subscription, Flipkart voucher of Rs. 250 per quarter, Nyka coupon of Rs. 500 per year, Ixigo coupon of Rs. 500 per year and Giva coupon of Rs. 500 per year",
+"Health Checkup, SPA and Golf",
+"Swiggy One and Book My Show"
+],
+"answer": 1,
+"explain": "In the E.V.A. card benefits table, Zee 5 (full year subscription for 5 years on annual renewal), Gaana subscription (same basis), the Flipkart Voucher of Rs. 250 per quarter, the Nyka coupon of Rs. 500 per year, the Ixigo coupon of Rs. 500 per year and the Giva coupon of Rs. 500 per year are all shown for Diamond but marked 'Not Available' for Platinum and Rhodium.",
+"why": [
+"Amazon Prime, MakeMyTrip and Gym membership are available to Diamond AND to Platinum and Rhodium.",
+"Correct - Zee 5, Gaana, Flipkart, Nyka, Ixigo and Giva are Diamond-only and NA for Platinum and Rhodium.",
+"Health Checkup, SPA and Golf extend to the higher variants as well.",
+"Swiggy One and Book My Show are available to the higher variants too."
+],
+"trick": "EVA's streaming and shopping coupons stop at DIAMOND - Platinum and Rhodium lose Zee5, Gaana, Flipkart, Nykaa, Ixigo and Giva.",
+"takeaway": "SBI E.V.A. CARD BENEFITS: HEALTH CHECKUP is a WOMEN'S HEALTH PACKAGE WITH PAP SMEAR TEST once a year; AMAZON PRIME full-year subscription FOR 5 YEARS on annual renewal; ZEE 5 and GAANA full-year subscriptions for 5 years - DIAMOND ONLY, NA for Platinum/Rhodium; FLIPKART VOUCHER Rs. 250 PER QUARTER, NYKA Rs. 500 PER YEAR, IXIGO Rs. 500 PER YEAR, GIVA Rs. 500 PER YEAR - all DIAMOND ONLY; LOUNGE - Silver 1 FREE VISIT PER YEAR, higher variants 3 FREE DOMESTIC visits a quarter and 1 FREE INTERNATIONAL visit a quarter; BOOK MY SHOW Rs. 250 off on min 2 tickets ONCE A YEAR (Diamond) and ONCE A QUARTER (Platinum and Rhodium); EASY OVERDRAFT NOT AVAILABLE for any E.V.A. variant.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q149",
+"ch": 25,
+"topic": "Start-Up Salary Package",
+"subtopic": "Eligibility and locker",
+"level": 4,
+"type": "eligibility",
+"q": "Under the Start-Up Salary Package (SUSP), who qualifies for the PLATINUM variant and what locker concession applies across the four variants?",
+"options": [
+"Net monthly salary above Rs. 2,00,000; concessions of 50%, 25%, 15% and Nil",
+"Promoters/Founders/Co-founders and/or net monthly salary of Rs. 1,00,000 and above; concessions of 50%, 25%, 15% and Nil",
+"Only Promoters and Founders; concessions of 25%, 15%, 10% and Nil",
+"Promoters/Founders/Co-founders and/or net monthly salary of Rs. 1,00,000 and above; 25% for Platinum, 15% for Diamond and no concession for Gold and Silver"
+],
+"answer": 3,
+"explain": "The SUSP table gives Platinum eligibility as 'Promoters/ Founders / Co-founders & / or Rs.1,00,000/- and above', Diamond Rs. 50,001 to Rs. 1,00,000, Gold Rs. 25,001 to Rs. 50,000 and Silver Rs. 10,000 to Rs. 25,000, with concession in annual locker rental of 25% of applicable rate (Platinum), 15% (Diamond) and 'No concession' for Gold and Silver.",
+"why": [
+"The Platinum threshold is Rs. 1,00,000 and above, not above Rs. 2,00,000, and the top concession is 25%.",
+"The eligibility is right but the locker concessions are 25%, 15%, nil and nil - there is no 50% tier.",
+"Co-founders are also eligible, and the concessions are 25% / 15% / nil / nil.",
+"Correct - Promoters/Founders/Co-founders and/or Rs. 1,00,000 and above for Platinum, with locker concessions of 25% (Platinum), 15% (Diamond) and none for Gold and Silver."
+],
+"trick": "SUSP tops out at a 25% locker concession - lower than CSP's 50%.",
+"takeaway": "START-UP SALARY PACKAGE (SUSP): PLATINUM - PROMOTERS/FOUNDERS/CO-FOUNDERS and/or Rs. 1,00,000 AND ABOVE; DIAMOND Rs. 50,001 to Rs. 1,00,000; GOLD Rs. 25,001 to Rs. 50,000; SILVER Rs. 10,000 to Rs. 25,000. MIN BALANCE NIL; LOCKER CONCESSION 25% (Platinum), 15% (Diamond), NO CONCESSION (Gold and Silver); cheque leaf charges NIL except bulk requirement beyond 25 LEAVES at a single instance in a month; EASY OVERDRAFT WITHDRAWN W.E.F. 04.11.2024.",
+"src": "pp. 400-426"
+},
+{
+"id": "c25-q150",
+"ch": 25,
+"topic": "Start-Up Salary Package",
+"subtopic": "Insurance and debit cards",
+"level": 4,
+"type": "numerical",
+"q": "Under SUSP, the PAI (Death) cover across Platinum / Diamond / Gold / Silver and the Air Accident Insurance (Death) cover are:",
+"options": [
+"Rs. 30, 20, 15 and 5 lakh; AAI Rs. 30 lakh for all variants",
+"Rs. 20, 15, 5 and 1 lakh; AAI Rs. 30 lakh for all four variants",
+"Rs. 20, 15, 5 and 1 lakh; AAI Rs. 30 lakh for Platinum and NIL for Diamond, Gold and Silver",
+"Rs. 100 lakh for all variants; AAI Rs. 160 lakh"
+],
+"answer": 2,
+"explain": "The SUSP table gives the Complementary Personal Accident Insurance (Death) Cover as Rs. 20 lakh (Platinum), Rs. 15 lakh (Diamond), Rs. 5 lakh (Gold) and Rs. 1 lakh (Silver), available for active salary accounts even if the balance is zero and without any ATM/POS transaction with terrorist attack covered, and the Air Accident Insurance (Death) cover as Rs. 30 lakh for Platinum with NIL for the remaining variants.",
+"why": [
+"The PAI ladder starts at Rs. 20 lakh for Platinum, and AAI is not available to all variants.",
+"AAI of Rs. 30 lakh is confined to the Platinum variant; the other three get NIL.",
+"Correct - PAI Rs. 20 / 15 / 5 / 1 lakh and AAI Rs. 30 lakh for Platinum only, NIL for the others.",
+"Rs. 100 lakh / Rs. 160 lakh are the CGSP and RSP figures."
+],
+"trick": "In SUSP only the Platinum founder flies insured - Rs. 30 lakh air cover, nil for the rest.",
+"takeaway": "SUSP INSURANCE AND CARDS: PAI (DEATH) Rs. 20 LAKH (Platinum), Rs. 15 LAKH (Diamond), Rs. 5 LAKH (Gold), Rs. 1 LAKH (Silver) - available for ACTIVE accounts even at ZERO BALANCE and without any ATM/POS transaction, TERRORIST ATTACK covered; AIR ACCIDENT INSURANCE Rs. 30 LAKH for PLATINUM and NIL for the rest; DEBIT CARDS - free INTERNATIONAL PLATINUM (Platinum), free INTERNATIONAL GOLD (Diamond and Gold) and free DOMESTIC CLASSIC (Silver), with NO annual maintenance charges and a FREE DEBIT CARD FOR THE JOINT ACCOUNT HOLDER; DD charges waived if issued through the salary account; SIs within SBI free.",
+"src": "pp. 400-426"
+}
 ]

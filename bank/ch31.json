@@ -1,0 +1,1401 @@
+[
+{
+"id": "c31-q101",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Loan to Value Ratio",
+"level": 2,
+"type": "direct",
+"q": "Under the General Instructions for Gold Loan, what Loan to Value (LTV) ratio must be maintained throughout the tenor of the loan?",
+"options": [
+"60%",
+"65%",
+"70%",
+"75%"
+],
+"answer": 2,
+"explain": "The General Instructions state: 'The LTV of 70% must be maintained throughout the tenor of the loan.' 75% is only the trigger level at which notices must start going out, not the level to be maintained.",
+"why": [
+"60% is not the stipulated LTV anywhere in the unit.",
+"65% is not mentioned in the General Instructions.",
+"Correct - the LTV of 70% must be maintained throughout the tenor of the loan.",
+"75% is the breach level at which the 1st notice is sent, not the level to be maintained."
+],
+"trick": "MAINTAIN 70, PANIC at 75 - 70 is the rule, 75 is the alarm.",
+"takeaway": "GOLD LOAN LTV: maintain 70% THROUGHOUT the tenor; computed on TOTAL OUTSTANDING INCLUDING ACCRUED INTEREST, against CURRENT VALUE of gold; notices begin once LTV crosses 75%; margin of 25% to be replenished by cash deposit or gold ornaments.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q102",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "LTV computation",
+"level": 3,
+"type": "conceptual",
+"q": "How is the LTV Ratio to be computed as per the General Instructions on Gold Loans?",
+"options": [
+"Against principal outstanding only, on the value of gold at the time of sanction",
+"Against total outstanding including accrued interest, on the value of gold at the time of sanction",
+"Against principal outstanding only, on the current value of gold",
+"Against total outstanding including accrued interest, on the current value of gold"
+],
+"answer": 3,
+"explain": "Two rules are given together: 'The LTV Ratio is to be computed against total outstanding in the account including accrued interest' and 'The LTV Ratio must be computed against the current value of Gold.'",
+"why": [
+"Both halves are wrong - interest must be included and current value must be used.",
+"Sanction-date value is wrong; the current value of gold must be used.",
+"Accrued interest cannot be excluded from the outstanding.",
+"Correct - total outstanding INCLUDING accrued interest, measured against the CURRENT value of gold."
+],
+"trick": "CURRENT value vs TOTAL dues - both sides move, both must be current.",
+"takeaway": "LTV = TOTAL OUTSTANDING INCLUDING ACCRUED INTEREST / CURRENT VALUE OF GOLD; must stay at 70%; margin reworked whenever INTEREST RATES RISE or GOLD PRICE FALLS.",
+"src": "pp. 513-528",
+"retest": {
+"q": "Margin requirement on a gold loan has to be re-worked in which two situations?",
+"options": [
+"Increase in interest rates and decrease in market value of gold",
+"Decrease in interest rates and increase in market value of gold",
+"Increase in interest rates and increase in market value of gold",
+"Only when the account becomes NPA"
+],
+"answer": 0,
+"explain": "The source says margin must be re-worked whenever there is an increase in interest rates and also when the market value of gold decreases."
+}
+},
+{
+"id": "c31-q103",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Margin notices",
+"level": 4,
+"type": "sequence",
+"q": "When the LTV on a gold loan goes above 75%, what is the correct schedule of notices for replenishment of margin?",
+"options": [
+"1st notice after 7 days, 2nd after 15 days, 3rd after 30 days",
+"1st notice on the day LTV crosses 75%, 2nd after 15 days from date of 1st notice, 3rd after 30 days from date of 1st notice",
+"1st notice on the day LTV crosses 75%, 2nd after 30 days, 3rd after 60 days",
+"1st notice after 15 days, 2nd after 30 days, 3rd after 45 days"
+],
+"answer": 1,
+"explain": "The unit states: (a) on the day when LTV is above 75%, 1st Notice is to be sent; (b) 2nd Notice after 15 days from the date of 1st Notice; (c) 3rd Notice after 30 days from the date of 1st Notice.",
+"why": [
+"There is no 7-day first notice; the 1st notice goes on the very day of breach.",
+"Correct - 1st notice same day, 2nd at 15 days from the 1st notice, 3rd at 30 days from the 1st notice.",
+"30/60 days is not the prescribed gap.",
+"The first notice is not deferred by 15 days - it is sent on the day of breach."
+],
+"trick": "DAY 0 - DAY 15 - DAY 30, all counted from the FIRST notice.",
+"takeaway": "LTV ABOVE 75%: 1st notice SAME DAY, 2nd notice +15 DAYS from 1st notice, 3rd notice +30 DAYS from 1st notice; margin of 25% to be replenished by CASH DEPOSIT or GOLD ORNAMENTS; failure after 3rd notice -> AUCTION, MANDATORY irrespective of IRAC status.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q104",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Margin notices",
+"level": 5,
+"type": "tricky",
+"q": "The 3rd notice for maintenance of margin is to be sent 30 days from which date?",
+"options": [
+"30 days from the date of the 1st Notice",
+"30 days from the date of the 2nd Notice",
+"30 days from the date the LTV first crossed 70%",
+"30 days from the date the account became NPA"
+],
+"answer": 0,
+"explain": "The source is specific: 'If still the above position continues then 3rd Notice is to be sent after 30 days from the date of 1st Notice.' Both the 2nd and 3rd notice periods are counted from the 1st notice, not from each other.",
+"why": [
+"Correct - 30 days from the date of the 1st Notice (not from the 2nd).",
+"A common trap - the 30 days runs from the 1st Notice, which means only 15 days after the 2nd.",
+"The notice trigger is LTV above 75%, not 70%.",
+"Notices are independent of IRAC/NPA status."
+],
+"trick": "All clocks start at NOTICE ONE - 15 and 30 are both measured from it.",
+"takeaway": "NOTICE CLOCK: 1st notice on the DAY LTV exceeds 75%; 2nd = +15 DAYS FROM 1ST; 3rd = +30 DAYS FROM 1ST (i.e. only 15 days after the 2nd); then compulsory AUCTION irrespective of IRAC status.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q105",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Auction on margin failure",
+"level": 4,
+"type": "situation",
+"q": "A borrower fails to replenish the margin even after the 3rd Notice. What must the branch do?",
+"options": [
+"Wait until the account is classified as NPA and then auction",
+"Convert the loan into an overdraft and continue",
+"Refer the case to the controlling authority for a decision",
+"Auction the gold ornaments as per extant instructions, mandatorily, irrespective of the IRAC status of the account"
+],
+"answer": 3,
+"explain": "The source says: 'In case the borrower fails to replenish the margin even after 3rd Notice, the operating units/Branches will be required to auction the gold ornaments as per extant instructions... This is mandatory irrespective of the IRAC status of the account.'",
+"why": [
+"Expressly wrong - the auction does not wait for NPA classification.",
+"There is no such conversion provision for margin shortfall.",
+"No referral is prescribed; the auction is mandatory.",
+"Correct - auction is MANDATORY irrespective of the IRAC status of the account."
+],
+"trick": "THREE NOTICES AND OUT - no NPA tag needed to hammer the gold.",
+"takeaway": "AFTER 3RD NOTICE FAILURE: auction is MANDATORY IRRESPECTIVE OF IRAC STATUS; notices at DAY 0, +15, +30 from 1st notice once LTV exceeds 75%; margin 25% to be restored by cash or additional gold.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q106",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Purity verification",
+"level": 2,
+"type": "incorrect",
+"q": "Which of the following is NOT one of the four methods prescribed for independently determining the purity of gold?",
+"options": [
+"Touch stone method",
+"Nitric acid test",
+"Specific gravity test",
+"X-ray fluorescence scan"
+],
+"answer": 3,
+"explain": "The four prescribed methods are: 1. Touch stone method, 2. Nitric acid test, 3. Specific gravity test, 4. Gold assaying machine (Karatometer). X-ray fluorescence is not listed in the unit.",
+"why": [
+"Touch stone is method 1.",
+"Nitric acid test is method 2.",
+"Specific gravity test is method 3.",
+"Correct - X-ray fluorescence scan is not listed; the fourth method is the Gold assaying machine (Karatometer)."
+],
+"trick": "TOUCH - ACID - GRAVITY - KARATOMETER (T-A-G-K).",
+"takeaway": "FOUR PURITY METHODS: TOUCH STONE, NITRIC ACID, SPECIFIC GRAVITY, GOLD ASSAYING MACHINE (KARATOMETER); purity determined independently by BRANCH CASH OFFICER/AWARD STAFF using ANY OF THE FIRST THREE or ALL FOUR; for BANGLES/KADAS the SPECIFIC GRAVITY method must INVARIABLY be used.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q107",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Purity verification",
+"level": 3,
+"type": "exception",
+"q": "While accepting bangles and kadas for pledge, which method must invariably be adopted for assaying purity?",
+"options": [
+"Touch stone method",
+"Nitric acid test",
+"Specific gravity method",
+"Karatometer only"
+],
+"answer": 2,
+"explain": "The source warns branches to be cautious with bangles/kadas and says 'Specific gravity method should be invariably adopted for assaying the purity of ornaments of this nature.' The controller checklist repeats that for solid ornaments the specific gravity test helps identify spurious ornaments that are merely gold plated or clad.",
+"why": [
+"Touch stone will not detect plating or cladding on a solid ornament.",
+"The nitric acid test only attacks the surface.",
+"Correct - specific gravity must INVARIABLY be adopted for bangles/kadas.",
+"A Karatometer is only a supplement, not a substitute, and is not the invariable method here."
+],
+"trick": "SOLID ornaments -> weigh them in water: SPECIFIC GRAVITY catches the hollow fake.",
+"takeaway": "BANGLES/KADAS: SPECIFIC GRAVITY test INVARIABLY - they may be SPURIOUS with GOLD PLATING/CLADDING; the KARATOMETER is a SUPPLEMENT, NOT A SUBSTITUTE, for traditional methods, and its AMC must be in force.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q108",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Purity verification",
+"level": 3,
+"type": "direct",
+"q": "Who is to independently determine the purity of gold offered for a gold loan at the branch?",
+"options": [
+"Branch Cash Officer or Award Staff (Senior Special Assistant / Special Assistant / Senior Assistant) assigned the gold loan processing job",
+"The Branch Manager personally in all cases",
+"The empanelled gold appraiser alone",
+"The Regional Manager's nominee"
+],
+"answer": 0,
+"explain": "The source states the purity should be independently determined by the Branch Cash Officer / Award Staff (Senior Special Assistant / Special Assistant / Senior Assistant assigned the job of Gold Loan processing). Separately, the unit states the Cash Officer or Cash-in-Charge is responsible for the quality of gold.",
+"why": [
+"Correct - Branch Cash Officer / Award Staff (Sr Special Assistant / Special Assistant / Sr Assistant) assigned gold loan processing.",
+"The BM is a joint custodian, not the designated assessor of purity.",
+"The appraiser values the ornaments but the bank's own independent determination is by the Cash Officer/Award Staff.",
+"No such role is prescribed."
+],
+"trick": "CASH OFFICER carries the CARAT - quality of gold is his responsibility.",
+"takeaway": "PURITY: determined independently by BRANCH CASH OFFICER / AWARD STAFF (Sr Spl Asst / Spl Asst / Sr Asst) using ANY OF FIRST THREE or ALL FOUR methods; CASH OFFICER or CASH-IN-CHARGE is RESPONSIBLE FOR QUALITY OF GOLD; the Cash Officer is expected to hand over / take over 200 TO 250 ACCOUNTS PER DAY.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q109",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Photographs of ornaments",
+"level": 3,
+"type": "direct",
+"q": "The photograph of gold ornaments offered as security is to be signed by whom?",
+"options": [
+"The gold appraiser alone",
+"The Branch Manager alone",
+"The Regional Manager",
+"The joint custodians along with the borrowers"
+],
+"answer": 3,
+"explain": "The source says: 'Photograph of the gold ornaments shall be signed by the joint custodians along with borrowers.' A printout of the photograph must be kept with the documents, with the borrower's name, loan account number, date of sanction, loan amount and details of ornaments (weight, purity etc.) mentioned overleaf.",
+"why": [
+"The appraiser issues a certificate, not the photograph signature.",
+"The BM signs as a joint custodian, but the borrower must sign too.",
+"The RM approves appraisers, not photographs.",
+"Correct - joint custodians along with the borrowers."
+],
+"trick": "PHOTO needs BOTH SIDES of the counter to sign - custodians AND borrower.",
+"takeaway": "PHOTOGRAPH of ALL ornaments taken at PROCESSING; printout kept with documents; SIGNED BY JOINT CUSTODIANS ALONG WITH BORROWERS; OVERLEAF: (1) NAME OF BORROWER (2) LOAN A/C NUMBER (3) DATE OF SANCTION (4) LOAN AMOUNT (5) DETAILS OF ORNAMENTS - WEIGHT, PURITY; signed photographs also kept along with the ornaments inside the gold bag.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q110",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Valuation by appraisers",
+"level": 3,
+"type": "numerical",
+"q": "For gold loan exposure at CIF level up to Rs. 50,000, assessment by an empanelled Gold Appraiser is:",
+"options": [
+"Optional",
+"Compulsory by one appraiser",
+"Compulsory by two appraisers",
+"Prohibited"
+],
+"answer": 0,
+"explain": "The source states that for gold loan exposure at CIF level up to Rs. 50,000, assessment by an empanelled Gold Appraiser is optional (and up to Rs. 1,00,000 in the case of four circles - Amaravati, Chennai, Hyderabad and Thiruvananthapuram).",
+"why": [
+"Correct - optional up to Rs. 50,000 at CIF level (Rs. 1,00,000 in four specified circles).",
+"One appraiser becomes the minimum only above Rs. 50,000 and below Rs. 5 lacs.",
+"Two appraisers are mandatory only at Rs. 5 lacs and above.",
+"It is not prohibited, merely optional."
+],
+"trick": "50K OPTIONAL - 50K to 5L ONE - 5L and above TWO.",
+"takeaway": "APPRAISER LADDER (CIF level): UP TO Rs. 50,000 - OPTIONAL; ABOVE Rs. 50,000 BUT BELOW Rs. 5 LACS - MINIMUM ONE empanelled appraiser; Rs. 5 LACS AND ABOVE - TWO empanelled appraisers MANDATORILY. For AMARAVATI, CHENNAI, HYDERABAD and THIRUVANANTHAPURAM circles the optional band extends to Rs. 1,00,000 and one appraiser is compulsory ABOVE Rs. 1,00,000.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q111",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Valuation by appraisers",
+"level": 4,
+"type": "tricky",
+"q": "In which four circles is assessment by an empanelled appraiser optional up to Rs. 1,00,000 instead of Rs. 50,000?",
+"options": [
+"Mumbai, Delhi, Kolkata and Chennai",
+"Bengaluru, Chennai, Hyderabad and Kochi",
+"Amaravati, Chennai, Hyderabad and Thiruvananthapuram",
+"Amaravati, Bhopal, Hyderabad and Chandigarh"
+],
+"answer": 2,
+"explain": "The source names exactly four circles - Amaravati, Chennai, Hyderabad and Thiruvananthapuram - where the optional band runs up to Rs. 1,00,000 and assessment by a minimum of one appraiser is compulsory for loans above Rs. 1,00,000.",
+"why": [
+"Mumbai, Delhi and Kolkata are not among the four named circles.",
+"Bengaluru and Kochi are not named; Thiruvananthapuram and Amaravati are.",
+"Correct - Amaravati, Chennai, Hyderabad and Thiruvananthapuram.",
+"Bhopal and Chandigarh are not named."
+],
+"trick": "The four circles: A-C-H-T (Amaravati, Chennai, Hyderabad, Thiruvananthapuram).",
+"takeaway": "FOUR CIRCLES - AMARAVATI, CHENNAI, HYDERABAD, THIRUVANANTHAPURAM: appraiser assessment OPTIONAL UP TO Rs. 1,00,000 (elsewhere Rs. 50,000), and MINIMUM ONE APPRAISER COMPULSORY FOR LOANS ABOVE Rs. 1,00,000 (elsewhere above Rs. 50,000 and below Rs. 5 lacs).",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q112",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Valuation by appraisers",
+"level": 3,
+"type": "direct",
+"q": "Gold loan exposure at CIF level of Rs. 5 lacs and above to a customer must be appraised by:",
+"options": [
+"One empanelled appraiser",
+"Two empanelled appraisers mandatorily",
+"The Branch Manager and Cash Officer jointly",
+"The Karatometer alone"
+],
+"answer": 1,
+"explain": "The source states: 'Gold loans exposure at CIF level of Rs. 5 lacs and above to a customer should be appraised by two empanelled appraisers mandatorily.'",
+"why": [
+"One appraiser is the minimum only for exposure above Rs. 50,000 but below Rs. 5 lacs.",
+"Correct - two empanelled appraisers mandatorily at Rs. 5 lacs and above.",
+"Joint custodians hold the gold; they are not the appraisers.",
+"A machine alone cannot replace appraisal."
+],
+"trick": "FIVE LACS = FOUR EYES - two appraisers.",
+"takeaway": "Rs. 5 LACS AND ABOVE at CIF level -> TWO EMPANELLED APPRAISERS MANDATORILY. The Gold Loan (Overdraft) variant also requires TWO APPRAISALS AT SANCTION with the APPRAISER FEES BORNE BY THE CUSTOMER. At periodical verification the SECOND verification must be done by an appraiser OTHER THAN THE FIRST APPRAISER.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q113",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Discontinued instruction",
+"level": 5,
+"type": "tricky",
+"q": "The requirement that a second approved appraiser verify, on a random basis, at least 10% of the gold loans sanctioned during the month where the limit is below Rs. 5 lacs was:",
+"options": [
+"Extended to all loans irrespective of amount",
+"Raised to 25% of loans sanctioned",
+"Made applicable only to Agri Gold Loans",
+"Discontinued by instructions dated 20 Nov 2025"
+],
+"answer": 3,
+"explain": "The source marks this instruction with '(DISCONTINUATION OF INSTRUCTIONS DATED 20 Nov 2025)' - the 10% random second-appraiser verification for gold loan exposure below Rs. 5 lacs stands discontinued.",
+"why": [
+"No such extension appears in the unit.",
+"25% relates to RFIA verification of gold loans, a different requirement.",
+"The instruction was not restricted to Agri; it was discontinued.",
+"Correct - discontinued, by instructions dated 20 Nov 2025."
+],
+"trick": "10% RANDOM is DEAD - stopped on 20 NOV 2025. But RFIA 25% is still ALIVE.",
+"takeaway": "DISCONTINUED 20 NOV 2025: the 10% RANDOM SECOND-APPRAISER verification of loans below Rs. 5 LACS sanctioned during the month. STILL IN FORCE: RFIA verification of 25% of gold loans for purity and quantity by an APPROVED APPRAISER OTHER THAN THE INITIAL APPRAISER, and the rule that the SECOND VERIFICATION be by a DIFFERENT APPRAISER.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q114",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "GLVS portal",
+"level": 4,
+"type": "numerical",
+"q": "Under the Gold Loan Verification System (GLVS), what are the timelines for MONTHLY verification?",
+"options": [
+"Assignment on or before the 5th and verification on or before the 15th of the succeeding month",
+"Assignment on or before the 7th and verification on or before the 20th of the succeeding month",
+"Assignment on or before the 10th and verification on or before the 25th of the succeeding month",
+"Assignment and verification both on or before the 20th of the succeeding month"
+],
+"answer": 1,
+"explain": "The GLVS table prescribes, for monthly periodicity: assignment on or before the 7th of the succeeding month and verification on or before the 20th of the succeeding month.",
+"why": [
+"5th/15th is not prescribed.",
+"Correct - assignment by the 7th, verification by the 20th of the succeeding month.",
+"10th/25th is not prescribed.",
+"Assignment and verification have different dates - 7th and 20th."
+],
+"trick": "SEVEN to assign, TWENTY to verify.",
+"takeaway": "GLVS TIMELINES: MONTHLY - assignment ON OR BEFORE 7TH of succeeding month, verification ON OR BEFORE 20TH of succeeding month. QUARTERLY - assignment ON OR BEFORE 7TH of the succeeding month following the quarter, verification ON OR BEFORE 20TH OF THE LAST MONTH of the succeeding quarter. GLVS was developed in coordination with the ANALYTICS DEPARTMENT.",
+"src": "pp. 513-528",
+"retest": {
+"q": "GLVS was developed in coordination with which department?",
+"options": [
+"Precious Metal Department",
+"Analytics Department",
+"Risk Management Department",
+"Inspection and Audit Department"
+],
+"answer": 1,
+"explain": "The source says the Gold Loan Verification System (GLVS) was developed in coordination with the Analytics dept."
+}
+},
+{
+"id": "c31-q115",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "GLVS portal",
+"level": 4,
+"type": "numerical",
+"q": "To avoid concentration of quarterly gold loan verification in the last month, Circles must plan verification of what proportion of accounts in the first, second and third months of the quarter?",
+"options": [
+"33%, 33% and 34%",
+"50%, 30% and 20%",
+"40%, 40% and 20%",
+"20%, 40% and 40%"
+],
+"answer": 2,
+"explain": "The source says Circles shall plan quarterly verification in a phased manner so that approximately 40%, 40% and 20% of the accounts are verified during the first, second and third months of the quarter respectively.",
+"why": [
+"An equal split is not prescribed.",
+"50/30/20 is not the prescribed phasing.",
+"Correct - approximately 40%, 40% and 20% in the first, second and third months.",
+"The order is front-loaded: 40-40-20, not 20-40-40."
+],
+"trick": "FRONT-LOAD the quarter: 40-40-20, lightest at the end.",
+"takeaway": "GLVS QUARTERLY PHASING: approximately 40% / 40% / 20% of accounts in the FIRST / SECOND / THIRD month of the quarter. GLVS portal serves (a) CONTROLLERS for assignment, access management and monitoring of reports, (b) OFFICIALS OTHER THAN JOINT CUSTODIANS for MONTHLY verification, (c) OFFICIALS IDENTIFIED BY CONTROLLERS for QUARTERLY verification.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q116",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Custody of ornaments",
+"level": 3,
+"type": "statement",
+"q": "Which statement on custody and handling of pledged gold ornaments is correct?",
+"options": [
+"Gold loans may be handled at any branch irrespective of gold retention limit",
+"Tallying of the closing balance of Gold Loan bags with the Ledger is done half-yearly",
+"Ornaments may be released first and the loan closed thereafter",
+"Gold loan is to be handled only at branches where a gold retention limit has been approved"
+],
+"answer": 3,
+"explain": "The source states gold loan is to be handled only at branches where the gold retention limit has been approved; ornaments must be in joint custody of the Branch Manager (where BM is joint custodian) / Accountant and the Cash Officer / Cash-in-charge; the closing balance of gold loan bags is tallied with the ledger on a MONTHLY basis by the joint custodian; and the loan must be closed FIRST and only then the ornaments taken out and returned.",
+"why": [
+"Only branches with an approved gold retention limit may handle gold loans.",
+"Tallying with the Ledger is MONTHLY, not half-yearly.",
+"The reverse is true - close the account first, then release the ornaments.",
+"Correct - only at branches where a gold retention limit has been approved."
+],
+"trick": "NO RETENTION LIMIT, NO GOLD LOAN. CLOSE first, RELEASE second.",
+"takeaway": "CUSTODY: JOINT CUSTODY of BM (where BM is joint custodian)/ACCOUNTANT + CASH OFFICER/CASH-IN-CHARGE; gold loans ONLY at branches with an APPROVED GOLD RETENTION LIMIT; bags tallied with LEDGER MONTHLY by the joint custodian; bags also tallied with the LOAN BALANCE FILE MONTHLY by an OFFICER OTHER THAN THE JOINT CUSTODIAN; LOAN CLOSED FIRST, ornaments released only after the joint custodian verifies closure.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q117",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Polythene bags",
+"level": 3,
+"type": "conceptual",
+"q": "What is the distinguishing design feature of the polythene bags used in place of cloth bags for gold ornaments?",
+"options": [
+"They are opaque and single-sealed",
+"Each opening has an adhesive tape securing a perforated outlet which becomes ineffective for further use once opened",
+"They are stitched shut and sealed with lac",
+"They carry an RFID chip in place of written particulars"
+],
+"answer": 1,
+"explain": "The bag is transparent with provision for multiple openings; 'Each opening is provided with an adhesive tape securing a perforated outlet. Once this outlet is opened and used, the said outlet is rendered ineffective for further use.' Particulars are written in indelible ink and a handwritten slip with the same details is inserted inside as a backup.",
+"why": [
+"The bags are transparent, not opaque.",
+"Correct - adhesive tape over a perforated outlet, rendered ineffective once opened.",
+"Stitched cloth bags are the practice being replaced by polythene bags.",
+"No RFID chip is mentioned in the unit."
+],
+"trick": "TRANSPARENT bag, ONE-SHOT outlet - open it once and that outlet is dead.",
+"takeaway": "POLYTHENE BAGS replace CLOTH BAGS: TRANSPARENT, MULTIPLE OPENINGS, each with ADHESIVE TAPE over a PERFORATED OUTLET that is INEFFECTIVE ONCE OPENED; 13 particulars written in INDELIBLE INK (branch name, branch code, branch serial no., customer name, gold loan scheme, a/c no., date of sanction, GROSS weight, NET weight, type of articles, names/signatures of JOINT CUSTODIANS, name/signature of AUDITOR, DATE OF AUDIT); a HANDWRITTEN SLIP with the same details is inserted inside.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q118",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Record retention",
+"level": 3,
+"type": "numerical",
+"q": "On full repayment of a gold loan, for how long must the Gold Loan Release Letter cum Acknowledgement be preserved for audit purposes?",
+"options": [
+"3 years",
+"5 years",
+"10 years",
+"Until the next RFIA inspection"
+],
+"answer": 2,
+"explain": "The source states that on full repayment of a loan, the obtained gold loan release letter cum acknowledgment should be preserved for 10 years for audit purpose. The Agri Gold Loan section repeats that the acknowledgement for receipt of gold ornaments at delivery must be preserved for 10 years for audit purpose.",
+"why": [
+"3 years is not the prescribed period.",
+"5 years is not the prescribed period.",
+"Correct - 10 years for audit purpose.",
+"No such open-ended retention is prescribed; the period is 10 years."
+],
+"trick": "RELEASE LETTER lives a DECADE.",
+"takeaway": "GOLD LOAN RELEASE LETTER CUM ACKNOWLEDGEMENT: generated at the TIME OF OPENING of the gold loan account, kept with loan documents, and the acknowledgement taken at delivery PRESERVED 10 YEARS FOR AUDIT. The POLYTHENE BAG of a closed account is kept attached to the loan documents for the prescribed retention period.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q119",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Bag serial number",
+"level": 4,
+"type": "direct",
+"q": "The serial number of the gold loan polythene bag follows which format, and with what is it balanced?",
+"options": [
+"LOS / RLMS / LLMS ID / BR.Code / Branch Serial Number / FY with the loan account number - balanced with CC/OD and Loan Balance files quarterly",
+"Customer CIF / Branch Code / Date of sanction - balanced with the ledger daily",
+"Branch Code / Appraiser Code / FY - balanced with the cash balance book monthly",
+"RLMS ID only - balanced with the Gold Loan Ledger annually"
+],
+"answer": 0,
+"explain": "The source prescribes: 'The Serial Number of the bag should be as LOS / RLMS / LLMS ID/BR.Code/Branch Serial Number / FY along with the loan account number. and which has to be balanced with CC/OD & Loan Balance files quarterly.' Branches must also keep the bags in seriatim.",
+"why": [
+"Correct - LOS/RLMS/LLMS ID/BR.Code/Branch Serial Number/FY with the loan a/c number, balanced with CC/OD and Loan Balance files QUARTERLY.",
+"CIF-based numbering and daily balancing are not prescribed.",
+"Appraiser code does not feature in the bag serial number.",
+"The format has several components, and the balancing is quarterly against CC/OD and Loan Balance files."
+],
+"trick": "Bags in SERIATIM; serial = SYSTEM ID + BRANCH + FY; balanced QUARTERLY with CC/OD and Loan Balance files.",
+"takeaway": "BAG SERIAL NUMBER = LOS/RLMS/LLMS ID / BR.CODE / BRANCH SERIAL NUMBER / FY + LOAN ACCOUNT NUMBER; bags kept in SERIATIM; balanced with CC/OD and LOAN BALANCE FILES QUARTERLY; separately, bags are tallied with the LOAN BALANCE FILE MONTHLY by an officer OTHER THAN the joint custodian, and with the LEDGER MONTHLY by the joint custodian.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q120",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Number of loans per CIF",
+"level": 4,
+"type": "numerical",
+"q": "At the time of sanctioning a gold loan to an existing borrower, what are the ceilings on the number of gold loan accounts in a single CIF?",
+"options": [
+"Not more than 3 Agri and 5 Agri plus Retail together",
+"Not more than 5 active Agri gold loans including the proposed one, and not more than 8 active gold loan accounts (Agri and Retail together)",
+"Not more than 8 Agri and 15 Agri plus Retail together",
+"No limit on number, only on amount"
+],
+"answer": 1,
+"explain": "The source states there shall be not more than 5 active Agri Gold loans including the proposed one in the CIF and not more than 8 active gold loan accounts in the CIF (Agri and Retail together). Further, the total number of gold loans sanctioned during a Financial Year in the CIF shall not exceed 15 (Agri and Retail together).",
+"why": [
+"3 and 5 are not the prescribed numbers.",
+"Correct - 5 active Agri (including the proposed one) and 8 active accounts Agri plus Retail together.",
+"8 is the combined Agri+Retail active ceiling and 15 is the annual sanction ceiling, not the Agri active ceiling.",
+"There are ceilings on both number and amount."
+],
+"trick": "5 AGRI - 8 TOTAL ACTIVE - 15 IN A YEAR.",
+"takeaway": "GOLD LOANS PER CIF: max 5 ACTIVE AGRI (including the proposed); max 8 ACTIVE accounts AGRI+RETAIL TOGETHER; max 15 SANCTIONED IN A FINANCIAL YEAR (Agri and Retail together). Exceeding 5 Agri / 8 combined must be REFERRED TO THE CONTROLLING AUTHORITY (next higher authority) FOR APPROVAL BEFORE SANCTION.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q121",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Amount ceilings per CIF",
+"level": 4,
+"type": "numerical",
+"q": "At the time of sanction of a new Agri Gold Loan, the maximum loan amount including existing and proposed gold loans in the CIF should not exceed:",
+"options": [
+"Rs. 10.00 lakh for Agri and Rs. 50.00 lakh Agri plus Retail together",
+"Rs. 20.00 lakh for Agri and Rs. 75.00 lakh Agri plus Retail together",
+"Rs. 25.00 lakh for Agri and Rs. 100.00 lakh Agri plus Retail together",
+"Rs. 50.00 lakh for Agri and Rs. 200.00 lakh Agri plus Retail together"
+],
+"answer": 2,
+"explain": "The source states the maximum loan amount including existing and proposed gold loans should not exceed Rs. 25.00 Lakhs in the CIF and should not exceed Rs. 100.00 Lakhs (Agri and Retail together). It separately confirms that for Agri Gold Loan the aggregate limit per single borrower/CIF is restricted to Rs. 25.00 lakh.",
+"why": [
+"Rs. 10 lakh / Rs. 50 lakh are not the stated ceilings.",
+"Rs. 20 lakh / Rs. 75 lakh are not the stated ceilings.",
+"Correct - Rs. 25.00 lakh Agri and Rs. 100.00 lakh Agri plus Retail together.",
+"These figures are not in the source."
+],
+"trick": "AGRI 25 LAKH, ALL GOLD 100 LAKH.",
+"takeaway": "CIF AMOUNT CEILINGS: AGRI gold loans aggregate Rs. 25.00 LAKH per borrower/CIF; AGRI + RETAIL together Rs. 100.00 LAKH; number ceilings 5 ACTIVE AGRI / 8 ACTIVE COMBINED / 15 SANCTIONED PER FY; breaches go to the NEXT HIGHER AUTHORITY before sanction.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q122",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Security restrictions",
+"level": 3,
+"type": "statement",
+"q": "Which of the following is correct regarding the security that may be accepted for a gold loan?",
+"options": [
+"Financing against gold bar / bullion is permitted up to Rs. 5 lacs",
+"Gold coins of any weight sold by the Bank are acceptable",
+"Financing against gold bar / bullion is not permitted, and the weight of specially minted gold coins sold by the Bank must not exceed 50 grams per customer",
+"Only 22 carat ornaments are acceptable as security"
+],
+"answer": 2,
+"explain": "The source says plainly: 'Financing against Gold Bar/ Bullion is not permitted.' For specially minted gold coins of 24 karat purity sold by the Bank, the weight of the coin(s) must not exceed 50 grams per customer. Ornaments pledged must be of not less than 18 carat gold.",
+"why": [
+"Bullion financing is not permitted at all - there is no limit under which it is allowed.",
+"There is a strict 50 gram per customer cap on coins.",
+"Correct - no bullion financing, and coins capped at 50 grams per customer.",
+"The minimum purity for ornaments is 18 carat, not 22."
+],
+"trick": "NO BARS. COINS up to 50 GRAMS. ORNAMENTS at least 18 CARAT.",
+"takeaway": "SECURITY: GOLD BAR/BULLION FINANCING NOT PERMITTED; SPECIALLY MINTED GOLD COINS sold by the Bank (24 KARAT) acceptable only up to 50 GRAMS PER CUSTOMER (the same 50 g cap applies under MPGL and Staff Gold Loan); ORNAMENTS must be NOT LESS THAN 18 CARAT; requests must be TACTFULLY DENIED if there is even the slightest doubt about OWNERSHIP of the ornaments.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q123",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Agri land records",
+"level": 4,
+"type": "eligibility",
+"q": "For an Agri Gold Loan, which borrowers may avail a loan with only a self-declaration instead of evidence of land record, and up to what limit?",
+"options": [
+"All borrowers up to Rs. 1.00 lakh",
+"Tenant farmers, oral lessees and sharecroppers up to Rs. 2.00 lakh",
+"Salaried borrowers and pensioners up to Rs. 2.00 lakh",
+"Only SHG/JLG members, with no limit"
+],
+"answer": 1,
+"explain": "The source requires the branch to mandatorily obtain evidence of land record from all borrowers irrespective of loan amount, EXCEPT tenant farmers / oral lessees and sharecroppers, who can avail a loan limit up to Rs. 2.00 lakh with self-declaration (Annexure-1A), the fact being recorded in the Loan Application cum Appraisal.",
+"why": [
+"There is no general Rs. 1.00 lakh exemption - land record is mandatory irrespective of amount.",
+"Correct - tenant farmers, oral lessees and sharecroppers up to Rs. 2.00 lakh with self-declaration (Annexure-1A).",
+"The land record rule expressly applies to salaried class, pensioners, Bank staff and businessmen too.",
+"SHG/JLG are not given a self-declaration exemption in this clause."
+],
+"trick": "NO LAND, NO PAPER - but only up to 2 LAKH, and only for TENANT / ORAL LESSEE / SHARECROPPER.",
+"takeaway": "AGRI GOLD LOAN LAND RECORD: MANDATORY FROM ALL BORROWERS IRRESPECTIVE OF LOAN AMOUNT (including salaried class, pensioners, bank staff, businessmen) EXCEPT TENANT FARMERS / ORAL LESSEES / SHARECROPPERS who may borrow UP TO Rs. 2.00 LAKH ON SELF-DECLARATION (ANNEXURE-1A), recorded in the Loan Application cum Appraisal. For ALLIED ACTIVITIES the branch makes a DISCREET ENQUIRY and documents it.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q124",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Appraiser fee",
+"level": 3,
+"type": "direct",
+"q": "How is the gold appraiser's fee to be handled?",
+"options": [
+"Debited to the Bank's charges account",
+"Paid to the appraiser in cash by the branch",
+"Recovered from the borrower upfront and paid into the appraiser's account, not in cash",
+"Added to the loan amount and recovered in instalments"
+],
+"answer": 2,
+"explain": "The source states the appraiser fee shall be recovered from the borrower upfront and paid into her/his account, and 'It shall not be paid in cash.' Elsewhere the unit states Gold Appraiser Charges are to be paid from the borrower's SB account to the SB/CA of the gold appraiser.",
+"why": [
+"The fee is borne by the borrower, not the Bank. Only INSURANCE cost is borne by the Bank.",
+"Cash payment is expressly prohibited.",
+"Correct - recovered from the borrower upfront, credited to the appraiser's account, never in cash.",
+"It is recovered upfront, not amortised over the loan."
+],
+"trick": "APPRAISER paid by BANK TRANSFER out of the BORROWER's account - never cash, never by the Bank.",
+"takeaway": "APPRAISER FEE: recovered from BORROWER UPFRONT, credited from the borrower's SB A/C to the APPRAISER'S SB/CA - NOT IN CASH. Appraiser charges (RUSU / URME): UP TO Rs. 0.50 LAKH - NIL / NIL; ABOVE Rs. 0.50 to Rs. 2.50 LAKH - Rs. 150 / Rs. 250; ABOVE Rs. 2.50 to Rs. 5.00 LAKH - Rs. 250 / Rs. 500; ABOVE Rs. 10.00 LAKH - Rs. 500 / Rs. 1000. INSURANCE cost on pledged gold is BORNE BY THE BANK.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q125",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Insurance of pledged gold",
+"level": 3,
+"type": "direct",
+"q": "Insurance for gold held as per the Gold Retention Limit at branches is taken:",
+"options": [
+"Branch-wise by each branch at the time of each sanction",
+"Circle-wise on 1st January each year",
+"On a centralized basis through Mumbai LHO / Corporate Centre, Mumbai, w.e.f. 1st April each year based on holdings as on 31st March",
+"By the borrower, who must produce the policy before disbursement"
+],
+"answer": 2,
+"explain": "The source says insurance for gold ornaments held as per the Gold retention limit at branches is taken on a centralized basis at Corporate Centre, Mumbai, and that it is taken through Mumbai LHO w.e.f. 1st April along with cash as per the Cash Retention Limit held at branches as on 31st March each year, based on data provided by the Circle. Insurance cost is presently borne by the Bank and will continue to be absorbed by the Bank.",
+"why": [
+"It is centralized, not branch-wise.",
+"The effective date is 1st April, based on 31st March holdings.",
+"Correct - centralized through Mumbai LHO / Corporate Centre, Mumbai, w.e.f. 1st April on 31st March data.",
+"The Bank bears the insurance cost; the borrower does not insure the pledged gold."
+],
+"trick": "MUMBAI insures, 1 APRIL starts, 31 MARCH data, BANK pays.",
+"takeaway": "GOLD INSURANCE: CENTRALIZED at CORPORATE CENTRE / MUMBAI LHO, W.E.F. 1ST APRIL each year, along with CASH as per the CASH RETENTION LIMIT held as on 31ST MARCH, on data supplied by the CIRCLE; COST BORNE BY THE BANK. GOLD RETENTION LIMIT is REVIEWED ANNUALLY with the Cash Retention Limit, FIXED on limits sanctioned as on 31ST MARCH PLUS 50% for margin and business growth, and APPROVED BY DGM (B&O) for branches under RBO and Direct Control.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q126",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Safe keeping charges",
+"level": 3,
+"type": "numerical",
+"q": "What safe keeping charge is levied on a gold loan, and from when?",
+"options": [
+"Rs. 100/- to be recovered manually 30 days after the expiry of the prescribed tenure of the gold loan",
+"Rs. 500/- recovered on the date of expiry of the loan tenure",
+"Rs. 100/- recovered from the date of sanction",
+"Rs. 250/- recovered 60 days after expiry of the loan tenure"
+],
+"answer": 0,
+"explain": "For the P segment the source states: 'Safe keeping Charges: Rs. 100/- to be charged and to be recovered manually, 30 days after the expiry of the prescribed tenure of gold Loan'. For Agri gold loans, Safe Keeping Charges of Rs. 100/- + GST per month are levied 30 days after the expiry of the term period, which is presently 12 months.",
+"why": [
+"Correct - Rs. 100/-, recovered MANUALLY, 30 days after expiry of the prescribed tenure.",
+"Rs. 500/- is not the safe keeping charge, and it does not begin on the expiry date itself.",
+"Nothing is levied from the date of sanction - the charge starts only after the tenure expires plus 30 days.",
+"Rs. 250/- and 60 days are not in the source."
+],
+"trick": "GOLD LEFT BEHIND: a 30-DAY grace, then Rs. 100 a month.",
+"takeaway": "SAFE KEEPING CHARGES: Rs. 100/- in the P SEGMENT, recovered MANUALLY, 30 DAYS AFTER EXPIRY of the prescribed tenure; AGRI GOLD LOAN - Rs. 100/- PLUS GST PER MONTH, levied 30 DAYS AFTER EXPIRY of the term period (presently 12 MONTHS).",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q127",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "NRI customers",
+"level": 3,
+"type": "exception",
+"q": "What is the position on sanctioning a P Gold Loan to an NRI customer?",
+"options": [
+"NRIs are fully eligible in their single name",
+"NRIs are eligible only against gold coins sold by the Bank",
+"NRIs are not eligible for any gold loan facility",
+"A gold loan can be sanctioned to an NRI customer jointly with a resident individual; NRIs cannot avail a gold loan in their single name"
+],
+"answer": 3,
+"explain": "The source states: 'P Gold Loan facility can be sanctioned to NRI Customer jointly with resident individual. NRIs can not avail Gold Loan in their single name.'",
+"why": [
+"Single-name NRI gold loans are expressly barred.",
+"No such coin-only restriction is stated for NRIs.",
+"NRIs are not barred outright - they may borrow jointly with a resident individual.",
+"Correct - jointly with a resident individual only; never in the NRI's single name."
+],
+"trick": "NRI needs a RESIDENT PARTNER - never solo.",
+"takeaway": "NRI CUSTOMERS: P GOLD LOAN permitted ONLY JOINTLY WITH A RESIDENT INDIVIDUAL; NRIs CANNOT avail a gold loan in their SINGLE NAME. Requests must also be TACTFULLY DENIED where there is even the slightest DOUBT ABOUT OWNERSHIP of the ornaments.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q128",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Periodical verification",
+"level": 3,
+"type": "numerical",
+"q": "Controllers must ensure verification of the quality and number of pledged gold ornaments by an official other than the joint custodians on what periodicity and to what extent?",
+"options": [
+"Monthly, covering 10% or maximum 50 accounts whichever is less",
+"Quarterly, covering 30% or maximum 100 gold loan accounts whichever is less",
+"Half-yearly, covering 50% or maximum 200 accounts whichever is less",
+"Annually, covering all gold loan accounts"
+],
+"answer": 1,
+"explain": "The source prescribes verification 'by an official other than the joint Custodians on quarterly basis (30% or maximum 100 gold loan accounts whichever is less) to safeguard the bank's interest against fraud.' The surprise verification clause for the Agri gold loan scheme uses the identical 30% or maximum 100 accounts, whichever is less, standard.",
+"why": [
+"10%/50 monthly is not prescribed; the 10% random second-appraiser rule was a different (now discontinued) instruction.",
+"Correct - QUARTERLY, 30% or a maximum of 100 gold loan accounts, whichever is LESS.",
+"50%/200 half-yearly is not prescribed.",
+"Annual 100% verification is not prescribed."
+],
+"trick": "QUARTERLY 30 PERCENT, CAPPED AT 100 ACCOUNTS - whichever is LESS.",
+"takeaway": "PERIODICAL / SURPRISE VERIFICATION: QUARTERLY by an official OTHER THAN THE JOINT CUSTODIANS, covering 30% OR A MAXIMUM OF 100 GOLD LOAN ACCOUNTS, WHICHEVER IS LESS; the official must TALLY the closing balance of gold loan bags in the LEDGER with the LOAN BALANCE FILE and the CC/OD BALANCE FILE, and tally bags against the Loan Balance / CCOD file generated in the PREVIOUS WORKING DAY's EoD.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q129",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Verifying official",
+"level": 4,
+"type": "direct",
+"q": "Which condition applies to the official deputed by Controllers for quarterly verification of gold ornaments?",
+"options": [
+"He may be any official of the same branch, including a joint custodian",
+"He must be the same official each quarter for continuity",
+"He must be from another Branch / RBO / Controlling Office and must not be repeated for two consecutive verifications",
+"He must be an empanelled gold appraiser"
+],
+"answer": 2,
+"explain": "The source states the verifying official shall be deputed / nominated by the Controllers on a quarterly basis and 'should not be repeated for two consecutive verifications. Mandatorily verifying officer should be from another Branch / RBO / Controlling Office.'",
+"why": [
+"The verification is expressly by an official OTHER THAN the joint custodians, and the officer must be from outside the branch.",
+"The opposite is required - the same officer must not do two consecutive verifications.",
+"Correct - mandatorily from another Branch / RBO / Controlling Office, and not repeated for two consecutive verifications.",
+"The appraiser's role (purity/weight) is separate from the verifying official's role."
+],
+"trick": "OUTSIDE EYES, NEVER TWICE IN A ROW.",
+"takeaway": "VERIFYING OFFICIAL: nominated by CONTROLLERS QUARTERLY, MANDATORILY FROM ANOTHER BRANCH / RBO / CONTROLLING OFFICE, NOT REPEATED FOR TWO CONSECUTIVE VERIFICATIONS, and never a joint custodian. Controllers (RBO) must keep a proper BRANCH-WISE / DATE-WISE RECORD of verifications, and the CASH OFFICER'S RELIEVING CERTIFICATE (handing over / taking over) must be on record.",
+"src": "pp. 513-528",
+"retest": {
+"q": "Gold appraisers are approved by which authority, and where must a copy of the Bank's agreement with the appraiser be held?",
+"options": [
+"The Branch Manager; at the RBO",
+"The Regional Manager; a copy must be available at the branch",
+"The DGM (B&O); at the Circle Office",
+"The Precious Metal Department; at Corporate Centre"
+],
+"answer": 1,
+"explain": "The source says gold appraisers are approved by the Regional Manager as per the bank's extant instructions, and a copy of the agreement between the Bank and the gold appraiser should be available at the branch - RBOs, after entering into the agreement, send a copy to the branch advising allotment of the appraiser."
+}
+},
+{
+"id": "c31-q130",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Growth-triggered verification",
+"level": 5,
+"type": "tricky",
+"q": "Controllers must arrange verification of a branch's gold loan portfolio whenever the branch achieves what level of growth, and within what time?",
+"options": [
+"100% of YTD growth budget, within 30 days of the succeeding month",
+"150% of the annual budget, within one month",
+"200% of the annual sanction target, within the same month",
+"200% of YTD growth budget, with the task entrusted to an RBO official and undertaken within 15 days of the succeeding month"
+],
+"answer": 3,
+"explain": "The source states: 'Controllers should arrange for verification of gold loan portfolio of branch whenever it achieves 200% of YTD growth budget. Verification task may be entrusted to one of the RBO official and task must be undertaken within 15 days of the succeeding month.'",
+"why": [
+"100% and 30 days are not the stated figures.",
+"150% of the annual budget is not the trigger.",
+"The trigger is 200% of the YTD GROWTH BUDGET, and the deadline is 15 days of the succeeding month.",
+"Correct - 200% of YTD growth budget, by an RBO official, within 15 days of the succeeding month."
+],
+"trick": "DOUBLE THE BUDGET (200%) = a visit from the RBO within 15 DAYS.",
+"takeaway": "GROWTH TRIGGER: branch achieving 200% OF YTD GROWTH BUDGET -> Controllers arrange verification of the gold loan portfolio, entrusted to an RBO OFFICIAL, undertaken WITHIN 15 DAYS OF THE SUCCEEDING MONTH - over and above the routine QUARTERLY 30% / MAX 100 ACCOUNT verification.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q131",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "RFIA verification",
+"level": 4,
+"type": "numerical",
+"q": "As part of RFIA, what percentage of gold loans is verified for purity and quantity of pledged ornaments, and by whom?",
+"options": [
+"25%, by an approved appraiser other than the initial appraiser",
+"10%, by the initial appraiser",
+"30%, by the joint custodians",
+"50%, by the Branch Manager"
+],
+"answer": 0,
+"explain": "The source states: 'Further, as part of RFIA 25% of gold loans will be verified for purity and quantity of pledged gold ornaments by an approved appraiser other than initial appraiser.'",
+"why": [
+"Correct - 25% of gold loans, verified by an APPROVED APPRAISER OTHER THAN THE INITIAL APPRAISER.",
+"The 10% random second-appraiser check was discontinued by instructions dated 20 Nov 2025, and it was never by the initial appraiser.",
+"30% / maximum 100 accounts is the quarterly controller verification standard, not RFIA, and joint custodians are excluded from verifying.",
+"50% is not a figure in the unit."
+],
+"trick": "RFIA takes a QUARTER of the book - 25%, through FRESH EYES.",
+"takeaway": "RFIA: 25% OF GOLD LOANS verified for PURITY AND QUANTITY by an APPROVED APPRAISER OTHER THAN THE INITIAL APPRAISER. The METHOD OF GOLD VERIFICATION used by the appraiser must be MANDATORILY MENTIONED ON THE APPRAISER CERTIFICATE; TYPE OF ARTICLES and GROSS WEIGHT must be written on the polythene bag; SIGNED PHOTOGRAPHS of the ornaments are kept inside the gold bag.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q132",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Documents and forms",
+"level": 4,
+"type": "match",
+"q": "In the gold loan form index, which pairing is correct?",
+"options": [
+"PL-50 - Final notice to the borrower",
+"PL-56 - DP Note COS.229 and DP Note delivery COS.230",
+"PL-57 - RSM Score card for Gold loan",
+"PL-60 - Indemnity Bond"
+],
+"answer": 1,
+"explain": "The form index gives: PL-50 Application for Loans Against Gold Ornaments; PL-55 Indemnity Bond; PL-56 DP Note COS.229 and DP Note delivery COS.230; PL-57 Letter to Borrower pointing out Irregularity; PL-58 Final notice to the borrower; PL-60 RSM Score card for Gold loan.",
+"why": [
+"PL-50 is the Application; the Final notice is PL-58.",
+"Correct - PL-56 covers both COS.229 (DP Note) and COS.230 (DP Note delivery).",
+"PL-57 is the irregularity letter; the RSM Score card is PL-60.",
+"PL-60 is the RSM Score card; the Indemnity Bond is PL-55."
+],
+"trick": "ONE FORM, TWO COS: PL-56 carries COS.229 AND COS.230.",
+"takeaway": "GOLD LOAN FORMS: PL-50 APPLICATION, PL-51 TAKE DELIVERY LETTER, PL-52 WITNESS LETTER, PL-53(i) ARRANGEMENT LETTER DL-EMI / (ii) OD-LIQUID GOLD LOAN / (iii) DL-BULLET, PL-54 LETTER OF AUTHORITY, PL-55 INDEMNITY BOND, PL-56 DP NOTE (COS.229) AND DP NOTE DELIVERY (COS.230), PL-57 IRREGULARITY LETTER, PL-58 FINAL NOTICE, PL-59 INDEMNITY FOR DECEASED ACCOUNT, PL-60 RSM SCORE CARD, PL-61 MEMORANDUM (+i APPRAISER CERT, +ii APPRAISER VERIFICATION CERT, +iii SECOND VERIFICATION CERT), PL-62(i) APPRAISER EMPANELMENT, PL-62(iii) PHOTOGRAPH SOP, PL-63(i) YONO-RLMS SOP. AGRI uses SIM-GL/1 to SIM-GL/10 (SIM-GL/5 Letter of Authority is NOT to be stamped; SIM-GL/10 is the Gold Loan Ledger).",
+"src": "pp. 513-528",
+"retest": {
+"q": "Which Agri gold loan document is expressly marked 'not to be stamped'?",
+"options": [
+"SIM-GL/4 Arrangement Letter",
+"SIM-GL/5 Letter of Authority",
+"SIM-GL/6 Letter of Indemnity",
+"SIM-GL/9 Memorandum"
+],
+"answer": 1,
+"explain": "The document list reads 'SIM-GL/5 - Letter of Authority (not to be stamped)'."
+}
+},
+{
+"id": "c31-q133",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Deceased borrower",
+"level": 4,
+"type": "case",
+"q": "A gold loan borrower dies and the near relatives wish to deposit money to liquidate the outstanding. What is the correct handling?",
+"options": [
+"Interest must be frozen from the date of death and the ornaments handed over against a simple receipt",
+"The deposit must be refused until legal representation is produced",
+"They may be permitted to deposit, on a clear understanding that ornaments will be delivered only to the legal heirs on production of legal representation and that the deposit will not be refunded if they fail to obtain it, with a letter of undertaking on record",
+"The ornaments must be auctioned and the proceeds paid to the relatives"
+],
+"answer": 2,
+"explain": "The source says interest on a deceased borrower's account is charged at the contracted rate in the usual manner; legal heirs / near relatives may be permitted to liquidate the outstanding on a clear understanding that the ornaments will be delivered only to the legal heirs on production of legal representation in the proper way, and that the amount deposited would not be refunded if they fail to obtain legal representation in their favour. A letter of undertaking to this effect must be obtained and kept on record.",
+"why": [
+"Interest continues at the CONTRACTED RATE in the usual manner; there is no freeze, and no release against a simple receipt.",
+"The deposit is permitted - it is the DELIVERY of ornaments that awaits legal representation.",
+"Correct - permit the deposit with the stated understanding and a letter of undertaking on record.",
+"Auction is a recovery remedy for default, not the prescribed course on death."
+],
+"trick": "MONEY IN, GOLD STAYS - until legal representation arrives; and the money is NOT refundable.",
+"takeaway": "DECEASED BORROWER: interest charged at the CONTRACTED RATE in the usual manner; relatives may DEPOSIT to liquidate but ORNAMENTS DELIVERED ONLY TO LEGAL HEIRS ON LEGAL REPRESENTATION; the deposit is NOT REFUNDABLE if legal representation is not obtained; a LETTER OF UNDERTAKING must be obtained and kept on record; form PL-59 is the Letter of Indemnity for delivery of gold or silver ornaments of a deceased account.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q134",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Irregular accounts",
+"level": 3,
+"type": "direct",
+"q": "Immediately after a gold loan account becomes irregular, a letter must be served on the borrower under which annexure, and allowing what time?",
+"options": [
+"Annexure-PL-58, allowing 30 days",
+"Annexure 15, allowing 45 days",
+"Annexure-1A, allowing 7 days",
+"Annexure-PL-57, allowing 15 days"
+],
+"answer": 3,
+"explain": "The source states: 'Irregular Accounts: A letter should be served to the borrower as per Annexure-PL-57 advising him/ her to deposit the amount /regularise the account within 15 days, immediately after the accounts become irregular.' PL-57 is the Letter to Borrower pointing out Irregularity in the Account.",
+"why": [
+"PL-58 is the FINAL notice, which allows 30 days.",
+"Annexure 15 is cited for the final notice, not the first irregularity letter.",
+"Annexure-1A is the self-declaration for tenant farmers / oral lessees / sharecroppers.",
+"Correct - Annexure-PL-57, allowing 15 days, immediately after the account becomes irregular."
+],
+"trick": "PL-57 FIRST (15 days) -> PL-58 FINAL (30 days).",
+"takeaway": "IRREGULAR ACCOUNT: letter per ANNEXURE-PL-57 within IMMEDIATELY of irregularity, allowing 15 DAYS to deposit/regularise. FIRST NOTICE by REGISTERED POST ACKNOWLEDGEMENT DUE giving 15 DAYS immediately after the end of the term; FINAL NOTICE (ANNEXURE 15 / PL-58) by REGISTERED POST AD giving 30 DAYS from the date of notice; the TOTAL AUCTION PROCESS must be completed in 45 DAYS from the DUE DATE OF PAYMENT.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q135",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Sale of ornaments",
+"level": 4,
+"type": "numerical",
+"q": "Reading the notice provisions for sale of gold ornaments together, the total auction process must be completed within what period, and counted from when?",
+"options": [
+"45 days from the due date of payment, by giving the first and final notices",
+"30 days from the date of the final notice",
+"60 days from the date the account becomes NPA",
+"90 days from the date of the first notice"
+],
+"answer": 0,
+"explain": "The source states the First Notice (RPAD) gives the borrower 15 days to regularise immediately after the end of the term; the Final Notice (Annexure 15, Registered Post AD) states the ornaments will be sold by public auction if the account is not closed within 30 days from the date of the notice; and 'The total auction process should be completed in 45 days from due date of payment by giving first and final notices.'",
+"why": [
+"Correct - 45 days from the DUE DATE OF PAYMENT, covering both the first and final notices.",
+"30 days is the period allowed in the final notice alone, not the total process.",
+"60 days from NPA is not stated; auction of NPA accounts must be within 3 months of the account becoming NPA.",
+"90 days from the first notice is not stated."
+],
+"trick": "15 + 30 = 45 DAYS from DUE DATE - the whole auction process.",
+"takeaway": "SALE TIMELINE: FIRST NOTICE (RPAD) - 15 DAYS to regularise, immediately after the END OF THE TERM; FINAL NOTICE (ANNEXURE 15 / PL-58, Registered Post AD) - sale by PUBLIC AUCTION WITHOUT FURTHER REFERENCE if not closed within 30 DAYS FROM THE DATE OF NOTICE, with the PROPOSED AUCTION DATE stated; TOTAL AUCTION PROCESS COMPLETED IN 45 DAYS FROM THE DUE DATE OF PAYMENT; Controllers ensure auction WITHIN 3 MONTHS OF THE ACCOUNT BECOMING NPA.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q136",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Legal basis of sale",
+"level": 3,
+"type": "direct",
+"q": "The Bank's right to sell pledged gold ornaments after giving reasonable notice to the borrower flows from which provision?",
+"options": [
+"Section 13 of the SARFAESI Act",
+"Section 176 of the Indian Contract Act",
+"Section 171 of the Indian Contract Act",
+"Section 31 of the Banking Regulation Act"
+],
+"answer": 1,
+"explain": "Step (A) of the auction procedure requires the branch to ensure the advance has been called up and repayment is still not forthcoming, after which 'the Bank has the right to sell the gold ornaments pledged, after giving reasonable notice to borrowers (Section 176 of the Indian Contract Act).'",
+"why": [
+"SARFAESI is not cited in this unit for the sale of pledged gold.",
+"Correct - Section 176 of the Indian Contract Act.",
+"Section 171 (banker's general lien) is not the section cited here.",
+"The Banking Regulation Act is not cited for this right."
+],
+"trick": "PLEDGE SALE = SECTION 176, INDIAN CONTRACT ACT.",
+"takeaway": "LEGAL BASIS: SECTION 176 OF THE INDIAN CONTRACT ACT gives the Bank the right to SELL PLEDGED GOLD AFTER REASONABLE NOTICE, once the advance has been CALLED UP and repayment is not forthcoming; ornaments are put up for auction with the PRIOR APPROVAL OF THE BRANCH MANAGER; the FINAL NOTICE (PL-58) goes by REGISTERED POST AD to the borrower or, if dead, to ALL LIKELY CLAIMANTS at the LAST KNOWN ADDRESS; a REFUSED registered letter is KEPT UNOPENED, preferably on a separate file, with a remark in the Gold Loan ledger.",
+"src": "pp. 513-528",
+"retest": {
+"q": "If the registered final notice is refused by the borrower, what must the branch do with it?",
+"options": [
+"Destroy it after recording the refusal",
+"Keep it unopened, preferably on a separate file, after making an appropriate remark in the Gold Loan ledger account",
+"Open it and attach it to the loan application",
+"Return it to the post office for re-delivery"
+],
+"answer": 1,
+"explain": "Step (D) says in the event of the registered letter being refused, it must be kept unopened preferably on a separate file after making an appropriate remark in the Gold Loan ledger account."
+}
+},
+{
+"id": "c31-q137",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Conduct of auction",
+"level": 4,
+"type": "application",
+"q": "Which statement correctly describes the conduct of a gold ornament auction?",
+"options": [
+"The auction is held at the borrower's premises and all ornaments are sold as one lot",
+"Bidding starts at the outstanding loan amount and continues until all ornaments are sold",
+"The auction is held at the Bank's premises, each item of ornaments is auctioned separately, and the auction is stopped once the amount realised is sufficient to liquidate the outstanding plus interest in full",
+"The ornaments are examined by the original appraiser and sold without any publicity"
+],
+"answer": 2,
+"explain": "The procedure requires: the auction should be held at the Bank's premises; a reasonable minimum price must be fixed for each ornament based on the valuer's report and current market price, and bidding must start from that amount; each item of ornaments must be auctioned separately; and when the total amount realised is sufficient to liquidate the outstanding plus interest in full, the auction shall be stopped. Any surplus is paid by Banker's cheque in the name of the borrower, held in safe custody pending the claim; unsold items are held as a Safe Deposit article in the borrower's name in the joint custody of the Branch Manager / Accountant and the Cash Officer / Cash-in-Charge.",
+"why": [
+"The auction is at the BANK'S premises and each item is sold SEPARATELY.",
+"Bidding starts at the REASONABLE MINIMUM PRICE fixed for each ornament, and the auction STOPS once the dues are covered.",
+"Correct - Bank's premises, item-by-item, stopped once outstanding plus interest is fully covered.",
+"The ornaments must be examined by an EMPANELLED APPRAISER OTHER THAN THE ORIGINAL APPRAISER, and the auction must be publicised in print / digital / local media."
+],
+"trick": "SELL PIECE BY PIECE, STOP WHEN THE DEBT IS COVERED - the rest goes back.",
+"takeaway": "AUCTION CONDUCT: held at the BANK'S PREMISES; ornaments examined by an EMPANELLED APPRAISER OTHER THAN THE ORIGINAL, valuation IN WRITING; publicised in PRINT / DIGITAL / LOCAL MEDIA with charges EQUALLY DEBITED TO ALL DEFAULTING BORROWERS' ACCOUNTS; LOCAL MERCHANTS may witness and bid; a REASONABLE MINIMUM PRICE is fixed per ornament and bidding STARTS THERE; EACH ITEM AUCTIONED SEPARATELY; STOPPED once outstanding PLUS INTEREST is fully realised; SURPLUS paid by BANKER'S CHEQUE IN THE BORROWER'S NAME held in SAFE CUSTODY; UNSOLD ITEMS held as a SAFE DEPOSIT ARTICLE in the borrower's name in JOINT CUSTODY.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q138",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Monthly auction",
+"level": 4,
+"type": "numerical",
+"q": "Circles may fix a common monthly date for auction of pledged gold in eligible cases. Which date is prescribed, and what is the outer limit for auctioning NPA gold loans?",
+"options": [
+"1st Monday of every month; within 6 months of the account becoming NPA",
+"Last working day of every month; within 1 month of the account becoming NPA",
+"3rd Friday of every month (next working day if a holiday); within 3 months of the account becoming NPA",
+"2nd Saturday of every month; within 12 months of the account becoming NPA"
+],
+"answer": 2,
+"explain": "The source says Circles can fix a common date during the 3rd Friday of every month on which auction of gold ornaments in all eligible cases should be done; if that date is a holiday for the Circle, the next working day is the auction date. Controllers must ensure timely auction within 3 months of accounts becoming NPA.",
+"why": [
+"1st Monday and 6 months are not in the source.",
+"The last working day and a 1-month limit are not prescribed.",
+"Correct - 3rd Friday of every month, next working day if a holiday, and auction within 3 months of NPA.",
+"2nd Saturday and 12 months are not prescribed."
+],
+"trick": "THIRD FRIDAY, every month - and no NPA gold waits past THREE MONTHS.",
+"takeaway": "MONTHLY AUCTION: every 3RD FRIDAY OF THE MONTH (NEXT WORKING DAY if a Circle holiday), in addition to the normal auction of pledged gold in NPA accounts; Controllers ensure TIMELY AUCTION WITHIN 3 MONTHS OF THE ACCOUNT BECOMING NPA, invariably held by all branches under their control.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q139",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Personal Gold Loan (EMI)",
+"level": 3,
+"type": "numerical",
+"q": "What are the minimum and maximum loan amounts under the SBI Personal Gold Loan (EMI based)?",
+"options": [
+"Minimum Rs. 50,000/- and maximum Rs. 1.00 crore per customer",
+"Minimum Rs. 20,000/- and maximum Rs. 50.00 lakh per customer",
+"Minimum Rs. 5,00,000/- and maximum Rs. 50,00,000/- per customer",
+"Minimum Rs. 1.61 lakh and maximum Rs. 25 lakh"
+],
+"answer": 0,
+"explain": "The P-Gold Loan table gives Loan Amount: Minimum Rs. 50,000/- and Maximum Rs. 1.00 Crore (Per Customer). The facility is a Demand Loan and repayment is in 36 EMIs.",
+"why": [
+"Correct - minimum Rs. 50,000/-, maximum Rs. 1.00 crore per customer.",
+"Rs. 20,000 / Rs. 50 lakh are not the stated figures.",
+"Rs. 5,00,000 to Rs. 50,00,000 is the Gold Loan OVERDRAFT variant range.",
+"Rs. 1.61 lakh to Rs. 25 lakh is the KCC Gold Loan for Agriculture Product range."
+],
+"trick": "PERSONAL GOLD: FIFTY THOUSAND floor, ONE CRORE ceiling - same as the 12-month BULLET scheme.",
+"takeaway": "PERSONAL GOLD LOAN (EMI): FACILITY DL; MIN Rs. 50,000, MAX Rs. 1.00 CRORE PER CUSTOMER; MARGIN 28%; REPAYMENT 36 EMIs. 12 MONTHS BULLET REPAYMENT GOLD LOAN: FACILITY DL; MIN Rs. 50,000, MAX Rs. 1,00,00,000 PER CUSTOMER. GOLD LOAN OVERDRAFT: MIN Rs. 5,00,000, MAX Rs. 50,00,000 PER CUSTOMER. STAFF GOLD LOAN: NO MINIMUM, NO MAXIMUM, subject to total monthly deduction NOT EXCEEDING 60% OF GROSS SALARY.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q140",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Risk Scoring Model",
+"level": 4,
+"type": "difference",
+"q": "What minimum Risk Scoring Model (RSM) score must a borrower obtain under the Personal Gold Loan / Bullet Repayment scheme and under the Gold Loan Overdraft variant respectively?",
+"options": [
+"40 and above in both",
+"31 and above in both",
+"31 and above for Personal Gold Loan / Bullet, and 40 and above for the Overdraft variant",
+"40 and above for Personal Gold Loan / Bullet, and 31 and above for the Overdraft variant"
+],
+"answer": 2,
+"explain": "The eligibility clauses for the Personal Gold Loan (EMI) and the 12 Months Bullet Repayment Gold Loan both require the borrower to score 31 and above in the Risk Scoring Model. The Gold Loan (Overdraft) variant requires the borrower to score 40 and above in the Risk Scoring Model, as per annexure PL-60.",
+"why": [
+"40 applies only to the Overdraft variant.",
+"31 applies to the EMI and Bullet schemes, not the Overdraft.",
+"Correct - 31 and above for Personal Gold Loan (EMI) and Bullet Repayment; 40 and above for the Overdraft variant.",
+"The figures are the other way round."
+],
+"trick": "OVERDRAFT asks for MORE - 40; the LOANS ask for 31.",
+"takeaway": "RSM SCORE: 31 AND ABOVE for PERSONAL GOLD LOAN (EMI) and 12 MONTHS BULLET REPAYMENT; 40 AND ABOVE for the GOLD LOAN OVERDRAFT VARIANT (scorecard at ANNEXURE PL-60). In the RSM score the CIC SCORE is one of the parameters and is taken care of by RLMS to determine eligibility; gold loan accounts are processed ONLY THROUGH RLMS.",
+"src": "pp. 513-528",
+"retest": {
+"q": "Gold Loan accounts are to be processed only through which system?",
+"options": [
+"LOS",
+"RLMS",
+"LLMS",
+"YONO Krishi"
+],
+"answer": 1,
+"explain": "The controller checklist states 'The Gold Loan accounts are processed only through RLMS.'"
+}
+},
+{
+"id": "c31-q141",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Eligibility and security",
+"level": 3,
+"type": "eligibility",
+"q": "Which combination of eligibility and security conditions is correct for the Personal Gold Loan?",
+"options": [
+"Age 21 years, proof of income compulsory, ornaments of not less than 22 carat gold",
+"Age 18 years, proof of income compulsory, ornaments of not less than 18 carat gold",
+"Age 18 years with a steady source of income including Bank's employees and pensioners, proof of income not necessary, pledge of ornaments of not less than 18 carat gold",
+"Age 18 years, proof of income not necessary, pledge of ornaments of not less than 20 carat gold"
+],
+"answer": 2,
+"explain": "Eligibility is: age 18 years with a steady source of income including the Bank's employees and pensioners; 'submission of proof of income by borrower is not necessary'. Security is pledge of gold ornaments made of not less than 18 carat gold.",
+"why": [
+"The minimum age is 18, income proof is not necessary and the purity floor is 18 carat.",
+"Proof of income is expressly NOT necessary.",
+"Correct - 18 years with steady income (including staff and pensioners), no income proof needed, ornaments of not less than 18 carat.",
+"The purity floor is 18 carat, not 20."
+],
+"trick": "EIGHTEEN and EIGHTEEN - 18 YEARS of age, 18 CARAT of gold, and NO income proof.",
+"takeaway": "ELIGIBILITY: AGE 18 YEARS with a STEADY SOURCE OF INCOME, including the BANK'S EMPLOYEES AND PENSIONERS; PROOF OF INCOME NOT NECESSARY; KYC COMPLIANCE required (and a DECLARATION OF OWNERSHIP of the ornaments for the Overdraft variant). SECURITY: PLEDGE OF GOLD ORNAMENTS OF NOT LESS THAN 18 CARAT, plus specially minted gold coins sold by the Bank up to 50 GRAMS PER CUSTOMER. TARGET GROUP for the Overdraft variant: INDIVIDUALS, BOTH SALARIED AND NON-SALARIED, INCLUDING PENSIONERS.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q142",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Margin and LTV slabs",
+"level": 4,
+"type": "numerical",
+"q": "Under the Personal Gold Loan (EMI) scheme the margin is 28%. What LTV has to be maintained throughout the loan term across the loan size slabs?",
+"options": [
+"75% for all slabs",
+"70% up to Rs. 2.5 lakh and 75% above it",
+"Up to Rs. 2.5 lakh - 85%; above Rs. 2.5 lakh and up to Rs. 5 lakh - 80%; above Rs. 5 lakh - 75%",
+"Up to Rs. 2.5 lakh - 75%; above Rs. 2.5 lakh and up to Rs. 5 lakh - 80%; above Rs. 5 lakh - 85%"
+],
+"answer": 2,
+"explain": "The margin row shows three slabs: loans of Rs. 2.5 lakh or less must maintain 85% LTV throughout the loan term, loans above Rs. 2.5 lakh and up to Rs. 5 lakh must maintain 80% LTV, and loans above Rs. 5 lakh must maintain 75% LTV. The same slab structure applies to the 12 Months Bullet Repayment scheme, where the margin must additionally take care of 12 months interest.",
+"why": [
+"75% is the slab only for loans above Rs. 5 lakh.",
+"These are not the stated slab figures.",
+"Correct - 85% / 80% / 75% as the loan size rises through Rs. 2.5 lakh and Rs. 5 lakh.",
+"The order is inverted - LTV FALLS as the loan size rises."
+],
+"trick": "BIGGER LOAN, TIGHTER LTV: 85 -> 80 -> 75 as you cross 2.5 and 5 LAKH.",
+"takeaway": "LTV SLABS (Personal Gold Loan EMI and 12 Months Bullet): UP TO Rs. 2.5 LAKH - 85% LTV THROUGHOUT; ABOVE Rs. 2.5 LAKH TO Rs. 5 LAKH - 80%; ABOVE Rs. 5 LAKH - 75%. MARGINS: PERSONAL GOLD LOAN (EMI) 28%; 12 MONTHS BULLET 35% (also to take care of 12 MONTHS INTEREST); GOLD LOAN OVERDRAFT 26% (to maintain 75% LTV throughout); STAFF GOLD LOAN 25%; MPGL 25%; KCC GOLD LOAN NIL.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q143",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Gold Loan Overdraft variant",
+"level": 3,
+"type": "direct",
+"q": "Which set of features is correct for the Gold Loan: Overdraft variant?",
+"options": [
+"Minimum Rs. 5,00,000, maximum Rs. 50,00,000 per customer, maximum loan term 36 months, principal repayable as a bullet at the end of the tenure, and no annual renewal/review required",
+"Minimum Rs. 50,000, maximum Rs. 1,00,00,000 per customer, maximum term 12 months, with annual review",
+"Minimum Rs. 1,00,000, maximum Rs. 25,00,000 per customer, maximum term 60 months",
+"No minimum and no maximum, term of 100 months"
+],
+"answer": 0,
+"explain": "The Overdraft variant table gives: Loan amount Minimum Rs. 5,00,000/- and Maximum Rs. 50,00,000/- (Per Customer); Maximum Loan Term 36 Months; principal repayable as a bullet repayment at the end of the loan tenure; and because P segment loans are given to individuals only for consumption purpose, no annual renewal/review is required - the loan is to be closed on completion of tenure, earlier if the customer mandates, or if it turns NPA and the Bank opts for closure by recovery or auction.",
+"why": [
+"Correct - Rs. 5 lakh to Rs. 50 lakh per customer, 36 months maximum, bullet principal, no annual renewal/review.",
+"Rs. 50,000 to Rs. 1 crore is the Personal Gold Loan / Bullet range, and 12 months is the Bullet tenure.",
+"These figures are not in the source for the Overdraft variant.",
+"No minimum / no maximum describes the Staff Gold Loan; 100 months is the staff housing gold loan repayment."
+],
+"trick": "LIQUID GOLD: 5 LAKH to 50 LAKH, 36 MONTHS, BULLET principal, NO annual review.",
+"takeaway": "GOLD LOAN OVERDRAFT (LIQUID GOLD LOAN): FACILITY OVERDRAFT; MIN Rs. 5,00,000, MAX Rs. 50,00,000 PER CUSTOMER; MAX TERM 36 MONTHS; PRINCIPAL AS BULLET AT END OF TENURE; NO ANNUAL RENEWAL/REVIEW (consumption purpose); closed on COMPLETION OF TENURE, earlier on customer mandate, or on NPA where the Bank opts for recovery/auction; disbursed as an OD limit with a CURRENT ACCOUNT CHEQUE BOOK, usable through INB (with transaction rights) and YONO, but NO ATM CARD is issued against the Overdraft account.",
+"src": "pp. 513-528",
+"retest": {
+"q": "Which facility is NOT available against the Gold Loan Overdraft account?",
+"options": [
+"Current Account Cheque Book",
+"INB with transaction rights",
+"YONO platform",
+"ATM Card"
+],
+"answer": 3,
+"explain": "The source states 'no ATM Card would be issued against the Overdraft Account', while a Current Account Cheque Book, INB (with transaction rights) and YONO are available."
+}
+},
+{
+"id": "c31-q144",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Overdraft variant pricing",
+"level": 4,
+"type": "numerical",
+"q": "What are the margin, rate of interest and penal charges for the Gold Loan Overdraft variant?",
+"options": [
+"Margin 25%, One year MCLR + 0.15%, penal 2% p.a.",
+"Margin 26% (to maintain LTV of 75% during the entire loan tenure), One year MCLR + 1.0%, penal 2.40% p.a. up to 60 days of irregularity and 5% p.a. beyond 60 days",
+"Margin 28%, One year MCLR + 0.50%, penal 2% p.a.",
+"Margin 35%, One year MCLR + 1.0%, penal 5% p.a. from the first day"
+],
+"answer": 1,
+"explain": "The Overdraft variant table gives Margin 26% (to maintain LTV of 75% during the entire loan tenure), Rate of interest One year MCLR + 1.0%, Pre-Payment Fee Nil, and Penal Charges of (a) 2.40% per annum on the irregular portion for irregularity up to 60 days and (b) 5% per annum on the outstanding where irregularity continues beyond 60 days.",
+"why": [
+"25% margin and MCLR + 0.15% are the MPGL figures.",
+"Correct - margin 26% for 75% LTV, One year MCLR + 1.0%, penal 2.40% up to 60 days and 5% beyond 60 days.",
+"28% margin is the Personal Gold Loan (EMI) figure and MCLR + 0.50% is the Bullet Repayment rate.",
+"35% margin is the Bullet Repayment figure, and the 5% penal rate applies only beyond 60 days."
+],
+"trick": "OVERDRAFT: 26 MARGIN, PLUS ONE PERCENT, and penal 2.40 then 5 at the 60-DAY mark.",
+"takeaway": "GOLD LOAN OVERDRAFT PRICING: MARGIN 26% (to maintain 75% LTV THROUGHOUT); ROI ONE YEAR MCLR + 1.0%; PRE-PAYMENT FEE NIL; PENAL CHARGES 2.40% P.A. ON THE IRREGULAR PORTION FOR IRREGULARITY UP TO 60 DAYS and 5% P.A. ON THE OUTSTANDING BEYOND 60 DAYS. Compare: BULLET - MARGIN 35%, ONE YEAR MCLR + 0.50%, PENAL INTEREST 2%, PRE-PAYMENT FEE NIL; MPGL - MARGIN 25%, 1-YEAR MCLR + 0.15%, PENAL 2% P.A. ON THE DEFAULTED PORTION.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q145",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Appraisal on renewal",
+"level": 4,
+"type": "difference",
+"q": "How does the appraisal requirement differ between the Gold Loan Overdraft variant and the 12 Months Bullet Repayment Gold Loan?",
+"options": [
+"Both require appraisal every time",
+"Both require appraisal only at first sanction",
+"Overdraft - two appraisals at sanction with no further appraisal at the time of two subsequent renewals (subject to the gold remaining in the Bank's custody); Bullet - appraisal required every time",
+"Overdraft - appraisal every time; Bullet - appraisal only at first sanction"
+],
+"answer": 2,
+"explain": "For the Overdraft variant the source says two appraisals of gold are required at the time of sanction with the appraisers' fees borne by the customer, and that appraisal is 'Required at the time of first sanction. No further appraisal of pledged gold is required at the time of two subsequent renewals, subject to the pledged gold remaining in the custody of the Bank.' For the Bullet Repayment scheme the Appraisal of Gold row reads 'Required every time'.",
+"why": [
+"Only the Bullet scheme requires appraisal every time.",
+"The Bullet scheme requires appraisal every time, not only at first sanction.",
+"Correct - Overdraft: two appraisals at sanction, none for two subsequent renewals if the gold stays with the Bank; Bullet: every time.",
+"The positions are reversed."
+],
+"trick": "GOLD NEVER LEFT THE VAULT -> no re-appraisal for the OD's next TWO renewals. BULLET re-appraises EVERY TIME.",
+"takeaway": "APPRAISAL: OVERDRAFT VARIANT - TWO APPRAISALS AT SANCTION, FEES BORNE BY THE CUSTOMER; required at FIRST SANCTION only, with NO FURTHER APPRAISAL AT TWO SUBSEQUENT RENEWALS provided the pledged gold REMAINS IN THE BANK'S CUSTODY. 12 MONTHS BULLET REPAYMENT - APPRAISAL REQUIRED EVERY TIME. Gold loan exposure of Rs. 5 LACS AND ABOVE at CIF level always needs TWO EMPANELLED APPRAISERS.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q146",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Bullet Repayment Gold Loan",
+"level": 3,
+"type": "direct",
+"q": "Under the 12 Months Bullet Repayment Gold Loan, how are interest and principal repaid?",
+"options": [
+"Interest monthly and principal as a bullet at the end of the term",
+"Principal in 12 EMIs with interest at the end",
+"Interest at the end and principal in instalments",
+"Both interest and principal are paid at the end of the term"
+],
+"answer": 3,
+"explain": "The scheme is a Demand Loan with a 12 month feature and the source states plainly: 'Both Interest & Principal be paid at the end of term.' The margin of 35% is set to take care of 12 months interest and maintain the applicable LTV throughout the loan term.",
+"why": [
+"Monthly interest servicing is not the Bullet scheme - that pattern belongs to the Overdraft variant, where only the principal is a bullet.",
+"There are no EMIs in the Bullet scheme; the Personal Gold Loan (EMI) has 36 EMIs.",
+"The principal is not paid in instalments under this scheme.",
+"Correct - BOTH interest and principal are paid at the end of the term."
+],
+"trick": "BULLET means ONE SHOT at the end - interest AND principal together.",
+"takeaway": "12 MONTHS BULLET REPAYMENT GOLD LOAN: FACILITY DL; FEATURE 12 MONTHS; MIN Rs. 50,000, MAX Rs. 1,00,00,000 PER CUSTOMER; MARGIN 35% (to take care of 12 MONTHS INTEREST and maintain 85%/80%/75% LTV by slab); ROI ONE YEAR MCLR + 0.50%; PRE-PAYMENT FEE NIL; PENAL INTEREST 2%; APPRAISAL REQUIRED EVERY TIME; BOTH INTEREST AND PRINCIPAL PAID AT THE END OF TERM. Contrast the OVERDRAFT variant, where only the PRINCIPAL is a bullet at the end of the tenure.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q147",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "MPGL scheme",
+"level": 4,
+"type": "numerical",
+"q": "What are the repayment period, margin, interest rate and penal charges under the Multi-Purpose Agriculture Gold Loan (MPGL) Scheme?",
+"options": [
+"12 months, margin 25%, 1-Year MCLR + 0.15%, penal 2% p.a. for the defaulted portion for the period of default",
+"36 months, margin 26%, 1-Year MCLR + 1.0%, penal 2.40% p.a.",
+"12 months, margin 35%, 1-Year MCLR + 0.50%, penal 5% p.a.",
+"12 months, margin Nil, 1-Year MCLR + 0.15%, penal 2% p.a."
+],
+"answer": 0,
+"explain": "The MPGL table gives: Repayment period 12 months, Margin 25%, Interest rate 1-Year MCLR rate + 0.15%, Penal Charges 2% p.a. for the defaulted portion for the period of default, and Prepayment penalty Nil. MPGL is a Demand Loan and is the non-interest-subvention Agri gold loan product.",
+"why": [
+"Correct - 12 months, 25% margin, 1-Year MCLR + 0.15%, penal 2% p.a. on the defaulted portion.",
+"36 months / 26% / MCLR + 1.0% / 2.40% are the Gold Loan Overdraft figures.",
+"35% margin and MCLR + 0.50% belong to the 12 Months Bullet Repayment scheme.",
+"Nil margin is the KCC Gold Loan for Agriculture Product, not MPGL."
+],
+"trick": "MPGL is the CHEAPEST SPREAD: only +0.15% over 1-Year MCLR, with a 25% margin for 12 months.",
+"takeaway": "MPGL (NON-INTEREST SUBVENTION, DEMAND LOAN): REPAYMENT 12 MONTHS; MARGIN 25%; ROI 1-YEAR MCLR + 0.15%; PENAL CHARGES 2% P.A. ON THE DEFAULTED PORTION FOR THE PERIOD OF DEFAULT; PREPAYMENT PENALTY NIL. PROCESSING FEE: UP TO Rs. 50,000 - NIL; ABOVE Rs. 50,000 TO Rs. 2 LAKH - 0.50% OF LOAN AMOUNT, MINIMUM Rs. 500 PLUS GST; ABOVE Rs. 2.00 LAKH - 0.30% OF LOAN AMOUNT, MINIMUM Rs. 1,000 PLUS GST.",
+"src": "pp. 513-528",
+"retest": {
+"q": "Under MPGL, what is the processing fee for a loan above Rs. 2.00 lakh?",
+"options": [
+"Nil",
+"0.50% of the loan amount with a minimum of Rs. 500 plus GST",
+"0.30% of the loan amount with a minimum of Rs. 1,000 plus GST",
+"Rs. 250 plus GST flat"
+],
+"answer": 2,
+"explain": "MPGL processing fee: up to Rs. 50,000 Nil; above Rs. 50,000 up to Rs. 2 lakh 0.50% with a minimum of Rs. 500 plus GST; above Rs. 2.00 lakh 0.30% of the loan amount with a minimum of Rs. 1,000 plus GST."
+}
+},
+{
+"id": "c31-q148",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Agri Gold Loan LTV and security value",
+"level": 5,
+"type": "numerical",
+"q": "For an Agri Gold Loan, the LTV at the time of sanction is 70%. What is the outer LTV limit thereafter, and at what percentage of the advance value must the collateral value be recorded?",
+"options": [
+"80% outer LTV; collateral recorded at 120% of advance value",
+"90% outer LTV; collateral recorded at 133% of advance value",
+"85% outer LTV; collateral recorded at 125% of advance value",
+"75% outer LTV; collateral recorded at 150% of advance value"
+],
+"answer": 1,
+"explain": "The source states that after sanction at 70% LTV, the total outstanding in the Agri Gold Loan account plus accrued interest should not exceed 90% of the current value of gold ornaments and jewellery pledged, using the current advance value of gold advised by the Precious Metal Department; once 90% LTV is breached the borrower must be advised to top up to bring LTV within 90%. Under 'Depletion of security value', collateral value must be recorded at 133% of the advance value, since the value of gold works out to 133% of the advance value on a reverse calculation of the stipulated margin, and the security value must not be less than 133% of the outstanding.",
+"why": [
+"80% and 120% are not the stated figures.",
+"Correct - 90% outer LTV, collateral recorded at 133% of the advance value.",
+"85% and 125% are not in the source.",
+"75% is the LTV maintained under the P segment Overdraft variant, not the Agri outer limit."
+],
+"trick": "AGRI GOLD: SANCTION at 70, NEVER past 90 - and the gold on the books is worth 133 for every 100 lent.",
+"takeaway": "AGRI GOLD LOAN: LTV 70% AT SANCTION; thereafter TOTAL OUTSTANDING PLUS ACCRUED INTEREST must NOT EXCEED 90% of the CURRENT VALUE of the pledged gold, using the CURRENT ADVANCE VALUE OF GOLD ADVISED BY THE PRECIOUS METAL DEPARTMENT; once 90% is BREACHED the borrower must TOP UP to bring LTV within 90% and branches must recover the EXCESS OVER 90% LTV. DEPLETION OF SECURITY VALUE: collateral recorded at 133% OF THE ADVANCE VALUE (reverse calculation on the stipulated margin) and SECURITY VALUE MUST NOT BE LESS THAN 133% OF THE OUTSTANDING; depletion monitored at every DOWNWARD REVISION in advance value, with the borrower asked to TOP UP THE MARGIN OR REPAY.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q149",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "KCC Gold Loan",
+"level": 4,
+"type": "numerical",
+"q": "Which set of terms is correct for the KCC Gold Loan for Agriculture Product?",
+"options": [
+"Minimum Rs. 50,000, maximum Rs. 10 lakh, margin 25%, repayment maximum 36 months",
+"Minimum Rs. 1.00 lakh, maximum Rs. 20 lakh, margin 15%, repayment maximum 18 months",
+"Minimum Rs. 1.61 lakh, maximum Rs. 25 lakh, margin Nil, repayment maximum 12 months",
+"Minimum Rs. 2.00 lakh, maximum Rs. 50 lakh, margin Nil, repayment maximum 24 months"
+],
+"answer": 2,
+"explain": "The KCC Gold Loan table gives Loan amount Minimum Rs. 1.61 lakh and Maximum Rs. 25 lakh, Margin Nil, and Repayment Maximum 12 months. Security is primary hypothecation of crops grown / assets created out of bank finance with collateral pledge of gold ornaments, and the limit is computed on the crop cultivated, acreage and Scale of Finance as decided by the DLTC, or the advance value of the gold ornaments, whichever is lower.",
+"why": [
+"These are not the KCC Gold Loan figures; Rs. 50,000 is the Personal Gold Loan minimum.",
+"Rs. 1.00 lakh / Rs. 20 lakh / 15% / 18 months are not in the source.",
+"Correct - Rs. 1.61 lakh to Rs. 25 lakh, Nil margin, maximum 12 months repayment.",
+"Rs. 2.00 lakh is the self-declaration ceiling for tenant farmers; Rs. 50 lakh is the Gold Loan Overdraft maximum."
+],
+"trick": "KCC GOLD starts where KCC collateral-free ends - 1.61 LAKH - and runs to 25 LAKH with NIL margin.",
+"takeaway": "KCC GOLD LOAN FOR AGRICULTURE PRODUCT: ELIGIBLE - farmers (individual/joint) who are OWNER CULTIVATORS, plus TENANT FARMERS, ORAL LESSEES, SHARECROPPERS and SHG/JLG; MIN Rs. 1.61 LAKH, MAX Rs. 25 LAKH; MARGIN NIL; REPAYMENT MAXIMUM 12 MONTHS; SECURITY - PRIMARY hypothecation of crops/assets, COLLATERAL pledge of gold ornaments; LIMIT = lower of (crop, acreage and SOF as decided by DLTC) OR (ADVANCE VALUE OF THE GOLD); PROCESSING/INSPECTION CHARGES - ABOVE Rs. 1.61 LAKH TO Rs. 3.00 LAKH Rs. 250 PLUS GST, ABOVE Rs. 3 LAKH 0.30% OF LOAN AMOUNT PLUS GST; PREPAYMENT PENALTY NIL.",
+"src": "pp. 513-528"
+},
+{
+"id": "c31-q150",
+"ch": 31,
+"topic": "Gold Loan",
+"subtopic": "Staff gold loan repayment",
+"level": 4,
+"type": "difference",
+"q": "Demand loans to staff against gold ornaments are repayable in a maximum of how many monthly instalments for (i) medical, educational and marriage purposes, (ii) housing purposes, and (iii) all other purposes?",
+"options": [
+"36, 60 and 100 respectively",
+"60, 100 and 36 respectively",
+"100, 60 and 36 respectively",
+"60, 36 and 100 respectively"
+],
+"answer": 1,
+"explain": "The source states demand loans to members of staff (all categories) for medical expenses, educational expenses of dependent children and marriage of sole dependents are repayable in a maximum of 60 monthly instalments (inclusive of interest); gold loans sanctioned for housing purposes may be recovered in 100 monthly instalments (inclusive of interest); and gold loans for purposes other than those mentioned are repayable in a maximum of 36 monthly instalments (inclusive of interest).",
+"why": [
+"The figures are shuffled - 36 is for other purposes, not medical/educational/marriage.",
+"Correct - 60 instalments for medical/educational/marriage, 100 for housing, 36 for all other purposes.",
+"100 is the housing figure, not the medical/educational figure.",
+"36 is for other purposes, not for housing."
+],
+"trick": "HOUSE gets the longest run - 100; LIFE EVENTS 60; EVERYTHING ELSE 36.",
+"takeaway": "STAFF GOLD LOAN (DEMAND LOAN) - permitted purposes: MEDICAL EXPENSES, PURCHASE OF LAND/BUILDING OR CONSTRUCTION OF A HOUSE, EDUCATIONAL EXPENSES OF DEPENDENT CHILDREN (INDIA OR ABROAD), MARRIAGE OF SOLE DEPENDENTS. REPAYMENT: 60 MONTHLY INSTALMENTS (inclusive of interest) for MEDICAL / EDUCATIONAL / MARRIAGE; 100 MONTHLY INSTALMENTS for HOUSING; 36 MONTHLY INSTALMENTS for ALL OTHER PURPOSES. MARGIN 25%; NO MINIMUM, NO MAXIMUM, with TOTAL MONTHLY DEDUCTION NOT EXCEEDING 60% OF GROSS SALARY; for housing, total repayment obligations MUST NOT EXCEED 60% OF GROSS EMOLUMENTS EXCLUDING STATUTORY DEDUCTIONS (PROVIDENT FUND, INCOME TAX, LIC PREMIUM, PROFESSIONAL TAX), instalments and interest recovered DIRECTLY FROM SALARY; D.P. NOTES must be RENEWED WELL IN ADVANCE BEFORE THE EXPIRY OF THE INITIAL PERIOD OF 36 MONTHS; employees retiring before completion must liquidate out of TERMINAL DUES if the burden on pension would be onerous.",
+"src": "pp. 513-528",
+"retest": {
+"q": "For a staff gold loan for housing, total repayment obligations must not exceed what percentage of gross emoluments, and which deductions are excluded in that computation?",
+"options": [
+"50% of gross emoluments, excluding Provident Fund only",
+"60% of gross emoluments, excluding Provident Fund, Income Tax, LIC Premium and Professional Tax",
+"75% of gross emoluments, excluding Income Tax only",
+"60% of net salary, with no exclusions"
+],
+"answer": 1,
+"explain": "The source says the total repayment obligations against the gross salary must not exceed 60% of the gross emoluments excluding the statutory deductions viz. Provident Fund, Income Tax, LIC Premium and Professional Tax."
+}
+}
+]

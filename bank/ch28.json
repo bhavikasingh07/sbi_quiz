@@ -1,18 +1,1861 @@
 [
-{"id":"c28-q001","ch":28,"topic":"SBI Personal Loan","subtopic":"Eligibility sectors","level":3,"type":"eligibility","q":"SBI Personal Loan is available to employees of which sectors, with what mandatory banking relationship?","options":["Any employed person with any bank's salary account","GOVERNMENT, DEFENCE and CORPORATE (whitelisted and non-whitelisted) sectors; the EMPLOYER MUST HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK — NO LOAN for customers with a salary account in other Banks","Only government employees","Only corporate sector employees"],"answer":1,"explain":"Eligible sectors are GOVERNMENT (Central Government/State Government/Railway/Police/PSU/SBI Staff), DEFENCE (Defence/Indian Coast Guard/Central Armed Police) and CORPORATE (WHITELISTED AND NON-WHITELISTED). The EMPLOYER SHOULD HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK, the applicant must be an INDIAN NATIONAL, a SALARY PACKAGE ACCOUNT WITH A RELATIONSHIP CODE IN CBS IS A MUST, and there is NO LOAN FOR CUSTOMERS WITH A SALARY ACCOUNT IN OTHER BANKS.","why":["A salary account with SBI under the package is mandatory.","Correct — three sectors, and the salary package relationship is mandatory.","Defence and corporate sectors are also covered.","Government and defence sectors are also covered."],"trick":"The salary must land in an SBI package account — no SBI salary, no personal loan.","takeaway":"SBI PERSONAL LOAN ELIGIBILITY: GOVERNMENT SECTOR (Central Govt/State Govt/Railway/Police/PSU/SBI Staff) · DEFENCE SECTOR (Defence/Indian Coast Guard/Central Armed Police) · CORPORATE SECTOR (WHITELISTED AND NON-WHITELISTED). The EMPLOYER SHOULD HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK. ONLY INDIAN NATIONAL. GOVERNMENT/DEFENCE minimum service 6 MONTHS (irregular salary allowed but must be under DIRECT PAYROLL OF GOVERNMENT WITHOUT A 3RD PARTY). SALARY PACKAGE ACCOUNT WITH RELATIONSHIP CODE IN CBS IS A MUST; 6-MONTH SALARY CREDIT in the Bank account. NO LOAN FOR CUSTOMERS WITH A SALARY ACCOUNT IN OTHER BANKS. CORPORATE minimum service 1 YEAR and NO LOANS where salary was IRREGULAR IN THE LAST 6 MONTHS; NO LOAN FOR CONTRACTUAL AND NON-PERMANENT EMPLOYEES.","src":"pp. 474-486"},
-{"id":"c28-q002","ch":28,"topic":"SBI Personal Loan","subtopic":"Age and NMI","level":4,"type":"numerical","q":"The age range for SBI Personal Loan is 21–60 years. What is the minimum NMI?","options":["Rs. 25,000 for all applicants","RS. 25,000 generally, but RS. 20,000 for GOVERNMENT/DEFENCE SECTOR customers","Rs. 20,000 for all","Rs. 15,000"],"answer":1,"explain":"The MINIMUM NMI is RS. 25,000, reduced to RS. 20,000 FOR GOVERNMENT/DEFENCE SECTOR CUSTOMERS. The age range is 21–60 YEARS; Government/Defence employees OVER 60 may be considered ON A CASE-TO-CASE BASIS WITH CMC APPROVAL.","why":["Government and defence customers have a lower threshold.","Correct — Rs. 25,000 generally, Rs. 20,000 for Government/Defence.","Rs. 20,000 applies only to Government/Defence.","Rs. 15,000 is the PAPL minimum NMI."],"trick":"Government and defence get the softer Rs. 20,000 floor.","takeaway":"SBI PERSONAL LOAN: AGE 21–60 YEARS; Government/Defence employees OVER 60 may be considered CASE-TO-CASE WITH CMC APPROVAL. MINIMUM NMI Rs. 25,000; MINIMUM NMI FOR GOVERNMENT/DEFENCE SECTOR CUSTOMERS Rs. 20,000. LOAN AMOUNT: TL Rs. 1.00 LACS TO 50 LACS; OD under multiple conditions. FACILITY: TERM LOAN AND OD. REPAYMENT: MIN 6 MONTHS, MAX 84 MONTHS, subject to CSP customer 60 YEARS OF AGE or Govt. Salary Package employee's RESIDUAL SERVICE, WHICHEVER IS LESS.","src":"pp. 474-486"},
-{"id":"c28-q003","ch":28,"topic":"SBI Personal Loan","subtopic":"Government sector slabs","level":5,"type":"numerical","q":"A Government sector customer with NMI of Rs. 30,000 may borrow up to:","options":["Rs. 15 lakhs","RS. 7.2 LAKHS, subject to EMI/NMI ratio ≤50% and 24-TIME NMI, whichever is lower","Rs. 30 lakhs","Rs. 50 lakhs"],"answer":1,"explain":"For Government/Defence Sector customers with NMI ≤ Rs. 35,000, the maximum is UP TO RS. 7.2 LAKHS, subject to EMI/NMI RATIO ≤50% AND 24-TIME NMI, WHICHEVER IS LOWER. Rs. 30,000 falls in that first slab.","why":["Rs. 15 lakhs applies to NMI above Rs. 35,000 up to Rs. 50,000.","Correct — Rs. 7.2 lakhs, EMI/NMI ≤50%, 24-time NMI.","Rs. 30 lakhs applies to NMI above Rs. 50,000 up to Rs. 1,00,000.","Rs. 50 lakhs applies to NMI above Rs. 1,00,000."],"trick":"The first Government slab is the only one capped at 24-time NMI — all the rest use 30-time.","takeaway":"GOVERNMENT/DEFENCE SECTOR SLABS: NMI ≤Rs. 35,000 — up to Rs. 7.2 LAKHS, EMI/NMI ≤50% & 24-TIME NMI, lower · >Rs. 35,000 to ≤Rs. 50,000 — up to Rs. 15 LAKHS, EMI/NMI ≤50% & 30-TIME NMI · >Rs. 50,000 to ≤Rs. 1,00,000 — up to Rs. 30 LAKHS, EMI/NMI ≤55% & 30-TIME NMI · >Rs. 1,00,000 to ≤Rs. 2,00,000 — up to Rs. 50 LAKHS, EMI/NMI ≤60% & 30-TIME NMI · >Rs. 2,00,000 — up to Rs. 50 LAKHS, EMI/NMI ≤65% & 30-TIME NMI.","src":"pp. 474-486","retest":{"q":"A CORPORATE sector customer with NMI of Rs. 45,000 may borrow up to:","options":["Rs. 7.2 lakhs","RS. 12 LAKHS, subject to EMI/NMI ratio ≤50% and 24-time NMI, whichever is lower","Rs. 15 lakhs","Rs. 30 lakhs"],"answer":1,"explain":"For Corporate Sector customers with NMI ≤ Rs. 50,000 the maximum is up to Rs. 12 LAKHS, subject to EMI/NMI ratio ≤50% and 24-time NMI, whichever is lower. The corporate ladder then runs Rs. 30 lakhs (>Rs. 50,000–1,00,000, ≤55%), Rs. 50 lakhs (>Rs. 1,00,000–2,00,000, ≤60%) and Rs. 50 lakhs (>Rs. 2,00,000, ≤65%)."}},
-{"id":"c28-q004","ch":28,"topic":"SBI Personal Loan","subtopic":"Processing fee waivers","level":5,"type":"exception","q":"The processing fee is 1.50% of the loan amount plus GST. Which customers get a 100% waiver?","options":["All government sector customers","DEFENCE SECTOR customers, and PLATINUM & RHODIUM VARIANT Salary Package customers","Customers with CIBIL ≥800","All salary package customers"],"answer":1,"explain":"The processing fee is 1.50% of the loan amount plus GST (MINIMUM Rs. 1,000 and MAXIMUM Rs. 15,000, plus GST). 100% WAIVER goes to DEFENCE SECTOR CUSTOMERS and to PLATINUM & RHODIUM VARIANT SALARY PACKAGE CUSTOMERS. GOVERNMENT SECTOR customers get a 50% WAIVER (0.75%), as do customers with a CIC (CIBIL CV) SCORE ≥800 who are not otherwise covered.","why":["Government sector customers get a 50% waiver, not 100%.","Correct — Defence, and Platinum & Rhodium variants.","CIBIL ≥800 earns a 50% waiver.","Only Platinum and Rhodium variants get the full waiver."],"trick":"Full waiver for those in uniform and those at the top two variants; half for government and for CIBIL 800+.","takeaway":"PROCESSING FEE 1.50% of the loan amount plus GST (MIN Rs. 1,000 & MAX Rs. 15,000, plus GST). 100% WAIVER: DEFENCE SECTOR customers · PLATINUM & RHODIUM VARIANT Salary Package customers. 50% WAIVER (0.75% plus GST, min Rs. 1,000 & max Rs. 15,000): GOVERNMENT SECTOR customers · customers not otherwise covered having CIC (CIBIL CV) SCORE ≥800.","src":"pp. 474-486"},
-{"id":"c28-q005","ch":28,"topic":"SBI Personal Loan","subtopic":"Penal interest","level":5,"type":"numerical","q":"For irregularity continuing beyond 60 days, the charge on the irregular portion is:","options":["2.40% per annum","5% PER ANNUM on the irregular portion for the period of irregularity","2% plus GST","No additional charge"],"answer":1,"explain":"Irregularity UP TO 60 DAYS attracts 2.40% PER ANNUM on the irregular portion for the period of irregularity; CONTINUOUS IRREGULARITY BEYOND 60 DAYS attracts 5% PER ANNUM on the irregular portion for the period of irregularity.","why":["2.40% applies to irregularity up to 60 days.","Correct — 5% per annum beyond 60 days.","2% + GST is the PREPAYMENT charge, not penal interest.","There is a charge."],"trick":"2.40% for the first sixty days, 5% once you cross them.","takeaway":"IRREGULARITY UP TO 60 DAYS: 2.40% PER ANNUM on the irregular portion for the period of irregularity. CONTINUOUS IRREGULARITY BEYOND 60 DAYS: 5% PER ANNUM on the irregular portion for the period of irregularity. THERE CANNOT BE MORE THAN 2 XPRESS CREDIT LOANS (INCLUDING ALL VARIANTS) IN ONE CIF.","src":"pp. 474-486"},
-{"id":"c28-q006","ch":28,"topic":"SBI Personal Loan","subtopic":"Prepayment","level":5,"type":"exception","q":"Prepayment attracts 2% + GST of the prepaid amount. For which customers is the penalty waived?","options":["All customers after 6 months","DEFENCE SECTOR loans closed after 6 MONTHS from sanction; PLATINUM & RHODIUM CSP loans closed 6 MONTHS from sanction; GOVERNMENT/CORPORATE loans closed after 3 YEARS from sanction, or from the proceeds of a NEW LOAN under the same scheme after 6 MONTHS","Only government customers, after 1 year","The penalty is never waived"],"answer":1,"explain":"Any prepayment of EMIs in full or in part, and closure before the end of term, attracts PREPAYMENT CHARGES OF 2% + GST OF THE PREPAID AMOUNT. The waiver covers: loans of DEFENCE SECTOR customers closed AFTER 6 MONTHS from the date of sanction; loans of PLATINUM & RHODIUM VARIANT CORPORATE SALARY PACKAGE customers closed 6 MONTHS from sanction; and loans of GOVERNMENT/CORPORATE SECTOR customers closed AFTER 3 YEARS from sanction, OR FROM THE PROCEEDS OF A NEW LOAN ACCOUNT OPENED UNDER THE SAME SCHEME AFTER 6 MONTHS from the date of sanction.","why":["Only the named categories qualify.","Correct — all three waiver routes.","Government customers need 3 years, or a same-scheme refinance after 6 months.","There are defined waivers."],"trick":"Defence and the top two variants wait six months; everyone else waits three years — unless they refinance into the same scheme after six.","takeaway":"PREPAYMENT: 2% + GST of the prepaid amount on any prepayment in full or in part and on closure before the end of term. WAIVED FOR: DEFENCE SECTOR loans closed AFTER 6 MONTHS from sanction · PLATINUM & RHODIUM VARIANT CORPORATE SALARY PACKAGE loans closed 6 MONTHS from sanction · GOVERNMENT/CORPORATE SECTOR loans closed AFTER 3 YEARS from sanction, OR from the proceeds of a NEW LOAN ACCOUNT OPENED UNDER THE SAME SCHEME AFTER 6 MONTHS from sanction. SECOND LOAN: applicants may avail a second loan ANY TIME after the first, subject to OVERALL SATISFACTORY TRACK RECORD and the applicable EMI/NMI ratio; the customer may instead CLOSE THE EXISTING LOAN AND OPEN A NEW ONE WITH AN ENHANCED LIMIT.","src":"pp. 474-486"},
-{"id":"c28-q007","ch":28,"topic":"SBI Personal Loan","subtopic":"Minimum CIC score","level":4,"type":"difference","q":"The minimum CIC (CIBIL CV) score is:","options":["650 for all sectors","≥650 or NTC for GOVERNMENT/DEFENCE sector customers; ≥670 or NTC for CORPORATE sector customers","≥670 for all sectors","≥750 for all sectors"],"answer":1,"explain":"The minimum CIC (CIBIL CV) score is ≥650 OR NTC (NEW TO CREDIT) for GOVERNMENT/DEFENCE SECTOR customers, and ≥670 OR NTC for CORPORATE SECTOR customers.","why":["Corporate customers need 670.","Correct — 650 Government/Defence, 670 Corporate.","Government and Defence customers need only 650.","750 is not the threshold here."],"trick":"Government and defence 650, corporate 670 — the riskier employer needs the better score.","takeaway":"MINIMUM CIC SCORE: GOVERNMENT/DEFENCE SECTOR customers CIC (CIBIL CV) ≥650 OR NTC (NEW TO CREDIT); CORPORATE SECTOR customers CIC (CIBIL CV) ≥670 OR NTC. BUREAU ORDER: LOANS UP TO Rs. 4 LAC — Primary CIBIL, Secondary NA · LOANS ABOVE Rs. 4 LAC — Primary CIBIL, Secondary CRIF HIGHMARK · IF NO HIT under that — Primary EXPERIAN, Secondary EQUIFAX.","src":"pp. 474-486"},
-{"id":"c28-q008","ch":28,"topic":"Bureau hierarchy","subtopic":"Order of reference","level":5,"type":"sequence","q":"For a personal loan above Rs. 4 lac where there is no hit at the primary and secondary bureaus, the next bureaus referred are:","options":["CIBIL and CRIF Highmark","EXPERIAN (primary) and EQUIFAX (secondary)","Only CIBIL","Only Equifax"],"answer":1,"explain":"Loans UP TO Rs. 4 LAC use CIBIL as primary with NO secondary. Loans ABOVE Rs. 4 LAC use CIBIL as primary and CRIF HIGHMARK as secondary. IF THERE IS NO HIT under that, the primary becomes EXPERIAN and the secondary EQUIFAX.","why":["CIBIL and CRIF Highmark are the first pair for loans above Rs. 4 lac.","Correct — Experian primary, Equifax secondary.","All four bureaus feature in the hierarchy.","Experian is the primary at that stage."],"trick":"CIBIL → CRIF Highmark → Experian → Equifax.","takeaway":"BUREAU HIERARCHY: LOANS UP TO Rs. 4 LAC — PRIMARY CIBIL, SECONDARY NA · LOANS ABOVE Rs. 4 LAC — PRIMARY CIBIL, SECONDARY CRIF HIGHMARK · IF NO HIT — PRIMARY EXPERIAN, SECONDARY EQUIFAX.","src":"pp. 474-486"},
-{"id":"c28-q009","ch":28,"topic":"PAPL","subtopic":"Upper age limit","level":5,"type":"difference","q":"Under Pre-Approved Personal Loans, the upper age limit for Defence & Government Salary Package customers and for CSP customers respectively is:","options":["60 and 58 years","58 YEARS (loan repayable by 60) for Defence & Govt.; 56 YEARS (loan repayable by 58) for CSP","56 and 58 years","60 for both"],"answer":1,"explain":"Under PAPL the UPPER AGE LIMIT is 58 YEARS for DEFENCE & GOVT. SALARY PACKAGE customers, with the LOAN REPAYABLE BY 60 YEARS OF AGE; and 56 YEARS for CSP customers, with the LOAN REPAYABLE BY 58 YEARS OF AGE. The variant-wise FILTER CRITERIA set the band BETWEEN 25 YEARS AND 57 YEARS 9 MONTHS for PAPL Defence & PAPL Government, and BETWEEN 25 YEARS AND 55 YEARS 9 MONTHS for PAPL Corporate.","why":["These are the repayment ages, not the upper age limits at sanction.","Correct — 58/repayable by 60, and 56/repayable by 58.","These figures are reversed.","The limits differ by category."],"trick":"Each limit sits exactly two years below its repayment age.","takeaway":"PAPL UPPER AGE LIMIT: DEFENCE & GOVT. SALARY PACKAGE 58 YEARS (loan repayable by 60 YEARS of age); CSP 56 YEARS (loan repayable by 58 YEARS of age). FILTER CRITERIA: PAPL DEFENCE & PAPL GOVERNMENT between 25 YEARS and 57 YEARS 9 MONTHS; PAPL CORPORATE between 25 YEARS and 55 YEARS 9 MONTHS. The SALARY ACCOUNT MUST BE IN A SINGLE NAME except for joint accounts of tagged customer types; JOINT ACCOUNTS WITH ANY MODE OF OPERATION ('Jointly Operated', 'Either or Survivor' etc.) ARE CONSIDERED ELIGIBLE so long as they fulfil the other criteria.","src":"pp. 474-486"},
-{"id":"c28-q010","ch":28,"topic":"PAPL","subtopic":"Credit history criteria","level":5,"type":"numerical","q":"For PAPL, there must be at least one credit in the salary account for a minimum of how many months during the last 12, and with what condition on the latest month?","options":["6 months, no condition on the latest month","MINIMUM 9 MONTHS during the last 12, WITH MANDATORY CREDIT IN THE LATEST MONTH","12 months, all mandatory","3 months with credit in the latest month"],"answer":1,"explain":"There must be at least one credit in the salary account for a MINIMUM OF 9 MONTHS DURING THE LAST 12 MONTHS, WITH MANDATORY CREDIT IN THE LATEST MONTH. The Salary Account must also have a SINGLE CREDIT GREATER THAN RS. 10,000 in 9 OUT OF THE LAST 12 MONTHS and in THE LAST MONTH.","why":["Nine months are required and the latest month is mandatory.","Correct — 9 of 12 months, with the latest month mandatory.","Nine of twelve, not all twelve.","Nine months are required."],"trick":"Nine of the last twelve months, and the most recent one is non-negotiable.","takeaway":"PAPL TRANSACTION CRITERIA: only accounts under SALARY PACKAGE PRODUCT CODES are assessed for income estimation. Certain BUSINESS-IDENTIFIED transactions and SELF-TRANSFER transactions are EXCLUDED (self-transfer = the contra account has the SAME PRIMARY CIF). At least ONE CREDIT in the salary account for a MINIMUM OF 9 MONTHS during the last 12, WITH MANDATORY CREDIT IN THE LATEST MONTH. The MEDIAN OF THE MAXIMUM CREDIT in each of the last 12 months is the ESTIMATED NET MONTHLY INCOME (NMI). NMI MUST BE GREATER THAN Rs. 15,000. Where there are MULTIPLE salary package accounts under the same primary CIF, the LATEST SALARY ACCOUNT OPENED is considered. SINGLE CREDIT GREATER THAN Rs. 10,000 in 9 OUT OF THE LAST 12 MONTHS and IN THE LAST MONTH.","src":"pp. 474-486"},
-{"id":"c28-q011","ch":28,"topic":"PAPL","subtopic":"NMI estimation rules","level":5,"type":"tricky","q":"In estimating NMI for PAPL, credits greater than Rs. 2,50,000 are:","options":["Excluded altogether","CAPPED AT RS. 2,50,000","Doubled","Counted in full"],"answer":1,"explain":"For the estimation of Net Monthly Income, CREDITS GREATER THAN RS. 2,50,000 WILL BE CAPPED AT RS. 2,50,000. Only credit transactions having a MAXIMUM OF 2 ZEROES AS END DIGITS are considered; if the maximum credit identified has MORE THAN 2 ZEROS as end digits, the NEXT MAXIMUM CREDIT is identified and the logic rerun. Credits from INDIVIDUAL ACCOUNTS are excluded based on CONTRA ACCOUNT NUMBER.","why":["They are capped, not excluded.","Correct — capped at Rs. 2,50,000.","They are capped, not increased.","They are capped."],"trick":"Big credits are trimmed to Rs. 2.5 lakh, and round numbers with three or more trailing zeros are treated as suspect and skipped.","takeaway":"PAPL NMI RULES: credits greater than Rs. 2,50,000 are CAPPED AT Rs. 2,50,000. Consider only credit transactions having a MAXIMUM OF 2 ZEROES AS END DIGITS for eligibility and NMI calculation; if the maximum credit identified has MORE THAN 2 ZEROS as end digits, the NEXT MAXIMUM CREDIT is identified and the logic rerun. EXCLUDE CREDITS FROM INDIVIDUAL ACCOUNTS based on CONTRA ACCOUNT NUMBER.","src":"pp. 474-486"},
-{"id":"c28-q012","ch":28,"topic":"PAPL","subtopic":"Risk modelling","level":5,"type":"conceptual","q":"Under PAPL risk modelling, customers must be found eligible under the Risk Scoring Model with a score of:","options":["Above 40","Above 60","Above 650","Above 100"],"answer":0,"explain":"Customers must be found eligible under the RSM criteria with a SCORE GREATER THAN 40. Salary Package Customers are divided into THREE CATEGORIES based on the nature of their employers and the corresponding risk; SEPARATE RISK MODELS ARE BUILT USING MACHINE LEARNING for each category; these are used IN CONJUNCTION WITH the existing rule-based RISK SCORING MODEL (RSM); customers classified as RISKY BY THESE MODELS ARE DISQUALIFIED; and FINALLY A CIBIL SCRUB is done for those found eligible after all the preceding steps.","why":["Correct — RSM score greater than 40.","Not the prescribed threshold.","650 and 670 are CIBIL thresholds, not RSM scores.","Not the prescribed threshold."],"trick":"RSM above 40, then the CIBIL scrub — the bureau check comes last, not first.","takeaway":"PAPL RISK MODELLING: Salary Package Customers divided into THREE CATEGORIES by the nature of their employers — STATE GOVT. (SGSP, PSP) · CENTRAL GOVT. & DEFENCE (CGSP, DSP, ICGSP, CAPSP, RSP, CPSP) · CORPORATE (other employers). SEPARATE RISK MODELS BUILT USING MACHINE LEARNING for each category, used IN CONJUNCTION WITH the existing rule-based RISK SCORING MODEL (RSM). Customers classified as RISKY ARE DISQUALIFIED. Customers must also be eligible under RSM criteria (SCORE >40). FINALLY, A CIBIL SCRUB is done: CSP ≥670 (NEW TO CREDIT SCORE BY CIBIL 161-200 where CIBIL Score is -1); DSP, ICGSP, CAPSP, RSP, PSP, SGSP, CGSP, CPSP ≥650 (NTC 161-200). LEAD GENERATION uses AI-BASED MACHINE LEARNING MODELS developed by the Analytics team so the product is offered only to LESS RISKY CUSTOMERS.","src":"pp. 474-486","retest":{"q":"Where a PAPL applicant's CIBIL Score is -1, what New To Credit score range by CIBIL must be met?","options":["100-160","161-200","201-250","Any score"],"answer":1,"explain":"Where the CIBIL Score is -1, the New To Credit Score by CIBIL must be 161-200 — for both the CSP category (otherwise ≥670) and the DSP/ICGSP/CAPSP/RSP/PSP/SGSP/CGSP/CPSP category (otherwise ≥650)."}},
-{"id":"c28-q013","ch":28,"topic":"PAPL","subtopic":"Loan limits","level":5,"type":"numerical","q":"The maximum PAPL loan limit is Rs. 15 lakhs for Diamond & Platinum Defence and Platinum Government Salary Package customers. For all other categories it is:","options":["Rs. 15 lakhs","RS. 8 LAKHS","Rs. 1,00,000","Rs. 30 lakhs"],"answer":1,"explain":"The eligible loan limit is 30 TIMES NET MONTHLY INCOME, estimated as the MEDIAN OF THE SINGLE LARGEST CREDITS in each of the preceding 12 months, with a MINIMUM LOAN LIMIT OF RS. 1,00,000 and a MAXIMUM of RS. 15 LAKHS for DIAMOND & PLATINUM CATEGORY DEFENCE customers and PLATINUM CATEGORY GOVERNMENT Salary Package customers, and RS. 8 LAKHS FOR ALL OTHER CATEGORIES/VARIANTS.","why":["Rs. 15 lakhs is reserved for the named top variants.","Correct — Rs. 8 lakhs for all other categories/variants.","Rs. 1,00,000 is the MINIMUM loan limit.","Rs. 30 lakhs is not a PAPL cap."],"trick":"Fifteen lakh for the top defence and government variants, eight lakh for everyone else.","takeaway":"PAPL ELIGIBILITY LIMIT AND TENOR: MINIMUM TENOR 6 MONTHS. MAXIMUM TENOR — PAPL-DEFENCE & PAPL-GOVT. 84 MONTHS or till the customer attains 60 YEARS, whichever is lower; PAPL-CORPORATE 84 MONTHS or till 60 YEARS, whichever is lower. ELIGIBLE LOAN LIMIT 30 TIMES NMI, estimated as the MEDIAN OF THE SINGLE LARGEST CREDITS in each of the preceding 12 months. MINIMUM LOAN LIMIT Rs. 1,00,000. MAXIMUM: Rs. 15 LAKHS for DIAMOND & PLATINUM CATEGORY DEFENCE customers and PLATINUM CATEGORY GOVERNMENT SALARY PACKAGE customers; Rs. 8 LAKHS for ALL OTHER CATEGORIES/VARIANTS. FACILITY: TERM LOAN. PAPL EMI/NMI RATIO: NMI >Rs. 20,000 (Rs. 25,000 for CSP) to ≤Rs. 50,000 — 50% · >Rs. 50,000 to ≤Rs. 1,00,000 — 55% · >Rs. 1,00,000 to ≤Rs. 2,00,000 — 60% · >Rs. 2,00,000 — 65%.","src":"pp. 474-486"},
-{"id":"c28-q014","ch":28,"topic":"Agniveer loan","subtopic":"Eligibility","level":5,"type":"eligibility","q":"For SBI Personal Loans to 'Agniveers', the minimum age and minimum service required are:","options":["21 years and 6 months","MINIMUM AGE 18 YEARS and MINIMUM SERVICE OF 3 MONTHS, with at least ONE SALARY CREDIT mandatory in the DSP-Agniveer account","21 years and 1 year","18 years and 6 months"],"answer":1,"explain":"Eligibility requires a DSP–AGNIVEER ACCOUNT OF SBI compliant with the Bank's KYC norms, with AADHAAR AND PAN MANDATORY, MINIMUM AGE 18 YEARS, the SALARY ACCOUNT OPENED UNDER THE DSP-AGNIVEER PRODUCT CODE, MINIMUM SERVICE OF 3 MONTHS, regular monthly salary with AT LEAST ONE SALARY CREDIT MANDATORY in the DSP-Agniveer salary account, and a SERVICE CERTIFICATE to ascertain the date of joining.","why":["The minimum age is 18 and minimum service 3 months.","Correct — 18 years, 3 months' service, one salary credit mandatory.","The minimum service is 3 months.","The minimum service is 3 months, not 6."],"trick":"Agniveers get the softest terms — eighteen years old and three months in service.","takeaway":"SBI PERSONAL LOANS TO AGNIVEERS: all customers holding a DSP–AGNIVEER ACCOUNT of SBI; KYC compliant; AADHAAR AND PAN MANDATORY; MINIMUM AGE 18 YEARS; salary account opened under the DSP-AGNIVEER PRODUCT CODE; MINIMUM SERVICE OF 3 MONTHS; regular monthly salary with AT LEAST ONE SALARY CREDIT MANDATORY in the DSP-Agniveer salary account; SERVICE CERTIFICATE to ascertain the date of joining. FACILITY: TERM LOAN. CIC SCORE same as DSP account holders — MINIMUM CIC (CIBIL CV) 650, or applicants with NIL CREDIT HISTORY (-1). MINIMUM NMI Rs. 20,000.","src":"pp. 474-486"},
-{"id":"c28-q015","ch":28,"topic":"Unit coverage","subtopic":"Product list","level":3,"type":"direct","q":"Which of these is one of the eight products covered in this unit?","options":["SBI Maxgain","JAI JAWAN PENSION LOAN","SBI Realty","SBI Tribal Plus"],"answer":1,"explain":"The unit covers EIGHT products: SBI Personal Loan · Pre-approved Personal Loan · SBIPL to Agniveer · Pre-Approved Personal Loan (Non CSP) · Pre-approved Pension Loan · Pension Loan · JAI JAWAN PENSION LOAN · Pension Loan to PSU. Maxgain, Realty and Tribal Plus are Home Loan products from Unit 27.","why":["Maxgain is a Home Loan product (Unit 27).","Correct — Jai Jawan Pension Loan is in this unit.","SBI Realty is a Home Loan product (Unit 27).","SBI Tribal Plus is a Home Loan product (Unit 27)."],"trick":"This unit is personal and pension loans only — anything secured on a house belongs to Unit 27.","takeaway":"UNIT 28 PRODUCTS: SBI PERSONAL LOAN · PRE-APPROVED PERSONAL LOAN · SBIPL TO AGNIVEER · PRE-APPROVED PERSONAL LOAN (NON CSP) · PRE-APPROVED PENSION LOAN · PENSION LOAN · JAI JAWAN PENSION LOAN · PENSION LOAN TO PSU.","src":"pp. 474-486"},
-{"id":"c28-q016","ch":28,"topic":"SBI Personal Loan","subtopic":"EMI/NMI by variant","level":4,"type":"match","q":"The EMI/NMI ceiling for a Diamond variant Salary Package customer is:","options":["50%","55%","60%","65%"],"answer":1,"explain":"By variant, the EMI/NMI ceiling is ≤50% for SILVER & GOLD variants and ≤55% for the DIAMOND VARIANT. (The separate income-based ladders reach 60% and 65% at the higher NMI bands.)","why":["50% applies to Silver and Gold variants.","Correct — 55% for the Diamond variant.","60% comes from the NMI-based ladder, not the variant ceiling.","65% comes from the NMI-based ladder, not the variant ceiling."],"trick":"Silver and Gold 50%, Diamond 55% — the variant ceiling, distinct from the NMI ladder.","takeaway":"EMI/NMI BY VARIANT: SILVER & GOLD variant ≤50%; DIAMOND VARIANT ≤55%. REPAYMENT: MIN 6 MONTHS, MAX 84 MONTHS, subject to CSP customer 60 YEARS OF AGE or Govt. Salary Package employee's RESIDUAL SERVICE, WHICHEVER IS LESS. FACILITY: TERM LOAN AND OD.","src":"pp. 474-486"}
+{
+"id": "c28-q001",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Eligibility sectors",
+"level": 3,
+"type": "eligibility",
+"q": "SBI Personal Loan is available to employees of which sectors, with what mandatory banking relationship?",
+"options": [
+"Any employed person with any bank's salary account",
+"GOVERNMENT, DEFENCE and CORPORATE (whitelisted and non-whitelisted) sectors; the EMPLOYER MUST HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK — NO LOAN for customers with a salary account in other Banks",
+"Only government employees",
+"Only corporate sector employees"
+],
+"answer": 1,
+"explain": "Eligible sectors are GOVERNMENT (Central Government/State Government/Railway/Police/PSU/SBI Staff), DEFENCE (Defence/Indian Coast Guard/Central Armed Police) and CORPORATE (WHITELISTED AND NON-WHITELISTED). The EMPLOYER SHOULD HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK, the applicant must be an INDIAN NATIONAL, a SALARY PACKAGE ACCOUNT WITH A RELATIONSHIP CODE IN CBS IS A MUST, and there is NO LOAN FOR CUSTOMERS WITH A SALARY ACCOUNT IN OTHER BANKS.",
+"why": [
+"A salary account with SBI under the package is mandatory.",
+"Correct — three sectors, and the salary package relationship is mandatory.",
+"Defence and corporate sectors are also covered.",
+"Government and defence sectors are also covered."
+],
+"trick": "The salary must land in an SBI package account — no SBI salary, no personal loan.",
+"takeaway": "SBI PERSONAL LOAN ELIGIBILITY: GOVERNMENT SECTOR (Central Govt/State Govt/Railway/Police/PSU/SBI Staff) · DEFENCE SECTOR (Defence/Indian Coast Guard/Central Armed Police) · CORPORATE SECTOR (WHITELISTED AND NON-WHITELISTED). The EMPLOYER SHOULD HAVE A SALARY PACKAGE RELATIONSHIP WITH THE BANK. ONLY INDIAN NATIONAL. GOVERNMENT/DEFENCE minimum service 6 MONTHS (irregular salary allowed but must be under DIRECT PAYROLL OF GOVERNMENT WITHOUT A 3RD PARTY). SALARY PACKAGE ACCOUNT WITH RELATIONSHIP CODE IN CBS IS A MUST; 6-MONTH SALARY CREDIT in the Bank account. NO LOAN FOR CUSTOMERS WITH A SALARY ACCOUNT IN OTHER BANKS. CORPORATE minimum service 1 YEAR and NO LOANS where salary was IRREGULAR IN THE LAST 6 MONTHS; NO LOAN FOR CONTRACTUAL AND NON-PERMANENT EMPLOYEES.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q002",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Age and NMI",
+"level": 4,
+"type": "numerical",
+"q": "The age range for SBI Personal Loan is 21–60 years. What is the minimum NMI?",
+"options": [
+"Rs. 25,000 for all applicants",
+"RS. 25,000 generally, but RS. 20,000 for GOVERNMENT/DEFENCE SECTOR customers",
+"Rs. 20,000 for all",
+"Rs. 15,000"
+],
+"answer": 1,
+"explain": "The MINIMUM NMI is RS. 25,000, reduced to RS. 20,000 FOR GOVERNMENT/DEFENCE SECTOR CUSTOMERS. The age range is 21–60 YEARS; Government/Defence employees OVER 60 may be considered ON A CASE-TO-CASE BASIS WITH CMC APPROVAL.",
+"why": [
+"Government and defence customers have a lower threshold.",
+"Correct — Rs. 25,000 generally, Rs. 20,000 for Government/Defence.",
+"Rs. 20,000 applies only to Government/Defence.",
+"Rs. 15,000 is the PAPL minimum NMI."
+],
+"trick": "Government and defence get the softer Rs. 20,000 floor.",
+"takeaway": "SBI PERSONAL LOAN: AGE 21–60 YEARS; Government/Defence employees OVER 60 may be considered CASE-TO-CASE WITH CMC APPROVAL. MINIMUM NMI Rs. 25,000; MINIMUM NMI FOR GOVERNMENT/DEFENCE SECTOR CUSTOMERS Rs. 20,000. LOAN AMOUNT: TL Rs. 1.00 LACS TO 50 LACS; OD under multiple conditions. FACILITY: TERM LOAN AND OD. REPAYMENT: MIN 6 MONTHS, MAX 84 MONTHS, subject to CSP customer 60 YEARS OF AGE or Govt. Salary Package employee's RESIDUAL SERVICE, WHICHEVER IS LESS.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q003",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Government sector slabs",
+"level": 5,
+"type": "numerical",
+"q": "A Government sector customer with NMI of Rs. 30,000 may borrow up to:",
+"options": [
+"Rs. 15 lakhs",
+"RS. 7.2 LAKHS, subject to EMI/NMI ratio ≤50% and 24-TIME NMI, whichever is lower",
+"Rs. 30 lakhs",
+"Rs. 50 lakhs"
+],
+"answer": 1,
+"explain": "For Government/Defence Sector customers with NMI ≤ Rs. 35,000, the maximum is UP TO RS. 7.2 LAKHS, subject to EMI/NMI RATIO ≤50% AND 24-TIME NMI, WHICHEVER IS LOWER. Rs. 30,000 falls in that first slab.",
+"why": [
+"Rs. 15 lakhs applies to NMI above Rs. 35,000 up to Rs. 50,000.",
+"Correct — Rs. 7.2 lakhs, EMI/NMI ≤50%, 24-time NMI.",
+"Rs. 30 lakhs applies to NMI above Rs. 50,000 up to Rs. 1,00,000.",
+"Rs. 50 lakhs applies to NMI above Rs. 1,00,000."
+],
+"trick": "The first Government slab is the only one capped at 24-time NMI — all the rest use 30-time.",
+"takeaway": "GOVERNMENT/DEFENCE SECTOR SLABS: NMI ≤Rs. 35,000 — up to Rs. 7.2 LAKHS, EMI/NMI ≤50% & 24-TIME NMI, lower · >Rs. 35,000 to ≤Rs. 50,000 — up to Rs. 15 LAKHS, EMI/NMI ≤50% & 30-TIME NMI · >Rs. 50,000 to ≤Rs. 1,00,000 — up to Rs. 30 LAKHS, EMI/NMI ≤55% & 30-TIME NMI · >Rs. 1,00,000 to ≤Rs. 2,00,000 — up to Rs. 50 LAKHS, EMI/NMI ≤60% & 30-TIME NMI · >Rs. 2,00,000 — up to Rs. 50 LAKHS, EMI/NMI ≤65% & 30-TIME NMI.",
+"src": "pp. 474-486",
+"retest": {
+"q": "A CORPORATE sector customer with NMI of Rs. 45,000 may borrow up to:",
+"options": [
+"Rs. 7.2 lakhs",
+"RS. 12 LAKHS, subject to EMI/NMI ratio ≤50% and 24-time NMI, whichever is lower",
+"Rs. 15 lakhs",
+"Rs. 30 lakhs"
+],
+"answer": 1,
+"explain": "For Corporate Sector customers with NMI ≤ Rs. 50,000 the maximum is up to Rs. 12 LAKHS, subject to EMI/NMI ratio ≤50% and 24-time NMI, whichever is lower. The corporate ladder then runs Rs. 30 lakhs (>Rs. 50,000–1,00,000, ≤55%), Rs. 50 lakhs (>Rs. 1,00,000–2,00,000, ≤60%) and Rs. 50 lakhs (>Rs. 2,00,000, ≤65%)."
+}
+},
+{
+"id": "c28-q004",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Processing fee waivers",
+"level": 5,
+"type": "exception",
+"q": "The processing fee is 1.50% of the loan amount plus GST. Which customers get a 100% waiver?",
+"options": [
+"All government sector customers",
+"DEFENCE SECTOR customers, and PLATINUM & RHODIUM VARIANT Salary Package customers",
+"Customers with CIBIL ≥800",
+"All salary package customers"
+],
+"answer": 1,
+"explain": "The processing fee is 1.50% of the loan amount plus GST (MINIMUM Rs. 1,000 and MAXIMUM Rs. 15,000, plus GST). 100% WAIVER goes to DEFENCE SECTOR CUSTOMERS and to PLATINUM & RHODIUM VARIANT SALARY PACKAGE CUSTOMERS. GOVERNMENT SECTOR customers get a 50% WAIVER (0.75%), as do customers with a CIC (CIBIL CV) SCORE ≥800 who are not otherwise covered.",
+"why": [
+"Government sector customers get a 50% waiver, not 100%.",
+"Correct — Defence, and Platinum & Rhodium variants.",
+"CIBIL ≥800 earns a 50% waiver.",
+"Only Platinum and Rhodium variants get the full waiver."
+],
+"trick": "Full waiver for those in uniform and those at the top two variants; half for government and for CIBIL 800+.",
+"takeaway": "PROCESSING FEE 1.50% of the loan amount plus GST (MIN Rs. 1,000 & MAX Rs. 15,000, plus GST). 100% WAIVER: DEFENCE SECTOR customers · PLATINUM & RHODIUM VARIANT Salary Package customers. 50% WAIVER (0.75% plus GST, min Rs. 1,000 & max Rs. 15,000): GOVERNMENT SECTOR customers · customers not otherwise covered having CIC (CIBIL CV) SCORE ≥800.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q005",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Penal interest",
+"level": 5,
+"type": "numerical",
+"q": "For irregularity continuing beyond 60 days, the charge on the irregular portion is:",
+"options": [
+"2.40% per annum",
+"5% PER ANNUM on the irregular portion for the period of irregularity",
+"2% plus GST",
+"No additional charge"
+],
+"answer": 1,
+"explain": "Irregularity UP TO 60 DAYS attracts 2.40% PER ANNUM on the irregular portion for the period of irregularity; CONTINUOUS IRREGULARITY BEYOND 60 DAYS attracts 5% PER ANNUM on the irregular portion for the period of irregularity.",
+"why": [
+"2.40% applies to irregularity up to 60 days.",
+"Correct — 5% per annum beyond 60 days.",
+"2% + GST is the PREPAYMENT charge, not penal interest.",
+"There is a charge."
+],
+"trick": "2.40% for the first sixty days, 5% once you cross them.",
+"takeaway": "IRREGULARITY UP TO 60 DAYS: 2.40% PER ANNUM on the irregular portion for the period of irregularity. CONTINUOUS IRREGULARITY BEYOND 60 DAYS: 5% PER ANNUM on the irregular portion for the period of irregularity. THERE CANNOT BE MORE THAN 2 XPRESS CREDIT LOANS (INCLUDING ALL VARIANTS) IN ONE CIF.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q006",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Prepayment",
+"level": 5,
+"type": "exception",
+"q": "Prepayment attracts 2% + GST of the prepaid amount. For which customers is the penalty waived?",
+"options": [
+"All customers after 6 months",
+"DEFENCE SECTOR loans closed after 6 MONTHS from sanction; PLATINUM & RHODIUM CSP loans closed 6 MONTHS from sanction; GOVERNMENT/CORPORATE loans closed after 3 YEARS from sanction, or from the proceeds of a NEW LOAN under the same scheme after 6 MONTHS",
+"Only government customers, after 1 year",
+"The penalty is never waived"
+],
+"answer": 1,
+"explain": "Any prepayment of EMIs in full or in part, and closure before the end of term, attracts PREPAYMENT CHARGES OF 2% + GST OF THE PREPAID AMOUNT. The waiver covers: loans of DEFENCE SECTOR customers closed AFTER 6 MONTHS from the date of sanction; loans of PLATINUM & RHODIUM VARIANT CORPORATE SALARY PACKAGE customers closed 6 MONTHS from sanction; and loans of GOVERNMENT/CORPORATE SECTOR customers closed AFTER 3 YEARS from sanction, OR FROM THE PROCEEDS OF A NEW LOAN ACCOUNT OPENED UNDER THE SAME SCHEME AFTER 6 MONTHS from the date of sanction.",
+"why": [
+"Only the named categories qualify.",
+"Correct — all three waiver routes.",
+"Government customers need 3 years, or a same-scheme refinance after 6 months.",
+"There are defined waivers."
+],
+"trick": "Defence and the top two variants wait six months; everyone else waits three years — unless they refinance into the same scheme after six.",
+"takeaway": "PREPAYMENT: 2% + GST of the prepaid amount on any prepayment in full or in part and on closure before the end of term. WAIVED FOR: DEFENCE SECTOR loans closed AFTER 6 MONTHS from sanction · PLATINUM & RHODIUM VARIANT CORPORATE SALARY PACKAGE loans closed 6 MONTHS from sanction · GOVERNMENT/CORPORATE SECTOR loans closed AFTER 3 YEARS from sanction, OR from the proceeds of a NEW LOAN ACCOUNT OPENED UNDER THE SAME SCHEME AFTER 6 MONTHS from sanction. SECOND LOAN: applicants may avail a second loan ANY TIME after the first, subject to OVERALL SATISFACTORY TRACK RECORD and the applicable EMI/NMI ratio; the customer may instead CLOSE THE EXISTING LOAN AND OPEN A NEW ONE WITH AN ENHANCED LIMIT.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q007",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Minimum CIC score",
+"level": 4,
+"type": "difference",
+"q": "The minimum CIC (CIBIL CV) score is:",
+"options": [
+"650 for all sectors",
+"≥650 or NTC for GOVERNMENT/DEFENCE sector customers; ≥670 or NTC for CORPORATE sector customers",
+"≥670 for all sectors",
+"≥750 for all sectors"
+],
+"answer": 1,
+"explain": "The minimum CIC (CIBIL CV) score is ≥650 OR NTC (NEW TO CREDIT) for GOVERNMENT/DEFENCE SECTOR customers, and ≥670 OR NTC for CORPORATE SECTOR customers.",
+"why": [
+"Corporate customers need 670.",
+"Correct — 650 Government/Defence, 670 Corporate.",
+"Government and Defence customers need only 650.",
+"750 is not the threshold here."
+],
+"trick": "Government and defence 650, corporate 670 — the riskier employer needs the better score.",
+"takeaway": "MINIMUM CIC SCORE: GOVERNMENT/DEFENCE SECTOR customers CIC (CIBIL CV) ≥650 OR NTC (NEW TO CREDIT); CORPORATE SECTOR customers CIC (CIBIL CV) ≥670 OR NTC. BUREAU ORDER: LOANS UP TO Rs. 4 LAC — Primary CIBIL, Secondary NA · LOANS ABOVE Rs. 4 LAC — Primary CIBIL, Secondary CRIF HIGHMARK · IF NO HIT under that — Primary EXPERIAN, Secondary EQUIFAX.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q008",
+"ch": 28,
+"topic": "Bureau hierarchy",
+"subtopic": "Order of reference",
+"level": 5,
+"type": "sequence",
+"q": "For a personal loan above Rs. 4 lac where there is no hit at the primary and secondary bureaus, the next bureaus referred are:",
+"options": [
+"CIBIL and CRIF Highmark",
+"EXPERIAN (primary) and EQUIFAX (secondary)",
+"Only CIBIL",
+"Only Equifax"
+],
+"answer": 1,
+"explain": "Loans UP TO Rs. 4 LAC use CIBIL as primary with NO secondary. Loans ABOVE Rs. 4 LAC use CIBIL as primary and CRIF HIGHMARK as secondary. IF THERE IS NO HIT under that, the primary becomes EXPERIAN and the secondary EQUIFAX.",
+"why": [
+"CIBIL and CRIF Highmark are the first pair for loans above Rs. 4 lac.",
+"Correct — Experian primary, Equifax secondary.",
+"All four bureaus feature in the hierarchy.",
+"Experian is the primary at that stage."
+],
+"trick": "CIBIL → CRIF Highmark → Experian → Equifax.",
+"takeaway": "BUREAU HIERARCHY: LOANS UP TO Rs. 4 LAC — PRIMARY CIBIL, SECONDARY NA · LOANS ABOVE Rs. 4 LAC — PRIMARY CIBIL, SECONDARY CRIF HIGHMARK · IF NO HIT — PRIMARY EXPERIAN, SECONDARY EQUIFAX.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q009",
+"ch": 28,
+"topic": "PAPL",
+"subtopic": "Upper age limit",
+"level": 5,
+"type": "difference",
+"q": "Under Pre-Approved Personal Loans, the upper age limit for Defence & Government Salary Package customers and for CSP customers respectively is:",
+"options": [
+"60 and 58 years",
+"58 YEARS (loan repayable by 60) for Defence & Govt.; 56 YEARS (loan repayable by 58) for CSP",
+"56 and 58 years",
+"60 for both"
+],
+"answer": 1,
+"explain": "Under PAPL the UPPER AGE LIMIT is 58 YEARS for DEFENCE & GOVT. SALARY PACKAGE customers, with the LOAN REPAYABLE BY 60 YEARS OF AGE; and 56 YEARS for CSP customers, with the LOAN REPAYABLE BY 58 YEARS OF AGE. The variant-wise FILTER CRITERIA set the band BETWEEN 25 YEARS AND 57 YEARS 9 MONTHS for PAPL Defence & PAPL Government, and BETWEEN 25 YEARS AND 55 YEARS 9 MONTHS for PAPL Corporate.",
+"why": [
+"These are the repayment ages, not the upper age limits at sanction.",
+"Correct — 58/repayable by 60, and 56/repayable by 58.",
+"These figures are reversed.",
+"The limits differ by category."
+],
+"trick": "Each limit sits exactly two years below its repayment age.",
+"takeaway": "PAPL UPPER AGE LIMIT: DEFENCE & GOVT. SALARY PACKAGE 58 YEARS (loan repayable by 60 YEARS of age); CSP 56 YEARS (loan repayable by 58 YEARS of age). FILTER CRITERIA: PAPL DEFENCE & PAPL GOVERNMENT between 25 YEARS and 57 YEARS 9 MONTHS; PAPL CORPORATE between 25 YEARS and 55 YEARS 9 MONTHS. The SALARY ACCOUNT MUST BE IN A SINGLE NAME except for joint accounts of tagged customer types; JOINT ACCOUNTS WITH ANY MODE OF OPERATION ('Jointly Operated', 'Either or Survivor' etc.) ARE CONSIDERED ELIGIBLE so long as they fulfil the other criteria.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q010",
+"ch": 28,
+"topic": "PAPL",
+"subtopic": "Credit history criteria",
+"level": 5,
+"type": "numerical",
+"q": "For PAPL, there must be at least one credit in the salary account for a minimum of how many months during the last 12, and with what condition on the latest month?",
+"options": [
+"6 months, no condition on the latest month",
+"MINIMUM 9 MONTHS during the last 12, WITH MANDATORY CREDIT IN THE LATEST MONTH",
+"12 months, all mandatory",
+"3 months with credit in the latest month"
+],
+"answer": 1,
+"explain": "There must be at least one credit in the salary account for a MINIMUM OF 9 MONTHS DURING THE LAST 12 MONTHS, WITH MANDATORY CREDIT IN THE LATEST MONTH. The Salary Account must also have a SINGLE CREDIT GREATER THAN RS. 10,000 in 9 OUT OF THE LAST 12 MONTHS and in THE LAST MONTH.",
+"why": [
+"Nine months are required and the latest month is mandatory.",
+"Correct — 9 of 12 months, with the latest month mandatory.",
+"Nine of twelve, not all twelve.",
+"Nine months are required."
+],
+"trick": "Nine of the last twelve months, and the most recent one is non-negotiable.",
+"takeaway": "PAPL TRANSACTION CRITERIA: only accounts under SALARY PACKAGE PRODUCT CODES are assessed for income estimation. Certain BUSINESS-IDENTIFIED transactions and SELF-TRANSFER transactions are EXCLUDED (self-transfer = the contra account has the SAME PRIMARY CIF). At least ONE CREDIT in the salary account for a MINIMUM OF 9 MONTHS during the last 12, WITH MANDATORY CREDIT IN THE LATEST MONTH. The MEDIAN OF THE MAXIMUM CREDIT in each of the last 12 months is the ESTIMATED NET MONTHLY INCOME (NMI). NMI MUST BE GREATER THAN Rs. 15,000. Where there are MULTIPLE salary package accounts under the same primary CIF, the LATEST SALARY ACCOUNT OPENED is considered. SINGLE CREDIT GREATER THAN Rs. 10,000 in 9 OUT OF THE LAST 12 MONTHS and IN THE LAST MONTH.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q011",
+"ch": 28,
+"topic": "PAPL",
+"subtopic": "NMI estimation rules",
+"level": 5,
+"type": "tricky",
+"q": "In estimating NMI for PAPL, credits greater than Rs. 2,50,000 are:",
+"options": [
+"Excluded altogether",
+"CAPPED AT RS. 2,50,000",
+"Doubled",
+"Counted in full"
+],
+"answer": 1,
+"explain": "For the estimation of Net Monthly Income, CREDITS GREATER THAN RS. 2,50,000 WILL BE CAPPED AT RS. 2,50,000. Only credit transactions having a MAXIMUM OF 2 ZEROES AS END DIGITS are considered; if the maximum credit identified has MORE THAN 2 ZEROS as end digits, the NEXT MAXIMUM CREDIT is identified and the logic rerun. Credits from INDIVIDUAL ACCOUNTS are excluded based on CONTRA ACCOUNT NUMBER.",
+"why": [
+"They are capped, not excluded.",
+"Correct — capped at Rs. 2,50,000.",
+"They are capped, not increased.",
+"They are capped."
+],
+"trick": "Big credits are trimmed to Rs. 2.5 lakh, and round numbers with three or more trailing zeros are treated as suspect and skipped.",
+"takeaway": "PAPL NMI RULES: credits greater than Rs. 2,50,000 are CAPPED AT Rs. 2,50,000. Consider only credit transactions having a MAXIMUM OF 2 ZEROES AS END DIGITS for eligibility and NMI calculation; if the maximum credit identified has MORE THAN 2 ZEROS as end digits, the NEXT MAXIMUM CREDIT is identified and the logic rerun. EXCLUDE CREDITS FROM INDIVIDUAL ACCOUNTS based on CONTRA ACCOUNT NUMBER.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q012",
+"ch": 28,
+"topic": "PAPL",
+"subtopic": "Risk modelling",
+"level": 5,
+"type": "conceptual",
+"q": "Under PAPL risk modelling, customers must be found eligible under the Risk Scoring Model with a score of:",
+"options": [
+"Above 40",
+"Above 60",
+"Above 650",
+"Above 100"
+],
+"answer": 0,
+"explain": "Customers must be found eligible under the RSM criteria with a SCORE GREATER THAN 40. Salary Package Customers are divided into THREE CATEGORIES based on the nature of their employers and the corresponding risk; SEPARATE RISK MODELS ARE BUILT USING MACHINE LEARNING for each category; these are used IN CONJUNCTION WITH the existing rule-based RISK SCORING MODEL (RSM); customers classified as RISKY BY THESE MODELS ARE DISQUALIFIED; and FINALLY A CIBIL SCRUB is done for those found eligible after all the preceding steps.",
+"why": [
+"Correct — RSM score greater than 40.",
+"Not the prescribed threshold.",
+"650 and 670 are CIBIL thresholds, not RSM scores.",
+"Not the prescribed threshold."
+],
+"trick": "RSM above 40, then the CIBIL scrub — the bureau check comes last, not first.",
+"takeaway": "PAPL RISK MODELLING: Salary Package Customers divided into THREE CATEGORIES by the nature of their employers — STATE GOVT. (SGSP, PSP) · CENTRAL GOVT. & DEFENCE (CGSP, DSP, ICGSP, CAPSP, RSP, CPSP) · CORPORATE (other employers). SEPARATE RISK MODELS BUILT USING MACHINE LEARNING for each category, used IN CONJUNCTION WITH the existing rule-based RISK SCORING MODEL (RSM). Customers classified as RISKY ARE DISQUALIFIED. Customers must also be eligible under RSM criteria (SCORE >40). FINALLY, A CIBIL SCRUB is done: CSP ≥670 (NEW TO CREDIT SCORE BY CIBIL 161-200 where CIBIL Score is -1); DSP, ICGSP, CAPSP, RSP, PSP, SGSP, CGSP, CPSP ≥650 (NTC 161-200). LEAD GENERATION uses AI-BASED MACHINE LEARNING MODELS developed by the Analytics team so the product is offered only to LESS RISKY CUSTOMERS.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Where a PAPL applicant's CIBIL Score is -1, what New To Credit score range by CIBIL must be met?",
+"options": [
+"100-160",
+"161-200",
+"201-250",
+"Any score"
+],
+"answer": 1,
+"explain": "Where the CIBIL Score is -1, the New To Credit Score by CIBIL must be 161-200 — for both the CSP category (otherwise ≥670) and the DSP/ICGSP/CAPSP/RSP/PSP/SGSP/CGSP/CPSP category (otherwise ≥650)."
+}
+},
+{
+"id": "c28-q013",
+"ch": 28,
+"topic": "PAPL",
+"subtopic": "Loan limits",
+"level": 5,
+"type": "numerical",
+"q": "The maximum PAPL loan limit is Rs. 15 lakhs for Diamond & Platinum Defence and Platinum Government Salary Package customers. For all other categories it is:",
+"options": [
+"Rs. 15 lakhs",
+"RS. 8 LAKHS",
+"Rs. 1,00,000",
+"Rs. 30 lakhs"
+],
+"answer": 1,
+"explain": "The eligible loan limit is 30 TIMES NET MONTHLY INCOME, estimated as the MEDIAN OF THE SINGLE LARGEST CREDITS in each of the preceding 12 months, with a MINIMUM LOAN LIMIT OF RS. 1,00,000 and a MAXIMUM of RS. 15 LAKHS for DIAMOND & PLATINUM CATEGORY DEFENCE customers and PLATINUM CATEGORY GOVERNMENT Salary Package customers, and RS. 8 LAKHS FOR ALL OTHER CATEGORIES/VARIANTS.",
+"why": [
+"Rs. 15 lakhs is reserved for the named top variants.",
+"Correct — Rs. 8 lakhs for all other categories/variants.",
+"Rs. 1,00,000 is the MINIMUM loan limit.",
+"Rs. 30 lakhs is not a PAPL cap."
+],
+"trick": "Fifteen lakh for the top defence and government variants, eight lakh for everyone else.",
+"takeaway": "PAPL ELIGIBILITY LIMIT AND TENOR: MINIMUM TENOR 6 MONTHS. MAXIMUM TENOR — PAPL-DEFENCE & PAPL-GOVT. 84 MONTHS or till the customer attains 60 YEARS, whichever is lower; PAPL-CORPORATE 84 MONTHS or till 60 YEARS, whichever is lower. ELIGIBLE LOAN LIMIT 30 TIMES NMI, estimated as the MEDIAN OF THE SINGLE LARGEST CREDITS in each of the preceding 12 months. MINIMUM LOAN LIMIT Rs. 1,00,000. MAXIMUM: Rs. 15 LAKHS for DIAMOND & PLATINUM CATEGORY DEFENCE customers and PLATINUM CATEGORY GOVERNMENT SALARY PACKAGE customers; Rs. 8 LAKHS for ALL OTHER CATEGORIES/VARIANTS. FACILITY: TERM LOAN. PAPL EMI/NMI RATIO: NMI >Rs. 20,000 (Rs. 25,000 for CSP) to ≤Rs. 50,000 — 50% · >Rs. 50,000 to ≤Rs. 1,00,000 — 55% · >Rs. 1,00,000 to ≤Rs. 2,00,000 — 60% · >Rs. 2,00,000 — 65%.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q014",
+"ch": 28,
+"topic": "Agniveer loan",
+"subtopic": "Eligibility",
+"level": 5,
+"type": "eligibility",
+"q": "For SBI Personal Loans to 'Agniveers', the minimum age and minimum service required are:",
+"options": [
+"21 years and 6 months",
+"MINIMUM AGE 18 YEARS and MINIMUM SERVICE OF 3 MONTHS, with at least ONE SALARY CREDIT mandatory in the DSP-Agniveer account",
+"21 years and 1 year",
+"18 years and 6 months"
+],
+"answer": 1,
+"explain": "Eligibility requires a DSP–AGNIVEER ACCOUNT OF SBI compliant with the Bank's KYC norms, with AADHAAR AND PAN MANDATORY, MINIMUM AGE 18 YEARS, the SALARY ACCOUNT OPENED UNDER THE DSP-AGNIVEER PRODUCT CODE, MINIMUM SERVICE OF 3 MONTHS, regular monthly salary with AT LEAST ONE SALARY CREDIT MANDATORY in the DSP-Agniveer salary account, and a SERVICE CERTIFICATE to ascertain the date of joining.",
+"why": [
+"The minimum age is 18 and minimum service 3 months.",
+"Correct — 18 years, 3 months' service, one salary credit mandatory.",
+"The minimum service is 3 months.",
+"The minimum service is 3 months, not 6."
+],
+"trick": "Agniveers get the softest terms — eighteen years old and three months in service.",
+"takeaway": "SBI PERSONAL LOANS TO AGNIVEERS: all customers holding a DSP–AGNIVEER ACCOUNT of SBI; KYC compliant; AADHAAR AND PAN MANDATORY; MINIMUM AGE 18 YEARS; salary account opened under the DSP-AGNIVEER PRODUCT CODE; MINIMUM SERVICE OF 3 MONTHS; regular monthly salary with AT LEAST ONE SALARY CREDIT MANDATORY in the DSP-Agniveer salary account; SERVICE CERTIFICATE to ascertain the date of joining. FACILITY: TERM LOAN. CIC SCORE same as DSP account holders — MINIMUM CIC (CIBIL CV) 650, or applicants with NIL CREDIT HISTORY (-1). MINIMUM NMI Rs. 20,000.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q015",
+"ch": 28,
+"topic": "Unit coverage",
+"subtopic": "Product list",
+"level": 3,
+"type": "direct",
+"q": "Which of these is one of the eight products covered in this unit?",
+"options": [
+"SBI Maxgain",
+"JAI JAWAN PENSION LOAN",
+"SBI Realty",
+"SBI Tribal Plus"
+],
+"answer": 1,
+"explain": "The unit covers EIGHT products: SBI Personal Loan · Pre-approved Personal Loan · SBIPL to Agniveer · Pre-Approved Personal Loan (Non CSP) · Pre-approved Pension Loan · Pension Loan · JAI JAWAN PENSION LOAN · Pension Loan to PSU. Maxgain, Realty and Tribal Plus are Home Loan products from Unit 27.",
+"why": [
+"Maxgain is a Home Loan product (Unit 27).",
+"Correct — Jai Jawan Pension Loan is in this unit.",
+"SBI Realty is a Home Loan product (Unit 27).",
+"SBI Tribal Plus is a Home Loan product (Unit 27)."
+],
+"trick": "This unit is personal and pension loans only — anything secured on a house belongs to Unit 27.",
+"takeaway": "UNIT 28 PRODUCTS: SBI PERSONAL LOAN · PRE-APPROVED PERSONAL LOAN · SBIPL TO AGNIVEER · PRE-APPROVED PERSONAL LOAN (NON CSP) · PRE-APPROVED PENSION LOAN · PENSION LOAN · JAI JAWAN PENSION LOAN · PENSION LOAN TO PSU.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q016",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "EMI/NMI by variant",
+"level": 4,
+"type": "match",
+"q": "The EMI/NMI ceiling for a Diamond variant Salary Package customer is:",
+"options": [
+"50%",
+"55%",
+"60%",
+"65%"
+],
+"answer": 1,
+"explain": "By variant, the EMI/NMI ceiling is ≤50% for SILVER & GOLD variants and ≤55% for the DIAMOND VARIANT. (The separate income-based ladders reach 60% and 65% at the higher NMI bands.)",
+"why": [
+"50% applies to Silver and Gold variants.",
+"Correct — 55% for the Diamond variant.",
+"60% comes from the NMI-based ladder, not the variant ceiling.",
+"65% comes from the NMI-based ladder, not the variant ceiling."
+],
+"trick": "Silver and Gold 50%, Diamond 55% — the variant ceiling, distinct from the NMI ladder.",
+"takeaway": "EMI/NMI BY VARIANT: SILVER & GOLD variant ≤50%; DIAMOND VARIANT ≤55%. REPAYMENT: MIN 6 MONTHS, MAX 84 MONTHS, subject to CSP customer 60 YEARS OF AGE or Govt. Salary Package employee's RESIDUAL SERVICE, WHICHEVER IS LESS. FACILITY: TERM LOAN AND OD.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q101",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Minimum service",
+"level": 3,
+"type": "eligibility",
+"q": "The minimum service required for an SBI Personal Loan is:",
+"options": [
+"6 months for Government/Defence employees and 1 year for Corporate sector employees, with no loan to contractual and non-permanent employees",
+"1 year for all sectors",
+"3 months for Government and 6 months for Corporate",
+"2 years for Corporate and 1 year for Government"
+],
+"answer": 0,
+"explain": "Eligibility states Government/Defence minimum service 6 months, and Corporate minimum service 1 year with no irregular salary in the last 6 months. No loan is given to contractual and non-permanent employees.",
+"why": [
+"Correct - 6 months for Government/Defence and 1 year for Corporate, and contractual/non-permanent employees are excluded.",
+"The requirement differs by sector - 6 months for Government/Defence against 1 year for Corporate.",
+"Government/Defence need 6 months and Corporate need 1 year; 3 months is the Agniveer requirement.",
+"The periods are reversed and overstated."
+],
+"trick": "Government 6 months, Corporate 12 months; no contractual staff at all.",
+"takeaway": "SBI PERSONAL LOAN MINIMUM SERVICE: GOVERNMENT/DEFENCE 6 MONTHS; CORPORATE 1 YEAR with NO IRREGULAR SALARY IN THE LAST 6 MONTHS. NO LOAN to CONTRACTUAL and NON-PERMANENT EMPLOYEES. Only INDIAN NATIONALS; a SALARY PACKAGE ACCOUNT with relationship code in CBS is a must, with 6-MONTH SALARY CREDIT in the Bank account; NO LOAN for customers whose salary account is with another Bank.",
+"src": "pp. 474-486",
+"retest": {
+"q": "A customer whose salary account is maintained with another Bank can get an SBI Personal Loan:",
+"options": [
+"Yes, if the NMI is above Rs. 50,000",
+"Yes, with CMC approval",
+"No - no loan is given for customers with a salary account in other Banks",
+"Yes, if the CIBIL score is above 750"
+],
+"answer": 2,
+"explain": "Eligibility expressly states: no loan for customers with salary account in other Banks. The employer must have a Salary Package relationship with the Bank."
+}
+},
+{
+"id": "c28-q102",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Age exception",
+"level": 4,
+"type": "exception",
+"q": "The age band for SBI Personal Loan is 21-60 years. Government/Defence employees aged more than 60 years:",
+"options": [
+"Are permanently ineligible",
+"May be considered with the approval of the Regional Business Office",
+"May be considered on a case-to-case basis with CMC approval",
+"May be considered only if they hold a Platinum variant salary package"
+],
+"answer": 2,
+"explain": "Eligibility states: Age 21-60 years. Government/Defence employees with age more than 60 years may be considered on a case-to-case basis with CMC approval.",
+"why": [
+"They are not permanently barred - CMC may approve them case-to-case.",
+"The approving authority is the CMC, not the RBO.",
+"Correct - case-to-case consideration with CMC approval for Government/Defence employees above 60 years.",
+"The variant of the salary package is not the basis of this relaxation."
+],
+"trick": "Past 60, only the CMC can say yes, and only for Government/Defence.",
+"takeaway": "SBI PERSONAL LOAN AGE 21-60 YEARS; GOVERNMENT/DEFENCE employees ABOVE 60 YEARS may be considered CASE-TO-CASE WITH CMC APPROVAL. Repayment is subject to 60 YEARS OF AGE for a CSP customer, or RESIDUAL SERVICE for a Government Salary Package employee, WHICHEVER IS LESS.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q103",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Minimum NMI",
+"level": 3,
+"type": "numerical",
+"q": "The minimum Net Monthly Income for an SBI Personal Loan is:",
+"options": [
+"Rs. 15,000 for all customers",
+"Rs. 25,000 generally, and Rs. 20,000 for Government/Defence sector customers",
+"Rs. 20,000 generally, and Rs. 25,000 for Government/Defence sector customers",
+"Rs. 25,000 for all customers with no sectoral relaxation"
+],
+"answer": 1,
+"explain": "The scheme gives Minimum NMI of Rs. 25,000, with a Minimum NMI for Government/Defence sector customers of Rs. 20,000.",
+"why": [
+"Rs. 15,000 is the minimum NMI under PAPL, not under SBI Personal Loan.",
+"Correct - Rs. 25,000 generally, relaxed to Rs. 20,000 for Government/Defence sector customers.",
+"The figures are reversed - Government/Defence get the lower Rs. 20,000 threshold.",
+"There IS a sectoral relaxation to Rs. 20,000 for Government/Defence."
+],
+"trick": "Government and Defence get the softer floor of 20,000; everyone else 25,000.",
+"takeaway": "SBI PERSONAL LOAN MINIMUM NMI Rs. 25,000, reduced to Rs. 20,000 FOR GOVERNMENT/DEFENCE SECTOR customers. Compare: PAPL NMI must be GREATER THAN Rs. 15,000; AGNIVEER minimum NMI Rs. 20,000; PAPNL minimum NMP MORE THAN Rs. 25,000 (w.e.f. April 2024).",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q104",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Government sector quantum",
+"level": 4,
+"type": "numerical",
+"q": "A Government sector customer with an NMI of Rs. 80,000 is eligible for a maximum loan of:",
+"options": [
+"Rs. 15 lakhs, subject to EMI/NMI ratio up to 50% and 30-time NMI, whichever is lower",
+"Rs. 50 lakhs, subject to EMI/NMI ratio up to 60% and 30-time NMI, whichever is lower",
+"Rs. 7.2 lakhs, subject to EMI/NMI ratio up to 50% and 24-time NMI, whichever is lower",
+"Rs. 30 lakhs, subject to EMI/NMI ratio up to 55% and 30-time NMI, whichever is lower"
+],
+"answer": 3,
+"explain": "For Government/Defence Sector customers with NMI above Rs. 50,000 and up to Rs. 1,00,000, the maximum loan is up to Rs. 30 lakhs, subject to EMI/NMI ratio up to 55% and 30-time NMI, whichever is lower. Rs. 80,000 falls in this slab.",
+"why": [
+"Rs. 15 lakhs at 50% and 30-time NMI applies to NMI above Rs. 35,000 and up to Rs. 50,000, and Rs. 80,000 is above that slab.",
+"Rs. 50 lakhs at 60% applies to NMI above Rs. 1,00,000 and up to Rs. 2,00,000.",
+"Rs. 7.2 lakhs at 50% and 24-time NMI applies only to NMI up to Rs. 35,000.",
+"Correct - NMI above Rs. 50,000 and up to Rs. 1,00,000 gets up to Rs. 30 lakhs at EMI/NMI up to 55% and 30-time NMI, whichever is lower."
+],
+"trick": "Government ladder: 7.2 / 15 / 30 / 50 / 50 lakhs against NMI 35k / 50k / 1 L / 2 L and above.",
+"takeaway": "SBI PERSONAL LOAN - GOVERNMENT/DEFENCE QUANTUM: NMI up to Rs. 35,000 - Rs. 7.2 LAKHS (EMI/NMI up to 50%, 24-TIME NMI); above Rs. 35,000 to Rs. 50,000 - Rs. 15 LAKHS (50%, 30-TIME NMI); above Rs. 50,000 to Rs. 1,00,000 - Rs. 30 LAKHS (55%, 30-TIME); above Rs. 1,00,000 to Rs. 2,00,000 - Rs. 50 LAKHS (60%, 30-TIME); above Rs. 2,00,000 - Rs. 50 LAKHS (65%, 30-TIME). The lower of the ratio-based and multiple-based figures applies.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q105",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Top slab",
+"level": 4,
+"type": "numerical",
+"q": "For a Government sector customer with NMI above Rs. 2,00,000, the maximum loan amount and EMI/NMI ratio are:",
+"options": [
+"Up to Rs. 50 lakhs, subject to EMI/NMI ratio up to 65% and 30-time NMI, whichever is lower",
+"Up to Rs. 75 lakhs, subject to EMI/NMI ratio up to 70%",
+"Unlimited, subject only to 30-time NMI",
+"Up to Rs. 50 lakhs, subject to EMI/NMI ratio up to 60% and 24-time NMI"
+],
+"answer": 0,
+"explain": "Slab 5 for Government/Defence Sector customers - NMI above Rs. 2,00,000 - permits up to Rs. 50 lakhs subject to EMI/NMI ratio up to 65% and 30-time NMI, whichever is lower.",
+"why": [
+"Correct - Rs. 50 lakhs with EMI/NMI up to 65% and 30-time NMI, whichever is lower.",
+"Rs. 75 lakhs and 70% do not appear in the scheme; the overall maximum term loan is Rs. 50 lacs.",
+"The loan is capped at Rs. 50 lakhs - the overall scheme maximum.",
+"The top slab carries 65% and 30-time NMI, not 60% and 24-time."
+],
+"trick": "The ceiling stops at 50 lakhs; only the EMI/NMI ratio keeps climbing to 65%.",
+"takeaway": "TOP SLAB (NMI ABOVE Rs. 2,00,000): Rs. 50 LAKHS maximum at EMI/NMI UP TO 65% and 30-TIME NMI, whichever is lower - identical for GOVERNMENT/DEFENCE and CORPORATE sector customers. The overall SBI Personal Loan TERM LOAN range is Rs. 1.00 LAC TO Rs. 50 LACS.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q106",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Corporate sector quantum",
+"level": 4,
+"type": "numerical",
+"q": "A Corporate sector customer with an NMI of Rs. 45,000 is eligible for a maximum loan of:",
+"options": [
+"Rs. 7.2 lakhs, subject to EMI/NMI up to 50% and 24-time NMI",
+"Rs. 15 lakhs, subject to EMI/NMI up to 50% and 30-time NMI",
+"Rs. 12 lakhs, subject to EMI/NMI ratio up to 50% and 24-time NMI, whichever is lower",
+"Rs. 30 lakhs, subject to EMI/NMI up to 55% and 30-time NMI"
+],
+"answer": 2,
+"explain": "For Corporate Sector customers with NMI up to Rs. 50,000, the maximum loan is up to Rs. 12 lakhs, subject to EMI/NMI ratio up to 50% and 24-time NMI, whichever is lower.",
+"why": [
+"Rs. 7.2 lakhs is the first slab for GOVERNMENT/DEFENCE customers (NMI up to Rs. 35,000), not Corporate.",
+"Rs. 15 lakhs is the Government/Defence slab for NMI above Rs. 35,000 up to Rs. 50,000; the Corporate table has no such slab.",
+"Correct - Corporate NMI up to Rs. 50,000 gets up to Rs. 12 lakhs at EMI/NMI up to 50% and 24-time NMI, whichever is lower.",
+"Rs. 30 lakhs applies to Corporate NMI above Rs. 50,000 and up to Rs. 1,00,000."
+],
+"trick": "The Corporate table has only FOUR slabs and starts at 12 lakhs for NMI up to 50,000.",
+"takeaway": "SBI PERSONAL LOAN - CORPORATE QUANTUM (four slabs): NMI up to Rs. 50,000 - Rs. 12 LAKHS (EMI/NMI up to 50%, 24-TIME NMI); above Rs. 50,000 to Rs. 1,00,000 - Rs. 30 LAKHS (55%, 30-TIME); above Rs. 1,00,000 to Rs. 2,00,000 - Rs. 50 LAKHS (60%, 30-TIME); above Rs. 2,00,000 - Rs. 50 LAKHS (65%, 30-TIME). The Government/Defence table has FIVE slabs and starts at Rs. 7.2 LAKHS for NMI up to Rs. 35,000.",
+"src": "pp. 474-486",
+"retest": {
+"q": "How many NMI slabs does the Corporate Sector quantum table for SBI Personal Loan have, against the Government/Defence table?",
+"options": [
+"Five against four",
+"Four against five",
+"Four against four",
+"Three against five"
+],
+"answer": 1,
+"explain": "The Corporate Sector table has four slabs (starting at NMI up to Rs. 50,000) while the Government/Defence Sector table has five slabs (starting at NMI up to Rs. 35,000)."
+}
+},
+{
+"id": "c28-q107",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Loan amount and facility",
+"level": 2,
+"type": "direct",
+"q": "The loan amount range and facility type under SBI Personal Loan are:",
+"options": [
+"Rs. 25,000 to Rs. 20 lakhs; Demand Loan only",
+"Rs. 1.00 lakh to Rs. 20 lakhs; Term Loan only",
+"Rs. 50,000 to Rs. 50 lacs; Overdraft only",
+"Rs. 1.00 lacs to Rs. 50 lacs as a Term Loan, with an Overdraft under multiple conditions - the facility being Term Loan and OD"
+],
+"answer": 3,
+"explain": "The Loan Amount row reads: TL Rs. 1.00 lacs to 50 lacs, OD under multiple conditions; and the Facility row reads: Term Loan and OD.",
+"why": [
+"Rs. 25,000 to Rs. 20 lakhs as a Demand Loan describes the Pension Loan, not SBI Personal Loan.",
+"The maximum is Rs. 50 lacs and an OD is also available.",
+"The minimum is Rs. 1.00 lac and both Term Loan and OD are available.",
+"Correct - Term Loan of Rs. 1.00 lacs to Rs. 50 lacs, with OD under multiple conditions; facility is Term Loan and OD."
+],
+"trick": "One lac to fifty lacs, term loan or overdraft.",
+"takeaway": "SBI PERSONAL LOAN: TERM LOAN Rs. 1.00 LACS TO Rs. 50 LACS, with an OD under multiple conditions - FACILITY IS TERM LOAN AND OD. EMI/NMI by variant: SILVER AND GOLD variant up to 50%; DIAMOND variant up to 55%. Contrast: AGNIVEER, PAPL, PAPL NON-CSP and JAI JAWAN are TERM LOAN only, while the regular and family PENSION LOAN is a DEMAND LOAN.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q108",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Repayment",
+"level": 3,
+"type": "direct",
+"q": "The repayment period under SBI Personal Loan is:",
+"options": [
+"Minimum 6 months and maximum 84 months, subject to 60 years of age for a CSP customer or the residual service of a Government Salary Package employee, whichever is less",
+"Minimum 12 months and maximum 60 months",
+"Minimum 6 months and maximum 72 months, subject to age 58",
+"Minimum 3 months and maximum 84 months with no age condition"
+],
+"answer": 0,
+"explain": "Repayment is Minimum 6 Months and Maximum 84 Months, subject to a CSP Customer reaching 60 years of age or a Government Salary Package employee's residual service, whichever is less.",
+"why": [
+"Correct - 6 to 84 months, subject to age 60 for CSP customers or residual service for Government Salary Package employees, whichever is less.",
+"The band is 6 to 84 months, not 12 to 60.",
+"72 months is the Pension Loan maximum tenure, not the Personal Loan maximum.",
+"The minimum is 6 months and there IS an age/residual-service condition."
+],
+"trick": "Six to eighty-four months - seven years - but never past age 60 or past service.",
+"takeaway": "SBI PERSONAL LOAN REPAYMENT: MINIMUM 6 MONTHS, MAXIMUM 84 MONTHS, subject to a CSP CUSTOMER'S 60 YEARS OF AGE or a GOVERNMENT SALARY PACKAGE EMPLOYEE'S RESIDUAL SERVICE, WHICHEVER IS LESS. PAPL also runs 6 to 84 MONTHS or till age 60, whichever is lower, while PAPL NON-CSP runs only 6 TO 36 MONTHS (repaid before age 66).",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q109",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Processing fee",
+"level": 4,
+"type": "numerical",
+"q": "Which customers get a 50% waiver of the SBI Personal Loan processing fee, bringing it to 0.75% of the loan amount plus GST?",
+"options": [
+"Defence sector customers",
+"Platinum and Rhodium variant Salary Package customers",
+"Government sector customers, and customers not otherwise covered who have a CIC (CIBIL CV) Score of 800 or above",
+"All Corporate sector customers"
+],
+"answer": 2,
+"explain": "The processing fee is 1.50% of the loan amount plus GST (minimum Rs. 1,000 and maximum Rs. 15,000 plus GST). Government sector customers get a 50% waiver, i.e. 0.75% of the loan amount plus GST, and so do customers not covered elsewhere who have a CIC (CIBIL CV) Score of 800 or above.",
+"why": [
+"Defence sector customers get a 100% WAIVER, not 50%.",
+"Platinum and Rhodium variant Salary Package customers get a 100% WAIVER.",
+"Correct - Government sector customers and other customers with a CIC score of 800 or above get the 50% waiver, i.e. 0.75% plus GST.",
+"Corporate sector customers as a class get no waiver; only those with a CIC score of 800 or above do."
+],
+"trick": "Defence and Platinum/Rhodium pay nothing; Government and the 800-plus scorers pay half.",
+"takeaway": "SBI PERSONAL LOAN PROCESSING FEE: 1.50% OF THE LOAN AMOUNT PLUS GST (MINIMUM Rs. 1,000, MAXIMUM Rs. 15,000, PLUS GST). 100% WAIVER: DEFENCE SECTOR customers, and PLATINUM AND RHODIUM VARIANT Salary Package customers. 50% WAIVER (0.75%): GOVERNMENT SECTOR customers, and customers not covered above with CIC (CIBIL CV) SCORE 800 OR ABOVE - the minimum Rs. 1,000 and maximum Rs. 15,000 still apply.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q110",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Penal charges",
+"level": 4,
+"type": "numerical",
+"q": "For irregularity up to 60 days in an SBI Personal Loan, the charge on the irregular portion is:",
+"options": [
+"5% per annum for the period of irregularity",
+"2.40% per annum on the irregular portion for the period of irregularity",
+"2.40% per month on the irregular portion",
+"2% flat on the irregular portion"
+],
+"answer": 1,
+"explain": "Other Conditions: irregularity up to 60 days attracts 2.40% per annum on the irregular portion for the period of irregularity; continuous irregularity beyond 60 days attracts 5% per annum on the irregular portion for the period of irregularity.",
+"why": [
+"5% per annum applies where the account is continuously irregular BEYOND 60 days.",
+"Correct - 2.40% per annum on the irregular portion for the period of irregularity, up to 60 days.",
+"2.40% PER MONTH on the irregular amount for the overdue period is the PENSION LOAN penal interest, not the Personal Loan rate.",
+"2% is the prepayment charge, not the penal charge."
+],
+"trick": "Up to 60 days it is 2.40% a year; beyond 60 days it jumps to 5% a year. In the Pension Loan, 2.40% is PER MONTH.",
+"takeaway": "SBI PERSONAL LOAN PENAL CHARGES: IRREGULARITY UP TO 60 DAYS - 2.40% PER ANNUM on the irregular portion for the period of irregularity; CONTINUOUSLY IRREGULAR BEYOND 60 DAYS - 5% PER ANNUM on the irregular portion. PREPAYMENT: 2% PLUS GST of the prepaid amount on any part or full prepayment and closure before the end of term. PENSION LOAN penal interest is 2.40% PER MONTH on the irregular amount for the overdue period.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Prepayment penalty under SBI Personal Loan is waived for Government/Corporate sector customers when the loan is closed:",
+"options": [
+"Any time after 6 months from sanction",
+"After 3 years from the date of sanction, or from the proceeds of a new loan account opened under the same scheme after 6 months from the date of sanction",
+"Only at maturity",
+"After 1 year from the date of sanction"
+],
+"answer": 1,
+"explain": "Pre-payment penalty is waived for loans of Government/Corporate sector customers being closed after 3 years from the date of sanction, or from the proceeds of a new loan account opened under the same scheme after 6 months from the date of sanction. For Defence sector and Platinum/Rhodium Corporate Salary Package customers, the waiver applies after 6 months from sanction."
+}
+},
+{
+"id": "c28-q111",
+"ch": 28,
+"topic": "SBI Personal Loan",
+"subtopic": "Number of loans",
+"level": 3,
+"type": "direct",
+"q": "How many Xpress Credit Loans, including all variants, can exist in one CIF?",
+"options": [
+"Only 1",
+"Up to 3",
+"Up to 4",
+"Not more than 2"
+],
+"answer": 3,
+"explain": "Other Conditions state: there cannot be more than 2 Xpress Credit Loans (including all variants) in one CIF.",
+"why": [
+"Only 1 is the rule for an Agniveer loan, for PAPL Non-CSP and for PAPNL, not for Xpress Credit generally.",
+"The cap is 2, not 3.",
+"The cap is 2, not 4.",
+"Correct - not more than 2 Xpress Credit Loans, including all variants, in one CIF."
+],
+"trick": "Two Xpress Credit loans per CIF; the digital pre-approved variants allow only one each.",
+"takeaway": "NUMBER OF LOANS: NOT MORE THAN 2 XPRESS CREDIT LOANS (all variants) IN ONE CIF. A SECOND LOAN may be availed ANY TIME after the first, subject to an overall satisfactory track record and the applicable EMI/NMI ratio; alternatively the customer may CLOSE THE EXISTING LOAN AND OPEN A NEW ONE WITH AN ENHANCED LIMIT. Only 1 loan per customer is allowed under the AGNIVEER scheme, only 1 PAPL NON-CSP at any point of time, and only one PAPNL at any point of time, while the PENSION LOAN allows a MAXIMUM OF 2 LOANS at any point of time.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q112",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Upper age limit",
+"level": 3,
+"type": "numerical",
+"q": "Under PAPL, the upper age limit for CSP (Corporate Salary Package) customers is:",
+"options": [
+"58 years, with the loan repayable by 60 years of age",
+"56 years, with the loan repayable by 58 years of age",
+"55 years 9 months, with the loan repayable by 58 years",
+"60 years, with the loan repayable by 65 years"
+],
+"answer": 1,
+"explain": "The Upper Age Limit under PAPL is 58 years for Defence and Government Salary Package customers (loan repayable by 60 years of age), and 56 years for CSP customers (loan repayable by 58 years of age).",
+"why": [
+"58 years repayable by 60 is the DEFENCE and GOVERNMENT Salary Package limit.",
+"Correct - 56 years for CSP customers, with the loan repayable by 58 years of age.",
+"55 years 9 months is the upper end of the FILTER criterion for PAPL Corporate, not the upper age limit.",
+"Neither 60 nor 65 is a PAPL age limit."
+],
+"trick": "Defence/Government 58 and 60; CSP two years younger at 56 and 58.",
+"takeaway": "PAPL UPPER AGE LIMIT: DEFENCE and GOVERNMENT SALARY PACKAGE 58 YEARS (repayable by 60 YEARS); CSP 56 YEARS (repayable by 58 YEARS). FILTER AGE CRITERIA: PAPL DEFENCE and PAPL GOVERNMENT between 25 YEARS and 57 YEARS 9 MONTHS; PAPL CORPORATE between 25 YEARS and 55 YEARS 9 MONTHS.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q113",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Filter criteria",
+"level": 4,
+"type": "numerical",
+"q": "The variant-wise age filter criteria under PAPL are:",
+"options": [
+"PAPL Defence and Government between 21 and 58 years; PAPL Corporate between 21 and 56 years",
+"All variants between 25 and 58 years",
+"PAPL Defence and Government between 25 and 55 years 9 months; PAPL Corporate between 25 and 57 years 9 months",
+"PAPL Defence and PAPL Government between 25 years and 57 years 9 months; PAPL Corporate between 25 years and 55 years 9 months"
+],
+"answer": 3,
+"explain": "Filter Criteria for PAPL-Defence, PAPL-Government and PAPL-Corporate: PAPL Defence and PAPL Government between 25 years and 57 years 9 months; PAPL Corporate between 25 years and 55 years 9 months.",
+"why": [
+"The lower bound is 25 years and the upper bounds are expressed in years and months.",
+"The upper bounds differ between Defence/Government and Corporate.",
+"The two variants are swapped - Defence/Government get the HIGHER 57 years 9 months.",
+"Correct - Defence and Government 25 years to 57 years 9 months; Corporate 25 years to 55 years 9 months."
+],
+"trick": "All start at 25; Defence/Government stop at 57y9m and Corporate at 55y9m - exactly two years apart.",
+"takeaway": "PAPL FILTER AGE: PAPL DEFENCE and PAPL GOVERNMENT 25 YEARS TO 57 YEARS 9 MONTHS; PAPL CORPORATE 25 YEARS TO 55 YEARS 9 MONTHS. The SALARY ACCOUNT must be in a SINGLE NAME except for joint accounts of tagged customer types - JOINT ACCOUNTS with ANY MODE OF OPERATION (jointly operated, either or survivor, etc.) are eligible if the other criteria are met.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q114",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Transaction criteria",
+"level": 3,
+"type": "numerical",
+"q": "Under the PAPL transaction criteria, the estimated Net Monthly Income must be:",
+"options": [
+"Greater than Rs. 15,000",
+"Greater than Rs. 20,000",
+"Greater than Rs. 25,000",
+"Greater than Rs. 10,000"
+],
+"answer": 0,
+"explain": "The PAPL transaction criteria state that NMI must be greater than Rs. 15,000, the NMI being the median of the maximum credit in the salary account in each of the last 12 months.",
+"why": [
+"Correct - NMI must be greater than Rs. 15,000 under PAPL.",
+"Rs. 20,000 is the minimum NMI for the Agniveer scheme and the lower bound of the PAPL EMI/NMI table.",
+"Rs. 25,000 is the SBI Personal Loan minimum NMI and the CSP threshold in the PAPL EMI/NMI table.",
+"Rs. 10,000 is the single-credit test, not the NMI floor."
+],
+"trick": "PAPL's NMI floor is the lowest in the unit - above Rs. 15,000.",
+"takeaway": "PAPL: NMI MUST BE GREATER THAN Rs. 15,000. Only accounts under SALARY PACKAGE PRODUCT CODES are assessed for income estimation; BUSINESS-IDENTIFIED and SELF-TRANSFER transactions (where the contra account has the SAME PRIMARY CIF) are EXCLUDED; credits from individual accounts are excluded based on contra account number. For NMI estimation, CREDITS GREATER THAN Rs. 2,50,000 ARE CAPPED AT Rs. 2,50,000.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q115",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Salary credit test",
+"level": 4,
+"type": "numerical",
+"q": "The salary account of a PAPL customer must show a single credit greater than:",
+"options": [
+"Rs. 15,000 in 6 out of the last 12 months",
+"Rs. 25,000 in each of the last 12 months",
+"Rs. 10,000 in 9 out of the last 12 months, and also a single credit greater than Rs. 10,000 in the last month",
+"Rs. 10,000 in each of the last 6 months only"
+],
+"answer": 2,
+"explain": "The transaction criteria require that the Salary Account must have a single credit greater than Rs. 10,000 in 9 out of the last 12 months, and must have a single credit greater than Rs. 10,000 in the last month.",
+"why": [
+"The threshold is Rs. 10,000 and the frequency is 9 of the last 12 months.",
+"Neither Rs. 25,000 nor all 12 months is the test.",
+"Correct - a single credit greater than Rs. 10,000 in 9 of the last 12 months, and again in the last month.",
+"The test spans the last 12 months, with 9 qualifying months plus the latest month."
+],
+"trick": "Ten thousand, nine months out of twelve, and the latest month must count.",
+"takeaway": "PAPL SALARY CREDIT TEST: a SINGLE CREDIT GREATER THAN Rs. 10,000 in 9 OUT OF THE LAST 12 MONTHS and ALSO IN THE LAST MONTH. There must be AT LEAST ONE CREDIT in the salary account for a MINIMUM 9 MONTHS during the last 12 months, with a MANDATORY CREDIT IN THE LATEST MONTH.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q116",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "End-digit rule",
+"level": 4,
+"type": "tricky",
+"q": "In computing PAPL eligibility and NMI, credit transactions are considered only if they have:",
+"options": [
+"A value above Rs. 50,000",
+"A maximum of 2 zeroes as end digits - and if the maximum credit identified has more than 2 zeroes as end digits, the next maximum credit is identified and the logic is rerun",
+"An exact round-figure value",
+"Been credited on the first working day of the month"
+],
+"answer": 1,
+"explain": "The transaction criteria state: consider only credit transactions having a maximum of 2 zeroes as end digits for eligibility criteria and NMI calculation; and in case the maximum credit identified in the salary account has more than 2 zeroes as end digits, the next maximum credit is to be identified and the logic rerun for arriving at eligibility.",
+"why": [
+"There is no Rs. 50,000 floor on the credits considered.",
+"Correct - only credits with a maximum of 2 zeroes as end digits count, and a credit with more zeroes forces the system to take the next maximum and rerun the logic.",
+"The rule works the other way - overly round credits (more than 2 trailing zeroes) are passed over, because they look like transfers rather than salary.",
+"The date of credit in the month is not the test."
+],
+"trick": "A salary is rarely a perfectly round number - more than two trailing zeroes and the credit is skipped.",
+"takeaway": "PAPL END-DIGIT RULE: only credit transactions with a MAXIMUM OF 2 ZEROES AS END DIGITS are considered for eligibility and NMI; if the MAXIMUM CREDIT has MORE THAN 2 ZEROES, the NEXT MAXIMUM CREDIT is identified and the LOGIC IS RERUN. Where there are MULTIPLE salary package accounts under the SAME PRIMARY CIF, the LATEST SALARY ACCOUNT OPENED is considered.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Where a customer has multiple salary package accounts marked with the same primary CIF, which account is considered for PAPL?",
+"options": [
+"The account with the highest balance",
+"The oldest salary account",
+"The latest salary account opened",
+"All accounts combined"
+],
+"answer": 2,
+"explain": "The criteria state that in case of multiple salary package accounts marked with the same primary CIF, the latest salary account opened is to be considered."
+}
+},
+{
+"id": "c28-q117",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "NMI estimation",
+"level": 4,
+"type": "conceptual",
+"q": "For PAPL, the estimated Net Monthly Income is arrived at as:",
+"options": [
+"The average of the salary credits of the last 6 months",
+"The lowest credit in the salary account over the last 12 months",
+"The latest month's salary credit",
+"The median of the maximum (single largest) credit in the salary account in each of the last 12 months"
+],
+"answer": 3,
+"explain": "The transaction criteria state that the median of the maximum credit in the salary account in each of the last 12 months is calculated and considered as the estimated Net Monthly Income; the eligible limit section repeats this as the median of the single largest credits in each of the preceding 12 months.",
+"why": [
+"The average of the last 3/4/5/6 months' salary is the AGNIVEER method, not the PAPL method.",
+"The maximum credit of each month is taken, and then the MEDIAN of those twelve figures.",
+"A single month's credit is not used; twelve months are needed.",
+"Correct - the median of the maximum (single largest) credit in each of the last 12 months."
+],
+"trick": "PAPL uses the MEDIAN of twelve monthly MAXIMUM credits; Agniveer uses the AVERAGE of 3/4/5/6 months' salary.",
+"takeaway": "PAPL NMI = MEDIAN OF THE MAXIMUM (SINGLE LARGEST) CREDIT in the salary account IN EACH OF THE LAST 12 MONTHS; credits above Rs. 2,50,000 are CAPPED at Rs. 2,50,000. PAPL NON-CSP uses the SAME median-of-single-largest-credit method. AGNIVEER NMI is auto-calculated as the AVERAGE OF THE LAST 3/4/5/6 MONTHS' SALARY, aligned with completed service.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q118",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "CIBIL scrub",
+"level": 4,
+"type": "numerical",
+"q": "In the final CIBIL scrub for PAPL, the score criteria are:",
+"options": [
+"CSP customers 670 and above; DSP, ICGSP, CAPSP, RSP, PSP, SGSP, CGSP and CPSP customers 650 and above; and a New To Credit score by CIBIL of 161-200 where the CIBIL score is -1",
+"All categories 750 and above",
+"CSP 650 and above and all Government categories 670 and above",
+"CSP 670 and above, with New To Credit customers ineligible"
+],
+"answer": 0,
+"explain": "The PAPL CIBIL scrub table gives: CSP - CIBIL score 670 or above; DSP, ICGSP, CAPSP, RSP, PSP, SGSP, CGSP, CPSP - 650 or above; and in both rows a New To Credit Score by CIBIL of 161-200 in cases where the CIBIL Score is -1.",
+"why": [
+"Correct - CSP 670 and above, the Government/Defence salary package codes 650 and above, and an NTC score of 161-200 where the CIBIL score is -1.",
+"750 and above is the PAPL NON-CSP requirement, not the PAPL requirement.",
+"The figures are swapped - CSP needs the higher 670.",
+"New To Credit customers ARE eligible under PAPL with an NTC score of 161-200; it is under PAPL NON-CSP that NTC customers are barred."
+],
+"trick": "Corporate always needs the higher score - 670 against 650 - and PAPL accepts NTC at 161-200, while PAPL Non-CSP does not accept NTC at all.",
+"takeaway": "PAPL CIBIL SCRUB: CSP - 670 OR ABOVE; DSP, ICGSP, CAPSP, RSP, PSP, SGSP, CGSP, CPSP - 650 OR ABOVE; NEW TO CREDIT SCORE BY CIBIL 161-200 where the CIBIL score is -1. Customers must also clear the ML risk models AND be eligible under the RULE-BASED RISK SCORING MODEL (RSM) with a SCORE ABOVE 40; those classified as risky by the models are DISQUALIFIED. Under SBI Personal Loan the minimum CIC is 650 (Government/Defence) and 670 (Corporate), or NTC.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q119",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Salary package categories",
+"level": 4,
+"type": "match",
+"q": "Under PAPL risk modelling, which salary package products fall under the 'State Govt.' category?",
+"options": [
+"CGSP and DSP",
+"DSP, ICGSP and CAPSP",
+"SGSP and PSP",
+"RSP and CPSP"
+],
+"answer": 2,
+"explain": "The category table maps: State Govt. - SGSP, PSP; Central Govt. and Defence - CGSP, DSP, ICGSP, CAPSP, RSP, CPSP; Corporate - other employers.",
+"why": [
+"CGSP and DSP fall under Central Govt. and Defence.",
+"DSP, ICGSP and CAPSP all fall under Central Govt. and Defence.",
+"Correct - the State Govt. category comprises SGSP and PSP.",
+"RSP and CPSP fall under Central Govt. and Defence."
+],
+"trick": "Only two codes are State Government - SGSP and PSP; everything else official is Central Government and Defence, and all other employers are Corporate.",
+"takeaway": "PAPL SALARY PACKAGE CATEGORIES: STATE GOVT. - SGSP, PSP; CENTRAL GOVT. AND DEFENCE - CGSP, DSP, ICGSP, CAPSP, RSP, CPSP; CORPORATE - OTHER EMPLOYERS. Salary Package Customers are divided into these THREE CATEGORIES by the nature of their employers and the risk involved, and SEPARATE MACHINE LEARNING RISK MODELS are built for each.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q120",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "Eligible limit and tenor",
+"level": 4,
+"type": "numerical",
+"q": "The eligible loan limit and tenor under PAPL are:",
+"options": [
+"18 times NMI, with a tenor of 6 to 36 months",
+"30 times Net Monthly Income, with a minimum loan limit of Rs. 1,00,000, a minimum tenor of 6 months and a maximum tenor of 84 months or till the customer attains the age of 60 years, whichever is lower",
+"24 times NMI, with a maximum tenor of 72 months",
+"30 times NMI, with a maximum tenor of 60 months"
+],
+"answer": 1,
+"explain": "Eligibility Limit and Tenor Calculation: minimum tenor 6 months; maximum tenor 84 months or till the customer attains age 60 years, whichever is lower, for both PAPL-Defence/Govt. and PAPL-Corporate; eligible loan limit 30 times NMI, with a minimum loan limit of Rs. 1,00,000.",
+"why": [
+"18 times NMI and a 6 to 36 month tenor describe PAPL NON-CSP, not PAPL.",
+"Correct - 30 times NMI, minimum Rs. 1,00,000, tenor 6 to 84 months or till age 60, whichever is lower.",
+"24 times NMI is the Agniveer multiple and the first-slab multiple under SBI Personal Loan.",
+"The maximum tenor is 84 months, not 60 months."
+],
+"trick": "PAPL multiplies by 30 and runs to 84 months; PAPL Non-CSP multiplies by 18 and stops at 36 months.",
+"takeaway": "PAPL: ELIGIBLE LOAN LIMIT 30 TIMES NMI (median of the single largest credits of the preceding 12 months), MINIMUM Rs. 1,00,000, MAXIMUM Rs. 15 LAKHS for DIAMOND AND PLATINUM CATEGORY DEFENCE and PLATINUM CATEGORY GOVERNMENT Salary Package customers and Rs. 8 LAKHS for ALL OTHER CATEGORIES/VARIANTS. TENOR 6 MONTHS MINIMUM to 84 MONTHS or AGE 60, WHICHEVER IS LOWER, for both Defence/Govt. and Corporate. FACILITY: TERM LOAN. Leads are generated by AI-BASED MACHINE LEARNING MODELS built by the Analytics team.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q121",
+"ch": 28,
+"topic": "Pre-approved Personal Loan (PAPL)",
+"subtopic": "EMI/NMI table",
+"level": 4,
+"type": "numerical",
+"q": "In the PAPL EMI/NMI table, the ratio for the lowest band and for NMI above Rs. 2,00,000 are:",
+"options": [
+"45% and 60% respectively",
+"50% and 60% respectively",
+"55% and 70% respectively",
+"50% for NMI above Rs. 20,000 (Rs. 25,000 for CSP) and up to Rs. 50,000, and 65% for NMI above Rs. 2,00,000"
+],
+"answer": 3,
+"explain": "The PAPL EMI/NMI table gives: NMI above Rs. 20,000 (Rs. 25,000 for CSP) and up to Rs. 50,000 - 50%; above Rs. 50,000 to Rs. 1,00,000 - 55%; above Rs. 1,00,000 to Rs. 2,00,000 - 60%; above Rs. 2,00,000 - 65%.",
+"why": [
+"45% is the EMI/NMI ceiling under PAPL NON-CSP, not a PAPL band.",
+"The top band is 65%, not 60%.",
+"The lowest band is 50% and the top band 65%.",
+"Correct - 50% for the band above Rs. 20,000 (Rs. 25,000 for CSP) up to Rs. 50,000, rising to 65% above Rs. 2,00,000."
+],
+"trick": "Ratios climb 50-55-60-65 as NMI crosses 50,000, 1 lakh and 2 lakh; CSP enters the first band only above Rs. 25,000.",
+"takeaway": "PAPL EMI/NMI: above Rs. 20,000 (Rs. 25,000 FOR CSP) to Rs. 50,000 - 50%; above Rs. 50,000 to Rs. 1,00,000 - 55%; above Rs. 1,00,000 to Rs. 2,00,000 - 60%; above Rs. 2,00,000 - 65%. PAPL NON-CSP uses a tighter EMI/NMI of 45% OR LESS.",
+"src": "pp. 474-486",
+"retest": {
+"q": "The maximum PAPL loan limit for a Diamond category Defence Salary Package customer is:",
+"options": [
+"Rs. 8 lakhs",
+"Rs. 10 lakhs",
+"Rs. 15 lakhs",
+"Rs. 20 lakhs"
+],
+"answer": 2,
+"explain": "The maximum loan limit is Rs. 15 lakhs for Diamond and Platinum Category Defence customers and for Platinum Category Government Salary Package customers, and Rs. 8 lakhs for all other categories or variants."
+}
+},
+{
+"id": "c28-q122",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Eligibility documents",
+"level": 3,
+"type": "eligibility",
+"q": "Which of the following is required for an SBI Personal Loan to an Agniveer?",
+"options": [
+"The salary account must be opened under the DSP-Agniveer product code, Aadhaar and PAN are mandatory, and a Service Certificate must be obtained to ascertain the date of joining",
+"Any SBI savings account is sufficient",
+"A third party guarantee of a serving officer",
+"A minimum of 1 year of service"
+],
+"answer": 0,
+"explain": "Agniveer eligibility: all customers holding a DSP-Agniveer account of SBI; the account must comply with the Bank's KYC norms; Aadhaar and PAN are mandatory; minimum age 18 years; the salary account should be opened under the DSP-Agniveer product code; minimum service of 3 months; regular monthly salary with at least one salary credit mandatory in the DSP-Agniveer salary account; and a Service Certificate to be obtained to ascertain the date of joining.",
+"why": [
+"Correct - DSP-Agniveer product code account, mandatory Aadhaar and PAN, and a Service Certificate for the date of joining.",
+"The account must specifically be a DSP-Agniveer salary account, not any savings account.",
+"No third party guarantee is prescribed; the loan runs on SI/check-off from the salary account.",
+"The minimum service is 3 months, not 1 year."
+],
+"trick": "Agniveer needs the DSP-Agniveer code, Aadhaar, PAN, 3 months service and a Service Certificate.",
+"takeaway": "AGNIVEER PERSONAL LOAN: holders of a DSP-AGNIVEER account of SBI, KYC compliant, AADHAAR AND PAN MANDATORY, MINIMUM AGE 18 YEARS, salary account under the DSP-AGNIVEER PRODUCT CODE, MINIMUM SERVICE 3 MONTHS, at least ONE SALARY CREDIT mandatory in the account, and a SERVICE CERTIFICATE to ascertain the date of joining. FACILITY: TERM LOAN. CIC score as for DSP account holders - MINIMUM CIC (CIBIL CV) 650, or NIL CREDIT HISTORY (-1).",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q123",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "NMI computation",
+"level": 4,
+"type": "conceptual",
+"q": "Under the Agniveer scheme, the minimum NMI is Rs. 20,000 and the system auto-calculates the NMI as:",
+"options": [
+"The median of the single largest credit of each of the last 12 months",
+"30 times the latest salary credit",
+"The average of the last 3/4/5/6 months' salary, aligned with the completed service of the Agniveer",
+"The average of the last 12 months' credits"
+],
+"answer": 2,
+"explain": "The scheme states: Minimum Net Monthly Income Rs. 20,000; the system is to auto-calculate the NMI for eligibility under Personal Loans as the average of the last 3/4/5/6 months' salary, aligned with the completed service of the Agniveer.",
+"why": [
+"The median-of-single-largest-credit method is used for PAPL and PAPL Non-CSP, not for Agniveer.",
+"30 times NMI is a loan multiple, not a method of computing income.",
+"Correct - the average of the last 3/4/5/6 months' salary, aligned with the Agniveer's completed service.",
+"The window is 3 to 6 months, matching the short service of an Agniveer, not 12 months."
+],
+"trick": "An Agniveer may have served only a few months, so the system averages whatever it has - 3, 4, 5 or 6 months.",
+"takeaway": "AGNIVEER: MINIMUM NMI Rs. 20,000; NMI auto-calculated as the AVERAGE OF THE LAST 3/4/5/6 MONTHS' SALARY, ALIGNED WITH COMPLETED SERVICE. EMI/NMI RATIO UP TO 50%.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q124",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Quantum",
+"level": 3,
+"type": "numerical",
+"q": "The quantum of loan under the Agniveer Personal Loan is:",
+"options": [
+"Minimum Rs. 50,000 and maximum Rs. 3.00 lakh, subject to 18 times NMI",
+"Minimum Rs. 1.00 lakh and maximum Rs. 5.00 lakh, subject to 24 times of NMI and an EMI/NMI ratio up to 50%",
+"Minimum Rs. 1.00 lakh and maximum Rs. 8.00 lakh, subject to 30 times NMI",
+"Minimum Rs. 25,000 and maximum Rs. 5.00 lakh, subject to 18 times NMI"
+],
+"answer": 1,
+"explain": "Quantum of Loan: Minimum Loan Amount Rs. 1.00 lakh, Maximum Loan Amount Rs. 5.00 lakh, subject to 24 times of NMI and the EMI/NMI ratio of 50% or less.",
+"why": [
+"The minimum is Rs. 1.00 lakh, the maximum Rs. 5.00 lakh and the multiple 24 times NMI.",
+"Correct - Rs. 1.00 lakh to Rs. 5.00 lakh, subject to 24 times NMI and EMI/NMI up to 50%.",
+"Rs. 8.00 lakh and 30 times NMI are PAPL figures, not Agniveer figures.",
+"Rs. 25,000 is a Pension Loan minimum; the Agniveer minimum is Rs. 1.00 lakh."
+],
+"trick": "Agniveer: one lakh to five lakh, twenty-four times NMI, half the income as EMI.",
+"takeaway": "AGNIVEER QUANTUM: MINIMUM Rs. 1.00 LAKH, MAXIMUM Rs. 5.00 LAKH, subject to 24 TIMES NMI and EMI/NMI UP TO 50%. Only 1 LOAN PER CUSTOMER is permitted under the scheme, under the new sub product code 6450-4286 (MC-TL-XPRESS CR AGNIVEERS).",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q125",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Rate of interest",
+"level": 4,
+"type": "direct",
+"q": "The rate of interest on the Agniveer Personal Loan is:",
+"options": [
+"Linked to the 1-year MCLR with an annual reset",
+"2.55% over the 2-year MCLR",
+"Linked to EBLR with a quarterly reset",
+"Linked to the 2-year MCLR and fixed for the entire loan tenure with no reset, and no further concession is permitted under the scheme"
+],
+"answer": 3,
+"explain": "Rate of Interest: interest rates are linked to the 2-year MCLR and fixed for the entire loan tenure with no reset; for current applicable rates and the concession structure the latest interest rate circulars apply; and no further concession is to be permitted under the scheme.",
+"why": [
+"The benchmark is the 2-year MCLR and there is NO reset.",
+"2.55% plus 2 Year MCLR is the PENSION LOAN rate of interest, not the Agniveer rate.",
+"The Agniveer rate is linked to the 2-year MCLR, not EBLR, and it does not reset.",
+"Correct - linked to the 2-year MCLR, FIXED for the entire tenure with NO RESET, and NO FURTHER CONCESSION is permitted."
+],
+"trick": "Agniveer: 2-year MCLR, locked for life of the loan, and no bargaining on the rate.",
+"takeaway": "AGNIVEER ROI: linked to the 2-YEAR MCLR and FIXED FOR THE ENTIRE LOAN TENURE WITH NO RESET; NO FURTHER CONCESSION permitted under the scheme. PENSION LOAN ROI: 2.55% PLUS 2 YEAR MCLR. PAPL NON-CSP ROI: 100 BPS MORE than the card rate under SBIPL.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q126",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Repayment period",
+"level": 4,
+"type": "direct",
+"q": "The repayment period for an Agniveer Personal Loan is:",
+"options": [
+"3.5 years or the residual service period under the Agnipath scheme, whichever is less, with the tenure aligned so that the loan is repaid before the employee completes his term under Agnipath",
+"7 years or the residual service period, whichever is less",
+"4 years in every case",
+"84 months or till the age of 60 years, whichever is lower"
+],
+"answer": 0,
+"explain": "Repayment period: 3.5 years or the residual service period under the Agnipath scheme, whichever is less; the repayment tenure is to be aligned in such a way that the loan is repaid before the employee completes his term under the Agnipath scheme; and an SI mandate is to be invariably obtained.",
+"why": [
+"Correct - 3.5 years or residual Agnipath service, whichever is less, repaid before the Agnipath term ends.",
+"7 years (84 months) is the SBI Personal Loan and PAPL maximum, not the Agniveer tenure.",
+"The tenure is capped at 3.5 years and must fit within residual service.",
+"84 months or age 60 is the PAPL rule, not the Agniveer rule."
+],
+"trick": "Three and a half years, and never past the end of the four-year Agnipath term.",
+"takeaway": "AGNIVEER REPAYMENT: 3.5 YEARS or the RESIDUAL SERVICE PERIOD UNDER AGNIPATH, WHICHEVER IS LESS, aligned so the loan is REPAID BEFORE THE AGNIPATH TERM ENDS. An SI MANDATE IS TO BE INVARIABLY OBTAINED, with the SI date set to align with the salary date, and repayment through SI or direct credit from the employer under check-off where available.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q127",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Prepayment charges",
+"level": 3,
+"type": "numerical",
+"q": "Prepayment charges on an Agniveer Personal Loan are:",
+"options": [
+"Nil in all cases",
+"1% of the prepaid amount",
+"2% of the prepaid amount, waived if the loan is closed after 6 months from the date of sanction",
+"5% of the prepaid amount"
+],
+"answer": 2,
+"explain": "Prepayment charges are as applicable under SBIPL for DSP account holders: any prepayment of EMIs in full or in part and closure of the account before the end of term attracts prepayment charges of 2% of the prepaid amount, and the pre-payment penalty is waived if the loan is being closed after 6 months from the date of sanction.",
+"why": [
+"Nil prepayment penalty applies to PAPNL, not to the Agniveer loan.",
+"The charge is 2%, not 1%.",
+"Correct - 2% of the prepaid amount, waived where the loan is closed after 6 months from the date of sanction.",
+"5% per annum is the penal charge for irregularity beyond 60 days, not a prepayment charge."
+],
+"trick": "Two percent to prepay, but free after six months - the same as any Defence sector borrower.",
+"takeaway": "AGNIVEER PREPAYMENT: 2% OF THE PREPAID AMOUNT on any part or full prepayment and closure before the end of term, WAIVED IF CLOSED AFTER 6 MONTHS FROM SANCTION (the same rule as for DEFENCE sector customers under SBIPL). PAPNL carries a NIL prepayment penalty, and the PENSION LOAN carries 2% ON THE PREPAID AMOUNT.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Documentation for an Agniveer Personal Loan:",
+"options": [
+"Must always be physical",
+"Prefers Digital Document Execution (DDE) in States/UTs where the facility is available, though the choice of mode rests with the customer",
+"Requires a blank cheque and PDCs",
+"Requires registration with CERSAI"
+],
+"answer": 1,
+"explain": "Digital Document Execution (DDE) is to be preferred in States/UTs where the facility is available, but the option of the mode of documentation is with the customer; at branches where DDE is not available, the process detailed for SBIPL is followed."
+}
+},
+{
+"id": "c28-q128",
+"ch": 28,
+"topic": "SBI Personal Loan to Agniveers",
+"subtopic": "Recovery and monitoring",
+"level": 4,
+"type": "statement",
+"q": "Which statement about recovery and monitoring under the Agniveer Personal Loan is correct?",
+"options": [
+"Post-dated cheques must be obtained as a backup to the standing instruction",
+"On SI failure, the system puts a hold on the Salary Account equivalent to the EMI not recovered, no blank cheque or PDC is obtained, and the branch/CPC follows up daily as soon as the account slips to SMA1",
+"Follow-up begins only after the account becomes NPA",
+"Clarifications on the scheme are issued by the Circle CGM"
+],
+"answer": 1,
+"explain": "Repayment: in case of SI failure, the system will put a hold on the Salary Account equivalent to the EMI not recovered, and no blank cheque/PDC is to be obtained. Follow-up and monitoring: daily follow-up by branch/CPC as soon as the account slips to SMA1. CGM (RL), Corporate Centre is empowered to issue clarifications regarding the product features.",
+"why": [
+"No blank cheque or PDC is to be obtained under the scheme.",
+"Correct - a hold equal to the unrecovered EMI on SI failure, no blank cheque/PDC, and daily follow-up from SMA1.",
+"Follow-up starts at SMA1, well before NPA.",
+"CGM (RL), Corporate Centre - not the Circle CGM - is empowered to issue clarifications."
+],
+"trick": "SI fails, salary is held; chase from SMA1 daily; and no cheques are ever taken.",
+"takeaway": "AGNIVEER: on SI FAILURE the system puts a HOLD ON THE SALARY ACCOUNT EQUIVALENT TO THE EMI NOT RECOVERED; NO BLANK CHEQUE OR PDC is obtained; DAILY FOLLOW-UP by branch/CPC AS SOON AS THE ACCOUNT SLIPS TO SMA1; CGM (RL), CORPORATE CENTRE is empowered to issue clarifications on product features and operational details; delegation of financial powers is as circulated by the OP&SP Department, Corporate Centre for unsecured Personal Loans.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q129",
+"ch": 28,
+"topic": "PAPL Non-CSP",
+"subtopic": "Risk model and CIBIL",
+"level": 4,
+"type": "eligibility",
+"q": "Under the PAPL Non-CSP product, the credit score eligibility is:",
+"options": [
+"CIBIL score of 650 or above, with New To Credit customers eligible",
+"CIBIL score of 670 or above, with an NTC score of 161-200 accepted",
+"Any score, as the AI/ML model decides",
+"Only customers with a CIBIL score of 750 or above are eligible, and New To Credit customers with a CIBIL score of -1 are NOT eligible"
+],
+"answer": 3,
+"explain": "PAPL Non-CSP Risk Modeling: an AI/ML Risk Model has been developed, and customers tagged as High-Risk by this model are not eligible; only customers with a CIBIL score of 750 or above are eligible; New to Credit (CIBIL Score -1) customers are not eligible; and there is no separate rule-based Risk Scoring Metrics (RSM) for this product.",
+"why": [
+"650 is the SBIPL/PAPL Government-Defence threshold; PAPL Non-CSP needs 750 and bars NTC customers.",
+"670 with an NTC score of 161-200 is the PAPL CSP rule, not the PAPL Non-CSP rule.",
+"The AI/ML model only screens out High-Risk customers; the 750 score floor applies independently.",
+"Correct - CIBIL 750 or above only, and New To Credit customers (CIBIL score -1) are NOT eligible."
+],
+"trick": "Non-CSP has no salary package to lean on, so it demands the highest score in the unit - 750 - and no NTC.",
+"takeaway": "PAPL NON-CSP: an AI/ML RISK MODEL screens out HIGH-RISK customers; ONLY CUSTOMERS WITH A CIBIL SCORE OF 750 OR ABOVE ARE ELIGIBLE; NEW TO CREDIT (CIBIL SCORE -1) CUSTOMERS ARE NOT ELIGIBLE; there is NO SEPARATE RULE-BASED RSM for this product. Purpose: any personal purpose other than a speculative purpose.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q130",
+"ch": 28,
+"topic": "PAPL Non-CSP",
+"subtopic": "Loan amount and EMI/NMI",
+"level": 4,
+"type": "numerical",
+"q": "The loan amount and EMI/NMI ceiling under PAPL Non-CSP are:",
+"options": [
+"Minimum Rs. 1,00,000 and maximum Rs. 2,00,000, with EMI/NMI of 45% or less, subject to a ceiling of 18 times NMI",
+"Minimum Rs. 1,00,000 and maximum Rs. 8,00,000, with EMI/NMI of 50% or less",
+"Minimum Rs. 25,000 and maximum Rs. 2,00,000, with EMI/NMI of 33% or less",
+"Minimum Rs. 50,000 and maximum Rs. 5,00,000, with EMI/NMI of 45% or less"
+],
+"answer": 0,
+"explain": "PAPL Non-CSP: Loan Amount Minimum Rs. 1,00,000 and Maximum Rs. 2,00,000; the maximum loan amount and tenor are calculated with EMI/NMI of 45% or less, subject to a ceiling of 18 times NMI and a minimum loan limit of Rs. 1,00,000 and maximum of Rs. 2,00,000.",
+"why": [
+"Correct - Rs. 1,00,000 to Rs. 2,00,000, EMI/NMI 45% or less, ceiling of 18 times NMI.",
+"Rs. 8,00,000 is the PAPL maximum for ordinary categories, not the Non-CSP maximum.",
+"The minimum is Rs. 1,00,000, and 33% is the family pensioner EMI/NMP ratio.",
+"The minimum is Rs. 1,00,000 and the maximum Rs. 2,00,000."
+],
+"trick": "Non-CSP is the smallest loan in the unit - one to two lakh, eighteen times NMI, 45% EMI.",
+"takeaway": "PAPL NON-CSP: LOAN Rs. 1,00,000 TO Rs. 2,00,000; EMI/NMI 45% OR LESS; CEILING 18 TIMES NMI; NMI estimated as the MEDIAN OF THE SINGLE LARGEST CREDIT of each of the last 12 months. NATURE OF FACILITY: TERM LOAN.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q131",
+"ch": 28,
+"topic": "PAPL Non-CSP",
+"subtopic": "Tenor and age",
+"level": 3,
+"type": "numerical",
+"q": "The tenor under PAPL Non-CSP is:",
+"options": [
+"6 to 84 months, repaid before the age of 60",
+"12 to 60 months, repaid before the age of 65",
+"Between 6 and 36 months, with the loan repaid before the customer attains the age of 66",
+"6 to 72 months, repaid before the age of 78"
+],
+"answer": 2,
+"explain": "PAPL Non-CSP eligible limit and tenor: tenor between 6 and 36 months, and the loan must be paid back before the customer attains the age of 66.",
+"why": [
+"6 to 84 months and age 60 is the PAPL rule, not the Non-CSP rule.",
+"Neither the band nor the age limit matches - the Non-CSP band is 6 to 36 months and the age limit 66.",
+"Correct - a tenor between 6 and 36 months, with repayment before the customer attains 66 years.",
+"6 to 72 months repaid by 78 years describes the Pension Loan."
+],
+"trick": "Non-CSP: three years to repay, and the door shuts at 66.",
+"takeaway": "PAPL NON-CSP TENOR: BETWEEN 6 AND 36 MONTHS, with the loan PAID BACK BEFORE THE CUSTOMER ATTAINS 66 YEARS. Compare: SBI PERSONAL LOAN and PAPL 6 to 84 MONTHS; PAPNL and PENSION LOAN 6 to 72 MONTHS (repayable by 78 years); AGNIVEER 3.5 YEARS.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q132",
+"ch": 28,
+"topic": "PAPL Non-CSP",
+"subtopic": "Processing fee",
+"level": 4,
+"type": "numerical",
+"q": "The processing (convenience) fee under PAPL Non-CSP is:",
+"options": [
+"A flat Rs. 1,000 plus GST for all customers",
+"1.50% of the loan amount for customers with a CIC (CIBIL) score of 750-799, and 1% of the loan amount for customers with a score of 800 or above - in each case subject to a minimum of Rs. 1,000 and a maximum of Rs. 15,000, plus GST",
+"0.75% of the loan amount, minimum Rs. 1,000 and maximum Rs. 10,000, plus GST",
+"Nil, as the product is pre-approved"
+],
+"answer": 1,
+"explain": "The processing (convenience) fee under PAPL (Non-CSP) is 1.50% of the loan amount for customers with a CIC (CIBIL) Score of 750-799, and 1% of the loan amount for customers with a score of 800 or above, each subject to a minimum of Rs. 1,000 and a maximum of Rs. 15,000, plus GST.",
+"why": [
+"The fee is a percentage of the loan amount with a floor of Rs. 1,000 and a ceiling of Rs. 15,000.",
+"Correct - 1.50% for CIC 750-799 and 1% for CIC 800 and above, minimum Rs. 1,000 and maximum Rs. 15,000, plus GST.",
+"0.75% with a Rs. 10,000 cap is the PAPNL and Pension Loan fee, not the PAPL Non-CSP fee.",
+"A convenience fee IS stipulated under PAPL Non-CSP."
+],
+"trick": "A better score buys a cheaper fee: 750-799 pays 1.50%, 800-plus pays 1%.",
+"takeaway": "PAPL NON-CSP PROCESSING (CONVENIENCE) FEE: CIC (CIBIL) 750-799 - 1.50% of the loan amount; CIC 800 AND ABOVE - 1% of the loan amount; each subject to MINIMUM Rs. 1,000 and MAXIMUM Rs. 15,000, PLUS GST. Under SBI PERSONAL LOAN a CIC score of 800 or above instead earns a 50% WAIVER, taking the fee to 0.75%.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q133",
+"ch": 28,
+"topic": "PAPL Non-CSP",
+"subtopic": "Pricing, number of loans and validity",
+"level": 4,
+"type": "direct",
+"q": "Which is correct for PAPL Non-CSP?",
+"options": [
+"The rate is 50 bps below the SBIPL card rate and two loans may coexist",
+"The rate equals the SBIPL card rate and the offer is valid for a quarter",
+"The rate is 100 bps more than the SBIPL card rate and three loans may coexist",
+"The rate of interest is 100 bps more than the card rate under SBIPL, only 1 PAPL is allowed to exist at any point of time, and the offer to pre-selected customers is valid for one month from the date of activation on the YONO/RINB platform"
+],
+"answer": 3,
+"explain": "Rate of Interest under PAPL (Non-CSP) will be 100 bps more than the card rate under SBIPL; at any point of time only 1 PAPL will be allowed to exist under the scheme; and the offer made to pre-selected customers is valid for one month from the date of activation of the offer on the YONO/RINB platform, with a fresh list prepared by the Analytics Dept. at the end of each month.",
+"why": [
+"The rate is 100 bps ABOVE, not below, the card rate, and only one loan may exist.",
+"The rate carries a 100 bps premium, and the one-month validity applies (the quarter-end validity belongs to PAPNL).",
+"Only ONE PAPL may exist at any point of time.",
+"Correct - 100 bps more than the SBIPL card rate, only 1 PAPL at any time, and a one-month offer validity from activation on YONO/RINB."
+],
+"trick": "No salary package means a 100 bps premium, one loan only, and a one-month window.",
+"takeaway": "PAPL NON-CSP: ROI 100 BPS MORE THAN THE SBIPL CARD RATE; ONLY 1 PAPL AT ANY POINT OF TIME; OFFER VALID ONE MONTH from the date of activation on the YONO/RINB platform, with a FRESH LIST of eligible customers prepared by the ANALYTICS DEPARTMENT AT THE END OF EACH MONTH. PAPNL offers are instead valid TILL THE END OF THE QUARTER in which they are made.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q134",
+"ch": 28,
+"topic": "Pre-Approved Pension Loan (PAPNL)",
+"subtopic": "Eligibility",
+"level": 3,
+"type": "exception",
+"q": "Who is NOT eligible for a Pre-Approved Pension Loan (PAPNL)?",
+"options": [
+"Treasury pensioners and Family Pensioners",
+"CPPC regular pensioners",
+"SBI staff pensioners",
+"Pensioners whose family details are available in the pension database"
+],
+"answer": 0,
+"explain": "PAPNL eligibility states that the customer's PPOs must be with the Bank and that Treasury and Family Pensioners are not eligible. The product is offered only to pensioners whose family details are available in the pension database at the time of data extraction.",
+"why": [
+"Correct - Treasury pensioners and Family Pensioners are NOT eligible for PAPNL.",
+"CPPC regular pensioners are eligible, subject to the age band.",
+"SBI staff pensioners are eligible, on the same terms as CPPC regular pensioners.",
+"Availability of family details in the pension database at the time of data extraction is a positive eligibility condition."
+],
+"trick": "PAPNL is the pre-approved product - it needs the PPO in house, so treasury and family pensioners are out. The ordinary PENSION LOAN does cover family pensioners.",
+"takeaway": "PAPNL ELIGIBILITY: the customer's PPO MUST BE WITH THE BANK; TREASURY AND FAMILY PENSIONERS ARE NOT ELIGIBLE; there must be AT LEAST ONE CREDIT EVERY MONTH FOR THE LAST 12 MONTHS; NONE of the existing loan accounts under the CIF may be SMA-1 AND ABOVE or NPA; and PAPNL is offered only to pensioners whose FAMILY DETAILS ARE AVAILABLE IN THE PENSION DATABASE at the time of data extraction.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Under PAPNL, the condition regarding existing loan accounts under the CIF is that:",
+"options": [
+"None of them should be SMA-1 and above / NPA",
+"At least one should be a housing loan",
+"All should be fully secured",
+"They should be at least 3 years old"
+],
+"answer": 0,
+"explain": "PAPNL requires that none of the existing loan accounts under the CIF should have SMA-1 and above / NPA status."
+}
+},
+{
+"id": "c28-q135",
+"ch": 28,
+"topic": "Pre-Approved Pension Loan (PAPNL)",
+"subtopic": "Age criteria",
+"level": 4,
+"type": "numerical",
+"q": "The PAPNL age criteria at the time of data extraction are:",
+"options": [
+"Regular pensioners 21 to 70 years; family pensioners 21 to 60 years",
+"Regular pensioners 35 to 65 years; family pensioners 35 to 71 years",
+"CPPC regular and SBI staff pensioners aged 35 years or above and up to 71 years 9 months; CPPC family pensioners from a minimum of 25 years to a maximum of 65 years 9 months",
+"All pensioners between 25 and 76 years"
+],
+"answer": 2,
+"explain": "PAPNL eligibility: CPPC Regular pensioners and SBI staff pensioners - the age of the pensioner should be greater than or equal to 35 years and less than or equal to 71 years 9 months at the time of data extraction; CPPC family pensioner - minimum age 25 years and maximum 65 years 9 months at the time of data extraction.",
+"why": [
+"Neither band starts at 21; regular pensioners start at 35 and family pensioners at 25.",
+"The upper limits are 71 years 9 months for regular and 65 years 9 months for family pensioners.",
+"Correct - regular and staff pensioners 35 years to 71 years 9 months, and family pensioners 25 years to 65 years 9 months, measured at data extraction.",
+"Up to 76 years is the age limit for the ordinary PENSION LOAN at the time of sanction, not for PAPNL."
+],
+"trick": "Thirty-five to seventy-one and nine for the pensioner; twenty-five to sixty-five and nine for the family pensioner.",
+"takeaway": "PAPNL AGE (AT DATA EXTRACTION): CPPC REGULAR and SBI STAFF PENSIONERS 35 YEARS to 71 YEARS 9 MONTHS; CPPC FAMILY PENSIONERS 25 YEARS to 65 YEARS 9 MONTHS. Compare the ordinary PENSION LOAN, available UP TO 76 YEARS OF AGE AT THE TIME OF LOAN SANCTION.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q136",
+"ch": 28,
+"topic": "Pre-Approved Pension Loan (PAPNL)",
+"subtopic": "Regular pensioner quantum",
+"level": 4,
+"type": "numerical",
+"q": "For CPPC Regular and SBI Staff pensioners under PAPNL, the eligible loan amount is:",
+"options": [
+"24 times Net Monthly Pension, subject to EMI/NMP of 50% or less, maximum Rs. 20,00,000",
+"18 times Net Monthly Pension, subject to EMI/NMP of 50% or less, with a minimum of Rs. 25,000 and a maximum of Rs. 10,00,000, whichever is smaller, and a maximum repayment age of 78 years",
+"18 times Net Monthly Pension, subject to EMI/NMP of 33% or less, maximum Rs. 5,00,000",
+"30 times Net Monthly Pension, maximum Rs. 10,00,000"
+],
+"answer": 1,
+"explain": "For CPPC Regular and SBI Staff pensioners: eligible loan amount 18 times Net Monthly Pension subject to EMI/NMP of 50% or less, minimum Rs. 25,000 and maximum Rs. 10,00,000 (Ten Lacs), whichever is smaller; minimum loan tenure 6 months, maximum 72 months, and maximum repayment age 78 years.",
+"why": [
+"24 months' pension with a Rs. 20 lacs ceiling belongs to the ordinary PENSION LOAN for regular pensioners, not PAPNL.",
+"Correct - 18 times NMP, EMI/NMP up to 50%, Rs. 25,000 to Rs. 10,00,000 whichever is smaller, maximum repayment age 78 years.",
+"33% and Rs. 5,00,000 are the PAPNL FAMILY pensioner terms.",
+"30 times NMI is the PAPL multiple, not the PAPNL multiple."
+],
+"trick": "PAPNL multiplies pension by 18 for everyone; only the ratio and the ceiling change - 50% and 10 lacs for the pensioner, 33% and 5 lacs for the family pensioner.",
+"takeaway": "PAPNL - CPPC REGULAR AND SBI STAFF PENSIONERS: 18 TIMES NMP, EMI/NMP 50% OR LESS, MINIMUM Rs. 25,000, MAXIMUM Rs. 10,00,000, WHICHEVER IS SMALLER; TENURE 6 TO 72 MONTHS; MAXIMUM REPAYMENT AGE 78 YEARS; MINIMUM NMP MORE THAN Rs. 25,000 (w.e.f. April 2024).",
+"src": "pp. 474-486",
+"retest": {
+"q": "The minimum Net Monthly Pension for PAPNL, with effect from April 2024, is:",
+"options": [
+"More than Rs. 15,000",
+"More than Rs. 20,000",
+"More than Rs. 25,000",
+"More than Rs. 30,000"
+],
+"answer": 2,
+"explain": "The minimum NMP under PAPNL is more than Rs. 25,000 with effect from April 2024, for both regular and family pensioner categories."
+}
+},
+{
+"id": "c28-q137",
+"ch": 28,
+"topic": "Pre-Approved Pension Loan (PAPNL)",
+"subtopic": "Family pensioner quantum",
+"level": 4,
+"type": "difference",
+"q": "How do the PAPNL terms for CPPC Family and SBI Family pensioners differ from those for regular pensioners?",
+"options": [
+"The multiple falls from 18 to 12 times NMP",
+"The maximum tenure falls from 72 to 60 months",
+"The minimum loan rises to Rs. 50,000",
+"The EMI/NMP ratio falls to 33% or less, the maximum loan falls to Rs. 5,00,000 and the maximum repayment age falls to 70 years"
+],
+"answer": 3,
+"explain": "For CPPC Family and SBI Family pensioners: minimum tenure 6 months, maximum tenure 72 months, maximum repayment age 70 years, minimum NMP more than Rs. 25,000, eligible loan amount 18 times NMP subject to EMI/NMP of 33% or less, minimum Rs. 25,000 and maximum Rs. 5,00,000, whichever is smaller.",
+"why": [
+"The multiple stays at 18 times NMP for both categories.",
+"The maximum tenure remains 72 months for both categories.",
+"The minimum loan remains Rs. 25,000 for both categories.",
+"Correct - EMI/NMP falls to 33% or less, the maximum loan to Rs. 5,00,000, and the maximum repayment age to 70 years."
+],
+"trick": "Family pensioner: same 18 times and same 72 months, but only a third of the pension as EMI, half the ceiling and eight fewer years of age.",
+"takeaway": "PAPNL - CPPC FAMILY AND SBI FAMILY PENSIONERS: 18 TIMES NMP, EMI/NMP 33% OR LESS, MINIMUM Rs. 25,000 and MAXIMUM Rs. 5,00,000 whichever is smaller, TENURE 6 TO 72 MONTHS, MAXIMUM REPAYMENT AGE 70 YEARS (against 78 YEARS and Rs. 10,00,000 at 50% for regular and staff pensioners). The 33% EMI ratio for family pensioners is mirrored in the ordinary PENSION LOAN to family pensioners.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q138",
+"ch": 28,
+"topic": "Pre-Approved Pension Loan (PAPNL)",
+"subtopic": "Fees and validity",
+"level": 3,
+"type": "direct",
+"q": "Which is correct about the PAPNL processing fee, prepayment penalty and offer validity?",
+"options": [
+"Processing fee 0.75% of the loan amount (minimum Rs. 1,000 and maximum Rs. 10,000) plus applicable GST; prepayment penalty NIL; only one PAPNL at any point of time; and the offer is valid till the end of the quarter in which it is made",
+"Processing fee 1.50% with a Rs. 15,000 cap; prepayment penalty 2%; offer valid one month",
+"Processing fee nil; prepayment penalty 2%; offer valid for a year",
+"Processing fee 0.50% with a Rs. 2,500 cap; prepayment penalty nil; offer valid till the end of the financial year"
+],
+"answer": 0,
+"explain": "PAPNL: Processing Fee 0.75% of the loan amount (Minimum Rs. 1,000 and Maximum Rs. 10,000) plus applicable GST; Pre-Payment Penalty Nil; only one PAPNL at any point of time; Validity of Offer - till the end of the quarter in which they are offered the loan.",
+"why": [
+"Correct - 0.75% with a Rs. 1,000 floor and Rs. 10,000 cap plus GST, nil prepayment penalty, one PAPNL at a time, and validity till the end of the quarter.",
+"1.50% with a Rs. 15,000 cap and a one-month validity describe PAPL Non-CSP.",
+"There IS a processing fee of 0.75%, and the prepayment penalty is nil.",
+"0.50% with a Rs. 2,500 cap is the JAI JAWAN PENSION LOAN fee."
+],
+"trick": "PAPNL costs 0.75% capped at 10,000, costs nothing to prepay, and the offer dies at quarter end.",
+"takeaway": "PAPNL: PROCESSING FEE 0.75% of the loan amount, MINIMUM Rs. 1,000 and MAXIMUM Rs. 10,000, PLUS GST; PRE-PAYMENT PENALTY NIL; FACILITY TERM LOAN; ONLY ONE PAPNL AT ANY POINT OF TIME; OFFER VALID TILL THE END OF THE QUARTER in which it is made.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q139",
+"ch": 28,
+"topic": "Digital pre-approved products",
+"subtopic": "Multiple eligibility",
+"level": 4,
+"type": "situation",
+"q": "A customer is found eligible for more than one of the four digital products - PAXC, PAPNL, PAPL and XP Insta top up. Which product will be offered?",
+"options": [
+"The product with the lowest rate of interest",
+"The product with the longest tenor",
+"The product with the highest eligible amount out of the four",
+"All four simultaneously"
+],
+"answer": 2,
+"explain": "The note after the PAPNL table states: in case a customer is eligible for more than one product out of the 4 digital products (PAXC, PAPNL, PAPL and XP Insta top up), he will be offered the product with the highest eligible amount out of the 4 products.",
+"why": [
+"The selection rule is based on the eligible amount, not the rate of interest.",
+"Tenor is not the deciding factor.",
+"Correct - the product with the highest eligible amount out of the four is offered.",
+"Only one product is offered, the one giving the highest eligible amount."
+],
+"trick": "Four digital products, one winner - the biggest eligible amount takes the offer.",
+"takeaway": "THE 4 DIGITAL PRODUCTS are PAXC, PAPNL, PAPL and XP INSTA TOP UP. Where a customer is eligible for MORE THAN ONE, the product with the HIGHEST ELIGIBLE AMOUNT out of the four is offered.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q140",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Treasury pensioners",
+"level": 4,
+"type": "eligibility",
+"q": "Pensioners whose pensions are disbursed by Government Treasuries by cheques drawn in favour of our branches are eligible subject to which conditions?",
+"options": [
+"The branch must hold the original PPO",
+"The original PPO remains in the custody of the treasury with a mandate to pay the pension through a particular branch; the pensioner furnishes an irrevocable undertaking not to amend that mandate during the currency of the loan; and the Treasury consents in writing that it will not accept any request to transfer the pension payment to another bank or branch until an NOC is issued by the Bank",
+"A third party guarantee of two Government employees is required",
+"Only the pensioner's spouse may be the co-borrower"
+],
+"answer": 1,
+"explain": "Pensioners whose pensions are disbursed by Govt. Treasuries by cheques drawn in favour of our branches are eligible subject to: the original Pension Payment Order remaining in the custody of the treasury with the pensioner giving a mandate to the Treasury for payment of pension through a particular branch; the pensioner furnishing an irrevocable undertaking that he will not amend his mandate during the currency of the loan; and the Treasury consenting in writing that it will not accept any request from the pensioner to transfer his pension payment to any other bank or branch till an NOC is issued by the Bank.",
+"why": [
+"In a treasury case the ORIGINAL PPO stays with the treasury, not with the branch.",
+"Correct - PPO with the treasury plus a branch mandate, an irrevocable undertaking from the pensioner, and the Treasury's written consent until an NOC is issued.",
+"A guarantee of two Government employees is not a condition of treasury eligibility.",
+"There is no such restriction on who may be a co-borrower."
+],
+"trick": "Treasury case: PPO stays put, pensioner cannot move the mandate, and the treasury must promise in writing.",
+"takeaway": "TREASURY-DISBURSED PENSIONERS are eligible if (i) the ORIGINAL PPO REMAINS WITH THE TREASURY with a MANDATE to pay through a particular branch, (ii) the pensioner furnishes an IRREVOCABLE UNDERTAKING not to amend the mandate during the currency of the loan, and (iii) the TREASURY CONSENTS IN WRITING not to accept any transfer request TILL AN NOC IS ISSUED BY THE BANK.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q141",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Waiver of treasury consent",
+"level": 5,
+"type": "exception",
+"q": "The condition that the Treasury must consent in writing can be waived subject to which conditions?",
+"options": [
+"A CIBIL CV score of more than 750 and an RSM score of more than 50",
+"Only with the approval of the Circle CGM",
+"A guarantee from the State Government",
+"A CIBIL CV score of the pensioner of more than 658 (or -1, where there is no credit history), an RSM Score of more than 45, and a premium of 50 bps (0.50%) charged over the applicable card rate, the other two conditions being invariably adhered to"
+],
+"answer": 3,
+"explain": "The note states that condition (iii) can be waived subject to: (i) CIBIL CV score of the pensioner more than 658 (-1 may be considered if no credit history); (ii) RSM Score to be more than 45; (iii) a premium of 50 bps (0.50%) to be charged over the applicable card rate; and the other two conditions as mentioned in (i) and (ii) to be invariably adhered to.",
+"why": [
+"The thresholds are 658 for CIBIL CV and 45 for RSM, not 750 and 50.",
+"No Circle CGM approval is prescribed; the waiver runs on score and pricing conditions.",
+"No State Government guarantee is involved.",
+"Correct - CIBIL CV more than 658 (or -1 where there is no credit history), RSM more than 45, and a 50 bps premium over the card rate, with the other two conditions invariably adhered to."
+],
+"trick": "Six-five-eight and forty-five, plus half a percent more interest, buys the waiver of the treasury consent.",
+"takeaway": "WAIVER OF THE TREASURY-CONSENT CONDITION: CIBIL CV SCORE MORE THAN 658 (-1 acceptable if NO CREDIT HISTORY), RSM SCORE MORE THAN 45, and a PREMIUM OF 50 BPS (0.50%) OVER THE APPLICABLE CARD RATE; the OTHER TWO CONDITIONS must be INVARIABLY ADHERED TO. The general PENSION LOAN RSM requirement is 45 AND ABOVE.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q142",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Regular pensioner quantum",
+"level": 4,
+"type": "numerical",
+"q": "For a regular pensioner under the SBI Pension Loan, the maximum loan is 24 months' pension with a ceiling of:",
+"options": [
+"Rs. 20.00 lacs up to 72 years of age, Rs. 12.00 lacs for above 72 and up to 74 years, and Rs. 7.50 lacs for above 74 and up to 76 years",
+"Rs. 20.00 lacs at every age up to 76 years",
+"Rs. 10.00 lacs up to 72 years and Rs. 5.00 lacs thereafter",
+"Rs. 5.00 lacs up to 72 years, Rs. 4.50 lacs for above 72 to 74 years and Rs. 2.50 lacs for above 74 to 76 years"
+],
+"answer": 0,
+"explain": "For the regular pensioner the maximum is 24 months' pension with a ceiling of Rs. 20.00 Lacs where the age is up to 72 years, Rs. 12.00 Lacs where the age is above 72 and up to 74 years, and Rs. 7.50 Lacs where the age is above 74 and up to 76 years, subject to a maximum of Rs. 20 lacs.",
+"why": [
+"Correct - Rs. 20.00 lacs up to 72 years, Rs. 12.00 lacs for above 72 to 74 years and Rs. 7.50 lacs for above 74 to 76 years.",
+"The ceiling steps down with age - it is not Rs. 20 lacs throughout.",
+"Rs. 10.00 lacs is the PAPNL maximum, not the Pension Loan ceiling.",
+"Rs. 5.00 / 4.50 / 2.50 lacs are the FAMILY PENSIONER ceilings."
+],
+"trick": "Regular pensioner ceilings fall 20 - 12 - 7.50 lacs as age crosses 72 and 74.",
+"takeaway": "SBI PENSION LOAN, REGULAR PENSIONER: MINIMUM Rs. 25,000; MAXIMUM 24 MONTHS' PENSION with a ceiling of Rs. 20.00 LACS UP TO 72 YEARS, Rs. 12.00 LACS ABOVE 72 TO 74 YEARS, and Rs. 7.50 LACS ABOVE 74 TO 76 YEARS - overall maximum Rs. 20 LACS. Age UP TO 76 YEARS AT THE TIME OF SANCTION; repayment 72 MONTHS, to be repaid BY 78 YEARS OF AGE.",
+"src": "pp. 474-486",
+"retest": {
+"q": "The maximum age at the time of sanction, and the repayment period, under the SBI Pension Loan are:",
+"options": [
+"76 years at sanction, repayment 72 months with the loan repaid by 78 years of age",
+"70 years at sanction, repayment 60 months",
+"78 years at sanction, repayment 84 months",
+"72 years at sanction, repayment 72 months"
+],
+"answer": 0,
+"explain": "Age is up to 76 years at the time of loan sanction and repayment is 72 months, the loan to be repaid by 78 years of age."
+}
+},
+{
+"id": "c28-q143",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Family pensioner quantum",
+"level": 4,
+"type": "numerical",
+"q": "For a family pensioner under the SBI Pension Loan, the maximum loan is 18 months' pension with a ceiling of:",
+"options": [
+"Rs. 20.00 lacs / Rs. 12.00 lacs / Rs. 7.50 lacs for the three age bands",
+"Rs. 10.00 lacs at every age",
+"Rs. 5.00 lacs up to 72 years of age, Rs. 4.50 lacs for above 72 and up to 74 years, and Rs. 2.50 lacs for above 74 and up to 76 years",
+"Rs. 2.50 lacs at every age up to 76 years"
+],
+"answer": 2,
+"explain": "For the family pensioner the maximum is 18 months' pension with a ceiling of Rs. 5.00 Lacs where the age is up to 72 years, Rs. 4.50 Lacs where the age is above 72 and up to 74 years, and Rs. 2.50 Lacs where the age is above 74 and up to 76 years.",
+"why": [
+"Rs. 20.00 / 12.00 / 7.50 lacs are the REGULAR pensioner ceilings.",
+"Rs. 10.00 lacs is the PAPNL regular-pensioner maximum.",
+"Correct - Rs. 5.00 lacs up to 72 years, Rs. 4.50 lacs above 72 to 74 years and Rs. 2.50 lacs above 74 to 76 years, on 18 months' pension.",
+"The ceiling steps down with age from Rs. 5.00 lacs, so it is not Rs. 2.50 lacs throughout."
+],
+"trick": "Family pensioner gets 18 months' pension and ceilings of 5 - 4.50 - 2.50 lacs; the regular pensioner gets 24 months and 20 - 12 - 7.50 lacs.",
+"takeaway": "SBI PENSION LOAN, FAMILY PENSIONER: MINIMUM Rs. 25,000; MAXIMUM 18 MONTHS' PENSION with a ceiling of Rs. 5.00 LACS UP TO 72 YEARS, Rs. 4.50 LACS ABOVE 72 TO 74 YEARS, and Rs. 2.50 LACS ABOVE 74 TO 76 YEARS; EMI/NMI 33% OR LESS. Family pensioners include FAMILY PENSIONERS OF DEFENCE AND CENTRAL ARMED POLICE FORCES PERSONNEL - the spouse or legal heir authorized to receive pension after the death of the pensioner - whose PPOs are maintained by CPPC of SBI or at PCDA, PRAYAGRAJ UNDER SPARSH.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q144",
+"ch": 28,
+"topic": "Jai Jawan Pension Loan",
+"subtopic": "Quantum by age",
+"level": 4,
+"type": "numerical",
+"q": "Under the Jai Jawan Pension Loan, the maximum loan for a pensioner who is up to 65 years of age is:",
+"options": [
+"24 months' pension with a ceiling of Rs. 20.00 lakh",
+"36 months' pension with a ceiling of Rs. 20.00 lakh",
+"18 months' pension with a ceiling of Rs. 20.00 lakh",
+"36 months' pension with a ceiling of Rs. 10.00 lakh"
+],
+"answer": 1,
+"explain": "Jai Jawan Pension Loan: maximum 36 months' pension with a ceiling of Rs. 20.00 lakh for pensioners up to 65 years of age; maximum 24 months' pension with a ceiling of Rs. 20.00 lakh for pensioners above 65 and up to 72 years; and maximum 18 months' pension with a ceiling of Rs. 20.00 lakh for pensioners above 72 and up to 76 years.",
+"why": [
+"24 months' pension applies to pensioners above 65 and up to 72 years of age.",
+"Correct - 36 months' pension with a Rs. 20.00 lakh ceiling for pensioners up to 65 years of age.",
+"18 months' pension applies to pensioners above 72 and up to 76 years of age.",
+"The ceiling stays at Rs. 20.00 lakh across all three Jai Jawan age bands."
+],
+"trick": "Jai Jawan months fall 36 - 24 - 18 as age crosses 65 and 72, but the Rs. 20 lakh ceiling never moves.",
+"takeaway": "JAI JAWAN PENSION LOAN: MINIMUM Rs. 25,000; 36 MONTHS' PENSION with a Rs. 20.00 LAKH ceiling UP TO 65 YEARS; 24 MONTHS' PENSION with a Rs. 20.00 LAKH ceiling ABOVE 65 AND UP TO 72 YEARS; 18 MONTHS' PENSION with a Rs. 20.00 LAKH ceiling ABOVE 72 AND UP TO 76 YEARS. Eligible: REGULAR PENSIONERS OF DEFENCE (Army, Navy, Air Force, Coast Guards, Rashtriya Rifles, Assam Rifles, Special Frontier Force, etc.) and CENTRAL ARMED POLICE FORCES (CRPF, CISF, BSF, ITBP, SSB, RPF, RPSF, etc.) whose PPO is maintained by CPPC OF SBI or at PCDA, PRAYAGRAJ UNDER SPARSH.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q145",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Facility type and EMI/NMI",
+"level": 4,
+"type": "match",
+"q": "Match the facility type and EMI/NMI ratio across the pension products.",
+"options": [
+"All three are Term Loans with EMI/NMI up to 50%",
+"All three are Demand Loans with EMI/NMI up to 50%",
+"Regular pensioner Term Loan at 50%, family pensioner Term Loan at 33%, Jai Jawan Demand Loan at 50%",
+"Regular pensioner Demand Loan at EMI/NMI up to 50%, family pensioner Demand Loan at up to 33%, and Jai Jawan Pension Loan a Term Loan at up to 50% - with an RSM score of 45 and above required"
+],
+"answer": 3,
+"explain": "The comparative table gives: Facility - Demand Loan for the regular pensioner, Demand Loan for the family pensioner, Term Loan for Jai Jawan; EMI/NMI - 50% or less for the regular pensioner, 33% or less for the family pensioner, 50% or less for Jai Jawan; RSM Score - 45 and above.",
+"why": [
+"Only Jai Jawan is a Term Loan, and the family pensioner ratio is 33%.",
+"Jai Jawan is a Term Loan, not a Demand Loan, and the family ratio is 33%.",
+"The facility types are reversed - the regular and family pension loans are Demand Loans and Jai Jawan is a Term Loan.",
+"Correct - Demand Loan at 50% for the regular pensioner, Demand Loan at 33% for the family pensioner, and a Term Loan at 50% for Jai Jawan, with an RSM score of 45 and above."
+],
+"trick": "Only the soldier's loan (Jai Jawan) is a Term Loan; the other two pension loans are Demand Loans. The family pensioner is always the 33% case.",
+"takeaway": "PENSION PRODUCTS: REGULAR PENSIONER - DEMAND LOAN, EMI/NMI 50% OR LESS; FAMILY PENSIONER - DEMAND LOAN, EMI/NMI 33% OR LESS; JAI JAWAN - TERM LOAN, EMI/NMI 50% OR LESS. RSM SCORE 45 AND ABOVE for all. PRE-SANCTION SURVEY (PSS) IS WAIVED. A TOP-UP (second) loan may be sanctioned to a pensioner or family pensioner AT ANY TIME provided the first loan has been satisfactorily conducted and the EMI/NMI permits - MAXIMUM 2 LOANS AT ANY POINT OF TIME.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Where may a regular or family pensioner whose PPO is with our Bank avail a Pension Loan?",
+"options": [
+"At the home (pension paying) branch or any branch nearby his or her place of present posting or residence; others at the home branch only",
+"At the home branch only in all cases",
+"At any branch in India without restriction",
+"Only through YONO"
+],
+"answer": 0,
+"explain": "Availment of loan: a regular or family pensioner having the PPO with our Bank may avail the loan at the home branch (pension paying branch) or any branch nearby his/her place of present posting or residence; for others, at the home branch only."
+}
+},
+{
+"id": "c28-q146",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Processing fee",
+"level": 4,
+"type": "numerical",
+"q": "The processing fee across the pension products is:",
+"options": [
+"Nil for an SBI Pensioner; 0.75% of the loan (minimum Rs. 1,000 and maximum Rs. 10,000) plus GST for regular and family pensioners; and 0.50% of the loan (minimum Rs. 500 and maximum Rs. 2,500) plus GST for Jai Jawan",
+"A flat 1.50% for all pension products",
+"Nil for every pensioner",
+"0.50% for all pension products, capped at Rs. 10,000"
+],
+"answer": 0,
+"explain": "Processing Fee: SBI Pensioner - Nil; regular and family pension loan - 0.75% of the loan (minimum Rs. 1,000 and maximum Rs. 10,000) plus GST; Jai Jawan Pension Loan - 0.50% of the loan (minimum Rs. 500 and maximum Rs. 2,500) plus GST. The fee is recovered from the pension/savings bank account before disbursement, and for Para-Military Regular Pensioners the waiver in processing fee stands withdrawn.",
+"why": [
+"Correct - nil for SBI Pensioners, 0.75% (Rs. 1,000 to Rs. 10,000) plus GST for regular and family pensioners, and 0.50% (Rs. 500 to Rs. 2,500) plus GST for Jai Jawan.",
+"1.50% is the SBI Personal Loan fee, not a pension loan fee.",
+"The waiver is confined to SBI Pensioners, and for Para-Military Regular Pensioners the waiver stands withdrawn.",
+"The rate and caps differ between the ordinary pension loan and Jai Jawan."
+],
+"trick": "Jai Jawan pays the lightest fee - half a percent, capped at 2,500; SBI's own pensioners pay nothing.",
+"takeaway": "PENSION LOAN PROCESSING FEE: SBI PENSIONER - NIL; REGULAR AND FAMILY PENSIONER - 0.75% OF LOAN (MIN Rs. 1,000, MAX Rs. 10,000) PLUS GST; JAI JAWAN - 0.50% OF LOAN (MIN Rs. 500, MAX Rs. 2,500) PLUS GST. The fee is RECOVERED FROM THE PENSION/SAVINGS BANK ACCOUNT BEFORE DISBURSEMENT, and for PARA-MILITARY REGULAR PENSIONERS THE WAIVER IN PROCESSING FEE STANDS WITHDRAWN.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q147",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Pricing and penal interest",
+"level": 4,
+"type": "numerical",
+"q": "The rate of interest and penal interest on the SBI Pension Loan are:",
+"options": [
+"2.55% over the 1 Year MCLR, with penal interest of 2.40% per annum",
+"100 bps over the SBIPL card rate, with penal interest of 5% per annum",
+"2.55% plus the 2 Year MCLR, with penal interest of 2.40% per month on the irregular amount for the overdue period and a prepayment penalty of 2% on the prepaid amount",
+"The 2 Year MCLR fixed for the tenure, with no penal interest"
+],
+"answer": 2,
+"explain": "Rate of Interest: 2.55% + 2 Year MCLR. Penal Interest: 2.40% per month on the irregular amount for the overdue period. Pre-Payment Penalty: 2% on the prepaid amount. Pre-Sanction Survey is waived.",
+"why": [
+"The benchmark is the 2 Year MCLR, and the penal interest is 2.40% PER MONTH, not per annum.",
+"A 100 bps premium over the SBIPL card rate belongs to PAPL Non-CSP.",
+"Correct - 2.55% plus 2 Year MCLR, penal interest 2.40% per month on the irregular amount for the overdue period, and a 2% prepayment penalty.",
+"Penal interest of 2.40% per month does apply; the fixed-rate 2-year MCLR formulation belongs to the Agniveer loan."
+],
+"trick": "Pension loan: 2.55% over the 2-year MCLR, and 2.40% PER MONTH if you fall behind - the Personal Loan's 2.40% is per ANNUM.",
+"takeaway": "SBI PENSION LOAN: ROI 2.55% PLUS 2 YEAR MCLR; PENAL INTEREST 2.40% PER MONTH on the irregular amount for the overdue period; PRE-PAYMENT PENALTY 2% ON THE PREPAID AMOUNT; PRE-SANCTION SURVEY WAIVED. Contrast the SBI PERSONAL LOAN, where 2.40% is PER ANNUM for irregularity up to 60 days and 5% PER ANNUM beyond 60 days.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q148",
+"ch": 28,
+"topic": "SBI Pension Loan",
+"subtopic": "Collateral and guarantee",
+"level": 4,
+"type": "conceptual",
+"q": "When is the third party guarantee NIL for a regular pensioner under the SBI Pension Loan?",
+"options": [
+"Whenever the loan is below Rs. 5.00 lacs",
+"Where the PPO is maintained with our Bank, including Staff Pensioners, subject to the Pension Account being KYC compliant with the mobile number registered in CBS",
+"Only for Defence pensioners",
+"Never - a third party guarantee is always mandatory"
+],
+"answer": 1,
+"explain": "Collateral for Regular Pensioners: where the PPO is not with us, a third party guarantee of the spouse eligible for family pension is needed, and in the absence of the spouse, the TPG of any other family member or a third party worth the loan amount; if the PPO is with our Bank (including Staff Pensioners), TPG is NIL subject to the Pension Account being KYC compliant with the mobile number registered in CBS.",
+"why": [
+"The waiver turns on where the PPO is held and on KYC/mobile registration, not on the loan size.",
+"Correct - TPG is NIL where the PPO is maintained with our Bank, including Staff Pensioners, subject to a KYC-compliant Pension Account with the mobile number registered in CBS.",
+"The waiver is not confined to Defence pensioners; it applies wherever the PPO is with the Bank.",
+"For other pensioners the TPG is mandatory, but where the PPO is with the Bank it is NIL."
+],
+"trick": "PPO in house plus KYC plus mobile in CBS equals no guarantor.",
+"takeaway": "PENSION LOAN COLLATERAL: REGULAR PENSIONER where the PPO IS NOT WITH US - TPG OF THE SPOUSE eligible for family pension, or in the spouse's absence any other family member or a third party WORTH THE LOAN AMOUNT; where the PPO IS WITH OUR BANK (INCLUDING STAFF PENSIONERS) - TPG IS NIL subject to the PENSION ACCOUNT BEING KYC COMPLIANT WITH THE MOBILE NUMBER REGISTERED IN CBS. FAMILY PENSIONER - TPG of a person maintaining a SATISFACTORILY CONDUCTED ACCOUNT with the Bank, PREFERABLY THE SON OR DAUGHTER of the family pensioner. For OTHER pensioners TPG IS MANDATORY and the account must be FULLY KYC compliant.",
+"src": "pp. 474-486"
+},
+{
+"id": "c28-q149",
+"ch": 28,
+"topic": "Pension Loan to PSU Pensioners",
+"subtopic": "Tata Steel annuity scheme",
+"level": 4,
+"type": "numerical",
+"q": "Under the Pension Loan extended to Tata Steel Limited employees receiving fixed annuity payments (Masik Pratidan), the loan amount and age criterion are:",
+"options": [
+"Minimum Rs. 1 lakh and maximum Rs. 10 lakh, subject to 24 times NMP, up to 70 years of age",
+"Minimum Rs. 25,000 and maximum Rs. 5 lakh, subject to 18 times NMP, up to 76 years of age",
+"Minimum Rs. 25,000 and maximum Rs. 10 lakh, subject to 30 times NMP, up to 73 years of age",
+"Minimum Rs. 25,000 and maximum Rs. 20 lakh, subject to 18 times Net Monthly Pension, with age up to 73 years or 2 years before the end date of the annuity, whichever is earlier"
+],
+"answer": 3,
+"explain": "Loan Amount: Minimum Rs. 25,000, Maximum Rs. 20 lakh, subject to 18 times Net Monthly Pension (NMP). Age: up to 73 years of age or 2 years before the end date of the annuity, whichever is earlier.",
+"why": [
+"The minimum is Rs. 25,000, the maximum Rs. 20 lakh and the multiple 18 times NMP.",
+"The maximum is Rs. 20 lakh, and the age cap is 73 years or 2 years before the annuity ends.",
+"The multiple is 18 times NMP and the maximum Rs. 20 lakh.",
+"Correct - Rs. 25,000 to Rs. 20 lakh at 18 times NMP, with age up to 73 years or 2 years before the end date of the annuity, whichever is earlier."
+],
+"trick": "Tata Steel annuity: 18 times, 20 lakh cap, and stop two years before the annuity runs out.",
+"takeaway": "PSU PENSION LOAN - TATA STEEL LIMITED (TSL) has been INCLUDED IN THE ELIGIBLE LIST OF PSU PENSIONERS IN RLMS, and Pension Loans are extended to employees who have OPTED FOR ESS and receive FIXED ANNUITY PAYMENTS called MASIK PRATIDAN. LOAN Rs. 25,000 TO Rs. 20 LAKH, subject to 18 TIMES NMP. AGE UP TO 73 YEARS or 2 YEARS BEFORE THE END DATE OF THE ANNUITY, WHICHEVER IS EARLIER. RSM SCORE 45 OR ABOVE FOR ALL CASES.",
+"src": "pp. 474-486",
+"retest": {
+"q": "Which company has been included under the eligible list of PSU Pensioners in RLMS for the Pension Loan Scheme?",
+"options": [
+"Tata Motors Limited",
+"Tata Steel Limited (TSL)",
+"Steel Authority of India Limited",
+"Coal India Limited"
+],
+"answer": 1,
+"explain": "The competent authority approved the inclusion of M/s Tata Steel Limited (TSL) under the eligible list of PSU Pensioners in RLMS, and extension of Pension Loans to its employees who opted for ESS and receive fixed annuity payments (Masik Pratidan)."
+}
+},
+{
+"id": "c28-q150",
+"ch": 28,
+"topic": "Pension Loan to PSU Pensioners",
+"subtopic": "Repayment and security",
+"level": 4,
+"type": "direct",
+"q": "The repayment period for a Pension Loan to a Tata Steel annuity recipient is:",
+"options": [
+"Up to 60 months, to be repaid by 70 years of age",
+"Up to 84 months, to be repaid by 78 years of age",
+"Up to 72 months, to be repaid by 75 years of age or at least 3 months before the expiry of the annuity payment, whichever is earlier",
+"Up to 36 months, to be repaid before the annuity expires"
+],
+"answer": 2,
+"explain": "Repayment: up to 72 months, to be repaid by 75 years of age or at least 3 months before the expiry of the annuity payment, whichever is earlier.",
+"why": [
+"The tenor is up to 72 months and the age limit 75 years.",
+"84 months and 78 years belong to the Personal Loan and the ordinary Pension Loan respectively.",
+"Correct - up to 72 months, repaid by 75 years of age or at least 3 months before the annuity expires, whichever is earlier.",
+"The tenor is up to 72 months, not 36 months."
+],
+"trick": "Seventy-two months, age 75, and close the loan a clear three months before the annuity stops.",
+"takeaway": "TSL ANNUITY PENSION LOAN REPAYMENT: UP TO 72 MONTHS, to be repaid BY 75 YEARS OF AGE or AT LEAST 3 MONTHS BEFORE THE EXPIRY OF THE ANNUITY PAYMENT, WHICHEVER IS EARLIER. SECURITY: TPG OF SPOUSE / NOMINEE / ANY FAMILY MEMBER; an IRREVOCABLE UNDERTAKING from the pensioner not to amend the mandate during the currency of the loan (ANNEXURE 11); and a MANDATORY UNDERTAKING FROM TSL that it will not accept any request to transfer the pension payment to another Bank/Branch, or payment to the spouse, TILL AN NOC IS ISSUED by our Bank/Branch (ANNEXURE 12).",
+"src": "pp. 474-486"
+}
 ]

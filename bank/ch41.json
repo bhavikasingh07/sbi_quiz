@@ -1,0 +1,1368 @@
+[
+{
+"id": "c41-q101",
+"ch": 41,
+"topic": "NPA Accounts",
+"subtopic": "Manual debit of charges withdrawn",
+"level": 3,
+"type": "conceptual",
+"q": "Why was the manual debit of incidental charges to NPA accounts withdrawn in the Bank?",
+"options": [
+"Because manual debit inflated the reporting of Advances and resulted in a higher provision requirement under RBI's IRAC norms",
+"Because customers complained that the incidental charges were too high",
+"Because RBI has prohibited recovery of any charge from an NPA borrower",
+"Because such charges can be recovered only after the account is upgraded to Standard"
+],
+"answer": 0,
+"explain": "The source states that manual debit of such incidental charges is leading to inflated reporting of Advances, resulting into higher provision requirement as per the Income Recognition and Asset Classification (IRAC) norms of RBI. A new VPS functionality was therefore introduced for payment of such charges.",
+"why": [
+"Correct - inflated Advances leading to higher provisioning under RBI IRAC norms is the exact rationale given.",
+"Wrong - no customer-complaint reason is given in the source.",
+"Wrong - the charges remain payable; only the route of payment changed.",
+"Wrong - no upgradation condition is mentioned."
+],
+"trick": "Manual debit INFLATES advances -> MORE provision -> route charges through VPS instead.",
+"takeaway": "MANUAL DEBIT of incidental charges to NPA accounts WITHDRAWN because it inflated Advances and raised provisioning under RBI IRAC norms; the NEW VPS FUNCTIONALITY is now used and such charges do NOT form part of the outstanding amount of NPA accounts.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q102",
+"ch": 41,
+"topic": "NPA Accounts",
+"subtopic": "New VPS functionality",
+"level": 2,
+"type": "direct",
+"q": "Under the new VPS functionality introduced for NPA accounts, the charges paid will:",
+"options": [
+"Be added to the outstanding amount of the NPA account",
+"Be waived entirely for all NPA borrowers",
+"NOT form part of the outstanding amount of the NPA account",
+"Be debited only with the prior approval of RBI"
+],
+"answer": 2,
+"explain": "The source says the New VPS functionality will be used for the payment of charges which will NOT form the part of outstanding amount of NPA accounts.",
+"why": [
+"Wrong - this is exactly what the new functionality avoids.",
+"Wrong - the charges are not waived; they are paid through VPS.",
+"Correct - the source states such charges will NOT form part of the outstanding amount of NPA accounts.",
+"Wrong - no RBI prior approval requirement is mentioned."
+],
+"trick": "VPS = charges stay OUTSIDE the NPA outstanding.",
+"takeaway": "NEW VPS FUNCTIONALITY for NPA charges - payments made through it do NOT form part of the NPA account's outstanding, so Advances are not inflated and provisioning under IRAC stays correct.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q103",
+"ch": 41,
+"topic": "Branch Colour Coding",
+"subtopic": "Cohorts",
+"level": 2,
+"type": "direct",
+"q": "Under the colour coding concept introduced to differentiate branches on performance, branches are categorized as:",
+"options": [
+"Gold, Silver and Bronze",
+"Ruby, Sapphire and Topaz",
+"Platinum, Gold and Silver",
+"Diamond, Emerald and Pearl"
+],
+"answer": 3,
+"explain": "The source states branches are categorized as Diamond, Emerald and Pearl based on continued achievement of business targets, longstanding high value relationships, audit ratings and high market share.",
+"why": [
+"Wrong - these are not the cohorts named in the source.",
+"Wrong - not the cohorts named in the source.",
+"Wrong - not the cohorts named in the source.",
+"Correct - Diamond, Emerald and Pearl are the three cohorts named."
+],
+"trick": "DEP - Diamond, Emerald, Pearl.",
+"takeaway": "COLOUR CODING of branches: cohorts DIAMOND, EMERALD and PEARL, based on continued achievement of business targets, longstanding high value relationships, audit ratings and high market share; branches are then colour-coded on their ability to leverage business potential. Parameters considered - business, efficiency, compliance, customer service.",
+"src": "pp. 714-737",
+"retest": {
+"q": "Colour coding of branches is based on performance under which parameters?",
+"options": [
+"Only deposits and advances",
+"Business, efficiency, compliance, customer service etc.",
+"Only audit ratings",
+"Only the number of staff posted"
+],
+"answer": 1,
+"explain": "The source lists business, efficiency, compliance, customer service etc. as the parameters used to differentiate branches."
+}
+},
+{
+"id": "c41-q104",
+"ch": 41,
+"topic": "Project Xceed",
+"subtopic": "Rationale",
+"level": 3,
+"type": "conceptual",
+"q": "Project Xceed has been launched primarily to:",
+"options": [
+"Transform and modernize the Bank's Corporate banking business (CCG and CAG) and empower Relationship Managers with digitized, streamlined processes to improve TAT",
+"Replace the Bank's core banking solution",
+"Set up new rural branches at unbanked centres",
+"Recruit agricultural graduates for rural branches"
+],
+"answer": 0,
+"explain": "The source says Project Xceed is being undertaken to transform and modernize the Bank's Corporate banking business (CCG and CAG), and to empower Relationship Managers with digitized and streamlined processes to improve TAT, with special focus on new-age industries.",
+"why": [
+"Correct - modernizing Corporate banking (CCG and CAG) and empowering RMs to improve TAT is the stated purpose.",
+"Wrong - no CBS replacement is mentioned.",
+"Wrong - branch expansion is not the stated purpose.",
+"Wrong - recruitment is not mentioned under Xceed."
+],
+"trick": "Xceed = Corporate banking - CCG + CAG + RM + TAT.",
+"takeaway": "PROJECT XCEED - transforms and modernizes CORPORATE BANKING (CCG and CAG), empowers RELATIONSHIP MANAGERS with digitized/streamlined processes to improve TAT; special focus on NEW-AGE INDUSTRIES - Smart Meters manufacturing, Data centers, Power Storage and Battery.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q105",
+"ch": 41,
+"topic": "Project Xceed",
+"subtopic": "New-age industries",
+"level": 3,
+"type": "direct",
+"q": "Under Project Xceed, special focus is being given to which new-age industries?",
+"options": [
+"Textiles, sugar and cement",
+"Gems, jewellery and handicrafts",
+"Hotels, tourism and aviation",
+"Smart Meters manufacturing, Data centers, Power Storage and Battery"
+],
+"answer": 3,
+"explain": "The source specifically names Smart Meters manufacturing, Data centers, Power Storage and Battery as the new-age industries receiving special focus under Project Xceed.",
+"why": [
+"Wrong - these are traditional industries, not named in the source.",
+"Wrong - not named in the source.",
+"Wrong - not named in the source.",
+"Correct - the source names Smart Meters manufacturing, Data centers and Power Storage and Battery."
+],
+"trick": "Smart meters, Data centers, Batteries - the three new-age bets of Xceed.",
+"takeaway": "PROJECT XCEED new-age focus industries - SMART METERS MANUFACTURING, DATA CENTERS, POWER STORAGE and BATTERY; the project covers CCG and CAG corporate banking and aims to improve TAT through digitized RM processes.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q106",
+"ch": 41,
+"topic": "Staff Helplines",
+"subtopic": "Gyan Setu vs Azadi Agyanta Se",
+"level": 3,
+"type": "difference",
+"q": "What is the difference between Gyan Setu and Azadi Agyanta Se as rolled out in the Bank?",
+"options": [
+"Gyan Setu is a dedicated call centre resolving non-technology-related queries of staff members, while Azadi Agyanta Se is an HR helpline for the Bank's HR functionaries operating at Circles",
+"Gyan Setu is for customers while Azadi Agyanta Se is for staff",
+"Gyan Setu resolves only technology queries while Azadi Agyanta Se resolves credit queries",
+"Both are customer grievance portals mandated by RBI"
+],
+"answer": 0,
+"explain": "The source describes Gyan Setu as a dedicated Call Centre for resolving non-technology-related queries from staff members, whose strategic vision is to offer authentic real-time support to staff, particularly those in operations. Azadi Agyanta Se is described as an HR helpline for the Bank's HR functionaries operating at Circles to provide guidance and resolution on critical HR matters.",
+"why": [
+"Correct - Gyan Setu = staff knowledge helpline for non-technology queries; Azadi Agyanta Se = HR helpline for HR functionaries at Circles.",
+"Wrong - Gyan Setu is for staff, not customers.",
+"Wrong - Gyan Setu handles NON-technology queries.",
+"Wrong - neither is a customer grievance portal."
+],
+"trick": "GYAN = knowledge for all staff (non-tech); AZADI = HR functionaries at Circles.",
+"takeaway": "GYAN SETU - dedicated Call Centre for NON-TECHNOLOGY queries of staff, real-time authentic support especially for operations staff, to enhance customer experience. AZADI AGYANTA SE - HR helpline for the Bank's HR FUNCTIONARIES at CIRCLES on critical HR matters. SBI-SANJEEVINI - HR helpline through IVRS for employee grievances.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q107",
+"ch": 41,
+"topic": "RBI Portals",
+"subtopic": "Daksh",
+"level": 3,
+"type": "direct",
+"q": "RBI's Daksh portal, a web-based application, has replaced which system?",
+"options": [
+"The CRM portal for complaint handling",
+"The VAHAN National Register for vehicle charges",
+"The SARFAESI registry maintained by CERSAI",
+"The electronic Data Submission Portal for reporting of payment frauds under CPFIR"
+],
+"answer": 3,
+"explain": "The source states the Daksh portal is a web-based application that replaced the electronic Data Submission Portal for reporting of payment frauds under the Central Payments Frauds Information Registry (CPFIR).",
+"why": [
+"Wrong - a new subcategory was introduced in the CRM portal to feed Daksh, but Daksh did not replace CRM.",
+"Wrong - VAHAN relates to security interest on vehicles.",
+"Wrong - CERSAI is a separate central registry.",
+"Correct - Daksh replaced the electronic Data Submission Portal for CPFIR payment fraud reporting."
+],
+"trick": "DAKSH replaces the old Data Submission Portal - both start with D, for payment FRAUD reporting under CPFIR.",
+"takeaway": "RBI DAKSH PORTAL - web-based application replacing the electronic Data Submission Portal for reporting PAYMENT FRAUDS under CPFIR (Central Payments Frauds Information Registry); an advanced supervisory monitoring system to strengthen supervision and compliance culture in supervised entities like banks and NBFCs; a new subcategory was added in the CRM portal to upload complaint details directly to it.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q108",
+"ch": 41,
+"topic": "Green Deposits",
+"subtopic": "SBI Green Rupee Term Deposit",
+"level": 4,
+"type": "numerical",
+"q": "SBI Green Rupee Term Deposit (SGRTD) has been introduced with tenors of:",
+"options": [
+"1000, 2000 and 3000 days",
+"444, 888 and 1111 days",
+"1111, 1777 and 2222 days",
+"365, 730 and 1095 days"
+],
+"answer": 2,
+"explain": "The source states a new deposit scheme SBI Green Rupee Term Deposit has been introduced to mobilise deposits to support the Bank in financing green initiatives with tenor of 1777, 1111, 2222 days.",
+"why": [
+"Wrong - not the tenors given in the source.",
+"Wrong - not the tenors given in the source.",
+"Correct - the source gives tenors of 1777, 1111 and 2222 days.",
+"Wrong - these are plain 1, 2 and 3 year tenors, not the SGRTD tenors."
+],
+"trick": "All repeating digits - 1111, 1777, 2222 days.",
+"takeaway": "SBI GREEN RUPEE TERM DEPOSIT (SGRTD) - tenors 1111, 1777 and 2222 DAYS; introduced after RBI's guidelines dated 11th APRIL 2023 on the Framework for acceptance of GREEN DEPOSITS; amount mobilised can be used to finance ELIGIBLE GREEN ACTIVITIES/PROJECTS ONLY.",
+"src": "pp. 714-737",
+"retest": {
+"q": "RBI issued its guidelines on the Framework for acceptance of Green Deposits on:",
+"options": [
+"11th April 2023",
+"1st April 2010",
+"13th May 2005",
+"1st August 2023"
+],
+"answer": 0,
+"explain": "The source states RBI issued guidelines on 11th April 2023 regarding the Framework for acceptance of Green Deposits."
+}
+},
+{
+"id": "c41-q109",
+"ch": 41,
+"topic": "Digital VVR",
+"subtopic": "Coverage and periodicity",
+"level": 4,
+"type": "incorrect",
+"q": "Which statement about the Digital VVR (digital Transaction Summary) report is NOT correct?",
+"options": [
+"It captures all customer initiated digital transactions across ATM, INB, YONO, UPI, POS etc.",
+"It is developed to enable branches conduct Enhanced Due Diligence (EDD)",
+"It also captures all Branch Channel transactions",
+"It is shared with branches on T+1 basis in the branch Exception Reports folder"
+],
+"answer": 2,
+"explain": "The source says the Digital VVR captures all customer initiated digital transactions across all channels (ATM, INB, YONO, UPI, POS etc.) EXCEPT the Branch Channel. It is shared on T+1 basis in the branch Exception Reports folder and helps identify Money Mule Accounts.",
+"why": [
+"Correct statement - these channels are expressly covered.",
+"Correct statement - the report is developed to enable branches conduct EDD.",
+"Correct - this is the FALSE statement; the Branch Channel is expressly EXCLUDED.",
+"Correct statement - T+1 sharing in the Exception Reports folder is as per the source."
+],
+"trick": "Digital VVR = every channel EXCEPT the branch counter; comes T+1.",
+"takeaway": "DIGITAL VVR (digital Transaction Summary) - summary of ALL customer-initiated DIGITAL transactions (ATM, INB, YONO, UPI, POS) EXCEPT BRANCH CHANNEL; shared T+1 in the branch EXCEPTION REPORTS folder; enables EDD and identification of MONEY MULE ACCOUNTS with clear visibility.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q110",
+"ch": 41,
+"topic": "Private Cloud",
+"subtopic": "Meghdoot",
+"level": 2,
+"type": "numerical",
+"q": "The Bank's own private cloud Meghdoot hosts how many applications?",
+"options": [
+"40+ applications",
+"100+ applications",
+"400+ applications",
+"4000+ applications"
+],
+"answer": 2,
+"explain": "The source states Meghdoot hosts 400+ applications including mission critical business services like UPI, Kiosk Banking, DBT, Loan Management System applications and Government Business Solutions.",
+"why": [
+"Wrong - understates the figure in the source.",
+"Wrong - understates the figure in the source.",
+"Correct - the source says 400+ applications are hosted on Meghdoot.",
+"Wrong - overstates the figure in the source."
+],
+"trick": "MEGHDOOT carries 400+ apps on its cloud.",
+"takeaway": "MEGHDOOT - SBI's own PRIVATE CLOUD hosting 400+ APPLICATIONS including UPI, Kiosk Banking, DBT (Direct Benefit Transfer), Loan Management System and Government Business Solutions; designed for rapid technology requirements and substantial data processing loads.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q111",
+"ch": 41,
+"topic": "Digital Current Account",
+"subtopic": "V-CIP",
+"level": 3,
+"type": "application",
+"q": "A sole proprietor wants to open a Current Account without visiting the branch through the YONO Business end-to-end digital journey. This is possible because:",
+"options": [
+"RBI has permitted Current Account opening through V-CIP (Video based customer identification process) for proprietorship firms",
+"The branch can open the account on a self-declaration without any KYC",
+"LCPC opens all such accounts after receiving physical documents",
+"The account is opened as a Savings Bank account and later converted"
+],
+"answer": 0,
+"explain": "The source states RBI has permitted Current Account opening through V-CIP for proprietorship firms, and this end-to-end digital journey facilitates opening of Current Accounts of Sole Proprietors obviating the necessity to visit the branch.",
+"why": [
+"Correct - RBI permission for V-CIP based Current Account opening for proprietorship firms is the enabling rationale.",
+"Wrong - KYC is done through V-CIP, not waived.",
+"Wrong - no physical AOF or documents are obtained in the process.",
+"Wrong - no such conversion route is mentioned."
+],
+"trick": "V-CIP = video KYC; proprietor opens CA from home, zero paper at Branch/LCPC/DAC.",
+"takeaway": "END-TO-END DIGITAL CURRENT ACCOUNT on YONO Business - RBI permits CA opening through V-CIP (Video based Customer Identification Process) for PROPRIETORSHIP FIRMS; NO physical AOF or documents are obtained, so physical handling of documents is obviated at BRANCH, LCPC and DAC levels.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q112",
+"ch": 41,
+"topic": "Positive Pay",
+"subtopic": "Threshold and purpose",
+"level": 3,
+"type": "numerical",
+"q": "The Positive Pay system ensures that no fraudulent cheques can be encashed out of the issuer's account above:",
+"options": [
+"Rs. 10,000",
+"Rs. 25,000",
+"Rs. 50,000",
+"Rs. 1,00,000"
+],
+"answer": 2,
+"explain": "The source states that Positive Pay involves reconfirming key details of large-value cheques by the issuer, and this system ensures that no fraudulent cheques can be encashed out of the issuer's account above 50000.",
+"why": [
+"Wrong - not the figure given in the source.",
+"Wrong - Rs. 25,000 is the fugitive ink testing threshold, not the Positive Pay figure.",
+"Correct - the source gives Rs. 50,000 as the figure above which Positive Pay protects the issuer's account.",
+"Wrong - not the figure given in the source."
+],
+"trick": "Positive Pay guards cheques above FIFTY THOUSAND; fugitive ink testing starts at Rs. 25,000.",
+"takeaway": "POSITIVE PAY - issuer RECONFIRMS key details of LARGE-VALUE cheques; ensures no fraudulent cheque is encashed from the issuer's account ABOVE Rs. 50,000, and assures the beneficiary that cheques handed to him will mostly be honoured.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q113",
+"ch": 41,
+"topic": "KYC and AML",
+"subtopic": "Beneficial Owner",
+"level": 4,
+"type": "direct",
+"q": "Beneficial owner details are captured in CBS as per which provision?",
+"options": [
+"PMLA Rule 9(1A)",
+"Section 25 of the Payment and Settlement Systems Act, 2007",
+"Section 42 of the Indian Partnership Act, 1932",
+"Section 127 of the Negotiable Instruments Act"
+],
+"answer": 0,
+"explain": "The source states that as per PMLA Rule 9(1A) every banking company shall identify the beneficial owner (BO) and take all reasonable steps to verify the identity of the BO.",
+"why": [
+"Correct - PMLA Rule 9(1A) requires identification and verification of the beneficial owner.",
+"Wrong - that section deals with dishonour of electronic funds transfer.",
+"Wrong - that section deals with dissolution on death of a partner.",
+"Wrong - that section prohibits payment of cheques crossed to two banks."
+],
+"trick": "BO = PMLA Rule 9(1A) - Nine-One-A for the real owner behind the client.",
+"takeaway": "BENEFICIAL OWNER capture in CBS - mandated by PMLA RULE 9(1A); BO is the person who ULTIMATELY OWNS OR CONTROLS a client and/or on whose behalf the transaction is conducted; protects the banking system from MONEY LAUNDERING, TERROR FINANCING, ORGANISED CRIME and TAX EVASION.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q114",
+"ch": 41,
+"topic": "Gold Loans",
+"subtopic": "Gold Retention Limit",
+"level": 4,
+"type": "numerical",
+"q": "The Gold Retention Limit for a branch may be fixed based on the business of loan against Gold Ornaments (limits sanctioned) as on 31st March after adding:",
+"options": [
+"10% for margin and business growth",
+"25% for margin and business growth",
+"50% for margin and business growth",
+"100% for margin and business growth"
+],
+"answer": 2,
+"explain": "The source states the Gold Retention Limit may be fixed based on the business of loan against Gold Ornaments (Limits sanctioned) as on 31st March after adding 50% for margin and business growth.",
+"why": [
+"Wrong - not the percentage given in the source.",
+"Wrong - not the percentage given in the source.",
+"Correct - the source prescribes adding 50% for margin and business growth to the 31st March sanctioned limits.",
+"Wrong - not the percentage given in the source."
+],
+"trick": "Take 31st MARCH sanctioned gold limits and add HALF again - 50%.",
+"takeaway": "GOLD RETENTION LIMIT - fixed on business of loan against gold ornaments (LIMITS SANCTIONED) as on 31st MARCH plus 50% for margin and business growth; factors considered - business needs/potential, past business performance, quantum and value of gold held as security, and practice of the local business community (agricultural/allied agricultural activities, personal needs etc.).",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q115",
+"ch": 41,
+"topic": "Agricultural Advances",
+"subtopic": "Milch animal loans",
+"level": 3,
+"type": "application",
+"q": "A loan for purchase of milch animals is disbursed in two phases, with the second installment released 6 months after the first disbursement. The rationale is:",
+"options": [
+"To comply with the Limitation Act requirement of periodic revival",
+"Because RBI prohibits single disbursement of agricultural term loans",
+"To allow the branch to recover processing charges in two stages",
+"To ensure at least one animal gives milk during the dry period of the other, for continuous generation of income and regular repayment"
+],
+"answer": 3,
+"explain": "The source states the second installment is released after 6 months from the date of first disbursement to ensure that at least one animal will give milk during the dry period of the other animal for continuous generation of income for the borrower, so that repayment of the loan will be regular.",
+"why": [
+"Wrong - the Limitation Act relates to revival of documents, not staggered disbursement.",
+"Wrong - no such RBI prohibition is mentioned.",
+"Wrong - no such charge-recovery reason is given.",
+"Correct - staggering by 6 months keeps one animal in milk while the other is dry, ensuring continuous income and regular repayment."
+],
+"trick": "Stagger by 6 MONTHS so one animal is always in milk - income never dries up.",
+"takeaway": "MILCH ANIMAL LOANS - disbursed in TWO PHASES, 2nd installment after 6 MONTHS from first disbursement, so that at least ONE animal gives milk during the DRY PERIOD of the other, ensuring continuous income and regular repayment.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q116",
+"ch": 41,
+"topic": "Financial Analysis",
+"subtopic": "Current Ratio",
+"level": 3,
+"type": "conceptual",
+"q": "Why is a very high Current Ratio NOT considered a good sign?",
+"options": [
+"It shows the unit has no long term borrowings at all",
+"It means the unit cannot pay its current liabilities",
+"It always indicates that the unit is about to become an NPA",
+"It indicates inefficient working capital management, with risk of manipulation in the quality, quantity and rate of current assets and possible hoarding or accumulation of non-moving stock and long unrealised debts"
+],
+"answer": 3,
+"explain": "The source states a very high current ratio is an indicator of inefficient working capital management, that there is a risk of manipulation in quality, quantity and rate of the current assets which may result in wrong decisions, and that there is a possibility of hoarding of stocks, accumulation of non-moving stock and long unrealised debts.",
+"why": [
+"Wrong - the source does not link a high current ratio to absence of term borrowing.",
+"Wrong - inability to pay current liabilities is indicated by a LOW current ratio.",
+"Wrong - the source does not say it always signals NPA.",
+"Correct - inefficient working capital management, risk of manipulation and hoarding/non-moving stock/long unrealised debts are the exact reasons given."
+],
+"trick": "Too HIGH a current ratio = idle, padded or stale current assets - not strength.",
+"takeaway": "VERY HIGH CURRENT RATIO is a WARNING - inefficient working capital management; risk of MANIPULATION in quality, quantity and rate of current assets leading to wrong decisions; possible HOARDING of stocks, accumulation of NON-MOVING stock and LONG UNREALISED DEBTS.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q117",
+"ch": 41,
+"topic": "Bank Drafts",
+"subtopic": "Countermanding payment",
+"level": 4,
+"type": "assertion",
+"q": "Assertion (A): Payment of a bank draft cannot be stopped by the purchaser. Reason (R): The Bank receives value well in advance while issuing the draft and, once the draft is issued, becomes trustee of the funds for the payee.",
+"options": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is not the correct explanation of A",
+"A is true but R is false",
+"A is false but R is true"
+],
+"answer": 0,
+"explain": "The source states that while issuing drafts the Bank receives value well in advance, hence the bank cannot go back on its own promise to pay the money received as consideration; once a draft is issued the Bank becomes trustee of the funds for the payee, who may have got title by providing consideration, so payment of a draft cannot be countermanded.",
+"why": [
+"Correct - advance receipt of value and the Bank's position as trustee for the payee is precisely why the purchaser cannot countermand the draft.",
+"Wrong - R is the explanation given by the source.",
+"Wrong - R is true as per the source.",
+"Wrong - A is true as per the source."
+],
+"trick": "Bank already has the money -> it is trustee for the PAYEE -> purchaser cannot take it back.",
+"takeaway": "BANK DRAFT cannot be COUNTERMANDED by the purchaser - the Bank receives VALUE IN ADVANCE and cannot go back on its own promise to pay; once issued, the Bank is TRUSTEE OF THE FUNDS FOR THE PAYEE, who may have taken title for consideration.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q118",
+"ch": 41,
+"topic": "Account Opening",
+"subtopic": "Form 60 / Form 61",
+"level": 3,
+"type": "difference",
+"q": "In the absence of a PAN number, which form is obtained from an accountholder whose income is from agriculture?",
+"options": [
+"Form 61",
+"Form 60",
+"Form 15G",
+"Form 15H"
+],
+"answer": 0,
+"explain": "The source states CBDT have clarified that it is not mandatory to have a PAN/GIR No. to open an account, but in lieu of that Form 60/61 has to be obtained; Form 61 relates to accountholders whose income is from agriculture and Form 60 is taken from others.",
+"why": [
+"Correct - Form 61 relates to accountholders whose income is from agriculture.",
+"Wrong - Form 60 is taken from persons other than those with agricultural income.",
+"Wrong - 15G is not mentioned in the source for this purpose.",
+"Wrong - 15H is not mentioned in the source for this purpose."
+],
+"trick": "6-1 = agriculture (one step up from 60); Form 60 = all OTHERS.",
+"takeaway": "NO PAN/GIR at account opening with an initial deposit of cash - CBDT clarified PAN is NOT MANDATORY but FORM 60/61 must be obtained; FORM 61 = AGRICULTURAL income accountholders, FORM 60 = all OTHERS.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q119",
+"ch": 41,
+"topic": "Negotiable Instruments",
+"subtopic": "Crossing to two banks",
+"level": 4,
+"type": "direct",
+"q": "A cheque crossed to two banks is not paid. Which provision prohibits payment of such cheques?",
+"options": [
+"Sec 35 of NI Act",
+"Sec 138 of NI Act",
+"Sec 131 of NI Act",
+"Sec 127 of NI Act"
+],
+"answer": 3,
+"explain": "The source states Sec 127 of NI Act prohibits payment of such cheques, as crossing in favour of two banks is not a clear mandate unless it is stated simultaneously that one Bank is acting on behalf of the other; the paying Bank cannot get protection if such cheques are paid.",
+"why": [
+"Wrong - Sec 35 deals with the liability of an endorser.",
+"Wrong - Sec 138 relates to dishonour of cheques.",
+"Wrong - Sec 131 is not the provision cited in the source.",
+"Correct - Sec 127 of the NI Act prohibits payment of a cheque crossed to two banks."
+],
+"trick": "Two banks on one cheque = confused mandate = barred by Sec 127.",
+"takeaway": "CHEQUE CROSSED TO TWO BANKS is NOT PAID - crossing is a direction of the drawer to the paying bank, but a double crossing is NOT A CLEAR MANDATE unless it is simultaneously stated that one bank acts on behalf of the other; SEC 127 OF NI ACT prohibits payment and the paying bank gets NO PROTECTION.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q120",
+"ch": 41,
+"topic": "Negotiable Instruments",
+"subtopic": "Currency note vs promissory note",
+"level": 5,
+"type": "conceptual",
+"q": "A currency note is not a promissory note despite fulfilling most features of one. Which combination of provisions supports this?",
+"options": [
+"Sec 4 of NI Act excludes bank and currency notes from the definition; Sec 31 of RBI Act restricts issue of instruments payable to bearer; and the NI Act does not affect Sec 21 of the Indian Paper Currency Act 1871",
+"Sec 35 of NI Act and Sec 69 of the Indian Partnership Act 1932",
+"Sec 127 of NI Act and Sec 125 of the Indian Companies Act",
+"Sec 133 and Sec 124 of the Indian Contract Act 1872"
+],
+"answer": 0,
+"explain": "The source states Sec 4 of NI Act, while defining a promissory note, expressly excludes bank notes and currency notes as these are money; further bank/currency notes are issued as payable to bearer whereas a promissory note cannot be so issued due to restrictions under Sec 31 of RBI Act; and the NI Act does not affect the provisions relating to paper currency contained u/s 21 of the Indian Paper Currency Act 1871.",
+"why": [
+"Correct - Sec 4 NI Act, Sec 31 RBI Act and Sec 21 Indian Paper Currency Act 1871 are exactly the three provisions cited.",
+"Wrong - these sections relate to endorser liability and partnership registration.",
+"Wrong - these relate to double crossing and registration of company charges.",
+"Wrong - these relate to variance discharging a surety and contracts of indemnity."
+],
+"trick": "4 (NI Act) + 31 (RBI Act) + 21 of 1871 (Paper Currency) - currency is MONEY, not a promissory note.",
+"takeaway": "CURRENCY NOTE is NOT a PROMISSORY NOTE - SEC 4 OF NI ACT expressly excludes bank/currency notes (they are money); they are PAYABLE TO BEARER, which a promissory note cannot be, due to SEC 31 OF RBI ACT; the NI Act does not affect SEC 21 OF INDIAN PAPER CURRENCY ACT 1871 dealing with currency/bank notes.",
+"src": "pp. 714-737",
+"retest": {
+"q": "Which Act's Section 31 imposes the restriction because of which a promissory note cannot be issued payable to bearer?",
+"options": [
+"Negotiable Instruments Act",
+"RBI Act",
+"Indian Contract Act 1872",
+"Indian Paper Currency Act 1871"
+],
+"answer": 1,
+"explain": "The source states a promissory note cannot be issued payable to bearer as per restrictions imposed by Sec 31 of the RBI Act."
+}
+},
+{
+"id": "c41-q121",
+"ch": 41,
+"topic": "Partnership Advances",
+"subtopic": "Registered firms",
+"level": 4,
+"type": "direct",
+"q": "Banks prefer registered partnership firms for giving loans. Under which provision is registration of a firm with the Registrar of Firms NOT mandatory, yet important for suing third parties?",
+"options": [
+"Sec 30(1) of the Indian Partnership Act 1932",
+"Sec 42 of the Indian Partnership Act 1932",
+"Sec 69 of the Indian Partnership Act 1932",
+"Sec 11 of the Indian Contract Act 1872"
+],
+"answer": 2,
+"explain": "The source states that under the provisions of Sec 69 of the Indian Partnership Act 1932 it is not mandatory that a firm should get itself registered with the Registrar of Firms, which has the effect of a public notice; a registered firm can sue other parties in its name on the contracts entered into with third parties, a provision not available to unregistered firms.",
+"why": [
+"Wrong - Sec 30(1) deals with admission of a minor to the benefits of partnership.",
+"Wrong - Sec 42 deals with dissolution of a firm on death of a partner.",
+"Correct - Sec 69 of the Indian Partnership Act 1932 is the provision cited in the source.",
+"Wrong - Sec 11 deals with capacity to contract."
+],
+"trick": "69 = the Right to SUE; registration is optional but an unregistered firm cannot sue.",
+"takeaway": "REGISTERED PARTNERSHIP FIRMS preferred for loans - SEC 69 of INDIAN PARTNERSHIP ACT 1932 makes registration NOT MANDATORY, but registration has the effect of PUBLIC NOTICE and only a REGISTERED firm can SUE third parties in its own name; an unregistered firm's inability to recover from its debtors can affect recovery of the bank's dues.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q122",
+"ch": 41,
+"topic": "Cheque Payments",
+"subtopic": "Death of partner vs director",
+"level": 4,
+"type": "difference",
+"q": "Why is a cheque signed by an expired partner of a firm not paid, while a cheque signed by an expired director of a company is paid?",
+"options": [
+"Because a partnership firm has no legal entity while a company gets perpetual succession only after liquidation",
+"Because the firm's account is a current account while the company's account is a cash credit account",
+"Because RBI permits payment only of cheques of companies",
+"Because a partner represents the firm as well as himself and is jointly and severally liable, so his death ends the contract with the Bank, whereas a director is only an agent of the company and the company-bank relationship does not terminate"
+],
+"answer": 3,
+"explain": "The source explains that a partner in a partnership firm represents the firm as well as himself, being jointly and severally liable for the dues, and with his death the contract with the Bank comes to an end; a director represents the company and is only an agent, and though death of an agent brings the agency to an end it does not end the company, so the relationship between company and bank does not terminate.",
+"why": [
+"Wrong - the explanation given in the source turns on agency and joint liability, not on liquidation.",
+"Wrong - the type of account is irrelevant to the reasoning.",
+"Wrong - no such RBI distinction is mentioned.",
+"Correct - partner = principal jointly and severally liable so the contract ends on death; director = mere agent, the company lives on."
+],
+"trick": "Partner DIES = contract dies; Director DIES = only the AGENT dies, the company lives on.",
+"takeaway": "EXPIRED PARTNER's cheque NOT PAID (partner is JOINTLY and SEVERALLY liable and represents himself too, so his death ENDS the contract with the bank) but EXPIRED DIRECTOR's cheque IS PAID (director is only an AGENT acting in representative capacity; the COMPANY has PERPETUAL SUCCESSION so death, insolvency or lunacy of a director does not affect it).",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q123",
+"ch": 41,
+"topic": "Negotiable Instruments",
+"subtopic": "Liability of endorser",
+"level": 4,
+"type": "conceptual",
+"q": "The liability of an endorser of a Negotiable Instrument is similar to that of a principal debtor/guarantor. Under which section of the NI Act?",
+"options": [
+"Sec 4",
+"Sec 25",
+"Sec 35",
+"Sec 127"
+],
+"answer": 2,
+"explain": "The source states that under Sec 35 of NI Act an endorser is deemed to have impliedly promised that on due presentment the instrument will be paid, and in case of dishonour the holder will be compensated if he receives notice of dishonour; as a result his liability to pay is absolute without any pre-conditions and he is liable jointly as well as severally.",
+"why": [
+"Wrong - Sec 4 defines a promissory note.",
+"Wrong - Sec 25 of NI Act relates to declaration of bank holidays.",
+"Correct - Sec 35 of NI Act makes the endorser's liability absolute, jointly and severally.",
+"Wrong - Sec 127 prohibits payment of cheques crossed to two banks."
+],
+"trick": "Endorser = 35; his promise is ABSOLUTE, jointly and severally.",
+"takeaway": "ENDORSER's liability under SEC 35 of NI ACT - he impliedly promises that on DUE PRESENTMENT the instrument will be paid and, on dishonour, that the holder will be COMPENSATED if he receives NOTICE OF DISHONOUR; liability is ABSOLUTE with NO pre-conditions, JOINTLY and SEVERALLY, like a principal debtor/guarantor.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q124",
+"ch": 41,
+"topic": "Garnishee Order",
+"subtopic": "Lockers",
+"level": 4,
+"type": "situation",
+"q": "A customer has a current account with a credit balance of Rs 25,000 at your branch. A Garnishee Order is received from a local court restricting operations in all accounts of the customer. He also hires a locker and wants to operate it to attend a marriage. What should the branch do?",
+"options": [
+"Allow the customer to operate the locker, because a locker is a lessor-lessee relationship and not a deposit account on which a Garnishee Order operates",
+"Decline, because the Garnishee Order covers all the customer's accounts including the locker",
+"Allow operation only after obtaining the court's written permission",
+"Allow operation only up to Rs 25,000 of value"
+],
+"answer": 0,
+"explain": "The source states that Garnishee Orders apply to amounts customers keep with the bank as deposits, i.e. where the bank is a debtor; providing lockers is a facility and is neither a deposit account nor one where the bank is a debtor. A Garnishee Order applies only under the debtor-creditor relationship, whereas in the case of a locker the relationship is of lessor and lessee, and the bank will therefore allow the locker holder to operate the locker.",
+"why": [
+"Correct - a locker creates a LESSOR-LESSEE relationship, outside the debtor-creditor relationship the Garnishee Order attaches to, so the bank will allow operation.",
+"Wrong - the order reaches deposits only, not the locker.",
+"Wrong - the source does not require any court permission for locker operation.",
+"Wrong - no such monetary limitation applies to locker operation."
+],
+"trick": "Garnishee grabs DEPOSITS (bank = debtor); a locker is a LEASE (bank = lessor), so it stays open.",
+"takeaway": "GARNISHEE ORDER applies ONLY to DEPOSITS where the bank is a DEBTOR under the DEBTOR-CREDITOR relationship, i.e. money belonging to the customer in the banker's hands at the time of receipt of the order; a LOCKER is a FACILITY with a LESSOR-LESSEE relationship, so a Garnishee Order does NOT apply and the hirer IS ALLOWED to operate the locker.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q125",
+"ch": 41,
+"topic": "Right To Information Act",
+"subtopic": "Date and penalty",
+"level": 4,
+"type": "numerical",
+"q": "Under the Right To Information Act, what is the penalty prescribed as per the source?",
+"options": [
+"Rs. 100 per day subject to a maximum of Rs. 10,000",
+"Rs. 1,000 per day subject to a maximum of Rs. 1,00,000",
+"Rs. 500 per day subject to a maximum of Rs. 50,000",
+"Rs. 250 per day subject to a maximum of Rs. 25,000"
+],
+"answer": 3,
+"explain": "The source states the penalty under the RTI Act is Rs. 250 per day with a maximum of Rs. 25,000. The Act was enacted on May 13, 2005 and deals with the right to information for citizens to secure access to information under the control of public authorities.",
+"why": [
+"Wrong - Rs. 100 per day is the ATM wrongful-debit compensation, not the RTI penalty.",
+"Wrong - not the figure given in the source.",
+"Wrong - not the figure given in the source.",
+"Correct - Rs. 250 per day with a maximum of Rs. 25,000 is the penalty given in the source."
+],
+"trick": "RTI = 250 a day, capped at 25,000 - exactly 100 days worth.",
+"takeaway": "RIGHT TO INFORMATION ACT - enacted on 13 MAY 2005; gives citizens access to information under the control of PUBLIC AUTHORITIES; promotes TRANSPARENCY and ACCOUNTABILITY; CENTRAL/STATE INFORMATION COMMISSIONS set up to secure compliance; PENALTY Rs. 250 PER DAY, MAXIMUM Rs. 25,000.",
+"src": "pp. 714-737",
+"retest": {
+"q": "The Right To Information Act was enacted on:",
+"options": [
+"May 13, 2005",
+"April 1, 2010",
+"April 11, 2023",
+"August 1, 2005"
+],
+"answer": 0,
+"explain": "The source states the RTI Act was enacted on May 13, 2005."
+}
+},
+{
+"id": "c41-q126",
+"ch": 41,
+"topic": "Education Loans",
+"subtopic": "PAN card mandatory",
+"level": 3,
+"type": "application",
+"q": "PAN card of student/parent is mandatory for all Educational Loans mainly because:",
+"options": [
+"Income Tax Department requires it for interest subsidy claims",
+"It is needed to compute the margin on the loan",
+"RBI has made PAN mandatory for all loans above Rs. 50,000",
+"It mitigates the difficulty faced by operating staff in contacting the borrower after completion of studies and facilitates easy follow up and tracking, in view of rising NPA in Education Loans"
+],
+"answer": 3,
+"explain": "The source gives two reasons - to mitigate the difficulties faced by operating staff in contacting the borrower after completion of studies and rising NPA in Education Loans, and to facilitate follow up and track the borrower easily.",
+"why": [
+"Wrong - no interest subsidy reason is given in the source.",
+"Wrong - margin computation has nothing to do with PAN.",
+"Wrong - no such RBI limit is mentioned for this purpose.",
+"Correct - contacting the borrower after studies, rising NPA and easy tracking are the reasons given."
+],
+"trick": "Student moves away after studies - PAN is the Bank's tracking tag.",
+"takeaway": "PAN CARD of STUDENT/PARENT is MANDATORY for ALL EDUCATION LOANS - to mitigate the difficulty of CONTACTING the borrower after completion of studies and the RISING NPA in Education Loans, and to FACILITATE FOLLOW UP and TRACK the borrower easily.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q127",
+"ch": 41,
+"topic": "Term Deposits",
+"subtopic": "Maturity on a holiday",
+"level": 4,
+"type": "conceptual",
+"q": "Why are TDRs maturing on holidays paid on the succeeding working day and not on the preceding working day?",
+"options": [
+"Because bank holidays under Sec 25 of NI Act refer to payment of Negotiable Instruments, which are paid on the previous working day, whereas TDRs are not NIs but receipts of monies deposited and cannot be paid before the maturity date as that would be a premature payment",
+"Because interest cannot be calculated for a holiday",
+"Because RBI directs that all deposits mature only on working days",
+"Because the branch cannot access the strong room on a holiday"
+],
+"answer": 0,
+"explain": "The source states bank holidays are declared as per Sec 25 of NI Act with specific reference to payment of Negotiable Instruments which are paid on the previous working day; TDRs are not NIs but are receipts of monies deposited, and their payments cannot be made before the maturity date as per contract lest they should become premature payments.",
+"why": [
+"Correct - Sec 25 NI Act applies to NIs only; a TDR is a receipt of monies deposited, so paying before maturity would be a premature payment.",
+"Wrong - interest computation is not the reason given.",
+"Wrong - no such RBI direction is cited.",
+"Wrong - physical access is not the reason given."
+],
+"trick": "NI = pay BEFORE the holiday (Sec 25); TDR is NOT an NI, so pay AFTER - never before maturity.",
+"takeaway": "TDR maturing on a HOLIDAY is paid on the SUCCEEDING working day, not the preceding one - SEC 25 of NI ACT declares bank holidays with reference to NEGOTIABLE INSTRUMENTS, which are paid on the PREVIOUS working day; a TDR is NOT an NI but a RECEIPT OF MONIES DEPOSITED and cannot be paid before the maturity date per contract, else it becomes a PREMATURE PAYMENT.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q128",
+"ch": 41,
+"topic": "Savings Bank Interest",
+"subtopic": "Daily product basis",
+"level": 3,
+"type": "direct",
+"q": "Payment of interest on Savings Bank accounts on daily product basis was made applicable with effect from:",
+"options": [
+"01.04.2010",
+"13.05.2005",
+"11.04.2023",
+"01.08.2010"
+],
+"answer": 0,
+"explain": "The source states that in view of the present satisfactory level of computerization in commercial bank branches, payment of interest on Savings Bank accounts would be made on daily product basis w.e.f. 01.04.2010 as per RBI guidelines.",
+"why": [
+"Correct - the source gives w.e.f. 01.04.2010 for daily product basis interest on SB accounts.",
+"Wrong - that is the RTI Act enactment date.",
+"Wrong - that is the date of RBI's Green Deposits framework guidelines.",
+"Wrong - not the date given in the source."
+],
+"trick": "Daily product SB interest from 1 APRIL 2010 - the start of a financial year.",
+"takeaway": "SB INTEREST on DAILY PRODUCT BASIS w.e.f. 01.04.2010 as per RBI guidelines - justified by the satisfactory level of COMPUTERIZATION in commercial bank branches, and to give customers an ADDITIONAL INCENTIVE for parking surplus funds in SB accounts which banks had come to treat as a source of FREE FLOAT FUNDS.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q129",
+"ch": 41,
+"topic": "Mortgages",
+"subtopic": "Equitable Mortgage",
+"level": 4,
+"type": "conceptual",
+"q": "While creating an Equitable Mortgage, why does the mortgager NOT sign the Title Deed register?",
+"options": [
+"Because the signature of the mortgager is not legally valid in a register",
+"Because CERSAI registration would then become impossible",
+"Because the register is a secret document of the bank",
+"Because it would amount to a Registered Mortgage and attract ad valorem stamp duty"
+],
+"answer": 3,
+"explain": "The source states that if the mortgager signs the Title deed register, it will amount to Registered Mortgage and it attracts ad valorem Stamp duty.",
+"why": [
+"Wrong - validity of the signature is not the issue.",
+"Wrong - CERSAI registration is a separate requirement entirely.",
+"Wrong - secrecy of the register is not the reason given.",
+"Correct - a signature in the title deed register converts the transaction into a Registered Mortgage, attracting ad valorem stamp duty."
+],
+"trick": "Signature in the title deed register = REGISTERED mortgage = AD VALOREM stamp duty.",
+"takeaway": "EQUITABLE MORTGAGE - the mortgager must NOT sign the TITLE DEED REGISTER, because that would make it a REGISTERED MORTGAGE attracting AD VALOREM STAMP DUTY.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q130",
+"ch": 41,
+"topic": "Term Loans",
+"subtopic": "Rephasement and guarantor",
+"level": 4,
+"type": "direct",
+"q": "In rephasement of a Term Loan the concurrence of the guarantor is necessary because of which provision?",
+"options": [
+"Section 124 of the Indian Contract Act",
+"Section 183 of the Indian Contract Act",
+"Section 11 of the Indian Contract Act",
+"Section 133 of the Indian Contract Act"
+],
+"answer": 3,
+"explain": "The source states that as per section 133 of the Indian Contract Act, any variance by the creditor in the original set of terms and conditions of the advance without the express consent of the surety discharges him from all such transactions subsequent to the variance, hence the consent of the guarantor is required during rephasement of a Term Loan.",
+"why": [
+"Wrong - Sec 124 deals with contracts of indemnity, used for duplicate drafts.",
+"Wrong - Sec 183 deals with who may appoint an agent.",
+"Wrong - Sec 11 deals with capacity to contract (minors).",
+"Correct - Sec 133 deals with variance in terms discharging the surety, hence guarantor consent is needed."
+],
+"trick": "133 = Variance discharges the surety, so take his consent before rephasing.",
+"takeaway": "REPHASEMENT OF TERM LOAN needs GUARANTOR's CONCURRENCE - SEC 133 of the INDIAN CONTRACT ACT: any VARIANCE by the creditor in the original terms and conditions without the express consent of the surety DISCHARGES him from all transactions subsequent to the variance.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q131",
+"ch": 41,
+"topic": "Charge Creation",
+"subtopic": "Hypothecation - company vs firm",
+"level": 4,
+"type": "difference",
+"q": "Banks are more secured in hypothecation advances to Limited Companies than to Partnership Firms because:",
+"options": [
+"Registration of the Bank's charge on assets of Limited Companies with the Registrar of Companies is required under section 125 of the Indian Companies Act, whereas no such charge is registered for Partnership Firms",
+"Limited companies always provide collateral security",
+"Partnership firms cannot create hypothecation at all",
+"Companies are audited while firms are not"
+],
+"answer": 0,
+"explain": "The source states that as per section 125 of the Indian Companies Act, registration of Bank charges on assets of Limited Companies with the Registrar of Companies is required, whereas no such charge is registered in the case of Partnership Firms.",
+"why": [
+"Correct - Sec 125 of the Indian Companies Act requires registration of the charge with the ROC for companies, with no equivalent for firms.",
+"Wrong - collateral is not the distinguishing factor given.",
+"Wrong - firms can create hypothecation; only registration of charge differs.",
+"Wrong - audit is not the reason given in the source."
+],
+"trick": "125 = ROC registration of charge - companies only; firms have no such registry.",
+"takeaway": "HYPOTHECATION to LIMITED COMPANIES is MORE SECURED than to PARTNERSHIP FIRMS - SEC 125 of the INDIAN COMPANIES ACT requires registration of the Bank's charge on company assets with the REGISTRAR OF COMPANIES; NO such charge registration exists for partnership firms.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q132",
+"ch": 41,
+"topic": "Demand Drafts",
+"subtopic": "Account payee crossing",
+"level": 3,
+"type": "numerical",
+"q": "Demand drafts of which amount and above are invariably issued with account payee crossing?",
+"options": [
+"Rs. 10,000 and above",
+"Rs. 50,000 and above",
+"Rs. 25,000 and above",
+"Rs. 20,000 and above"
+],
+"answer": 3,
+"explain": "The source states demand drafts of Rs.20,000/- and above are issued invariably with account payee crossing with immediate effect, to address regulatory concerns and to obviate the possibility of using uncrossed demand drafts for transfer of money as an alternative to settlement through cash by unscrupulous elements.",
+"why": [
+"Wrong - not the figure given in the source.",
+"Wrong - Rs. 50,000 is the Positive Pay figure.",
+"Wrong - Rs. 25,000 is the fugitive ink testing threshold for cheques.",
+"Correct - the source prescribes Rs. 20,000 and above for invariable account payee crossing of DDs."
+],
+"trick": "DD of 20K+ must be ACCOUNT PAYEE - no cash-substitute drafts.",
+"takeaway": "DEMAND DRAFTS of Rs. 20,000 AND ABOVE are invariably issued with ACCOUNT PAYEE CROSSING - to address REGULATORY CONCERNS and to obviate use of uncrossed DDs for transfer of money as an ALTERNATIVE TO CASH SETTLEMENT by unscrupulous elements.",
+"src": "pp. 714-737",
+"retest": {
+"q": "Testing for fugitive ink has been made compulsory for payment of cheques of which amount and above?",
+"options": [
+"Rs. 20,000 and above",
+"Rs. 25,000 and above",
+"Rs. 50,000 and above",
+"Rs. 1,00,000 and above"
+],
+"answer": 1,
+"explain": "The source states that testing for fugitive ink has been made compulsory for payment of cheques for Rs. 25,000 and above."
+}
+},
+{
+"id": "c41-q133",
+"ch": 41,
+"topic": "Home Loans",
+"subtopic": "Undated pre-signed cheques withdrawn",
+"level": 5,
+"type": "conceptual",
+"q": "The instruction for obtaining undated and pre-signed cheques, where a mandate for repayment of home loan through ECS/S.I. is obtained, was withdrawn because:",
+"options": [
+"Cheques are no longer legally valid for loan repayment",
+"Borrowers objected to signing blank cheques",
+"RBI prohibited banks from holding customers' cheques",
+"Section 25 of the Payment and Settlement System Act, 2007 provides punishment for dishonour of electronic funds transfer for insufficient funds, with provisions similar to Sections 138, 139, 140 and 146 of the NI Act"
+],
+"answer": 3,
+"explain": "The source states Section 25 of the Payment and Settlement System Act, 2007 provides punishment for dishonour of electronic funds transfer on account of insufficient funds etc., and that these provisions are similar to Sections 138, 139, 140 and 146 of the Negotiable Instrument Act dealing with dishonour of cheques; as such there is no need to obtain undated and pre-signed cheques.",
+"why": [
+"Wrong - cheques remain valid; they are simply unnecessary here.",
+"Wrong - borrower objection is not the reason given.",
+"Wrong - no such RBI prohibition is cited.",
+"Correct - Sec 25 of the PSS Act 2007 already punishes ECS/SI dishonour just as Sec 138/139/140/146 NI Act punish cheque dishonour."
+],
+"trick": "PSS Act Sec 25 does for ECS what NI Act 138 does for cheques - so no blank cheques needed.",
+"takeaway": "UNDATED/PRE-SIGNED CHEQUES for ECS/S.I. home loan repayment WITHDRAWN - SECTION 25 of the PAYMENT AND SETTLEMENT SYSTEM ACT, 2007 punishes dishonour of ELECTRONIC FUNDS TRANSFER for insufficient funds, with provisions similar to SECTIONS 138, 139, 140 and 146 of the NI ACT for cheque dishonour.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q134",
+"ch": 41,
+"topic": "CERSAI",
+"subtopic": "Purpose",
+"level": 4,
+"type": "conceptual",
+"q": "CERSAI has been introduced by the Government of India for which purpose?",
+"options": [
+"To rate the creditworthiness of MSME borrowers",
+"For registration of all security interest over property and transactions of securitization and asset reconstruction, to enable better and more stringent enforcement of SARFAESI Act provisions, and being a centralised electronic registry, to obviate multiple finance against the same security",
+"To replace the electronic Data Submission Portal for payment fraud reporting",
+"To register partnership firms with the Registrar of Firms"
+],
+"answer": 1,
+"explain": "The source states CERSAI was introduced for the purpose of registration of all security interest over property, transactions of securitization and asset reconstruction and to enable enforcement of SARFAESI Act provisions in a better and stringent way; being a centralised Electronic Registry it facilitates obviating the possibility of multiple finance on/against the same security.",
+"why": [
+"Wrong - credit rating of MSMEs is done through CMR/CIC reports.",
+"Correct - registration of security interest, securitization and asset reconstruction, better SARFAESI enforcement and prevention of multiple finance on the same security are the stated purposes.",
+"Wrong - that is the Daksh portal.",
+"Wrong - registration of firms is under the Indian Partnership Act."
+],
+"trick": "CERSAI = Central Registry - one security, one charge, no double finance.",
+"takeaway": "CERSAI - set up by GOI for REGISTRATION of ALL SECURITY INTEREST over property, SECURITIZATION and ASSET RECONSTRUCTION transactions, and for better/stringent enforcement of the SARFAESI ACT; as a CENTRALISED ELECTRONIC REGISTRY it obviates MULTIPLE FINANCE against the SAME SECURITY.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q135",
+"ch": 41,
+"topic": "Auto Loans",
+"subtopic": "Filing of security interest with VAHAN",
+"level": 4,
+"type": "direct",
+"q": "Security interest relating to Auto Loans is now to be filed with:",
+"options": [
+"CERSAI only, as before",
+"The VAHAN National Register only, since the Central Registry has been integrated with it",
+"Both CERSAI and the Registrar of Companies",
+"The Regional Transport Office through a physical application"
+],
+"answer": 1,
+"explain": "The source states that since the registration system of the Central Registry has been integrated with the VAHAN National Register (the registration system of the Motor Vehicles Act, 1988), CERSAI has advised all Banks to file transactions relating to Security Interest on Vehicles with the VAHAN National Register only; as per RBI instructions, any vehicle registered with the VAHAN registry shall be deemed to be registered with CERSAI for the purposes of the SARFAESI Act, 2002.",
+"why": [
+"Wrong - CERSAI itself advised banks to file with VAHAN only.",
+"Correct - filing is with the VAHAN National Register only, and such registration is deemed to be CERSAI registration for SARFAESI Act 2002 purposes.",
+"Wrong - double filing is not required.",
+"Wrong - no physical RTO application route is mentioned."
+],
+"trick": "Vehicles -> VAHAN only; VAHAN filing is DEEMED CERSAI filing for SARFAESI.",
+"takeaway": "AUTO LOAN SECURITY INTEREST - filed with the VAHAN NATIONAL REGISTER ONLY (the registration system of the MOTOR VEHICLES ACT, 1988), since the Central Registry is integrated with VAHAN; per RBI, a vehicle registered with VAHAN is DEEMED registered with CERSAI for the purposes of the SARFAESI ACT, 2002.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q136",
+"ch": 41,
+"topic": "Safe Deposit Lockers",
+"subtopic": "STDR from new hirers",
+"level": 3,
+"type": "numerical",
+"q": "A branch should obtain an STDR from new hirers of Safe Deposit Lockers covering:",
+"options": [
+"1 year's rent only",
+"2 years' rent and break open charges",
+"3 years' rent and the charges for break open in case of an eventuality",
+"5 years' rent and insurance premium"
+],
+"answer": 2,
+"explain": "The source states that lockers are to be allotted on a first come first basis without insisting for deposits; however, to ensure prompt payment of rent, the branch should obtain an STDR from new hirers that would cover 3 years rent and the charges for break open in case of an eventuality.",
+"why": [
+"Wrong - the source prescribes three years' rent, not one.",
+"Wrong - the source prescribes three years' rent.",
+"Correct - the STDR must cover 3 years rent plus break open charges.",
+"Wrong - not the figure given in the source."
+],
+"trick": "Locker STDR = 3 YEARS rent + BREAK OPEN charges.",
+"takeaway": "SAFE DEPOSIT LOCKERS - allotted on a FIRST COME FIRST basis WITHOUT insisting for deposits; but to ensure PROMPT PAYMENT OF RENT, an STDR is obtained from NEW HIRERS covering 3 YEARS RENT plus BREAK OPEN CHARGES in case of an eventuality.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q137",
+"ch": 41,
+"topic": "NPA Accounts",
+"subtopic": "Non-application of interest",
+"level": 3,
+"type": "assertion",
+"q": "Assertion (A): No interest is to be applied on NPA accounts. Reason (R): An NPA ceases to generate income for the Bank, the principal itself is doubtful of recovery, and under RBI's IRAC norms income has to be considered on the record of recovery and not on accrual basis.",
+"options": [
+"Both A and R are true and R is the correct explanation of A",
+"Both A and R are true but R is not the correct explanation of A",
+"A is true but R is false",
+"Both A and R are false"
+],
+"answer": 0,
+"explain": "The source states that an NPA ceases to generate income for the Bank, the principal itself is doubtful of recovery, interest is not applied in order to avoid tax liabilities on unreceived income, and in terms of RBI directives on IRAC norms income has to be considered based on the record of recovery and not on accrual basis.",
+"why": [
+"Correct - all the limbs of R are the reasons the source gives for not applying interest on NPAs.",
+"Wrong - R is exactly the explanation the source gives.",
+"Wrong - R is true as per the source.",
+"Wrong - both A and R are true as per the source."
+],
+"trick": "No income from an NPA -> no interest -> no tax on money never received (IRAC: recovery, not accrual).",
+"takeaway": "NO INTEREST is applied on NPA accounts - the NPA CEASES TO GENERATE INCOME, the PRINCIPAL itself is DOUBTFUL of recovery, it avoids TAX LIABILITIES ON UNRECEIVED INCOME, and RBI's IRAC norms require income to be taken on the RECORD OF RECOVERY, NOT on ACCRUAL basis.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q138",
+"ch": 41,
+"topic": "Collateral Security",
+"subtopic": "Gold, NSCs and KVPs",
+"level": 4,
+"type": "conceptual",
+"q": "Why should a prudent banker endeavour to obtain Gold, NSCs and KVPs as collaterals wherever feasible while processing advances proposals?",
+"options": [
+"Because RBI mandates financial collateral for all advances",
+"Because these collaterals enable the Bank to reduce its exposure by the amount of the collateral while calculating capital requirements, helping significant capital savings",
+"Because these securities earn higher interest for the Bank",
+"Because they eliminate the need for a DP Note"
+],
+"answer": 1,
+"explain": "The source states that obtaining Gold, NSCs and KVPs as financial collaterals enables the Bank to reduce the exposure by the amount of the collateral while calculating capital requirements, and that this helps significant capital savings.",
+"why": [
+"Wrong - no such RBI mandate is cited in the source.",
+"Correct - exposure is reduced by the amount of the collateral when calculating capital requirements, giving significant capital savings.",
+"Wrong - the collateral does not earn interest for the Bank.",
+"Wrong - a DP Note is obtained for personal liability and is not dispensed with."
+],
+"trick": "Financial collateral shrinks EXPOSURE -> shrinks CAPITAL requirement -> capital savings.",
+"takeaway": "GOLD, NSCs and KVPs as FINANCIAL COLLATERALS let the Bank REDUCE EXPOSURE by the AMOUNT OF THE COLLATERAL while calculating CAPITAL REQUIREMENTS - giving SIGNIFICANT CAPITAL SAVINGS.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q139",
+"ch": 41,
+"topic": "Account Closure",
+"subtopic": "BCSBI code clause 8.1",
+"level": 4,
+"type": "numerical",
+"q": "Penalty charges are recovered from an SB/CA holder if the account is closed within 1 year but after how many days from the date of opening?",
+"options": [
+"7 days",
+"14 days",
+"21 days",
+"30 days"
+],
+"answer": 1,
+"explain": "The source states the Bank has accepted the Banking Codes and Standard Board of India (BCSBI) code and must abide by clause 8.1, under which if a customer is not happy with the choice of current/savings account within 14 days of making the first payment into the account, the bank will help switch to another account or refund the money with interest, ignoring any notice period and extra charges. Hence penalty applies only after 14 days.",
+"why": [
+"Wrong - 7 days is the ATM complaint resolution period.",
+"Correct - BCSBI clause 8.1 gives a 14-day window, so penalty applies on closure after 14 days but within 1 year.",
+"Wrong - not the figure given in the source.",
+"Wrong - not the figure given in the source."
+],
+"trick": "BCSBI gives a 14-DAY cooling-off; close after that but within 1 YEAR and you pay penalty.",
+"takeaway": "ACCOUNT CLOSURE PENALTY on SB/CA if closed WITHIN 1 YEAR but AFTER 14 DAYS of opening - because the Bank has accepted the BCSBI code, CLAUSE 8.1 of which gives the customer 14 DAYS from the first payment into the account to switch accounts or get the money back with interest, ignoring any notice period and extra charges.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q140",
+"ch": 41,
+"topic": "Staff Matters",
+"subtopic": "Loan of a deceased employee",
+"level": 3,
+"type": "application",
+"q": "No interest is applied in the loan account of an employee from the date of his death to closure of the loan because:",
+"options": [
+"The legal heirs are not liable for the loan at all",
+"The liabilities are normally liquidated from terminal benefits payable to the nominee/legal heirs, settlement of which takes 2/3 months, and the interest payable may not be a huge sum",
+"RBI prohibits charging interest to deceased persons' accounts",
+"The loan automatically becomes an NPA on the date of death"
+],
+"answer": 1,
+"explain": "The source states that the liabilities of deceased employees to the bank are normally liquidated from the proceeds of terminal benefits payable to the nominee/legal heirs, that settlement of claims relating to terminal benefits of a deceased employee takes 2/3 months, and that interest payable may not be a huge sum.",
+"why": [
+"Wrong - the dues are liquidated from terminal benefits, so liability is not extinguished.",
+"Correct - terminal benefit settlement takes 2/3 months and the interest involved is not a huge sum, so no interest is applied for that period.",
+"Wrong - no such RBI prohibition is cited.",
+"Wrong - automatic NPA classification is not mentioned."
+],
+"trick": "Terminal benefits take 2-3 MONTHS - so the bank does not charge interest for that waiting period.",
+"takeaway": "NO INTEREST on a DECEASED EMPLOYEE's loan from the DATE OF DEATH to CLOSURE - his liabilities are normally liquidated from TERMINAL BENEFITS payable to the nominee/legal heirs, settlement of which takes 2/3 MONTHS, and the interest payable may not be a huge sum.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q141",
+"ch": 41,
+"topic": "KYC",
+"subtopic": "KYC Compliance and Fraud Prevention Day",
+"level": 2,
+"type": "direct",
+"q": "Which date has been dedicated each year as KYC Compliance and Fraud Prevention Day in the Bank?",
+"options": [
+"1st April",
+"1st July",
+"1st August",
+"1st October"
+],
+"answer": 2,
+"explain": "The source states it has been decided to dedicate 1st August of each year as KYC Compliance and Fraud Prevention Day in the Bank, with various activities and programmes organized to create awareness.",
+"why": [
+"Wrong - not the date given in the source.",
+"Wrong - not the date given in the source.",
+"Correct - 1st August of each year is dedicated as KYC Compliance and Fraud Prevention Day.",
+"Wrong - not the date given in the source."
+],
+"trick": "1 AUGUST - A for August, A for AML/KYC awareness.",
+"takeaway": "1st AUGUST every year = KYC COMPLIANCE AND FRAUD PREVENTION DAY - the underlying objective is to PREVENT establishing relationships not in consonance with the Bank's CUSTOMER ACCEPTANCE POLICY and to prevent perpetration of FRAUDS, so that loss to the customer and/or the Bank is obviated; awareness activities and programmes are organized on the day.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q142",
+"ch": 41,
+"topic": "ATM Transactions",
+"subtopic": "Wrongful debit compensation",
+"level": 4,
+"type": "numerical",
+"q": "Complaints of wrongful debit in ATM transactions must be resolved within a maximum of 7 days; beyond that, the compensation payable to the customer is:",
+"options": [
+"Rs. 50 per day from the 8th day",
+"Rs. 100 per day from the 8th day",
+"Rs. 250 per day from the 8th day",
+"Rs. 100 per day from the 15th day"
+],
+"answer": 1,
+"explain": "The source states that as per RBI directive it is mandatory to reimburse the amount within a maximum period of days, and branches have to manually calculate the compensation payable, Rs.100/- per day from the 8th date, to the customer till the date of actual credit along with the credit of the failed transaction - and this has to be done even without any claim from the customer.",
+"why": [
+"Wrong - not the figure given in the source.",
+"Correct - Rs. 100 per day from the 8th day is the compensation prescribed, payable even without a claim from the customer.",
+"Wrong - Rs. 250 per day is the RTI Act penalty.",
+"Wrong - the compensation runs from the 8th day, not the 15th."
+],
+"trick": "7 days free, then Rs. 100 a DAY from day 8 - paid even if the customer never asks.",
+"takeaway": "ATM WRONGFUL DEBIT - resolve within a MAXIMUM of 7 DAYS from receipt of the customer complaint (RBI directive); beyond that, compensation of Rs. 100 PER DAY FROM THE 8th DAY till the date of actual credit must be calculated manually and paid along with the credit of the failed transaction, EVEN WITHOUT ANY CLAIM from the customer.",
+"src": "pp. 714-737",
+"retest": {
+"q": "The ATM wrongful-debit compensation of Rs. 100 per day has to be paid:",
+"options": [
+"Only if the customer lodges a written claim",
+"Even without any claim from the customer",
+"Only after approval of the Circle Office",
+"Only for transactions above Rs. 20,000"
+],
+"answer": 1,
+"explain": "The source states the compensation has to be calculated and credited even without any claim from the customer."
+}
+},
+{
+"id": "c41-q143",
+"ch": 41,
+"topic": "Cheque Payments",
+"subtopic": "Fugitive ink testing",
+"level": 3,
+"type": "numerical",
+"q": "Why was testing for fugitive ink made compulsory for payment of cheques of Rs. 25,000 and above?",
+"options": [
+"To speed up clearing of high value cheques",
+"Because many frauds were perpetrated through encashment of fake cheques which lacked the inbuilt security feature of background printing of the Bank's name and symbol with fugitive ink, which smears on contact with any liquid containing water",
+"Because RBI requires chemical testing of all cheques",
+"To verify the drawer's signature mechanically"
+],
+"answer": 1,
+"explain": "The source states it has been observed that many frauds have been perpetrated through encashment of fake cheques, and on investigation it transpired that the cheques did not have the security feature inbuilt of background printing of the Bank's name and symbol with fugitive ink, which gets smeared in contact with any liquid containing water.",
+"why": [
+"Wrong - speed of clearing is not the reason given.",
+"Correct - fake cheques lacking the fugitive-ink background printing of the Bank's name and symbol were being encashed, so testing was made compulsory.",
+"Wrong - RBI testing of all cheques is not stated.",
+"Wrong - signature verification is a separate matter."
+],
+"trick": "Genuine cheque = Bank name/symbol in FUGITIVE INK that SMEARS with water; test it from Rs. 25,000 up.",
+"takeaway": "FUGITIVE INK TESTING compulsory for cheques of Rs. 25,000 AND ABOVE - fake cheques were being encashed because they lacked the inbuilt security feature of BACKGROUND PRINTING of the Bank's NAME and SYMBOL in FUGITIVE INK, which SMEARS on contact with any liquid containing water.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q144",
+"ch": 41,
+"topic": "Duplicate Instruments",
+"subtopic": "Duplicate TDR vs duplicate draft",
+"level": 4,
+"type": "difference",
+"q": "Why does the Bank not insist on a stamped indemnity for a duplicate Term Deposit Receipt, while it insists on an indemnity for a duplicate draft?",
+"options": [
+"Because a TDR is for a smaller amount than a draft",
+"Because a TDR is NOT a negotiable instrument and is not transferable by endorsement and delivery, and the chance of double payment is remote as it must be presented only to the issuing branch, whereas the negotiability of the original draft is unaffected by the duplicate and the Bank can be compelled to honour both instruments by a holder in due course",
+"Because RBI exempts term deposits from stamp duty",
+"Because a duplicate TDR is issued only to the nominee"
+],
+"answer": 1,
+"explain": "The source states a Term Deposit Receipt is NOT a negotiable instrument and therefore not transferable by endorsement delivery, the chance of the TDR being paid a second time even inadvertently is remote as the receipt has to be presented only to the issuing branch, hence a simple letter of indemnity is sufficient. For drafts, the negotiability of the original is not affected by issuance of a duplicate, the bank can be compelled to honour both instruments by a holder in due course, and an indemnity as explained u/s 124 of the Indian Contracts Act, 1872 is obtained so that the bank can recover from the indemnifier.",
+"why": [
+"Wrong - the amount is irrelevant to the distinction.",
+"Correct - a TDR is not an NI and is payable only at the issuing branch, so a simple letter of indemnity suffices; a draft remains negotiable and both instruments could be enforced, so an indemnity under Sec 124 is taken.",
+"Wrong - no stamp duty exemption is cited.",
+"Wrong - the source does not restrict duplicate TDRs to nominees."
+],
+"trick": "TDR = not an NI, one branch only -> simple letter. DRAFT = still negotiable -> indemnity under Sec 124.",
+"takeaway": "DUPLICATE TDR - NO stamped indemnity needed; a TDR is NOT a NEGOTIABLE INSTRUMENT, is not transferable by endorsement and delivery and must be presented ONLY to the ISSUING BRANCH, so a SIMPLE LETTER OF INDEMNITY suffices. DUPLICATE DRAFT - INDEMNITY taken u/s 124 of the INDIAN CONTRACTS ACT 1872, because the original's NEGOTIABILITY is unaffected and a HOLDER IN DUE COURSE can compel the bank to honour BOTH instruments.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q145",
+"ch": 41,
+"topic": "Joint Accounts",
+"subtopic": "Two minors",
+"level": 4,
+"type": "conceptual",
+"q": "Why can two minors NOT open a joint account payable to either or survivor?",
+"options": [
+"Because minors cannot be issued cheque books",
+"Because in an either or survivor account each person acts as principal for himself and appoints the other as his agent, and a minor cannot appoint any other person as his agent under Sec 183 read with Sec 11 of the Indian Contract Act, 1872",
+"Because RBI prohibits joint accounts of persons below 18 years",
+"Because the survivorship clause is void for minors under the Partnership Act"
+],
+"answer": 1,
+"explain": "The source states that in joint accounts payable to either or survivor each person acts as principal for himself and appoints the other as his agent(s), and a minor under Sec 183 read with Section 11 of the Indian Contracts Act, 1872 cannot appoint any other person as his agent.",
+"why": [
+"Wrong - cheque book issue is not the reason given.",
+"Correct - either or survivor operation needs mutual agency, which a minor cannot create under Sec 183 read with Sec 11 of the Indian Contract Act 1872.",
+"Wrong - no such blanket RBI prohibition is cited.",
+"Wrong - the Partnership Act does not govern this; the Contract Act does."
+],
+"trick": "E or S = mutual AGENCY; a minor cannot APPOINT an agent (Sec 183 + Sec 11).",
+"takeaway": "TWO MINORS cannot open a JOINT ACCOUNT payable to EITHER OR SURVIVOR - in such accounts each person is PRINCIPAL for himself and AGENT for the other, and under SEC 183 read with SEC 11 of the INDIAN CONTRACT ACT 1872 a minor CANNOT APPOINT any other person as his agent.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q146",
+"ch": 41,
+"topic": "Partnership Accounts",
+"subtopic": "Death of a partner",
+"level": 4,
+"type": "conceptual",
+"q": "Operations in the account of a partnership firm are stopped on the death of a partner mainly to:",
+"options": [
+"Comply with Section 69 of the Indian Partnership Act 1932",
+"Avoid application of Clayton's Rule and to crystallize the exact liability of the deceased partner as on the date of his death, since under Sec 42 of the Partnership Act 1932 the firm stands dissolved and survivors cannot be made liable for debits after his death",
+"Allow the Registrar of Firms to re-register the firm",
+"Enable the bank to apply penal interest on the outstanding"
+],
+"answer": 1,
+"explain": "The source states that on death of a partner the partnership firm stands dissolved, operations are stopped to avoid application of Clayton's Rule and to crystallize the exact liability of the deceased partner as on the date of his death, and his survivors cannot be made liable for debits to the account after his death, as per Sec. 42 of the Partnership Act 1932.",
+"why": [
+"Wrong - Sec 69 relates to registration and the right to sue.",
+"Correct - avoiding Clayton's Rule, crystallizing the deceased partner's liability and Sec 42 of the Partnership Act 1932 are the stated reasons.",
+"Wrong - re-registration by the Registrar is not mentioned.",
+"Wrong - penal interest is not the reason given."
+],
+"trick": "Partner dies -> STOP the account -> freeze liability, dodge CLAYTON'S RULE (Sec 42).",
+"takeaway": "DEATH OF A PARTNER - the firm STANDS DISSOLVED and operations in the account are STOPPED, to avoid application of CLAYTON'S RULE and to CRYSTALLIZE the EXACT LIABILITY of the deceased partner as on the DATE OF HIS DEATH; survivors cannot be made liable for debits after his death - SEC 42 of the PARTNERSHIP ACT 1932.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q147",
+"ch": 41,
+"topic": "Security Documents",
+"subtopic": "Revival Letter",
+"level": 3,
+"type": "direct",
+"q": "A Revival Letter is obtained from the borrower under the provisions of which Act?",
+"options": [
+"Indian Contract Act 1872",
+"Indian Partnership Act 1932",
+"Indian Limitation Act 1963",
+"Negotiable Instruments Act"
+],
+"answer": 2,
+"explain": "The source states that all security documents are revived as per the provisions of the Indian Limitation Act 1963, and that if the documents are not renewed the Bank cannot legally proceed against the borrower in the event of default on the strength of time-barred documents.",
+"why": [
+"Wrong - the Contract Act governs guarantees and indemnity, not limitation.",
+"Wrong - the Partnership Act governs firms.",
+"Correct - security documents are revived as per the Indian Limitation Act 1963.",
+"Wrong - the NI Act governs negotiable instruments."
+],
+"trick": "Revival Letter = beat the clock of the LIMITATION ACT 1963.",
+"takeaway": "REVIVAL LETTER - all security documents are revived as per the INDIAN LIMITATION ACT 1963; if documents are NOT renewed, the Bank CANNOT legally proceed against the borrower on the strength of TIME-BARRED DOCUMENTS in the event of default.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q148",
+"ch": 41,
+"topic": "MSME Credit",
+"subtopic": "CIBIL MSME Rank (CMR)",
+"level": 4,
+"type": "numerical",
+"q": "The CIBIL MSME Rank (CMR) Report is used as a Go/No Go criterion for MSME loans of which size?",
+"options": [
+"Above Rs. 1 lac to below Rs. 10 lacs",
+"Above Rs. 10 lacs to below Rs. 50 lacs",
+"Above Rs. 50 lacs to below Rs. 1 crore",
+"Above Rs. 1 crore to below Rs. 5 crores"
+],
+"answer": 1,
+"explain": "The source states the CMR Report is introduced as a risk-mitigating tool to ascertain the credit risk involved at the time of processing a customer's loan request, and is used as a Go/No Go criterion for MSME loans greater than Rs.10 lacs to less than Rs.50 lacs; the CMR report is in addition to two Credit Information Companies (CICs) reports.",
+"why": [
+"Wrong - not the band given in the source.",
+"Correct - CMR is the Go/No Go criterion for MSME loans above Rs. 10 lacs and below Rs. 50 lacs.",
+"Wrong - not the band given in the source.",
+"Wrong - not the band given in the source."
+],
+"trick": "CMR works in the 10-50 LAC window, and it is EXTRA to the two CIC reports.",
+"takeaway": "CIBIL MSME RANK (CMR) REPORT - a RISK-MITIGATING tool to ascertain CREDIT RISK while processing a loan request; GO/NO GO criterion for MSME loans ABOVE Rs. 10 LACS to BELOW Rs. 50 LACS; it is IN ADDITION TO the TWO Credit Information Companies (CICs) reports.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q149",
+"ch": 41,
+"topic": "OTMS",
+"subtopic": "DGM (C&R) sample check",
+"level": 3,
+"type": "numerical",
+"q": "DGM (C&R) of the Circles have to check a sample of how many OTMS alerts per week?",
+"options": [
+"25 alerts per week",
+"50 alerts per week",
+"100 alerts per week",
+"200 alerts per week"
+],
+"answer": 1,
+"explain": "The source states DGM (C&R) of the Circles have to check a sample of 50 OTMS alerts per week to assess the quality of the alert handling system by Centralized OTMS Teams, to show the importance of OTMS and to minimize false compliances.",
+"why": [
+"Wrong - not the figure given in the source.",
+"Correct - a sample of 50 OTMS alerts per week is prescribed for DGM (C&R) of the Circles.",
+"Wrong - not the figure given in the source.",
+"Wrong - not the figure given in the source."
+],
+"trick": "DGM (C&R) samples FIFTY OTMS alerts a WEEK.",
+"takeaway": "DGM (C&R) of the Circles checks a sample of 50 OTMS ALERTS PER WEEK - to ASSESS the QUALITY of alert handling by CENTRALIZED OTMS TEAMS, to show the IMPORTANCE of OTMS and to MINIMIZE FALSE COMPLIANCES. OTMS alerts themselves were introduced to create awareness and a prompt internal control culture, analyse exceptions for course correction, deter fraudsters and give controllers a monitoring tool.",
+"src": "pp. 714-737"
+},
+{
+"id": "c41-q150",
+"ch": 41,
+"topic": "Voucher Verification",
+"subtopic": "New VVQ",
+"level": 4,
+"type": "direct",
+"q": "The New Voucher Verification Queue (New VVQ) covers BGL transactions, transactions performed by a Teller with which capability level, and transactions directly posted in CBS by a Maker within passing powers?",
+"options": [
+"Capability level 5 and above",
+"Capability level 6 and above",
+"Capability level 7 and above",
+"Capability level 9 and above"
+],
+"answer": 2,
+"explain": "The source states the New VVQ covers BGL transactions, all transactions which are performed by a Teller with capability level 7 and above, and all transactions directly posted in CBS by a Maker within passing powers.",
+"why": [
+"Wrong - not the level given in the source.",
+"Wrong - not the level given in the source.",
+"Correct - Teller capability level 7 and above is the coverage prescribed for New VVQ.",
+"Wrong - not the level given in the source."
+],
+"trick": "New VVQ catches Teller level 7+ and BGL - because SWO/Teller entries stayed unverified in the old OVVR.",
+"takeaway": "NEW VVQ covers BGL transactions, all transactions by a TELLER with CAPABILITY LEVEL 7 AND ABOVE, and all transactions directly posted in CBS by a MAKER within passing powers - introduced because transactions completed at SWO/TELLER level remained UNVERIFIED till checking in the existing OVVR, and frauds continued despite the online VVR checking system; it is an ALTERNATIVE to the OVVR system.",
+"src": "pp. 714-737"
+}
+]

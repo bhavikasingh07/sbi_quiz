@@ -1,14 +1,1669 @@
 [
-{"id":"c18-q001","ch":18,"topic":"CIF/SP enrolment","subtopic":"Regulatory basis","level":3,"type":"direct","q":"Under the revised IRDAI Corporate Agency Regulations effective 1 April 2016, who is responsible for issue and renewal of licences?","options":["IRDAI directly","The CORPORATE AGENT — that is, the Bank","The Insurance Institute of India","NSEIT Ltd."],"answer":1,"explain":"With effect from 1 APRIL 2016, the issue and renewal of licences is the responsibility of the CORPORATE AGENT, that is, the Bank itself. Applications travel branch/Circle → CVE Team at LHO for scrutiny → Corporate Centre.","why":["IRDAI frames the regulations but the corporate agent issues and renews.","Correct — the Bank as corporate agent is responsible.","The Insurance Institute of India conducts training, not licensing.","NSEIT conducts the examination on the Institute's behalf."],"trick":"Since April 2016 the Bank licenses its own specified persons — IRDAI stepped back.","takeaway":"IRDAI Corporate Agency Regulations w.e.f. 1 April 2016: issue and renewal of licences is the CORPORATE AGENT's (Bank's) responsibility. Route: branch/Circle → CVE Team at LHO (scrutiny) → Corporate Centre. All CIFs/SPs must hold a COPY OF THE LICENCE and produce it on demand.","src":"pp. 491-505"},
-{"id":"c18-q002","ch":18,"topic":"Qualification","subtopic":"Eligibility to be a CIF/SP","level":2,"type":"eligibility","q":"The minimum educational qualification to be enrolled as a CIF or Specified Person is:","options":["Graduate from a recognised university","12th PASS or equivalent from a recognised Board or Institution","10th pass","Post-graduate in commerce"],"answer":1,"explain":"Any FULL-TIME employee of the Bank who is at least 12th PASS or equivalent from a recognised Board or Institution qualifies. Documents required are education proof, address proof, PAN card, employee ID card (all self-attested), TWO passport-size COLOUR photographs, Annexure-1, Annexure-3 and the Schedule-III Code of Conduct signed at the bottom of ALL pages.","why":["A graduate degree is not required.","Correct — 12th pass or equivalent, and a full-time employee of the Bank.","The requirement is 12th pass, not 10th.","A post-graduate qualification is not required."],"trick":"Full-time employee plus 12th pass. That is the whole qualification bar.","takeaway":"Qualification: any FULL-TIME Bank employee, minimum 12th PASS or equivalent. Documents: education proof, address proof, PAN, employee ID (self-attested), TWO colour photographs, Annexure-1 (Declaration & Undertaking), Annexure-3 (Application forwarded by BM with branch stamp and code), Schedule-III Code of Conduct signed at the BOTTOM OF ALL PAGES. CVE at CC generates a UNIQUE REFERENCE NUMBER (URN).","src":"pp. 491-505"},
-{"id":"c18-q003","ch":18,"topic":"Training","subtopic":"Hours by category","level":3,"type":"numerical","q":"The online training hours required for SP (Life), SP (General) and SP (Composite) respectively are:","options":["50, 50 and 75 hours","25, 25 and 50 hours","50, 75 and 100 hours","75, 75 and 100 hours"],"answer":0,"explain":"SP (LIFE) and CIF require at least 50 HOURS online; SP (GENERAL) at least 50 HOURS online; and SP (COMPOSITE, Life and General) 75 HOURS online. All training is from the Insurance Institute of India, approved by IRDAI, with the examination conducted by NSEIT on the Institute's behalf.","why":["Correct — 50, 50 and 75 hours.","These figures are half the prescribed hours.","SP (General) requires 50 hours, not 75.","SP (Life) and SP (General) require 50 hours each, not 75."],"trick":"Fifty for one line of business, seventy-five for both together — not a hundred.","takeaway":"Training: SP (Life)/CIF 50 hours · SP (General) 50 hours · SP (Composite) 75 hours, all online from the Insurance Institute of India, approved by IRDAI, examination by NSEIT. Login at insuranceinstituteofindia.com with the URN.","src":"pp. 491-505","retest":{"q":"Training must be completed within what period of registration, failing which re-training is required?","options":["30 days","60 DAYS","90 days","6 months"],"answer":1,"explain":"Training must be completed within 60 DAYS of registration, failing which the employee must undergo re-training."}},
-{"id":"c18-q004","ch":18,"topic":"Fees","subtopic":"Training and examination","level":3,"type":"numerical","q":"The training fee and the examination fee, inclusive of GST, are:","options":["Rs. 885 and Rs. 590","Rs. 750 and Rs. 500","Rs. 885 and Rs. 500","Rs. 1,000 and Rs. 600"],"answer":0,"explain":"The training fee is Rs. 885 — Rs. 750 plus 18% GST of Rs. 135. The examination fee is Rs. 590 — Rs. 500 plus 18% GST of Rs. 90. Both are remitted directly by the Bank at Corporate Centre level.","why":["Correct — Rs. 885 training (Rs. 750 + Rs. 135 GST) and Rs. 590 examination (Rs. 500 + Rs. 90 GST).","Rs. 750 and Rs. 500 are the figures BEFORE GST.","The examination fee including GST is Rs. 590, not Rs. 500.","These figures do not match."],"trick":"750 + 18% = 885. 500 + 18% = 590. Always add the GST.","takeaway":"Training fee Rs. 885 (Rs. 750 + 18% GST Rs. 135) to the Insurance Institute of India. Examination fee Rs. 590 (Rs. 500 + 18% GST) to NSEIT. Both paid DIRECTLY at Corporate Centre so employees are not out of pocket.","src":"pp. 491-505"},
-{"id":"c18-q005","ch":18,"topic":"Fees rule","subtopic":"Second attempt","level":4,"type":"application","q":"An employee fails to clear the examination at the first attempt. Who bears the second-time fee?","options":["The Bank, in all cases","The EMPLOYEE — the Bank pays only ONCE, the first time","It is waived entirely","The Circle's training budget"],"answer":1,"explain":"The Bank pays the training and examination fees only ONCE, the first time, on the candidate's request and the recommendation of the DGM (RCWM) of the Circle, and no reimbursement is approved beyond that. If the employee does NOT complete the training or clear the examination, the SECOND-TIME fee is borne by the employee. An employee may alternatively pay the training fee directly and claim reimbursement later.","why":["The Bank's liability is limited to the first attempt.","Correct — the employee bears the second-time fee.","There is no waiver.","The Circle budget does not fund repeat attempts."],"trick":"One free shot from the Bank. Fail it, and the next attempt is on you.","takeaway":"Bank pays training and exam fees ONCE (first time), on request and DGM (RCWM) recommendation; no further reimbursement. SECOND-TIME fee borne by the EMPLOYEE if training is not completed or the exam not cleared.","src":"pp. 491-505"},
-{"id":"c18-q006","ch":18,"topic":"Examination","subtopic":"Conduct and centre","level":3,"type":"direct","q":"The CIF/SP examination is conducted by whom, and how is the examination centre determined?","options":["Insurance Institute of India; centre chosen by the candidate","NSEIT Ltd., accredited by IRDAI; centre NEAREST to the current address PIN CODE on the application form","IRDAI; centre at the LHO","The Bank's own training centre; centre at the Circle headquarters"],"answer":1,"explain":"The examination is conducted online by NSEIT Ltd., accredited by IRDAI, with login at nseitexams.com using the Examination Batch number. The examination centre is the one NEAREST to the current address PIN CODE given on the application form, and the exam is in online mode only at NSEIT centres.","why":["The Institute conducts training; NSEIT conducts the examination.","Correct — NSEIT Ltd., centre nearest to the application PIN code.","IRDAI accredits NSEIT but does not conduct the exam.","The exam is at NSEIT centres, not Bank premises."],"trick":"Institute trains, NSEIT examines. The centre follows the PIN code you wrote on the form.","takeaway":"Examination: online by NSEIT Ltd., accredited by IRDAI, login at nseitexams.com with the Examination Batch number. Centre NEAREST the current address PIN CODE on the application form. Hall ticket from the IRDAI site, carried WITH the Bank's Photo ID Card. Score Card from the Insurance Institute of India site.","src":"pp. 491-505"},
-{"id":"c18-q007","ch":18,"topic":"Training process","subtopic":"Certificate download","level":4,"type":"tricky","q":"The Training Completion Certificate (TCC) is downloaded using:","options":["The URN","The PAN NUMBER","The Examination Batch number","The employee's PF index number"],"answer":1,"explain":"The TCC is downloaded USING THE PAN NUMBER. The URN is used to log in at insuranceinstituteofindia.com for training, and the Examination Batch number is used at nseitexams.com for the examination. Three different identifiers at three different stages.","why":["The URN is the training login credential.","Correct — the TCC is downloaded using the PAN number.","The Examination Batch number is used for the exam login.","The PF index number is not used here."],"trick":"URN to log in, PAN to download the certificate, Batch number for the exam. Three stages, three keys.","takeaway":"URN → training login at insuranceinstituteofindia.com. PAN NO. → download the Training Completion Certificate. Examination Batch number → exam login at nseitexams.com. On COMMENCEMENT of training the employee emails the AGM/Chief Manager in charge of CVE at the Network/LHO and po.cve@sbi.co.in.","src":"pp. 491-505"},
-{"id":"c18-q008","ch":18,"topic":"Training process","subtopic":"Notification duty","level":3,"type":"application","q":"On COMMENCEMENT of training, the employee must email whom?","options":["Only po.cve@sbi.co.in","The AGM/Chief Manager in charge of CVE at the Network/LHO AND po.cve@sbi.co.in","Only the Branch Manager","IRDAI"],"answer":1,"explain":"On commencement of training, the employee must email BOTH the AGM or Chief Manager in charge of CVE at the Network/LHO AND po.cve@sbi.co.in. An auto-mail arrives from noreply@iii.org.in carrying the Training Module ID and password.","why":["Both the Circle official and the Corporate Centre mailbox must be informed.","Correct — the AGM/CM in charge of CVE at Network/LHO and po.cve@sbi.co.in.","The Branch Manager forwards the application but is not the commencement addressee.","IRDAI is not notified by the employee."],"trick":"Two addressees on commencement: the Circle CVE official and the Corporate Centre mailbox.","takeaway":"On commencement of training: email the AGM/Chief Manager in charge of CVE at Network/LHO AND po.cve@sbi.co.in. Auto-mail from noreply@iii.org.in carries the Training Module ID and password. Status changes to 'Trained' with a 'Certificate of Online Training'.","src":"pp. 491-505"},
-{"id":"c18-q009","ch":18,"topic":"Process flow","subtopic":"Batch ID generation","level":4,"type":"sequence","q":"After the Training Completion Certificate is obtained, what is the correct onward route?","options":["Directly to NSEIT by the employee","TCC → CVE at LHO → CVE at Corporate Centre, which generates the 'Examination Batch-ID' and communicates the Examination Batch number","TCC → Branch Manager → IRDAI","TCC → the Insurance Institute of India for the exam"],"answer":1,"explain":"The TCC travels from the employee to CVE at the LHO, then to CVE at Corporate Centre, which generates the 'Examination Batch-ID' and communicates the 'Examination Batch number' to the candidate for the NSEIT examination login.","why":["The employee does not approach NSEIT directly.","Correct — TCC → CVE at LHO → CVE at CC, which generates the Examination Batch-ID.","IRDAI does not sit in this route.","The Institute conducts training; the batch ID comes from CVE at Corporate Centre."],"trick":"Everything funnels through CVE: LHO first, then Corporate Centre, which issues the batch number.","takeaway":"TCC → CVE at LHO → CVE at Corporate Centre → generates 'Examination Batch-ID' and communicates the 'Examination Batch number'. The same CVE chain handles the initial application: branch/Circle → CVE at LHO (scrutiny) → Corporate Centre (URN).","src":"pp. 491-505"},
-{"id":"c18-q010","ch":18,"topic":"Documentation","subtopic":"Code of Conduct","level":3,"type":"direct","q":"The Schedule-III Code of Conduct forming part of the application must be:","options":["Signed on the last page only","Signed AT THE BOTTOM OF ALL PAGES","Notarised","Countersigned by the Circle CVE head"],"answer":1,"explain":"The Schedule-III Code of Conduct must be signed AT THE BOTTOM OF ALL PAGES — not merely on the last page. Annexure-3, the application, is forwarded by the Branch Manager with the branch stamp and branch code.","why":["A signature on the last page alone is insufficient.","Correct — signed at the bottom of all pages.","Notarisation is not required.","The BM forwards the application; countersignature by the Circle CVE head is not prescribed."],"trick":"Every page gets a signature — so no page can be swapped later.","takeaway":"Schedule-III Code of Conduct: signed AT THE BOTTOM OF ALL PAGES. Annexure-1 Declaration & Undertaking. Annexure-3 Application, forwarded by the Branch Manager with branch stamp and branch code.","src":"pp. 491-505"},
-{"id":"c18-q011","ch":18,"topic":"Licence custody","subtopic":"Obligation","level":2,"type":"application","q":"What is every CIF's and Specified Person's obligation regarding the licence?","options":["Keep it at the branch in the Branch Document Register","Hold a COPY OF THE LICENCE and PRODUCE IT ON DEMAND","Surrender it to IRDAI after enrolment","No obligation once enrolled"],"answer":1,"explain":"All CIFs and SPs must hold a COPY OF THE LICENCE and produce it on demand. This flows from the Bank being the corporate agent responsible for licensing since 1 April 2016.","why":["The individual must hold a copy personally, not merely the branch.","Correct — hold a copy and produce it on demand.","The licence is not surrendered to IRDAI.","There is a continuing obligation."],"trick":"Carry the copy — the regulator or an inspecting official can ask at any time.","takeaway":"Every CIF/SP must hold a COPY OF THE LICENCE and PRODUCE IT ON DEMAND.","src":"pp. 491-505"},
-{"id":"c18-q012","ch":18,"topic":"Fees rule","subtopic":"Reimbursement route","level":3,"type":"conceptual","q":"Besides the Bank paying directly at Corporate Centre, what alternative is open to an employee for the training fee?","options":["No alternative exists","Pay the training fee directly and claim reimbursement later","Ask the branch to pay from its charges account","Deduct it from salary"],"answer":1,"explain":"An employee may pay the training fee directly and claim reimbursement later, as an alternative to the Bank remitting it at Corporate Centre level. Either way, the Bank's support is limited to ONE occasion.","why":["An alternative route exists.","Correct — pay directly and claim reimbursement later.","Branch charges accounts are not used for this.","Salary deduction is not the prescribed route."],"trick":"Two routes in, one payment out — the Bank still pays only once.","takeaway":"Either the Bank remits the training fee to the Insurance Institute of India and the exam fee to NSEIT directly at Corporate Centre, or the employee pays the training fee directly and claims reimbursement later. Bank support is limited to the FIRST time only.","src":"pp. 491-505"}
+{
+"id": "c18-q001",
+"ch": 18,
+"topic": "CIF/SP enrolment",
+"subtopic": "Regulatory basis",
+"level": 3,
+"type": "direct",
+"q": "Under the revised IRDAI Corporate Agency Regulations effective 1 April 2016, who is responsible for issue and renewal of licences?",
+"options": [
+"IRDAI directly",
+"The CORPORATE AGENT — that is, the Bank",
+"The Insurance Institute of India",
+"NSEIT Ltd."
+],
+"answer": 1,
+"explain": "With effect from 1 APRIL 2016, the issue and renewal of licences is the responsibility of the CORPORATE AGENT, that is, the Bank itself. Applications travel branch/Circle → CVE Team at LHO for scrutiny → Corporate Centre.",
+"why": [
+"IRDAI frames the regulations but the corporate agent issues and renews.",
+"Correct — the Bank as corporate agent is responsible.",
+"The Insurance Institute of India conducts training, not licensing.",
+"NSEIT conducts the examination on the Institute's behalf."
+],
+"trick": "Since April 2016 the Bank licenses its own specified persons — IRDAI stepped back.",
+"takeaway": "IRDAI Corporate Agency Regulations w.e.f. 1 April 2016: issue and renewal of licences is the CORPORATE AGENT's (Bank's) responsibility. Route: branch/Circle → CVE Team at LHO (scrutiny) → Corporate Centre. All CIFs/SPs must hold a COPY OF THE LICENCE and produce it on demand.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q002",
+"ch": 18,
+"topic": "Qualification",
+"subtopic": "Eligibility to be a CIF/SP",
+"level": 2,
+"type": "eligibility",
+"q": "The minimum educational qualification to be enrolled as a CIF or Specified Person is:",
+"options": [
+"Graduate from a recognised university",
+"12th PASS or equivalent from a recognised Board or Institution",
+"10th pass",
+"Post-graduate in commerce"
+],
+"answer": 1,
+"explain": "Any FULL-TIME employee of the Bank who is at least 12th PASS or equivalent from a recognised Board or Institution qualifies. Documents required are education proof, address proof, PAN card, employee ID card (all self-attested), TWO passport-size COLOUR photographs, Annexure-1, Annexure-3 and the Schedule-III Code of Conduct signed at the bottom of ALL pages.",
+"why": [
+"A graduate degree is not required.",
+"Correct — 12th pass or equivalent, and a full-time employee of the Bank.",
+"The requirement is 12th pass, not 10th.",
+"A post-graduate qualification is not required."
+],
+"trick": "Full-time employee plus 12th pass. That is the whole qualification bar.",
+"takeaway": "Qualification: any FULL-TIME Bank employee, minimum 12th PASS or equivalent. Documents: education proof, address proof, PAN, employee ID (self-attested), TWO colour photographs, Annexure-1 (Declaration & Undertaking), Annexure-3 (Application forwarded by BM with branch stamp and code), Schedule-III Code of Conduct signed at the BOTTOM OF ALL PAGES. CVE at CC generates a UNIQUE REFERENCE NUMBER (URN).",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q003",
+"ch": 18,
+"topic": "Training",
+"subtopic": "Hours by category",
+"level": 3,
+"type": "numerical",
+"q": "The online training hours required for SP (Life), SP (General) and SP (Composite) respectively are:",
+"options": [
+"50, 50 and 75 hours",
+"25, 25 and 50 hours",
+"50, 75 and 100 hours",
+"75, 75 and 100 hours"
+],
+"answer": 0,
+"explain": "SP (LIFE) and CIF require at least 50 HOURS online; SP (GENERAL) at least 50 HOURS online; and SP (COMPOSITE, Life and General) 75 HOURS online. All training is from the Insurance Institute of India, approved by IRDAI, with the examination conducted by NSEIT on the Institute's behalf.",
+"why": [
+"Correct — 50, 50 and 75 hours.",
+"These figures are half the prescribed hours.",
+"SP (General) requires 50 hours, not 75.",
+"SP (Life) and SP (General) require 50 hours each, not 75."
+],
+"trick": "Fifty for one line of business, seventy-five for both together — not a hundred.",
+"takeaway": "Training: SP (Life)/CIF 50 hours · SP (General) 50 hours · SP (Composite) 75 hours, all online from the Insurance Institute of India, approved by IRDAI, examination by NSEIT. Login at insuranceinstituteofindia.com with the URN.",
+"src": "pp. 491-505",
+"retest": {
+"q": "Training must be completed within what period of registration, failing which re-training is required?",
+"options": [
+"30 days",
+"60 DAYS",
+"90 days",
+"6 months"
+],
+"answer": 1,
+"explain": "Training must be completed within 60 DAYS of registration, failing which the employee must undergo re-training."
+}
+},
+{
+"id": "c18-q004",
+"ch": 18,
+"topic": "Fees",
+"subtopic": "Training and examination",
+"level": 3,
+"type": "numerical",
+"q": "The training fee and the examination fee, inclusive of GST, are:",
+"options": [
+"Rs. 885 and Rs. 590",
+"Rs. 750 and Rs. 500",
+"Rs. 885 and Rs. 500",
+"Rs. 1,000 and Rs. 600"
+],
+"answer": 0,
+"explain": "The training fee is Rs. 885 — Rs. 750 plus 18% GST of Rs. 135. The examination fee is Rs. 590 — Rs. 500 plus 18% GST of Rs. 90. Both are remitted directly by the Bank at Corporate Centre level.",
+"why": [
+"Correct — Rs. 885 training (Rs. 750 + Rs. 135 GST) and Rs. 590 examination (Rs. 500 + Rs. 90 GST).",
+"Rs. 750 and Rs. 500 are the figures BEFORE GST.",
+"The examination fee including GST is Rs. 590, not Rs. 500.",
+"These figures do not match."
+],
+"trick": "750 + 18% = 885. 500 + 18% = 590. Always add the GST.",
+"takeaway": "Training fee Rs. 885 (Rs. 750 + 18% GST Rs. 135) to the Insurance Institute of India. Examination fee Rs. 590 (Rs. 500 + 18% GST) to NSEIT. Both paid DIRECTLY at Corporate Centre so employees are not out of pocket.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q005",
+"ch": 18,
+"topic": "Fees rule",
+"subtopic": "Second attempt",
+"level": 4,
+"type": "application",
+"q": "An employee fails to clear the examination at the first attempt. Who bears the second-time fee?",
+"options": [
+"The Bank, in all cases",
+"The EMPLOYEE — the Bank pays only ONCE, the first time",
+"It is waived entirely",
+"The Circle's training budget"
+],
+"answer": 1,
+"explain": "The Bank pays the training and examination fees only ONCE, the first time, on the candidate's request and the recommendation of the DGM (RCWM) of the Circle, and no reimbursement is approved beyond that. If the employee does NOT complete the training or clear the examination, the SECOND-TIME fee is borne by the employee. An employee may alternatively pay the training fee directly and claim reimbursement later.",
+"why": [
+"The Bank's liability is limited to the first attempt.",
+"Correct — the employee bears the second-time fee.",
+"There is no waiver.",
+"The Circle budget does not fund repeat attempts."
+],
+"trick": "One free shot from the Bank. Fail it, and the next attempt is on you.",
+"takeaway": "Bank pays training and exam fees ONCE (first time), on request and DGM (RCWM) recommendation; no further reimbursement. SECOND-TIME fee borne by the EMPLOYEE if training is not completed or the exam not cleared.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q006",
+"ch": 18,
+"topic": "Examination",
+"subtopic": "Conduct and centre",
+"level": 3,
+"type": "direct",
+"q": "The CIF/SP examination is conducted by whom, and how is the examination centre determined?",
+"options": [
+"Insurance Institute of India; centre chosen by the candidate",
+"NSEIT Ltd., accredited by IRDAI; centre NEAREST to the current address PIN CODE on the application form",
+"IRDAI; centre at the LHO",
+"The Bank's own training centre; centre at the Circle headquarters"
+],
+"answer": 1,
+"explain": "The examination is conducted online by NSEIT Ltd., accredited by IRDAI, with login at nseitexams.com using the Examination Batch number. The examination centre is the one NEAREST to the current address PIN CODE given on the application form, and the exam is in online mode only at NSEIT centres.",
+"why": [
+"The Institute conducts training; NSEIT conducts the examination.",
+"Correct — NSEIT Ltd., centre nearest to the application PIN code.",
+"IRDAI accredits NSEIT but does not conduct the exam.",
+"The exam is at NSEIT centres, not Bank premises."
+],
+"trick": "Institute trains, NSEIT examines. The centre follows the PIN code you wrote on the form.",
+"takeaway": "Examination: online by NSEIT Ltd., accredited by IRDAI, login at nseitexams.com with the Examination Batch number. Centre NEAREST the current address PIN CODE on the application form. Hall ticket from the IRDAI site, carried WITH the Bank's Photo ID Card. Score Card from the Insurance Institute of India site.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q007",
+"ch": 18,
+"topic": "Training process",
+"subtopic": "Certificate download",
+"level": 4,
+"type": "tricky",
+"q": "The Training Completion Certificate (TCC) is downloaded using:",
+"options": [
+"The URN",
+"The PAN NUMBER",
+"The Examination Batch number",
+"The employee's PF index number"
+],
+"answer": 1,
+"explain": "The TCC is downloaded USING THE PAN NUMBER. The URN is used to log in at insuranceinstituteofindia.com for training, and the Examination Batch number is used at nseitexams.com for the examination. Three different identifiers at three different stages.",
+"why": [
+"The URN is the training login credential.",
+"Correct — the TCC is downloaded using the PAN number.",
+"The Examination Batch number is used for the exam login.",
+"The PF index number is not used here."
+],
+"trick": "URN to log in, PAN to download the certificate, Batch number for the exam. Three stages, three keys.",
+"takeaway": "URN → training login at insuranceinstituteofindia.com. PAN NO. → download the Training Completion Certificate. Examination Batch number → exam login at nseitexams.com. On COMMENCEMENT of training the employee emails the AGM/Chief Manager in charge of CVE at the Network/LHO and po.cve@sbi.co.in.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q008",
+"ch": 18,
+"topic": "Training process",
+"subtopic": "Notification duty",
+"level": 3,
+"type": "application",
+"q": "On COMMENCEMENT of training, the employee must email whom?",
+"options": [
+"Only po.cve@sbi.co.in",
+"The AGM/Chief Manager in charge of CVE at the Network/LHO AND po.cve@sbi.co.in",
+"Only the Branch Manager",
+"IRDAI"
+],
+"answer": 1,
+"explain": "On commencement of training, the employee must email BOTH the AGM or Chief Manager in charge of CVE at the Network/LHO AND po.cve@sbi.co.in. An auto-mail arrives from noreply@iii.org.in carrying the Training Module ID and password.",
+"why": [
+"Both the Circle official and the Corporate Centre mailbox must be informed.",
+"Correct — the AGM/CM in charge of CVE at Network/LHO and po.cve@sbi.co.in.",
+"The Branch Manager forwards the application but is not the commencement addressee.",
+"IRDAI is not notified by the employee."
+],
+"trick": "Two addressees on commencement: the Circle CVE official and the Corporate Centre mailbox.",
+"takeaway": "On commencement of training: email the AGM/Chief Manager in charge of CVE at Network/LHO AND po.cve@sbi.co.in. Auto-mail from noreply@iii.org.in carries the Training Module ID and password. Status changes to 'Trained' with a 'Certificate of Online Training'.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q009",
+"ch": 18,
+"topic": "Process flow",
+"subtopic": "Batch ID generation",
+"level": 4,
+"type": "sequence",
+"q": "After the Training Completion Certificate is obtained, what is the correct onward route?",
+"options": [
+"Directly to NSEIT by the employee",
+"TCC → CVE at LHO → CVE at Corporate Centre, which generates the 'Examination Batch-ID' and communicates the Examination Batch number",
+"TCC → Branch Manager → IRDAI",
+"TCC → the Insurance Institute of India for the exam"
+],
+"answer": 1,
+"explain": "The TCC travels from the employee to CVE at the LHO, then to CVE at Corporate Centre, which generates the 'Examination Batch-ID' and communicates the 'Examination Batch number' to the candidate for the NSEIT examination login.",
+"why": [
+"The employee does not approach NSEIT directly.",
+"Correct — TCC → CVE at LHO → CVE at CC, which generates the Examination Batch-ID.",
+"IRDAI does not sit in this route.",
+"The Institute conducts training; the batch ID comes from CVE at Corporate Centre."
+],
+"trick": "Everything funnels through CVE: LHO first, then Corporate Centre, which issues the batch number.",
+"takeaway": "TCC → CVE at LHO → CVE at Corporate Centre → generates 'Examination Batch-ID' and communicates the 'Examination Batch number'. The same CVE chain handles the initial application: branch/Circle → CVE at LHO (scrutiny) → Corporate Centre (URN).",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q010",
+"ch": 18,
+"topic": "Documentation",
+"subtopic": "Code of Conduct",
+"level": 3,
+"type": "direct",
+"q": "The Schedule-III Code of Conduct forming part of the application must be:",
+"options": [
+"Signed on the last page only",
+"Signed AT THE BOTTOM OF ALL PAGES",
+"Notarised",
+"Countersigned by the Circle CVE head"
+],
+"answer": 1,
+"explain": "The Schedule-III Code of Conduct must be signed AT THE BOTTOM OF ALL PAGES — not merely on the last page. Annexure-3, the application, is forwarded by the Branch Manager with the branch stamp and branch code.",
+"why": [
+"A signature on the last page alone is insufficient.",
+"Correct — signed at the bottom of all pages.",
+"Notarisation is not required.",
+"The BM forwards the application; countersignature by the Circle CVE head is not prescribed."
+],
+"trick": "Every page gets a signature — so no page can be swapped later.",
+"takeaway": "Schedule-III Code of Conduct: signed AT THE BOTTOM OF ALL PAGES. Annexure-1 Declaration & Undertaking. Annexure-3 Application, forwarded by the Branch Manager with branch stamp and branch code.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q011",
+"ch": 18,
+"topic": "Licence custody",
+"subtopic": "Obligation",
+"level": 2,
+"type": "application",
+"q": "What is every CIF's and Specified Person's obligation regarding the licence?",
+"options": [
+"Keep it at the branch in the Branch Document Register",
+"Hold a COPY OF THE LICENCE and PRODUCE IT ON DEMAND",
+"Surrender it to IRDAI after enrolment",
+"No obligation once enrolled"
+],
+"answer": 1,
+"explain": "All CIFs and SPs must hold a COPY OF THE LICENCE and produce it on demand. This flows from the Bank being the corporate agent responsible for licensing since 1 April 2016.",
+"why": [
+"The individual must hold a copy personally, not merely the branch.",
+"Correct — hold a copy and produce it on demand.",
+"The licence is not surrendered to IRDAI.",
+"There is a continuing obligation."
+],
+"trick": "Carry the copy — the regulator or an inspecting official can ask at any time.",
+"takeaway": "Every CIF/SP must hold a COPY OF THE LICENCE and PRODUCE IT ON DEMAND.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q012",
+"ch": 18,
+"topic": "Fees rule",
+"subtopic": "Reimbursement route",
+"level": 3,
+"type": "conceptual",
+"q": "Besides the Bank paying directly at Corporate Centre, what alternative is open to an employee for the training fee?",
+"options": [
+"No alternative exists",
+"Pay the training fee directly and claim reimbursement later",
+"Ask the branch to pay from its charges account",
+"Deduct it from salary"
+],
+"answer": 1,
+"explain": "An employee may pay the training fee directly and claim reimbursement later, as an alternative to the Bank remitting it at Corporate Centre level. Either way, the Bank's support is limited to ONE occasion.",
+"why": [
+"An alternative route exists.",
+"Correct — pay directly and claim reimbursement later.",
+"Branch charges accounts are not used for this.",
+"Salary deduction is not the prescribed route."
+],
+"trick": "Two routes in, one payment out — the Bank still pays only once.",
+"takeaway": "Either the Bank remits the training fee to the Insurance Institute of India and the exam fee to NSEIT directly at Corporate Centre, or the employee pays the training fee directly and claims reimbursement later. Bank support is limited to the FIRST time only.",
+"src": "pp. 491-505"
+},
+{
+"id": "c18-q101",
+"ch": 18,
+"topic": "CIF/SP enrolment",
+"subtopic": "Application routing",
+"level": 3,
+"type": "sequence",
+"q": "Applications for fresh enrolment of CIFs / SPs sourced in branches or Circles travel in which order?",
+"options": [
+"Branch -> Corporate Centre -> CVE Team at LHO",
+"Branch/Circle -> CVE Team at LHO (scrutiny for correctness) -> Corporate Centre for processing",
+"Branch -> IRDAI portal -> CVE Team at LHO",
+"Branch -> NSEIT -> Insurance Institute of India"
+],
+"answer": 1,
+"explain": "All applications for fresh enrolment of CIFs / SPs sourced in branches / Circles are to be forwarded to the CVE Team at LHO, who in turn scrutinise the applications as to their correctness and forward the same to Corporate Centre for processing.",
+"why": [
+"Corporate Centre comes AFTER the LHO scrutiny, not before.",
+"Correct - Branch/Circle -> CVE Team at LHO for scrutiny of correctness -> Corporate Centre for processing.",
+"The IRDAI portal is used much later, by CVE at CC, for submitting the SP/CIF checklist.",
+"NSEIT and the Insurance Institute of India come in at the examination and training stages, not in the application route."
+],
+"trick": "Papers always climb the ladder: BRANCH -> LHO -> CORPORATE CENTRE.",
+"takeaway": "Under the revised IRDAI CORPORATE AGENCY REGULATIONS effective 1 APRIL 2016, issue/renewal of licences is the CORPORATE AGENT's (BANK's) responsibility. Route: BRANCH/CIRCLE -> CVE TEAM AT LHO (scrutiny) -> CORPORATE CENTRE (processing). CVE Dept at CC enters particulars and generates the URN, emailed to the employee.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q102",
+"ch": 18,
+"topic": "CIF/SP enrolment",
+"subtopic": "URN",
+"level": 3,
+"type": "direct",
+"q": "The Unique Reference Number (URN) for a CIF / SP applicant is generated by whom and communicated how?",
+"options": [
+"By the CVE Team at LHO, communicated by letter to the branch",
+"By the CVE Department at Corporate Centre on entering the particulars into the system, communicated to the employee by email",
+"By NSEIT after the examination fee is remitted",
+"By the Insurance Institute of India on completion of training"
+],
+"answer": 1,
+"explain": "The CVE Team at LHO scrutinises the forms and submits them to the CVE Department at Corporate Centre; the CVE Department enters the particulars into the system, generating a Unique Reference Number (URN), which is communicated to the employee by email.",
+"why": [
+"The LHO only scrutinises and forwards; it does not generate the URN.",
+"Correct - the CVE DEPARTMENT at CORPORATE CENTRE generates the URN on entering particulars into the system and communicates it to the employee by EMAIL.",
+"NSEIT issues the Examination Batch number route, not the URN.",
+"The Insurance Institute of India issues the Training Completion Certificate, not the URN."
+],
+"trick": "URN is born at CORPORATE CENTRE and arrives by EMAIL - and it is the key you use to log in to the III site for training.",
+"takeaway": "URN: generated by CVE DEPT, CORPORATE CENTRE, emailed to the employee. Candidates then LOG IN to the INSURANCE INSTITUTE OF INDIA site WITH THE URN for training.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q103",
+"ch": 18,
+"topic": "CIF/SP enrolment",
+"subtopic": "Documents",
+"level": 3,
+"type": "direct",
+"q": "Which annexure is the 'Application to become a Specified Person / CIF' that must be forwarded by the Branch Manager with the branch / office stamp bearing the branch code number?",
+"options": [
+"Annexure - 1",
+"Annexure - 1B",
+"Annexure - 3",
+"Schedule - III"
+],
+"answer": 2,
+"explain": "The documents required with the Application Form include Annexure - 1 (Declaration & Undertaking by Specified Person / CIF) and Annexure - 3 (Application to become a Specified Person / CIF, forwarded by the Branch Manager with branch/office stamp having branch code no.), besides Schedule-III, the Code of Conduct.",
+"why": [
+"Annexure - 1 is the Declaration & Undertaking by the Specified Person / CIF.",
+"Annexure - 1B belongs to the ASAF framework - the score sheet and risk grade compilation.",
+"Correct - ANNEXURE - 3 is the Application to become an SP / CIF, forwarded by the BRANCH MANAGER with the branch/office stamp carrying the BRANCH CODE NO.",
+"Schedule-III is the Code of Conduct, to be signed at the bottom of all pages."
+],
+"trick": "ONE declares, THREE applies: Annexure-1 = DECLARATION, Annexure-3 = APPLICATION (with BM stamp).",
+"takeaway": "CIF/SP DOCUMENTS: EDUCATION PROOF (graduation / 12th pass, self-attested), ADDRESS PROOF, PAN CARD copy, EMPLOYEE ID CARD (all self-attested), TWO PASSPORT-SIZE COLOUR PHOTOGRAPHS, ANNEXURE-1 (Declaration & Undertaking), ANNEXURE-3 (Application, forwarded by BRANCH MANAGER with branch code stamp) and SCHEDULE-III (Code of Conduct, signed at the BOTTOM OF ALL PAGES).",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q104",
+"ch": 18,
+"topic": "CIF/SP enrolment",
+"subtopic": "Photographs",
+"level": 2,
+"type": "rapidfire",
+"q": "How many passport-size colour photographs are required along with the CIF / SP application form?",
+"options": [
+"One",
+"Two",
+"Three",
+"Four"
+],
+"answer": 1,
+"explain": "The list of documents required along with the application form includes 'Two passport-size colour photographs', besides self-attested education proof, address proof, PAN card copy and employee ID card.",
+"why": [
+"One photograph is not sufficient under the document list.",
+"Correct - TWO passport-size colour photographs are required.",
+"Three photographs are not prescribed.",
+"Four photographs are not prescribed."
+],
+"trick": "TWO photos, TWO annexures (1 and 3) and ONE schedule (III).",
+"takeaway": "CIF/SP APPLICATION: TWO PASSPORT-SIZE COLOUR PHOTOGRAPHS, with SELF-ATTESTED education proof, address proof (passport with current address, electricity bill, telephone bill etc.), PAN card and employee ID card.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q105",
+"ch": 18,
+"topic": "Training process",
+"subtopic": "Completion window",
+"level": 4,
+"type": "numerical",
+"q": "The 50-hour (Life/General) or 75-hour (Composite) training must be completed within what period from the date of registration?",
+"options": [
+"30 days",
+"45 days",
+"60 days",
+"90 days"
+],
+"answer": 2,
+"explain": "Duration of training is 50 hours for Life / General and 75 hours for Composite, to be completed within 60 days from the date of registration. An employee who fails to complete the training within the stipulated 60 days must undergo the re-training process.",
+"why": [
+"30 days is the window for the 25-hour RENEWAL training, not initial training.",
+"45 days is not prescribed anywhere in this unit.",
+"Correct - initial training must be completed within 60 DAYS of registration, failing which RE-TRAINING is required.",
+"90 days is the lead time for submitting a renewal application before certificate expiry."
+],
+"trick": "Three 'periods': INITIAL training 60 DAYS; RENEWAL training 30 DAYS; renewal APPLICATION 90 DAYS before expiry.",
+"takeaway": "TRAINING: 50 HOURS for LIFE and for GENERAL, 75 HOURS for COMPOSITE (Life & General), all ONLINE from the INSURANCE INSTITUTE OF INDIA approved by IRDAI, to be completed WITHIN 60 DAYS of registration; failure means RE-TRAINING. RENEWAL training is 25 HOURS within 30 DAYS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q106",
+"ch": 18,
+"topic": "Training process",
+"subtopic": "Status and certificate",
+"level": 3,
+"type": "direct",
+"q": "On completion of the training programme, what happens in the system?",
+"options": [
+"The status changes to 'Trained' and a 'Certificate of Online Training' gets generated by the system",
+"The licence is issued automatically by IRDAI",
+"The Examination Batch-ID is generated automatically by NSEIT",
+"The status changes to 'Licensed' and is uploaded on SharePoint"
+],
+"answer": 0,
+"explain": "Upon completion of the training programme, the status will change to 'Trained' and a 'Certificate of Online Training' gets generated by the system. The employee then forwards a copy of the Training Completion Certificate to CVE at LHO for onward transmission to CVE at CC for scheduling the examination.",
+"why": [
+"Correct - status becomes 'TRAINED' and a 'CERTIFICATE OF ONLINE TRAINING' is generated by the system.",
+"The licence comes much later, after IRDAI approval on the SP/CIF checklist submitted by CVE at CC.",
+"The Examination Batch-ID is generated by CVE on RECEIPT of the Training Completion Certificate, not automatically by NSEIT.",
+"Uploading on SharePoint happens for the licence / certificate at the end of the process."
+],
+"trick": "TRAINED is the status; CERTIFICATE OF ONLINE TRAINING is the paper; EXAM BATCH-ID is the next step.",
+"takeaway": "ON TRAINING COMPLETION: status -> 'TRAINED', system generates the 'CERTIFICATE OF ONLINE TRAINING'. TCC is downloadable using PAN NO. from the III portal. Employee forwards TCC to CVE at LHO -> CVE at CC -> CVE generates 'EXAMINATION BATCH-ID' and the 'EXAMINATION BATCH NUMBER' is emailed to the employee with copy to CVE at LHO.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q107",
+"ch": 18,
+"topic": "Examination",
+"subtopic": "Batch number and login",
+"level": 4,
+"type": "application",
+"q": "A candidate logs in to the NSEIT website to take the CIF / SP examination. What does he use to log in?",
+"options": [
+"The URN",
+"The PAN number",
+"The Examination Batch number",
+"The hall ticket number"
+],
+"answer": 2,
+"explain": "On receipt of the Training Completion Certificate, CVE generates an 'Examination Batch-ID' and the 'Examination Batch number' is communicated to the employee by mail with copy to CVE at LHO; the candidate then logs in to the NSEIT website using the Examination Batch number.",
+"why": [
+"The URN is used to log in to the Insurance Institute of India site for TRAINING.",
+"The PAN number is used to download the Training Completion Certificate from the III portal.",
+"Correct - the candidate logs in to the NSEIT website using the EXAMINATION BATCH NUMBER.",
+"The hall ticket is downloaded only AFTER the exam fee is remitted and the slot is allotted."
+],
+"trick": "Three keys, three doors: URN -> III training site; PAN -> download TCC; EXAM BATCH NUMBER -> NSEIT exam site.",
+"takeaway": "EXAM LOGIN: URN for TRAINING at III; PAN NO. to download the TCC; EXAMINATION BATCH NUMBER for the NSEIT website. After remitting the exam fee the EXAM SLOT is allotted, and the HALL TICKET is downloaded from the IRDAI site.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q108",
+"ch": 18,
+"topic": "Examination",
+"subtopic": "Hall ticket and ID",
+"level": 3,
+"type": "direct",
+"q": "What must a candidate carry to the CIF / SP examination centre?",
+"options": [
+"The Hall Ticket with the Bank's Photo ID Card",
+"The Training Completion Certificate and PAN card",
+"The URN email printout and Aadhaar card",
+"The Score Card and Annexure-3"
+],
+"answer": 0,
+"explain": "After remitting the exam fee the exam slot is allotted, the candidate downloads the hall ticket through the IRDAI site, and should carry the Hall Ticket with the Bank's Photo ID Card for the examination. The Score Card is downloaded from the III site only after successful completion.",
+"why": [
+"Correct - HALL TICKET plus the BANK'S PHOTO ID CARD.",
+"The TCC is submitted earlier to CVE at LHO for scheduling the exam; it is not the entry document.",
+"No such requirement is stated.",
+"The Score Card is downloaded AFTER the examination, and Annexure-3 is an application document."
+],
+"trick": "At the gate: HALL TICKET + BANK PHOTO ID. Nothing else.",
+"takeaway": "EXAMINATION: conducted ONLINE ONLY by NSEIT LTD., an institute ACCREDITED BY IRDAI, at NSEIT centres in various cities; CENTRE selected as the NEAREST to the current address PIN CODE on the application form; carry HALL TICKET (downloaded from the IRDAI site) with the BANK'S PHOTO ID CARD; SCORE CARD downloaded from the INSURANCE INSTITUTE OF INDIA site.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q109",
+"ch": 18,
+"topic": "Fees",
+"subtopic": "Bank payment approval",
+"level": 4,
+"type": "direct",
+"q": "The Bank may pay the online training and examination fees directly, only once (first time), on the candidate's request and the recommendation of:",
+"options": [
+"The Branch Manager",
+"AGM / Chief Manager in charge of CVE at the Network",
+"DGM (RCWM) of the respective Circle",
+"The Regional Manager"
+],
+"answer": 2,
+"explain": "As per candidate request and recommendation by DGM (RCWM) of the respective Circles, the Bank may pay online training and examination fees only once (first time) and no reimbursement will be approved to these employees.",
+"why": [
+"The Branch Manager forwards Annexure-3; he does not recommend fee payment by the Bank.",
+"The AGM / Chief Manager in charge of CVE at the Network is the officer to be informed by email on COMMENCEMENT of training.",
+"Correct - the recommendation comes from DGM (RCWM) of the respective Circle, and the Bank pays ONLY ONCE (first time).",
+"The Regional Manager features in the abnormal cross-selling growth review, not in fee approval."
+],
+"trick": "Fee recommendation = DGM (RCWM); training-commencement intimation = AGM/CM (CVE) at Network + po.cve@sbi.co.in.",
+"takeaway": "FEES: Bank pays TRAINING FEE to the INSURANCE INSTITUTE OF INDIA and EXAMINATION FEE to NSEIT DIRECTLY AT CORPORATE CENTRE, on candidate request and DGM (RCWM) recommendation, ONLY ONCE (FIRST TIME), with NO REIMBURSEMENT thereafter. An employee may instead pay the training fee himself and claim reimbursement later. If training is not completed or the exam not cleared, the SECOND-TIME FEE is borne BY THE CANDIDATE with NO reimbursement.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q110",
+"ch": 18,
+"topic": "Registration with IRDAI",
+"subtopic": "Licence generation",
+"level": 4,
+"type": "sequence",
+"q": "After the candidate passes, what does CVE at Corporate Centre do on receipt of the Pass Certificate and Score Card?",
+"options": [
+"Submits the SP / CIF checklist in the IRDAI portal for approval and, after approval, downloads the licence from the IRDAI portal",
+"Issues the licence itself and intimates IRDAI later",
+"Forwards the papers to NSEIT for licence generation",
+"Asks the branch to apply to IRDAI directly"
+],
+"answer": 0,
+"explain": "On receipt of the Pass Certificate and Score Card, CVE at CC submits the SP / CIF checklist in the IRDAI portal for approval of IRDAI; after approval, CVE at CC downloads the licence from the IRDAI portal. The fee for issue / generation of the licence is paid at Corporate Centre level.",
+"why": [
+"Correct - CVE at CC submits the SP/CIF CHECKLIST in the IRDAI PORTAL for approval and then DOWNLOADS the licence from that portal.",
+"The Bank cannot issue the licence itself; IRDAI approval precedes the download.",
+"NSEIT is only the examination service provider.",
+"The employee submits the Pass Certificate and Score Card to CVE at LHO, which transmits them to CC; branches do not approach IRDAI."
+],
+"trick": "PASS CERTIFICATE + SCORE CARD -> LHO -> CC -> IRDAI PORTAL CHECKLIST -> APPROVAL -> DOWNLOAD LICENCE.",
+"takeaway": "IRDAI REGISTRATION: employee submits PASS CERTIFICATE and SCORE CARD (preferably scanned, by mail) to CVE at LHO -> CVE at CC submits the SP/CIF CHECKLIST on the IRDAI PORTAL -> on approval CVE at CC DOWNLOADS the LICENCE; LICENCE FEE paid at CORPORATE CENTRE level; the certificate/licence is UPLOADED ON SHAREPOINT and FORWARDED TO THE BRANCH under advice to CVE at LHO; CVE CC advises SBI LIFE / SBI GENERAL of licences issued for their database.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q111",
+"ch": 18,
+"topic": "Renewal of licence",
+"subtopic": "Renewal cycle",
+"level": 4,
+"type": "numerical",
+"q": "The Corporate Agency Registration Certificate of a CIF / SP is renewed every how many years, and the renewal application may be submitted how long before expiry?",
+"options": [
+"Every 2 years; 60 days before expiry",
+"Every 3 years; 90 days before expiry",
+"Every 5 years; 90 days before expiry",
+"Every 3 years; 30 days before expiry"
+],
+"answer": 1,
+"explain": "As per the IRDAI Regulations, for the Bank as Corporate Agent, the Corporate Agency Registration Certificate of CIFs / SPs shall be renewed every three years, and the application for renewal may be submitted 90 days before the date of expiry of the certificate. The Do's for Corporate Agents likewise require applying for renewal of COR within 90 days of expiry of COR.",
+"why": [
+"The cycle is three years, not two, and the lead time is 90 days.",
+"Correct - renewal EVERY THREE YEARS, application 90 DAYS before expiry.",
+"Five years is not the renewal cycle for the CIF/SP certificate.",
+"The 30-day figure is the window to complete the 25-hour renewal training, not the application lead time."
+],
+"trick": "Renew every 3 YEARS, apply 90 DAYS early, train 25 HOURS in 30 DAYS.",
+"takeaway": "RENEWAL: Corporate Agency Registration Certificate of CIF/SP renewed EVERY THREE YEARS; application may be submitted 90 DAYS BEFORE EXPIRY; CIFs/SPs must undergo 25 HOURS of ONLINE RENEWAL TRAINING from the INSURANCE INSTITUTE OF INDIA, completed WITHIN 30 DAYS of registration; CVE team at Circles recommends remitting the online training fee.",
+"src": "pp. 272-302",
+"retest": {
+"q": "An employee fails to complete the 25-hour renewal training within 30 days of registration. What follows?",
+"options": [
+"The licence is renewed anyway on the Branch Manager's certificate",
+"He must pay the training fees at his own cost and submit the training completion certificate with Annexure-3 to the CVE Team at LHO",
+"He gets a further 30 days automatically",
+"He must re-appear for the NSEIT examination"
+],
+"answer": 1,
+"explain": "If an employee fails to complete the renewal training within the stipulated period of 30 days, he will be required to pay the training fees at his own cost and submit the training completion certificate with Annexure-3 to the CVE Team at LHO."
+}
+},
+{
+"id": "c18-q112",
+"ch": 18,
+"topic": "Code of Conduct",
+"subtopic": "Source regulations",
+"level": 3,
+"type": "direct",
+"q": "The General Code of Conduct for CIFs / SPs has been prescribed by which regulations?",
+"options": [
+"IRDAI (Registration of Corporate Agents) Regulations, 2015",
+"IRDAI Outsourcing Regulations, 2017",
+"RBI Master Direction (IO for RE), 2023",
+"Group Insurance Guidelines, 2005"
+],
+"answer": 0,
+"explain": "The source states that the Insurance Regulatory and Development Authority of India (Registration of Corporate Agents) Regulations, 2015 has prescribed the General Code of Conduct for CIFs/SPs.",
+"why": [
+"Correct - the IRDAI (REGISTRATION OF CORPORATE AGENTS) REGULATIONS, 2015 prescribe the General Code of Conduct.",
+"The Outsourcing Regulations, 2017 are referred to in the Do's for Corporate Agents (Reg. 14 (vi)), not for the Code of Conduct.",
+"The RBI Master Direction (IO for RE), 2023 governs auto-escalation of rejected complaints to the Internal Ombudsman.",
+"The Group Insurance Guidelines, 2005 are cited in the compliance Do's for Corporate Agents."
+],
+"trick": "CODE OF CONDUCT = Registration of Corporate Agents Regulations, TWENTY FIFTEEN.",
+"takeaway": "GENERAL CODE OF CONDUCT for CIFs/SPs flows from the IRDAI (REGISTRATION OF CORPORATE AGENTS) REGULATIONS, 2015. The revised IRDAI CORPORATE AGENCY REGULATIONS effective 1 APRIL 2016 put licence issue/renewal on the CORPORATE AGENT (BANK).",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q113",
+"ch": 18,
+"topic": "Code of Conduct",
+"subtopic": "Dual position bar",
+"level": 4,
+"type": "statement",
+"q": "Under the General Code of Conduct, which of the following is prohibited?",
+"options": [
+"A corporate agent entering into agreements with insurers defining duties and responsibilities",
+"A director, partner, chief executive, principal officer or specified person holding a similar position with another corporate agent",
+"Treating client information as confidential to themselves and the insurers",
+"Giving due publicity to the fact that the corporate agent does not underwrite the risk"
+],
+"answer": 1,
+"explain": "The General Code of Conduct provides that no director of a company or a partner of a firm or the chief executive or a principal officer or a specified person shall hold a similar position with another corporate agent. The other three items are positive requirements of the Code.",
+"why": [
+"Entering into agreements with insurers defining the duties and responsibilities of both is an express requirement of the Code.",
+"Correct - holding a SIMILAR POSITION with ANOTHER corporate agent is barred for a DIRECTOR, PARTNER, CHIEF EXECUTIVE, PRINCIPAL OFFICER or SPECIFIED PERSON.",
+"Treating all information supplied by prospective clients as completely confidential to themselves and the insurer(s) is a requirement of the Code.",
+"Giving due publicity to the fact that the corporate agent does not underwrite the risk or act as an insurer is a requirement of the Code."
+],
+"trick": "One seat per person: no DOUBLE-HATTING across two corporate agents.",
+"takeaway": "GENERAL CODE OF CONDUCT: UTMOST GOOD FAITH and INTEGRITY; CARE and DILIGENCE; client must understand ON WHOSE BEHALF the agent acts; information COMPLETELY CONFIDENTIAL; SECURITY of confidential documents; NO DIRECTOR / PARTNER / CHIEF EXECUTIVE / PRINCIPAL OFFICER / SPECIFIED PERSON may hold a SIMILAR POSITION with ANOTHER CORPORATE AGENT.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q114",
+"ch": 18,
+"topic": "Code of Conduct",
+"subtopic": "Agent responsibility",
+"level": 3,
+"type": "conceptual",
+"q": "Every Corporate Agent shall be responsible for:",
+"options": [
+"Only its own acts, not those of its specified persons",
+"All acts of omission and commission of its principal officer and every specified person",
+"Underwriting the risk jointly with the insurer",
+"Settling claims where the insurer delays"
+],
+"answer": 1,
+"explain": "The Code provides that every Corporate Agent shall be responsible for all acts of omission and commission of its principal officer and every specified person, and shall ensure that they are properly trained, skilled and knowledgeable in the insurance products they market.",
+"why": [
+"The agent's responsibility expressly extends to its PO and every SP.",
+"Correct - responsible for ALL ACTS OF OMISSION AND COMMISSION of its PRINCIPAL OFFICER and EVERY SPECIFIED PERSON.",
+"Corporate agents must give due publicity to the fact that they do NOT underwrite the risk or act as an insurer.",
+"The agent renders assistance in claim formalities; it does not settle claims."
+],
+"trick": "The Corporate Agent OWNS every act of its PO and SPs - omission AND commission.",
+"takeaway": "CORPORATE AGENT MUST: be RESPONSIBLE for all ACTS OF OMISSION AND COMMISSION of its PO and every SP; ensure they are TRAINED, SKILLED and KNOWLEDGEABLE; ensure NO MISREPRESENTATION on policy benefits and returns; ensure NO PROSPECT IS FORCED to buy; give adequate PRE-SALES and POST-SALES ADVICE; help the insured with CLAIM formalities; publicise that it does NOT UNDERWRITE RISK; and ENTER INTO AGREEMENTS with insurers defining duties of both.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q115",
+"ch": 18,
+"topic": "Pre-sale conduct",
+"subtopic": "Confidential Report",
+"level": 5,
+"type": "conceptual",
+"q": "Adverse habits or income inconsistency of a prospect must be brought to the notice of the insurer:",
+"options": [
+"Orally at the time of the medical examination",
+"In the form of a Confidential Report along with every proposal submitted to the insurer",
+"Only if the insurer asks for it after underwriting",
+"In the renewal notice sent to the policyholder"
+],
+"answer": 1,
+"explain": "The pre-sale code of conduct requires the corporate agent / principal officer / specified person to bring to the notice of the insurer any adverse habits or income inconsistency of the prospect, in the form of a Confidential Report along with every proposal submitted to the insurer, and any material fact that may adversely affect the underwriting decision, by making all reasonable enquiries about the prospect.",
+"why": [
+"An oral disclosure at a medical examination is not what the Code prescribes.",
+"Correct - a CONFIDENTIAL REPORT accompanying EVERY PROPOSAL submitted to the insurer.",
+"It must be volunteered up front, not on the insurer's later request.",
+"Renewal notices carry warnings about the duty of disclosure - a post-sale requirement, and a different one."
+],
+"trick": "Bad habits and odd income travel with the proposal, in a CONFIDENTIAL REPORT.",
+"takeaway": "PRE-SALE CODE: IDENTIFY self and DISCLOSE registration/certificate ON DEMAND; DISSEMINATE product information and CONSIDER THE PROSPECT'S NEEDS; DISCLOSE SCALES OF COMMISSION IF ASKED; INDICATE the PREMIUM; EXPLAIN the proposal form and the IMPORTANCE OF DISCLOSURE of material information; submit a CONFIDENTIAL REPORT with EVERY PROPOSAL on ADVERSE HABITS or INCOME INCONSISTENCY; INFORM the prospect PROMPTLY of acceptance or rejection; OBTAIN requisite documents.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q116",
+"ch": 18,
+"topic": "Pre-sale conduct",
+"subtopic": "Commission disclosure",
+"level": 4,
+"type": "tricky",
+"q": "Regarding the scales of commission on an insurance product offered for sale, the specified person shall:",
+"options": [
+"Never disclose them, as they are confidential to the insurer",
+"Disclose them in every case, whether or not asked",
+"Disclose them if asked by the prospect",
+"Disclose them only to the Authority"
+],
+"answer": 2,
+"explain": "The pre-sale code of conduct requires the corporate agent / principal officer / specified person to disclose the scales of commission in respect of the insurance product offered for sale, if asked by the prospect.",
+"why": [
+"Non-disclosure is not permitted where the prospect asks.",
+"Disclosure is required IF ASKED by the prospect - it is not an unprompted obligation under this clause.",
+"Correct - the scales of commission must be disclosed IF ASKED BY THE PROSPECT.",
+"The duty here runs to the prospect, not only to the Authority."
+],
+"trick": "PREMIUM is always indicated; COMMISSION only IF ASKED.",
+"takeaway": "PRE-SALE: INDICATE THE PREMIUM to be charged in every case; DISCLOSE THE SCALES OF COMMISSION only IF ASKED BY THE PROSPECT; IDENTIFY yourself and DISCLOSE your registration/certificate ON DEMAND.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q117",
+"ch": 18,
+"topic": "Pre-sale conduct",
+"subtopic": "Replacement bar",
+"level": 5,
+"type": "numerical",
+"q": "A corporate agent / specified person shall not force a policyholder to terminate an existing policy and effect a new proposal from him within:",
+"options": [
+"One year from the date of such termination",
+"Two years from the date of such termination",
+"Three years from the date of such termination",
+"Five years from the date of such termination"
+],
+"answer": 2,
+"explain": "The pre-sale 'shall not' list prohibits forcing a policyholder to terminate the existing policy and to effect a new proposal from him within three years from the date of such termination.",
+"why": [
+"The bar runs for three years, not one.",
+"The bar runs for three years, not two.",
+"Correct - THREE YEARS from the date of such termination.",
+"Five years is not the period prescribed."
+],
+"trick": "THREE years for churning, THREE working days for claim information, THREE years for licence renewal - a chapter full of threes.",
+"takeaway": "PRE-SALE DON'TS: no SOLICITING without a VALID REGISTRATION/CERTIFICATE; no INDUCING omission or wrong information; no DISCOURTESY; no INTERFERENCE with another SP's or intermediary's proposal; no DIFFERENT RATES, ADVANTAGES, TERMS OR CONDITIONS than the insurer's; no FORCING termination and a fresh proposal WITHIN THREE YEARS of termination.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q118",
+"ch": 18,
+"topic": "Pre-sale conduct",
+"subtopic": "Concentration cap",
+"level": 5,
+"type": "numerical",
+"q": "No corporate agent shall have a portfolio of insurance business from one person, one organization or one group of organizations under which the premium is more than:",
+"options": [
+"Twenty five percent of total premium procured in any year",
+"Fifty percent of total premium procured in any year",
+"Seventy five percent of total premium procured in any year",
+"Ninety percent of total premium procured in any year"
+],
+"answer": 1,
+"explain": "The pre-sale 'shall not' list provides that no corporate agent shall have a portfolio of insurance business from one person or one organization or one group of organizations under which the premium is more than fifty percent of total premium procured in any year.",
+"why": [
+"The cap is fifty percent, not twenty five.",
+"Correct - FIFTY PERCENT of the total premium procured in any year, from one person / organization / group of organizations.",
+"Seventy five percent exceeds the prescribed cap.",
+"Ninety percent exceeds the prescribed cap."
+],
+"trick": "No single client may be MORE THAN HALF your premium book in a year.",
+"takeaway": "CONCENTRATION CAP: premium from ONE PERSON / ONE ORGANIZATION / ONE GROUP of organizations must NOT EXCEED FIFTY PERCENT of TOTAL PREMIUM PROCURED IN ANY YEAR. Also: a corporate agent shall not become or remain a DIRECTOR of any INSURANCE COMPANY except with PRIOR APPROVAL OF THE AUTHORITY, nor indulge in MONEY LAUNDERING, MISLEADING OR SPURIOUS CALLS, or MULTI-LEVEL MARKETING.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q119",
+"ch": 18,
+"topic": "Pre-sale conduct",
+"subtopic": "Prohibited arrangements",
+"level": 5,
+"type": "incorrect",
+"q": "Which of the following is PERMITTED to a corporate agent under the pre-sale code of conduct?",
+"options": [
+"Paying a fee or incentive, by any name, for lead generation or referral to any person or entity",
+"Engaging a person other than a specified person to refer, solicit or generate leads",
+"Providing insurance consultancy or claims consultancy beyond soliciting and servicing of insurance products",
+"Soliciting and servicing insurance products as per the certificate of registration"
+],
+"answer": 3,
+"explain": "The pre-sale 'shall not' list bars paying any fee, commission or incentive by any name for sale, introduction, lead generation, referring or finding to any person or entity; engaging anyone other than a specified person to refer, solicit or generate leads; and providing insurance or claims consultancy or other insurance related services except soliciting and servicing of insurance products as per the certificate of registration.",
+"why": [
+"Paying any fee, commission or incentive by whatever name for sale, introduction, lead generation or referral is expressly barred.",
+"Engaging, encouraging or contracting with any person other than a specified person to refer, solicit, generate leads, advise, introduce or find prospective policyholders is expressly barred.",
+"Insurance consultancy or claims consultancy beyond solicitation and servicing is expressly barred.",
+"Correct - SOLICITING AND SERVICING of insurance products AS PER THE CERTIFICATE OF REGISTRATION is precisely what is allowed; everything beyond it is barred."
+],
+"trick": "Stay inside your CERTIFICATE: solicit and service, nothing more - and never pay for leads.",
+"takeaway": "PRE-SALE BARS: NO MULTI-LEVEL MARKETING; NO UNTRAINED or UNAUTHORIZED persons to bring business; NO consultancy beyond SOLICITING AND SERVICING as per the CERTIFICATE OF REGISTRATION; NO arrangement with ANY PERSON OTHER THAN A SPECIFIED PERSON for referral / lead generation; NO FEE, COMMISSION or INCENTIVE BY ANY NAME for sale, introduction, lead generation, referring or finding.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q120",
+"ch": 18,
+"topic": "Post-sale conduct",
+"subtopic": "Claim information",
+"level": 5,
+"type": "numerical",
+"q": "Information received from a client regarding a claim, or an incident that may give rise to a claim, must be forwarded without delay and in any event within:",
+"options": [
+"Twenty four hours",
+"Three working days",
+"Seven days",
+"Fourteen days"
+],
+"answer": 1,
+"explain": "The post-sale code of conduct requires the corporate agent to forward any information received from the client regarding a claim or an incident that may give rise to a claim without delay, and in any event within three working days.",
+"why": [
+"Twenty four hours is not the prescribed outer limit.",
+"Correct - WITHOUT DELAY and in any event WITHIN THREE WORKING DAYS.",
+"Seven days is not prescribed for forwarding claim information.",
+"Fourteen days is the period for ACKNOWLEDGING A COMPLAINT, not for forwarding claim information."
+],
+"trick": "Claims move in THREE WORKING DAYS; complaints are acknowledged in FOURTEEN DAYS.",
+"takeaway": "POST-SALE: FORWARD claim information WITHIN THREE WORKING DAYS; ADVISE the client WITHOUT DELAY of the insurer's decision; ADVISE nomination / assignment / change of address / exercise of options; ensure PREMIUM REMITTANCE within time by ORAL AND WRITTEN NOTICE; ensure the client knows the EXPIRY DATE; renewal notices must WARN OF THE DUTY OF DISCLOSURE and require RECORD KEEPING; never DEMAND OR RECEIVE A SHARE OF PROCEEDS from a beneficiary.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q121",
+"ch": 18,
+"topic": "Post-sale conduct",
+"subtopic": "Complaint acknowledgement",
+"level": 4,
+"type": "numerical",
+"q": "A complaint must be acknowledged within how many days from receipt of correspondence, advising the member of staff dealing with it and the timetable?",
+"options": [
+"Seven days",
+"Ten days",
+"Fourteen days",
+"Thirty days"
+],
+"answer": 2,
+"explain": "The post-sale code of conduct requires the corporate agent to acknowledge a complaint within fourteen days from the receipt of correspondence, advise the member of staff who will be dealing with the complaint and the timetable for dealing with it. The Principal Officer's Do's likewise require grievances to be disposed of within 14 days.",
+"why": [
+"Seven days is not the prescribed period.",
+"Ten days is not the prescribed period.",
+"Correct - FOURTEEN DAYS from receipt of correspondence, advising the STAFF MEMBER handling it and the TIMETABLE.",
+"Thirty days is the period within which the decision on a complaint must be communicated to the complainant under the RBI Master Direction."
+],
+"trick": "FOURTEEN to acknowledge and to dispose; TWENTY to auto-escalate; THIRTY to communicate.",
+"takeaway": "COMPLAINTS: ACKNOWLEDGE WITHIN 14 DAYS with the handling staff member and timetable; ACCEPT complaints BY PHONE OR IN WRITING; deal with them at a SUITABLY SENIOR LEVEL; maintain a SYSTEM for RECORDING AND MONITORING; letters of instruction, policies and renewal documents must carry COMPLAINTS HANDLING PROCEDURES. The PRINCIPAL OFFICER shall ensure grievances are DISPOSED WITHIN 14 DAYS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q122",
+"ch": 18,
+"topic": "Corporate Agent Do's",
+"subtopic": "Reporting timelines",
+"level": 5,
+"type": "numerical",
+"q": "A corporate agent must inform the Authority of a new corporate agency arrangement within how many days of entering the agreement, and report a change in the Board of Directors within how many days?",
+"options": [
+"15 days and 15 days",
+"30 days and 30 days",
+"30 days and 60 days",
+"60 days and 90 days"
+],
+"answer": 1,
+"explain": "The Do's for Corporate Agents require informing the Authority regarding a new arrangement within 30 days of entering the corporate agency agreement (with prior approval of the Authority needed to terminate an arrangement), and reporting a change in the Board of Directors within 30 days of such change being executed.",
+"why": [
+"15 days is not prescribed for either requirement.",
+"Correct - BOTH are 30 DAYS: new arrangement within 30 days of the agreement, and Board changes within 30 days of execution.",
+"The Board change timeline is 30 days, not 60.",
+"Neither 60 nor 90 days applies to these two requirements."
+],
+"trick": "Both the NEW TIE-UP and the NEW BOARD get the same 30-DAY clock; ending a tie-up needs PRIOR APPROVAL.",
+"takeaway": "CORPORATE AGENT DO'S: inform Authority of a NEW ARRANGEMENT WITHIN 30 DAYS of the agreement; PRIOR APPROVAL of the Authority to TERMINATE an arrangement; report BOARD OF DIRECTORS changes WITHIN 30 DAYS of execution and seek approval for COMMON DIRECTORS; apply for RENEWAL OF COR WITHIN 90 DAYS of its expiry; seek PRIOR APPROVAL for a CHANGE OF NAME and for a CHANGE IN SHAREHOLDING EXCEEDING 25%.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q123",
+"ch": 18,
+"topic": "Corporate Agent Do's",
+"subtopic": "Exclusive corporate agents",
+"level": 5,
+"type": "direct",
+"q": "In the case of exclusive corporate agents, prior approval is required for a change in shareholding exceeding:",
+"options": [
+"10%",
+"15%",
+"25%",
+"51%"
+],
+"answer": 2,
+"explain": "For exclusive corporate agents the Do's require maintenance of net worth and paid-up capital as per the Corporate Agency Regulations, inclusion of the identification 'insurance intermediary' in the name, prior approval for change in shareholding exceeding 25%, maintenance of a PI Policy as per Reg. 19 and Schedule II, and submission of annual audited financials as per Reg. 31.",
+"why": [
+"10% is not the threshold prescribed.",
+"15% is not the threshold prescribed.",
+"Correct - PRIOR APPROVAL is needed for a change in SHAREHOLDING EXCEEDING 25%.",
+"51% is not the threshold prescribed."
+],
+"trick": "A QUARTER of the shareholding is the trigger - over 25% needs PRIOR APPROVAL.",
+"takeaway": "EXCLUSIVE CORPORATE AGENTS: maintain NET WORTH and PAID-UP CAPITAL per the Corporate Agency Regulations; include 'INSURANCE INTERMEDIARY' in the NAME; PRIOR APPROVAL for shareholding change EXCEEDING 25%; maintain PI POLICY per REG. 19 and SCHEDULE II; submit ANNUAL AUDITED FINANCIALS per REG. 31. Records are kept per REG. 30 and the Minimum Information Regulations; material disclosures per REG. 22.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q124",
+"ch": 18,
+"topic": "Corporate Agent Don'ts",
+"subtopic": "Commercial product cap",
+"level": 5,
+"type": "numerical",
+"q": "Corporate Agents should not procure a general insurance commercial product for a sum insured exceeding:",
+"options": [
+"One crore rupees",
+"Two crore rupees",
+"Five crore rupees",
+"Ten crore rupees"
+],
+"answer": 2,
+"explain": "The Don'ts for Corporate Agents state that Corporate Agents should not procure general insurance commercial product for sum insured exceeding five crore rupees.",
+"why": [
+"One crore is not the cap prescribed.",
+"Two crore is not the cap prescribed.",
+"Correct - the cap is a SUM INSURED of FIVE CRORE RUPEES for general insurance COMMERCIAL products.",
+"Ten crore exceeds the prescribed cap."
+],
+"trick": "FIVE CRORE is the ceiling for a COMMERCIAL general insurance risk through a corporate agent.",
+"takeaway": "CORPORATE AGENT DON'TS: no FORCED SELLING with the primary product; no MULTI-LEVEL MARKETING or referral practices barred by the Insurance Act / Corporate Agency Regulations; no PAYOUTS from insurance partners beyond the COMMISSION REGULATIONS; no solicitation through an employee NOT CERTIFIED by the Authority as a SPECIFIED PERSON; no MERGER / ACQUISITION / AMALGAMATION without PRIOR APPROVAL; GENERAL INSURANCE COMMERCIAL PRODUCT SUM INSURED must NOT EXCEED RS. 5 CRORE; no SIGNING FEE or other charges except as permitted; no promise to distribute ONLY ONE insurer's products.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q125",
+"ch": 18,
+"topic": "Corporate Agent Don'ts",
+"subtopic": "Premium remittance",
+"level": 4,
+"type": "direct",
+"q": "While forwarding the premium received from prospects, the corporate agent must comply with which provision and keep sufficient evidence of compliance?",
+"options": [
+"Section 45 of the Insurance Act, 1938",
+"Section 64VB of the Insurance Act, 1938",
+"Reg. 30 of the Corporate Agency Regulations",
+"Reg. 22 on material disclosures"
+],
+"answer": 1,
+"explain": "The Do's for Corporate Agents state that while forwarding the premium received from the prospects, the corporate agent must comply with Section 64VB of the Insurance Act, 1938 and keep sufficient evidence for complying with the same.",
+"why": [
+"Section 45 is not the provision cited in this unit.",
+"Correct - SECTION 64VB of the INSURANCE ACT, 1938, with SUFFICIENT EVIDENCE of compliance kept.",
+"Reg. 30 of the Corporate Agency Regulations deals with keeping records for inspection and investigation.",
+"Reg. 22 deals with material disclosures to be submitted by the Principal Officer."
+],
+"trick": "64VB = no risk without premium - and the agent must be able to PROVE compliance.",
+"takeaway": "PREMIUM FORWARDING: comply with SECTION 64VB of the INSURANCE ACT, 1938 and keep SUFFICIENT EVIDENCE. After remitting fees through NEFT/RTGS/IMPS, the corporate agent must SUBMIT REMITTANCE PARTICULARS THROUGH THE CORPORATE AGENCY PORTAL. Portal LOGIN ID and PASSWORD must NEVER be disclosed to any entity - insurer, consultant or otherwise.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q126",
+"ch": 18,
+"topic": "Principal Officer",
+"subtopic": "Exclusivity",
+"level": 4,
+"type": "statement",
+"q": "Which statement about the Principal Officer (PO) of a Corporate Agent is correct?",
+"options": [
+"Two or more persons may be designated as PO to share the workload",
+"Not more than one person should be designated as PO, and the PO shall be appointed in an exclusive capacity to supervise insurance activities",
+"The PO may also act as an individual agent of another insurer",
+"The PO may receive non-cash incentives from the insurer"
+],
+"answer": 1,
+"explain": "The Don'ts state that not more than one person should be designated as a PO of a Corporate Agent and the PO shall be appointed in an exclusive capacity to supervise insurance activities. Any promoter / director / principal officer shall not hold appointment or registration as an individual agent or in any other mode of insurance distribution, to avoid conflict of interest, and the PO shall not receive incentives, cash or non-cash, from the insurer.",
+"why": [
+"Only ONE person may be designated as PO.",
+"Correct - NOT MORE THAN ONE PO, appointed in an EXCLUSIVE CAPACITY to supervise insurance activities.",
+"A promoter / director / principal officer must not hold an individual agency or any other mode of insurance distribution, to avoid conflict of interest.",
+"The PO must NOT receive incentives, whether cash or non-cash, from the insurer."
+],
+"trick": "ONE PO, EXCLUSIVE, NO incentives, NO other agency.",
+"takeaway": "PRINCIPAL OFFICER: NOT MORE THAN ONE per Corporate Agent, in an EXCLUSIVE CAPACITY to supervise insurance activities; must be TRAINED, SKILLED and KNOWLEDGEABLE; files applications for REMOVAL or ADDITION of SPECIFIED PERSONS and AUTHORIZED VERIFIERS; submits MATERIAL DISCLOSURES (REG. 22) and returns; at the END OF EACH FINANCIAL YEAR submits a CERTIFICATE confirming compliance with all provisions; acts as SINGLE POINT OF CONTACT for INSPECTION; ensures grievances are disposed WITHIN 14 DAYS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q127",
+"ch": 18,
+"topic": "Principal Officer",
+"subtopic": "Annual certificate",
+"level": 4,
+"type": "direct",
+"q": "At the end of each financial year, the Principal Officer shall submit to the Authority:",
+"options": [
+"A certificate confirming that the corporate agent has complied with all the provisions of the regulations",
+"The audited financial statements of all specified persons",
+"A list of all leads generated during the year",
+"The renewal applications of all specified persons"
+],
+"answer": 0,
+"explain": "The Do's for the Principal Officer require him to submit to the Authority, at the end of each financial year, a certificate confirming that the corporate agent has complied with all the provisions of the regulations.",
+"why": [
+"Correct - an ANNUAL CERTIFICATE of COMPLIANCE with ALL THE PROVISIONS of the regulations.",
+"Annual audited financials (Reg. 31) relate to exclusive corporate agents, not to each specified person.",
+"No such list of leads is prescribed to the Authority.",
+"SP renewal is handled through the portal and the CVE chain, not through an annual bundle to the Authority."
+],
+"trick": "Each financial year the PO signs off: WE COMPLIED WITH EVERYTHING.",
+"takeaway": "PO DO'S: EXCLUSIVE appointment; file for REMOVAL/ADDITION of SPs and AUTHORIZED VERIFIERS; ensure CODE OF CONDUCT compliance; submit MATERIAL DISCLOSURES (REG. 22) and returns in a TIME BOUND manner; submit an ANNUAL COMPLIANCE CERTIFICATE at the END OF EACH FINANCIAL YEAR; ensure COMPLIANCES DUE FROM SPs; be the SINGLE POINT OF CONTACT for INSPECTION; CHECK ALL SP COMPLIANCES; dispose grievances WITHIN 14 DAYS. PO DON'TS include NOT HIDING OR OMITTING information during OFF-SITE or ON-SITE MONITORING.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q128",
+"ch": 18,
+"topic": "Distribution tie-ups",
+"subtopic": "JV partners",
+"level": 3,
+"type": "match",
+"q": "The Bank distributes mutual funds, credit cards and demat account services respectively through partnerships with:",
+"options": [
+"SBI Life, SBI General and SBICAP Securities Limited",
+"SBI Funds Management Limited, SBI Cards & Payment Services Limited and SBICAP Securities Limited",
+"SBI Cards & Payment Services Limited, SBI Funds Management Limited and SBI General",
+"SBI Mutual Fund, SBI Life and PFRDA"
+],
+"answer": 1,
+"explain": "The Bank is the Corporate Agent of SBI Life Insurance Company Ltd and SBI General Insurance Company Ltd for marketing insurance products, and has partnered with SBI Funds Management Limited, SBI Cards & Payment Services Limited and SBICAP Securities Limited to distribute mutual fund products, credit cards and demat account services respectively. It also holds a PFRDA licence for distribution of the National Pension System (NPS).",
+"why": [
+"SBI Life and SBI General are the INSURANCE principals for which the Bank is Corporate Agent.",
+"Correct - SBI FUNDS MANAGEMENT LTD (mutual funds), SBI CARDS & PAYMENT SERVICES LTD (credit cards), SBICAP SECURITIES LTD (demat).",
+"The first two are swapped.",
+"PFRDA is the regulator that licensed the Bank for NPS distribution; it is not a distribution partner for demat."
+],
+"trick": "FUNDS -> funds, CARDS -> cards, SECURITIES -> demat. The name tells you the product.",
+"takeaway": "BANK AS DISTRIBUTOR: CORPORATE AGENT of SBI LIFE INSURANCE CO. LTD and SBI GENERAL INSURANCE CO. LTD; partnered with SBI FUNDS MANAGEMENT LTD (MUTUAL FUNDS), SBI CARDS & PAYMENT SERVICES LTD (CREDIT CARDS) and SBICAP SECURITIES LTD (DEMAT ACCOUNTS); holds a PFRDA LICENCE for the NATIONAL PENSION SYSTEM (NPS).",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q129",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Framework basics",
+"level": 3,
+"type": "direct",
+"q": "The ASAF Standard Operating Procedure incorporates regulatory guidelines issued up to which date, and is reviewed how often?",
+"options": [
+"Up to 31.03.2024, reviewed every three years or on any change / modification in instructions or processes",
+"Up to 31.03.2023, reviewed every year",
+"Up to 02.04.2024, reviewed every five years",
+"Up to 19.08.2024, reviewed every two years"
+],
+"answer": 0,
+"explain": "All regulatory guidelines / instructions issued up to 31.03.2024 by the Bank / Regulatory Authority have been incorporated in the SOP, and it will be reviewed after every three years or whenever there is a change / modification in the instructions / processes.",
+"why": [
+"Correct - guidelines up to 31.03.2024, reviewed EVERY THREE YEARS or on ANY CHANGE / MODIFICATION in instructions or processes.",
+"The cut-off is 31.03.2024 and the review cycle is three years, not annual.",
+"02.04.2024 is the date of the CVE Master referred to for sending completed proposal forms.",
+"19.08.2024 is the date of the SOP on the SBIMF Mitra Integration Journey."
+],
+"trick": "ASAF SOP: cut-off 31.03.2024, review every THREE YEARS - the same three-year rhythm as licence renewal.",
+"takeaway": "ASAF = ASSESSMENT OF SUITABILITY AND APPROPRIATENESS FRAMEWORK, MANDATORY BEFORE the sale of any third-party product (SBI LIFE, SBIMF, SBI GENERAL); SOP incorporates guidelines up to 31.03.2024 and is REVIEWED EVERY THREE YEARS or on any change in instructions / processes.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q130",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Who performs ASAF",
+"level": 4,
+"type": "match",
+"q": "Who performs the ASAF exercise for SBI Life individual products, SBI General individual products, Group Insurance products and mutual fund products respectively?",
+"options": [
+"SP, CIF, ACE, any Teller",
+"CIF, SP, any Teller, ACE",
+"ACE, any Teller, CIF, SP",
+"Any Teller, ACE, SP, CIF"
+],
+"answer": 1,
+"explain": "The table gives: SBI Life Insurance (Individual Products) - CIF; SBI General Insurance (Individual Products) - SP; Group Insurance Products - Any Teller; SBI-MF & Other Mutual Fund Products - ACE. Where no ACE is present at the branch, the ASAF process may be completed by any Teller, but SEBI regulations define such transactions as 'Execution only' mode.",
+"why": [
+"CIF and SP are swapped, and so are ACE and Teller.",
+"Correct - SBI LIFE individual = CIF; SBI GENERAL individual = SP; GROUP insurance = ANY TELLER; MUTUAL FUNDS = ACE.",
+"This ordering does not match the table.",
+"This ordering does not match the table."
+],
+"trick": "LIFE -> CIF, GENERAL -> SP, GROUP -> any TELLER, FUNDS -> ACE (AMFI Certified Employee).",
+"takeaway": "ASAF PERFORMERS: SBI LIFE (INDIVIDUAL) -> CIF; SBI GENERAL (INDIVIDUAL) -> SP; GROUP INSURANCE -> ANY TELLER; SBI-MF and OTHER MUTUAL FUNDS -> ACE. Where no ACE is present, ANY TELLER may complete ASAF, but SEBI treats such transactions as 'EXECUTION ONLY' mode.",
+"src": "pp. 272-302",
+"retest": {
+"q": "When a Teller completes the ASAF for a mutual fund because no ACE is present at the branch, SEBI regulations define the transaction as:",
+"options": [
+"A non-execution mode transaction",
+"A transaction under 'Execution only' mode",
+"An advisory transaction attracting advisory fees",
+"An unauthorised transaction"
+],
+"answer": 1,
+"explain": "The footnote states that where an ACE is not present at the branch the ASAF process can be completed by any Teller, however SEBI regulations define such transactions as transactions under 'Execution only' mode."
+}
+},
+{
+"id": "c18-q131",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Formats and lists",
+"level": 4,
+"type": "match",
+"q": "Which format is used for the sale of pure term and pure risk insurance products with no investment or growth component?",
+"options": [
+"Annexure-1A, the full Customer Declaration",
+"Annexure-1B, the score sheet and risk grade compilation",
+"Annexure-2, the Simplified ASAF",
+"List-B, the mutual fund risk grading"
+],
+"answer": 2,
+"explain": "The format table shows Annexure-1A for SBI Life Insurance Products (List-A) and SBI-MF & other mutual fund products (List-B), and Annexure-2 (Simplified ASAF) for Pure Term and Pure Risk Insurance Products with no investment or growth component (List-C). Annexure-2 is the Simplified ASAF customer declaration along with the CIF/SP/Teller declaration.",
+"why": [
+"Annexure-1A is the Customer Declaration used for List-A and List-B products.",
+"Annexure-1B is the score sheet, risk grade compilation and recommended policy with term and premium, along with the CIF/ACE/Teller declaration.",
+"Correct - ANNEXURE-2, the SIMPLIFIED ASAF, is used for LIST-C pure term and pure risk products.",
+"List-B is the risk grading list of SBI-MF and other mutual fund products, not a format."
+],
+"trick": "Simple product, SIMPLE form: pure risk = LIST C = ANNEXURE-2 SIMPLIFIED ASAF.",
+"takeaway": "ASAF FORMATS: LIST-A (SBI LIFE products) and LIST-B (SBI-MF & other MF products) -> ANNEXURE-1A; LIST-C (PURE TERM and PURE RISK, no investment or growth component) -> ANNEXURE-2 SIMPLIFIED ASAF. ANNEXURE-1B is the SCORE SHEET, RISK GRADE COMPILATION and RECOMMENDED POLICY with TERM and PREMIUM, plus the CIF/ACE/TELLER declaration. Signed CUSTOMER DECLARATION (Annexure-1A for Lists A & B, Annexure-2 for List C) must be obtained BEFORE initiating the ASAF process.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q132",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "List-C contents",
+"level": 4,
+"type": "direct",
+"q": "In List-C (products eligible for Simplified ASAF), the entry against SBI General Insurance is:",
+"options": [
+"Only health insurance products",
+"Only motor insurance products",
+"All products",
+"Only Arogya Sanjeevani and Arogya Supreme"
+],
+"answer": 2,
+"explain": "List-C, covering pure term and pure risk insurance products with no investment or growth component, shows 'All products' against SBI General Insurance, and seven named SBI Life products - eShield Next, Smart Shield, Saral Jeevan Bima, Sampoorn Cancer Suraksha, Arogya Shield, Grameen Bima and Rin Raksha (Group Product).",
+"why": [
+"List-C is not confined to health products for SBI General.",
+"List-C is not confined to motor products for SBI General.",
+"Correct - for SBI GENERAL INSURANCE, ALL PRODUCTS fall in List-C for Simplified ASAF.",
+"Arogya Sanjeevani and Arogya Supreme are among the SBI General products on the YONO redirection journey, not a List-C restriction."
+],
+"trick": "SBI GENERAL = ALL products in List C; SBI LIFE = only SEVEN named products.",
+"takeaway": "LIST-C (SIMPLIFIED ASAF): SBI GENERAL INSURANCE - ALL PRODUCTS. SBI LIFE - (1) eSHIELD NEXT, (2) SMART SHIELD, (3) SARAL JEEVAN BIMA, (4) SAMPOORN CANCER SURAKSHA, (5) AROGYA SHIELD, (6) GRAMEEN BIMA, (7) RIN RAKSHA (GROUP PRODUCT).",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q133",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Process flow",
+"level": 4,
+"type": "sequence",
+"q": "In the step by step ASAF process, who provides the lead to the CIF / SP / ACE at the branch?",
+"options": [
+"The Single Window Operator or Official of the Branch whom the customer meets",
+"The Circle Complaint Resolution Centre",
+"The Internal Ombudsman",
+"The CVE Team at LHO"
+],
+"answer": 0,
+"explain": "Step 1 is that the customer expresses interest in Life / General Insurance or mutual fund products and meets any Single Window Operator (SWO) or Official of the Branch; Step 2 is that the SWO / Officials provide the lead to the CIF/SP/ACE at the branch for individual policies, while any teller can perform the ASAF for group policies.",
+"why": [
+"Correct - the SINGLE WINDOW OPERATOR (SWO) or BRANCH OFFICIAL passes the lead to the CIF/SP/ACE.",
+"The CCRC at LHO deals with customer complaints, not lead passing.",
+"The Internal Ombudsman decides escalated complaints.",
+"The CVE Team at LHO handles enrolment and licensing, not branch leads."
+],
+"trick": "Customer meets the SWO -> SWO hands the lead to CIF/SP/ACE -> ASAF -> proposal.",
+"takeaway": "ASAF PROCESS: (1) customer meets any SWO / BRANCH OFFICIAL; (2) lead passed to CIF/SP/ACE (ANY TELLER for GROUP policies); (3) inputs taken in ANNEXURE-1A / ANNEXURE-2 and the customer's DECLARATION, information VALIDATED against CBS, extra information validated by PROOF; (4) SCORING SHEET completed to arrive at RISK SCORE, RISK APPETITE and ELIGIBLE PRODUCTS (ANNEXURE-1B) with signature; (5) FEATURES EXPLAINED; (6) PROPOSAL FORM with SELF-ATTESTED KYC, verified against CBS; (7) records kept for CONTROLLERS / AUDITORS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q134",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Digital submissions",
+"level": 4,
+"type": "statement",
+"q": "Where an application is submitted digitally, what is the branch's obligation?",
+"options": [
+"It must still post the physical proposal form to SBI Life / SBI General / Mutual Fund office",
+"It need not send any document, but must keep proper record of ASAF and all its annexures for verification by the Internal Auditor (RFIA)",
+"It must email the annexures to the Internal Ombudsman",
+"It must upload the annexures on the IRDAI portal"
+],
+"answer": 1,
+"explain": "The CIF/SP/ACE sends the completed proposal form to SBI Life / SBI General / Mutual Fund office as per the CVE Master dated 02.04.2024, but the branch need not send any document in case of applications submitted digitally; however, the branch must keep proper record of ASAF and all its annexures for verification by the Internal Auditor (RFIA).",
+"why": [
+"For digitally submitted applications no document needs to be sent.",
+"Correct - NO DOCUMENT need be sent, but PROPER RECORD of ASAF and ALL ANNEXURES must be kept for RFIA verification.",
+"The Internal Ombudsman deals with escalated complaints, not ASAF records.",
+"The IRDAI portal is used for the SP/CIF checklist by CVE at CC, not for ASAF annexures."
+],
+"trick": "Digital = nothing to post, but everything to KEEP for the RFIA auditor.",
+"takeaway": "ASAF RECORDS: completed proposal forms go to SBI LIFE / SBI GENERAL / MUTUAL FUND office as per the CVE MASTER dated 02.04.2024; for DIGITAL submissions NO DOCUMENT is sent but the branch KEEPS ASAF and ALL ANNEXURES for the INTERNAL AUDITOR (RFIA). Clarifications: cve.life@sbi.co.in, cve.general@sbi.co.in, cve.mf@sbi.co.in, po.cvebu@sbi.co.in; CVE contact 022-6824-7532.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q135",
+"ch": 18,
+"topic": "ASAF",
+"subtopic": "Mitra risk profiling",
+"level": 4,
+"type": "numerical",
+"q": "Under the modified ASAF process for the Mitra initiated journey, risk profiling is to be done:",
+"options": [
+"Before every single transaction",
+"Once a year, or any time the customer's risk attributes change as per self-declaration",
+"Once in three years",
+"Only when the customer invests more than Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "The salient features of the new risk profiling process are: a fully digital journey completed on the Mitra app and digitally verified by the customer through App code; risk profiling to be done once a year or any time when the customer's risk attributes change as per their self-declaration; more exhaustive inflow of customer attributes giving a more precise risk rating; and digital record retention and retrieval. ASAF validity is 1 year.",
+"why": [
+"The whole point of the change is to avoid repetitive profiling for each transaction.",
+"Correct - ONCE A YEAR, or whenever the customer's RISK ATTRIBUTES CHANGE as per SELF-DECLARATION.",
+"Three years is the ASAF SOP review cycle, not the risk profiling cycle.",
+"No such monetary trigger is prescribed."
+],
+"trick": "ASAF validity = ONE YEAR, so profiling is ANNUAL, not per transaction.",
+"takeaway": "MITRA RISK PROFILING: FULLY DIGITAL on the MITRA APP, verified by the customer via APP CODE; done ONCE A YEAR or on any CHANGE IN RISK ATTRIBUTES by SELF-DECLARATION; MORE EXHAUSTIVE attributes for a MORE PRECISE RISK RATING; DIGITAL RECORD RETENTION AND RETRIEVAL. ASAF VALIDITY = 1 YEAR, with details PREFETCHED on later transactions (customer may still modify responses). The Mitra-initiated YONO Branch portal journey was launched by circular dated 28 AUGUST 2024.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q136",
+"ch": 18,
+"topic": "Abnormal growth SOP",
+"subtopic": "Definition",
+"level": 5,
+"type": "numerical",
+"q": "Which of the following is an instance of 'abnormal growth' in cross-selling income?",
+"options": [
+"More than 50% growth in commission income in a quarter over the previous quarter",
+"More than 100% growth in commission income in a quarter over the previous quarter",
+"More than 100% achievement of budgeted commission income growth during the quarter",
+"Business spread evenly across all branches of an RBO"
+],
+"answer": 1,
+"explain": "Abnormal growth is defined as (a) more than 100% growth in commission income in a quarter over the previous quarter, (b) more than 150% achievement of budgeted commission income growth during the quarter, and (c) a large share of business contribution in an RBO being confined to only a few branches against the past trend of business mobilized by such branches.",
+"why": [
+"50% growth is not the definition; 50% relates to surpassing the allocated budget in the shortlisting rule.",
+"Correct - MORE THAN 100% GROWTH in commission income in a quarter OVER THE PREVIOUS QUARTER.",
+"The budget-based limb is MORE THAN 150% achievement of budgeted commission income growth, not 100%.",
+"Abnormality arises where business is CONFINED TO A FEW BRANCHES, not where it is spread evenly."
+],
+"trick": "Abnormal = DOUBLE the last quarter (100% growth), or ONE AND A HALF TIMES the budget (150%), or business bunched in a FEW BRANCHES.",
+"takeaway": "ABNORMAL GROWTH in CROSS-SELLING INCOME: (a) MORE THAN 100% GROWTH in commission income in a quarter over the PREVIOUS QUARTER; (b) MORE THAN 150% ACHIEVEMENT of BUDGETED commission income growth in the quarter; (c) LARGE SHARE of RBO business CONFINED TO A FEW BRANCHES against past trend. Purpose: arrest MIS-SELLING, build NEED-BASED SELLING, and comply with RBI IRAR-2023 OBSERVATIONS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q137",
+"ch": 18,
+"topic": "Abnormal growth SOP",
+"subtopic": "Shortlisting threshold",
+"level": 5,
+"type": "numerical",
+"q": "Each Region shortlists branches where growth in cross-selling income is 100% or more, or where the branch has surpassed the allocated budget by:",
+"options": [
+"25% or more during the quarter",
+"50% or more during the quarter",
+"100% or more during the quarter",
+"150% or more during the quarter"
+],
+"answer": 1,
+"explain": "Each Region will shortlist the branches where growth in Cross-selling income is 100% or more or the Branch has surpassed the allocated budget by 50% or more during the quarter, with the help of the Cross-Selling Dashboard in SBI Times.",
+"why": [
+"25% is not the shortlisting threshold.",
+"Correct - growth of 100% OR MORE, or surpassing the ALLOCATED BUDGET BY 50% OR MORE during the quarter.",
+"100% is the growth limb, not the budget limb.",
+"150% relates to the definition of abnormal growth by budgeted commission income achievement."
+],
+"trick": "Shortlist at 100% GROWTH or 50% OVER BUDGET - using the CROSS-SELLING DASHBOARD in SBI TIMES.",
+"takeaway": "SHORTLISTING: REGION picks branches with CROSS-SELLING INCOME GROWTH of 100% OR MORE, or that SURPASSED THE ALLOCATED BUDGET BY 50% OR MORE in the quarter, using the CROSS-SELLING DASHBOARD in SBI TIMES. Review format is ANNEXURE 'A'.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q138",
+"ch": 18,
+"topic": "Abnormal growth SOP",
+"subtopic": "Review chain",
+"level": 5,
+"type": "sequence",
+"q": "The review of sudden growth in cross-selling income is done by whom, within what time, and put up to whom?",
+"options": [
+"By CM (DVAS) of the Region within 15 days from the end of the quarter, put up to the Regional Manager",
+"By AGM (DVAS) within 30 days from the end of the quarter, put up to DGM (B&O)",
+"By AGM / CM (CVE) within 60 days, put up to the CMC",
+"By the Branch Manager within 15 days, put up to the Region"
+],
+"answer": 0,
+"explain": "Review is to be done by CM (DVAS) of the Region concerned within 15 days from the end of the quarter and put up to the Regional Manager. The review reports of all regions in a module are then consolidated by AGM (DVAS) and put up to DGM (B&O); the consolidated report of all AOs in the Circle is put up to the CMC by AGM / CM (CVE).",
+"why": [
+"Correct - CM (DVAS) of the Region reviews WITHIN 15 DAYS of quarter-end and puts it up to the REGIONAL MANAGER.",
+"AGM (DVAS) consolidates the module's reports for DGM (B&O), but the 30-day timeline is not prescribed for that step.",
+"AGM / CM (CVE) puts the Circle-level consolidated report to the CMC; the 60-day limit is for sharing the CMC-approved report with CVE at Corporate Centre.",
+"The Branch Manager has no review role in this SOP."
+],
+"trick": "Ladder: CM (DVAS) in 15 DAYS -> REGIONAL MANAGER -> AGM (DVAS) -> DGM (B&O) -> AGM/CM (CVE) -> CMC -> CVE at CC in 60 DAYS.",
+"takeaway": "ABNORMAL GROWTH REVIEW CHAIN: CM (DVAS) of the Region reviews WITHIN 15 DAYS of quarter-end -> REGIONAL MANAGER; module reports consolidated by AGM (DVAS) -> DGM (B&O); Circle-wide consolidation by AGM / CM (CVE) -> CMC; lapses attract action by the CONTROLLING AUTHORITY per the Bank's norms; the CMC-APPROVED REPORT with action taken is shared with CVE at CORPORATE CENTRE QUARTERLY, WITHIN 60 DAYS from the end of the quarter.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q139",
+"ch": 18,
+"topic": "Record retention",
+"subtopic": "Ten year rule",
+"level": 5,
+"type": "numerical",
+"q": "KYC records of clients, signed proposal forms, the register of clients, policy details, complaint details and CIF/SP details must be maintained by the sourcing branch / unit for a minimum period of:",
+"options": [
+"5 years from the date of last transaction",
+"8 years from the date of expiry of the policy",
+"10 years from the date of last transaction on the records, or from the date of expiry of the policy, whichever is later",
+"3 years from the date of the ASAF assessment"
+],
+"answer": 2,
+"explain": "All records relating to KYC records of the client, copy of the proposal form signed by the client, the register containing the list of clients, details of policy, details of complaints received from customers and details of Specified Persons (CIFs/SPs) must be maintained by the sourcing Branch / Unit for a minimum period of 10 years - from the date of the last transaction on the respective records, or from the date of expiry of the policy, whichever is later.",
+"why": [
+"The minimum period is 10 years, not 5.",
+"The period is 10 years, and the start date is the later of last transaction or policy expiry.",
+"Correct - MINIMUM 10 YEARS, from the DATE OF LAST TRANSACTION on the records OR the DATE OF EXPIRY OF THE POLICY, WHICHEVER IS LATER.",
+"Three years is the ASAF SOP review cycle and the licence renewal cycle, not a retention period."
+],
+"trick": "TEN years, counted from the LATER of last transaction and policy expiry.",
+"takeaway": "RECORD RETENTION: KYC RECORDS, SIGNED PROPOSAL FORM COPY, REGISTER OF CLIENTS, POLICY DETAILS, COMPLAINT DETAILS and CIF/SP DETAILS kept by the SOURCING BRANCH/UNIT for a MINIMUM OF 10 YEARS from the DATE OF LAST TRANSACTION or the DATE OF POLICY EXPIRY, WHICHEVER IS LATER.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q140",
+"ch": 18,
+"topic": "Complaint redressal",
+"subtopic": "CCRC",
+"level": 4,
+"type": "direct",
+"q": "Complaints relating to third-party products are dealt with by which body, established where, and under what concept?",
+"options": [
+"The Circle Complaint Resolution Centre (CCRC) established at LHOs, under the maker and checker concept",
+"The Circle Level Committee established at Regional Business Offices, under the single-officer concept",
+"The Internal Ombudsman established at Corporate Centre, under the maker and checker concept",
+"CEED established at LHOs, under the four-eyes concept"
+],
+"answer": 0,
+"explain": "Complaints will be dealt with by the Circle Complaint Resolution Centre (CCRC) established at LHOs under the maker and checker concept, with the help of branches / JVs, as per the SOP dated 17.02.2020. CCRC examines the complaint and, if it prima facie requires further investigation, refers it to the Controller of the Branch.",
+"why": [
+"Correct - the CCRC at LHOs, under the MAKER AND CHECKER concept, with the help of branches / JVs.",
+"The Circle Level Committee scrutinises MIS-SELLING complaints; it is not the primary handling body and is not at RBOs in this description.",
+"The Internal Ombudsman receives escalated complaints; it does not handle them at first instance.",
+"CEED is approached only for CHALLENGING the Internal Ombudsman's decision."
+],
+"trick": "CCRC at LHO handles; CLC scrutinises MIS-SELLING; IO decides escalations; CEED is for CHALLENGING the IO.",
+"takeaway": "COMPLAINT REDRESSAL: CCRC at LHOs under MAKER AND CHECKER, with branches/JVs, per SOP dated 17.02.2020; CCRC refers complaints needing investigation to the CONTROLLER OF THE BRANCH; ALL MIS-SELLING complaints go to the CIRCLE LEVEL COMMITTEE, whose decision CCRC marks as 'ACCEPTED OR REJECTED'; all mis-selling complaints with the CLC decision are escalated MANUALLY to the INTERNAL OMBUDSMAN until auto-escalation is built in CRM.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q141",
+"ch": 18,
+"topic": "Complaint redressal",
+"subtopic": "Internal Ombudsman timelines",
+"level": 5,
+"type": "numerical",
+"q": "Under RBI Master Direction - RBI (IO for RE), 2023, complaints that are partly or wholly rejected are auto-escalated to the Internal Ombudsman within how many days of receipt, and the decision communicated to the complainant within how many days?",
+"options": [
+"15 days and 30 days",
+"20 days and 30 days",
+"20 days and 45 days",
+"30 days and 60 days"
+],
+"answer": 1,
+"explain": "As per RBI Master Direction - RBI (IO for RE), 2023, complaints that are partly or wholly rejected are auto-escalated to the Internal Ombudsman within 20 days of receipt for a final decision, and it must be ensured that it is communicated to the complainant within a period of 30 days from the date of receipt of the complaint by the regulated entity.",
+"why": [
+"The escalation window is 20 days, not 15.",
+"Correct - AUTO-ESCALATION within 20 DAYS of receipt, and COMMUNICATION to the complainant within 30 DAYS of receipt by the regulated entity.",
+"The communication window is 30 days, not 45.",
+"Neither 30 nor 60 days matches the escalation and communication windows."
+],
+"trick": "20 IN, 30 OUT: escalate to the IO in 20 days, answer the customer in 30.",
+"takeaway": "IO TIMELINES (RBI MASTER DIRECTION - RBI (IO for RE), 2023): PARTLY OR WHOLLY REJECTED complaints AUTO-ESCALATE to the INTERNAL OMBUDSMAN WITHIN 20 DAYS of receipt for a FINAL DECISION; the decision must be COMMUNICATED TO THE COMPLAINANT WITHIN 30 DAYS from the date of receipt by the regulated entity. The IO submits his decision to CCRC; CCRC advises the CIRCLE LEVEL COMMITTEE; the CLC either directs controllers to act on the IO decision or takes it up with CEED to CHALLENGE it, per circular dated 28.06.2024.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q142",
+"ch": 18,
+"topic": "JV service portals",
+"subtopic": "Portal names",
+"level": 3,
+"type": "match",
+"q": "The customer service portals of SBI Life, SBI General and SBI Mutual Fund are respectively:",
+"options": [
+"Nivaran, Parivartan and Mitra",
+"Parivartan, Nivaran and Mitra",
+"Mitra, Parivartan and Nivaran",
+"Parivartan, Mitra and Nivaran"
+],
+"answer": 1,
+"explain": "The JV portals accessible through SBI TIMES are Parivartan for SBI Life, Nivaran for SBI General and Mitra for SBIMF. In Parivartan, Specified Persons (CIFs) / Branch Managers can lodge service requests and complaints on a real time basis and view the resolution status.",
+"why": [
+"Parivartan and Nivaran are swapped.",
+"Correct - PARIVARTAN = SBI LIFE, NIVARAN = SBI GENERAL, MITRA = SBIMF.",
+"Mitra is the SBIMF platform, not SBI Life's.",
+"Mitra and Nivaran are misassigned here."
+],
+"trick": "LIFE changes - PARIVARTAN; GENERAL redresses - NIVARAN; FUNDS have a friend - MITRA.",
+"takeaway": "JV SERVICE PORTALS via SBITIMES > My Workplace > Department 1 > CUSTOMER VALUE ENHANCEMENT BUSINESS UNIT > Service Portal: PARIVARTAN (SBI LIFE), NIVARAN (SBI GENERAL), MITRA (SBIMF). Registration of the complaint in CRM remains MANDATORY; the JV portal entry is ADDITIONAL where the service complaint/enquiry is to be resolved at the JV end.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q143",
+"ch": 18,
+"topic": "JV service portals",
+"subtopic": "Nivaran reporting",
+"level": 4,
+"type": "direct",
+"q": "For overall monitoring of service requests lodged on SBI General's 'Nivaran' portal, reports for Controllers are available:",
+"options": [
+"Only Circle-wise",
+"Circle / Network / Module / Branch-wise, showing service requests raised, closed and in progress",
+"Only on a quarterly basis from Corporate Centre",
+"Only through the CRM application"
+],
+"answer": 1,
+"explain": "Service requests lodged on Nivaran are available to SBI General on a real time basis and the SBI General team updates the status of each request; for overall monitoring, reports for Controllers are available Circle / Network / Module / Branch-wise, viz. service requests raised, closed and in progress.",
+"why": [
+"The reports are available at four levels, not only Circle-wise.",
+"Correct - CIRCLE / NETWORK / MODULE / BRANCH-WISE reports showing requests RAISED, CLOSED and IN PROGRESS.",
+"The reports are available to Controllers directly, not only quarterly from CC.",
+"Nivaran is accessed through SBI Times; CRM registration is a separate mandatory step."
+],
+"trick": "Nivaran reports run down the whole chain: CIRCLE -> NETWORK -> MODULE -> BRANCH, in three states: RAISED, CLOSED, IN PROGRESS.",
+"takeaway": "NIVARAN (SBI GENERAL): accessed through SBI TIMES at all branches; SPs / staff lodge SERVICE REQUESTS, visible to SBI General in REAL TIME, with status updated by SBI General; CONTROLLERS get CIRCLE / NETWORK / MODULE / BRANCH-WISE reports of requests RAISED, CLOSED and IN PROGRESS. PARIVARTAN (SBI LIFE) lets CIFs / BRANCH MANAGERS lodge SERVICE REQUESTS AND COMPLAINTS in real time and VIEW RESOLUTION STATUS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q144",
+"ch": 18,
+"topic": "YONO",
+"subtopic": "Launch and scale",
+"level": 4,
+"type": "numerical",
+"q": "The YONO App and portal were launched for the public on which date, and the Financial Superstore offers how many products and services across how many State Bank Group companies?",
+"options": [
+"24th November 2017; 30+ products and 40+ services across 5 group companies",
+"1st November 2023; 40+ products and 30+ services across 5 group companies",
+"24th November 2017; 40+ products and 30+ services across 6 group companies",
+"28th August 2024; 30+ products and 40+ services across 4 group companies"
+],
+"answer": 0,
+"explain": "YONO (You Only Need One) is a digital initiative of the bank available as an omni channel application; the YONO App (iOS and Android) and portal were launched for the public on 24th November 2017. On the Financial Superstore, customers have 24x7 access to 30+ products and 40+ services across 5 State Bank Group companies - SBICPSPL, SBI Life, SBI General, SBI Mutual Fund and SBICAP Securities Ltd.",
+"why": [
+"Correct - launched 24 NOVEMBER 2017; 30+ PRODUCTS and 40+ SERVICES across 5 GROUP COMPANIES, accessible 24x7.",
+"1 November 2023 is the launch date of the SBI Credit Card e2e Apply and instant issuance journey on YONO App.",
+"The counts are 30+ products and 40+ services across 5 companies.",
+"28 August 2024 is the circular date for the Mitra initiated YONO Branch portal journey."
+],
+"trick": "YONO = YOU ONLY NEED ONE, launched 24.11.2017; 30+ products, 40+ services, 5 companies, 24x7.",
+"takeaway": "YONO (PROJECT LOTUS): 'YOU ONLY NEED ONE', OMNI CHANNEL app launched for the public on 24 NOVEMBER 2017; FINANCIAL SUPERSTORE gives 24x7 access to 30+ PRODUCTS and 40+ SERVICES across 5 GROUP COMPANIES - SBI CARDS & PAYMENT SERVICES (SBICPSPL), SBI LIFE, SBI GENERAL, SBI MUTUAL FUND and SBICAP SECURITIES LTD - under FINANCIAL PRODUCTS and MY RELATIONSHIPS.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q145",
+"ch": 18,
+"topic": "YONO",
+"subtopic": "Credit card journey",
+"level": 3,
+"type": "direct",
+"q": "The journey of SBI Credit Card e2e Apply and instant issuance on the YONO App was launched on:",
+"options": [
+"24.11.2017",
+"31.07.2023",
+"01.11.2023",
+"19.08.2024"
+],
+"answer": 2,
+"explain": "The journey of SBI Credit Card e2e Apply and instant issuance on YONO App was launched on 01.11.2023, to give customers a hassle-free experience of issuing a credit card without a branch visit.",
+"why": [
+"24.11.2017 is the public launch date of YONO itself.",
+"31.07.2023 is the date of the SOP for SBI General PAI cancellation and endorsement on YONO App and Branch Portal.",
+"Correct - the SBI Credit Card e2e APPLY and INSTANT ISSUANCE journey on YONO App was launched on 01.11.2023.",
+"19.08.2024 is the date of the SOP on the SBIMF Mitra Integration Journey."
+],
+"trick": "Card journey on YONO: FIRST OF NOVEMBER 2023 - no branch visit needed.",
+"takeaway": "SBI CREDIT CARD on YONO APP: e2e APPLY and INSTANT ISSUANCE launched 01.11.2023, WITHOUT A BRANCH VISIT. Services: link via banner / digital marketing / recommendation, BROWSE CARDS, APPLICATION TRACKING, RETRIEVE APPLICATION, DECISION AND DOCUMENTATION, LINKING OF CARDS, CARD BILL PAYMENT, MANAGE PIN, BLOCK & REISSUE, REWARDS, TRANSACTION HISTORY, and INTERNATIONAL USAGE ACTIVATION & DEACTIVATION.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q146",
+"ch": 18,
+"topic": "YONO",
+"subtopic": "SBI General redirection",
+"level": 4,
+"type": "direct",
+"q": "How many SBI General products are presently available under the Redirection Journey on the YONO App, and which categories do they cover?",
+"options": [
+"Four products - health and motor only",
+"Six products - three health, two motor and one travel",
+"Twelve products - health, motor, travel and ULIP",
+"Three products - health, motor and PAI"
+],
+"answer": 1,
+"explain": "Six SBI General products are presently available under the redirection journey on YONO App: Arogya Supreme, Arogya Sanjeevani and Arogya Top-Up (Health Insurance); Private Motor Insurance Policy Package (4-Wheeler) and Two-Wheeler Insurance Policy - Package (Motor Insurance); and Travel Insurance.",
+"why": [
+"There are six products, and travel insurance is included.",
+"Correct - SIX products: AROGYA SUPREME, AROGYA SANJEEVANI, AROGYA TOP-UP (health), PRIVATE MOTOR 4-WHEELER and TWO-WHEELER PACKAGE (motor), and TRAVEL INSURANCE.",
+"Twelve is the number of SBI LIFE products on the SBI Life redirection journey.",
+"PAI is offered directly on the YONO App and Branch Portal, not as part of the six-product redirection list."
+],
+"trick": "SBI General redirection = 3 AROGYA + 2 MOTOR + 1 TRAVEL = SIX. SBI Life redirection = TWELVE.",
+"takeaway": "YONO APP REDIRECTION - SBI GENERAL (6 PRODUCTS): AROGYA SUPREME, AROGYA SANJEEVANI, AROGYA TOP-UP (HEALTH); PRIVATE MOTOR 4-WHEELER PACKAGE, TWO-WHEELER PACKAGE (MOTOR); TRAVEL INSURANCE. Directly on YONO App, SBI General offers PERSONAL ACCIDENTAL INSURANCE (PAI) with purchase, retrieve quote, AUTO-LINKING of GI policies bought via YONO BRANCH PORTAL, PAI RENEWAL, DELINK, VIEW & DOWNLOAD, CANCELLATION & ENDORSEMENT and UPDATE SUM INSURED.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q147",
+"ch": 18,
+"topic": "YONO Branch Portal",
+"subtopic": "SBI Life products",
+"level": 4,
+"type": "direct",
+"q": "Which three SBI Life products can a customer purchase through the YONO Branch Portal?",
+"options": [
+"eShield Next, Smart Shield and Saral Jeevan Bima",
+"Retire Smart, Smart Wealth Builder and Smart Swadhan Plus",
+"Smart Fortune Builder, Smart Scholar Plus and Retire Smart Plus",
+"Sampoorn Suraksha, Rinn Raksha and eShield Insta"
+],
+"answer": 1,
+"explain": "On the YONO Branch Portal (CBS -> Apps -> YONO SBI -> Financial Super Store -> Life Insurance), a customer can purchase three SBI Life products: SBI Life Retire Smart, SBI Life Smart Wealth Builder and SBI Life Smart Swadhan Plus. The only service listed is printing the proposal form.",
+"why": [
+"eShield Next, Smart Shield and Saral Jeevan Bima are List-C Simplified ASAF products.",
+"Correct - SBI LIFE RETIRE SMART, SMART WEALTH BUILDER and SMART SWADHAN PLUS on the YONO BRANCH PORTAL; service - PRINT PROPOSAL FORM.",
+"Smart Fortune Builder, Smart Scholar Plus and Retire Smart Plus are on the SBI Life redirection journey on the YONO App.",
+"YONO Insta Life Secure (Sampoorn Suraksha), Rinn Raksha and eShield Insta are purchasable on the YONO App."
+],
+"trick": "Branch Portal Life trio: RETIRE SMART, SMART WEALTH BUILDER, SMART SWADHAN PLUS - and all you can do is PRINT the proposal form.",
+"takeaway": "YONO BRANCH PORTAL - SBI LIFE: CBS -> APPS -> YONO SBI -> FINANCIAL SUPER STORE -> LIFE INSURANCE; 3 PRODUCTS - RETIRE SMART, SMART WEALTH BUILDER, SMART SWADHAN PLUS; SERVICE - PRINT PROPOSAL FORM. On the YONO APP, SBI Life offers purchase of YONO INSTA LIFE SECURE (SBI LIFE SAMPOORN SURAKSHA), SBI LIFE RINN RAKSHA and SBI LIFE eSHIELD INSTA, plus a 12-PRODUCT REDIRECTION JOURNEY.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q148",
+"ch": 18,
+"topic": "Mitra-YONO journey",
+"subtopic": "Validity of transaction",
+"level": 5,
+"type": "case",
+"q": "A purchase transaction is initiated on the Mitra platform and authorised by the customer. For how long is it valid for completion by the Maker / Checker on the YONO Branch Portal?",
+"options": [
+"Valid for 1 day only - it cannot be authorised the next day",
+"Valid for 3 days",
+"Valid for 7 days",
+"Valid for 1 year, like the ASAF"
+],
+"answer": 0,
+"explain": "The FAQs state that the validity period for completion of a transaction in the YONO Branch Portal by the Maker / Checker, after initiation at the Mitra platform and authorization by the customer, is 1 day; and a transaction initiated on the Mitra Platform cannot be authorized the next day as it is valid for only 1 day.",
+"why": [
+"Correct - the transaction is VALID FOR 1 DAY ONLY and CANNOT be authorised the next day.",
+"Three days is not the validity prescribed.",
+"Seven days is not the validity prescribed.",
+"The 1 YEAR validity belongs to the ASAF assessment, not to the transaction."
+],
+"trick": "Two validities, do not swap: ASAF = 1 YEAR; Mitra-YONO TRANSACTION = 1 DAY.",
+"takeaway": "MITRA-YONO BRANCH: transaction VALID FOR 1 DAY ONLY, no next-day authorization; ASAF VALIDITY 1 YEAR with details PREFETCHED (customer may modify); ASAF is MANDATORY for ACE LOGIN; a NEW INVESTOR must FIRST complete KYC and CREATE A FOLIO using the MITRA APP / MITRA PORTAL / YONO APP; Mitra issues are troubleshot by email to digitalsupport@sbimf.com.",
+"src": "pp. 272-302",
+"retest": {
+"q": "Through the Mitra to YONO Branch journey, can an investment be made for a brand new investor straight away?",
+"options": [
+"Yes, the folio is created automatically during the journey",
+"No - KYC must first be completed and a folio created using the Mitra App / Mitra Portal / YONO App",
+"Yes, if the Maker and Checker both approve",
+"Only for NRI customers"
+],
+"answer": 1,
+"explain": "FAQ 7 states that for a new investor one must first complete the KYC and create a folio using the Mitra App / Mitra Portal / YONO App in order to invest in Mutual Fund."
+}
+},
+{
+"id": "c18-q149",
+"ch": 18,
+"topic": "Mitra-YONO journey",
+"subtopic": "2FA and cancellation",
+"level": 5,
+"type": "application",
+"q": "On the YONO Branch Portal, a Mitra-initiated transaction shows '2FA Pending'. What does this mean and what is the branch to do?",
+"options": [
+"The Checker has not approved it; the Maker must re-submit",
+"The customer has not yet verified the transaction by OTP; ask the customer to verify, then click 'Get Details' again to see the status change to verified",
+"The payment has failed; the transaction must be initiated afresh on Mitra",
+"SBIMF validation checks are pending at the SBIMF end"
+],
+"answer": 1,
+"explain": "Transactions can be filtered by 2FA status - '2FA Verified' means the customer has verified the transaction by submitting the OTP, while '2FA Pending' means the customer has not yet verified it; the customer is to be asked to verify, and when the branch again clicks 'Get Details' the status would change to verified.",
+"why": [
+"Checker approval is a later step, after the Maker verifies details and prints the transaction form.",
+"Correct - 2FA PENDING means the CUSTOMER has not yet verified by OTP; ask the customer to verify and click 'GET DETAILS' again to see it turn VERIFIED.",
+"No fresh initiation is needed; only customer verification is awaited.",
+"Validation checks at the SBIMF end are a listed benefit of the integration, not the meaning of 2FA Pending."
+],
+"trick": "2FA is the CUSTOMER'S OTP, not the bank's approval. Pending = chase the customer, then GET DETAILS again.",
+"takeaway": "MITRA-YONO FLOW: initiate on MITRA (portal https://mitra.sbimf.com/mitralogin or MITRA APP) -> select YONO -> PAN/FOLIO -> LUMPSUM/SIP details -> bank account -> CONFIRM -> link to investor EMAIL and MOBILE -> TWO-FACTOR AUTHENTICATION by the CUSTOMER -> OTP VERIFICATION -> payment on YONO BRANCH PORTAL (CBS -> Apps -> YONO -> FINANCIAL SUPER STORE -> MUTUAL FUND PURCHASE (MITRA) -> GET DETAILS) -> MAKER verifies and prints -> CHECKER approves from 'SERVICE QUEUE (CHECKER)' -> print/email acknowledgement. SIP CANCELLATION consent: customer sends MFYES to 7400020202.",
+"src": "pp. 272-302"
+},
+{
+"id": "c18-q150",
+"ch": 18,
+"topic": "Activation criteria",
+"subtopic": "Licensed employee activation",
+"level": 5,
+"type": "numerical",
+"q": "Under the revised monthly activation criteria for licensed employees, a METRO CIF/SP/ACE must achieve which figures for SBI Life, SBI General and SBI Mutual Fund?",
+"options": [
+"RNBP Rs. 1,75,000; GWP Rs. 30,000; new business of Rs. 5 lakh or 10 fresh SIPs of minimum Rs. 2,000",
+"RNBP Rs. 2,00,000; GWP Rs. 40,000; new business of Rs. 8 lakh or 15 fresh SIPs of minimum Rs. 2,000",
+"RNBP Rs. 1,50,000; GWP Rs. 20,000; new business of Rs. 3 lakh or 5 fresh SIPs of minimum Rs. 1,000",
+"RNBP Rs. 75,000; GWP Rs. 10,000; new business of Rs. 2 lakh or 2 fresh SIPs of minimum Rs. 500"
+],
+"answer": 1,
+"explain": "The revised CIF/SP/ACE activation criteria by population are: Metro - RNBP Rs. 2,00,000, GWP Rs. 40,000, new business of Rs. 8 lakh or 15 fresh SIPs of minimum Rs. 2,000; Urban - Rs. 1,75,000, Rs. 30,000, Rs. 5 lakh or 10 fresh SIPs of minimum Rs. 2,000; Semi Urban - Rs. 1,50,000, Rs. 20,000, Rs. 3 lakh or 5 fresh SIPs of minimum Rs. 1,000; Rural - Rs. 75,000, Rs. 10,000, Rs. 2 lakh or 2 fresh SIPs of minimum Rs. 500.",
+"why": [
+"These are the URBAN figures.",
+"Correct - METRO: RNBP RS. 2,00,000; GWP RS. 40,000; NEW BUSINESS RS. 8 LAKH or 15 FRESH SIPs of minimum RS. 2,000.",
+"These are the SEMI URBAN figures.",
+"These are the RURAL figures."
+],
+"trick": "Metro 2 lakh / 40k / 8 lakh-15 SIPs; Urban 1.75 lakh / 30k / 5 lakh-10 SIPs; Semi Urban 1.5 lakh / 20k / 3 lakh-5 SIPs; Rural 75k / 10k / 2 lakh-2 SIPs.",
+"takeaway": "CIF/SP/ACE MONTHLY ACTIVATION: METRO RNBP RS. 2,00,000 / GWP RS. 40,000 / RS. 8 LAKH or 15 SIPs of RS. 2,000; URBAN RS. 1,75,000 / RS. 30,000 / RS. 5 LAKH or 10 SIPs of RS. 2,000; SEMI URBAN RS. 1,50,000 / RS. 20,000 / RS. 3 LAKH or 5 SIPs of RS. 1,000; RURAL RS. 75,000 / RS. 10,000 / RS. 2 LAKH or 2 SIPs of RS. 500. For SBI LIFE only NEW BUSINESS PREMIUM counts; for SBI GENERAL only NEW BUSINESS PREMIUM EXCLUDING PAI; for SBI MF GROSS SALES and/or ELIGIBLE SIP REGISTRATIONS with MINIMUM SIP TENURE 36 MONTHS. No FORCED SELLING or MIS-SELLING.",
+"src": "pp. 272-302",
+"retest": {
+"q": "For SBI Mutual Fund activation, the minimum SIP tenure prescribed is:",
+"options": [
+"12 months",
+"24 months",
+"36 months",
+"60 months"
+],
+"answer": 2,
+"explain": "The source states that for SBI Mutual Fund activation the prescribed criteria shall be based on Gross Sales and/or eligible SIP registrations, and the minimum SIP tenure shall be 36 months."
+}
+}
 ]

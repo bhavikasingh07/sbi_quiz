@@ -1,17 +1,1835 @@
 [
-{"id":"c12-q001","ch":12,"topic":"Agency basis","subtopic":"Statutory authority","level":3,"type":"direct","q":"SBI conducts Government business as RBI's agent under which provisions, and where is RBI's Central Accounts Office located?","options":["Section 45 RBI Act and Section 32 SBI Act; CAO at Nagpur","Section 35A BR Act and Section 33 SBI Act; CAO at Mumbai","Section 42 RBI Act and Section 49 SBI Act; CAO at Delhi","Section 24 BR Act and Section 32 SBI Act; CAO at Kolkata"],"answer":0,"explain":"SBI acts as RBI's AGENT wherever RBI's Banking Department is not established, under Section 45 of the RBI Act and Section 32 of the SBI Act. RBI's Central Accounts Office is at NAGPUR, holding the accounts of individual Ministries and Departments.","why":["Correct — Sec 45 RBI Act and Sec 32 SBI Act; CAO at Nagpur.","These sections and the location are incorrect.","Section 42 is CRR and Section 49 is rule-making; the CAO is at Nagpur.","Section 24 is SLR; the CAO is at Nagpur, not Kolkata."],"trick":"Nagpur for Central Government claims; the respective RBI Regional Office for State Government.","takeaway":"Agency under Sec 45 RBI Act + Sec 32 SBI Act, where RBI's Banking Department is absent. CAS NAGPUR for Central Government; RBI Regional Office for State Government. GBSS launched 1 February 2009.","src":"pp. 361-385"},
-{"id":"c12-q002","ch":12,"topic":"Agency commission","subtopic":"Ineligible items","level":4,"type":"incorrect","q":"Which of the following is NOT eligible for agency commission?","options":["Pension payments","PPF Scheme 1968 transactions","TDS, the Bank's own taxes and pension RECOVERIES","Sukanya Samriddhi Account transactions"],"answer":2,"explain":"TDS, the Bank's own taxes, taxes deposited by OTHER banks into our branches, reversal transactions (rectification of accounting errors), pension RECOVERIES and returns in respect of e-payments by CMP are all ineligible. Pension PAYMENTS, PPF and Sukanya Samriddhi are eligible.","why":["Pension payments are eligible.","PPF Scheme 1968 is eligible.","Correct — these are the ineligible categories.","Sukanya Samriddhi Account is eligible."],"trick":"Pension PAYMENT earns commission; pension RECOVERY does not. One word changes the answer.","takeaway":"Ineligible: TDS · Bank's own taxes · taxes deposited by OTHER banks · reversal transactions · pension RECOVERIES · returns on e-payments by CMP.","src":"pp. 361-385","retest":{"q":"Pension RECOVERIES are:","options":["Eligible for agency commission","NOT eligible for agency commission","Eligible at half rate","Eligible only above Rs. 1 lakh"],"answer":1,"explain":"Pension recoveries are expressly INELIGIBLE for agency commission, although pension payments are eligible."}},
-{"id":"c12-q003","ch":12,"topic":"Commission rates","subtopic":"Receipts and payments","level":3,"type":"numerical","q":"The agency commission for a physical receipt, an electronic receipt and a pension payment respectively is:","options":["Rs. 40 per challan, Rs. 12 per transaction, Rs. 80 per payment","Rs. 12 per challan, Rs. 40 per transaction, Rs. 80 per payment","Rs. 40, Rs. 12, Rs. 50","Rs. 50, Rs. 20, Rs. 80"],"answer":0,"explain":"Physical receipts earn Rs. 40 per challan irrespective of amount; electronic receipts Rs. 12 per receipt transaction irrespective of amount; and pension Rs. 80 per payment, subject to a maximum of 14 a year. Non-pension payments and commutation/gratuity earn 7.0 paise per Rs. 100 of turnover.","why":["Correct — Rs. 40 physical, Rs. 12 electronic, Rs. 80 pension.","This reverses the physical and electronic rates.","The pension rate is Rs. 80, not Rs. 50.","The physical and electronic rates are Rs. 40 and Rs. 12."],"trick":"Paper costs more to handle: Rs. 40 physical versus Rs. 12 electronic.","takeaway":"e-receipts Rs. 12 · physical receipts Rs. 40 · pension Rs. 80 per payment (max 14 a year) · non-pension payments and commutation/gratuity 7.0 paise per Rs. 100.","src":"pp. 361-385"},
-{"id":"c12-q004","ch":12,"topic":"Commission claims","subtopic":"Pension transactions","level":4,"type":"numerical","q":"The maximum number of commissionable pension transactions in a year is 14. How is that made up?","options":["14 monthly credits","12 monthly net-pension credits plus a maximum of 2 for DR-increase arrears","12 monthly credits plus 2 bonus payments","10 monthly credits plus 4 arrears"],"answer":1,"explain":"The 14 comprises 12 monthly net-pension credits PLUS a maximum of 2 transactions for Dearness Relief increase arrears. Commission claims are furnished to RBI up to 90 DAYS from the end of the quarter.","why":["There are only 12 months in a year.","Correct — 12 monthly credits + maximum 2 DR-increase arrears.","There are no 'bonus payments' in this computation.","The monthly credits number 12, not 10."],"trick":"12 months + 2 DR arrears = 14. DR is revised twice a year.","takeaway":"Max 14 commissionable pension transactions: 12 monthly net-pension credits + max 2 for DR-increase arrears. Claims to RBI up to 90 days from quarter end.","src":"pp. 361-385"},
-{"id":"c12-q005","ch":12,"topic":"Commission claims","subtopic":"GST challans","level":4,"type":"conceptual","q":"A GST challan with a CPIN and CIN credits CGST, SGST, IGST and Cess. For agency commission, how many transactions is this?","options":["Four transactions","Two transactions","ONE transaction","It depends on the amount"],"answer":2,"explain":"A challan with a CPIN and CIN counts as ONE transaction even though CGST, SGST, IGST and Cess are each credited — a rule effective from 1 July 2017. Similarly, a single non-GST challan, electronic or physical, is one transaction even with multiple heads.","why":["The number of tax heads does not multiply the transaction count.","It is one transaction, not two.","Correct — one challan, one transaction, whatever the number of heads.","The amount is irrelevant to the transaction count."],"trick":"One challan = one transaction. The heads inside it do not matter.","takeaway":"GST challan with CPIN and CIN = ONE transaction regardless of CGST/SGST/IGST/Cess, w.e.f. 1 July 2017. Non-GST single challan likewise ONE transaction even with multiple heads.","src":"pp. 361-385"},
-{"id":"c12-q006","ch":12,"topic":"Government payments","subtopic":"Pension commission condition","level":4,"type":"tricky","q":"When does the Bank earn Rs. 80 per pension transaction rather than the turnover-based rate?","options":["On every pension credit","ONLY where the Bank does the ENTIRE work including pension CALCULATION","Only for Central Government pensioners","Only where the pension exceeds Rs. 10,000"],"answer":1,"explain":"Rs. 80 per transaction is earned ONLY where the Bank does the ENTIRE work including pension CALCULATION. Where the Department or Treasury calculates the pension and the branch merely credits it by a single debit to the Government Account, it is treated as 'other than pension payment' and earns 7.0 paise per Rs. 100 of turnover, with effect from 16 JUNE 2025.","why":["The Rs. 80 rate is conditional on the Bank doing the calculation.","Correct — only where the Bank does the entire work including calculation.","The distinction is about who calculates, not which government.","The pension amount does not determine the rate."],"trick":"If the Bank does the maths, it gets Rs. 80. If it only credits, it gets the turnover rate.","takeaway":"Rs. 80 per pension payment ONLY where the Bank does the ENTIRE work including CALCULATION; otherwise 7.0 paise per Rs. 100 of turnover w.e.f. 16 June 2025.","src":"pp. 361-385"},
-{"id":"c12-q007","ch":12,"topic":"CIN","subtopic":"Structure","level":4,"type":"numerical","q":"The Challan Identification Number (CIN) is made up of:","options":["BSR code (7 digits) + date of presentation DD/MM/YY + challan serial number at that branch that day (5 digits)","TAN (10 characters) + date + serial number","Branch code (5 digits) + date + serial number (4 digits)","PAN + date of payment"],"answer":0,"explain":"The CIN comprises the BSR code of the branch (7 digits), the date of presentation in DD/MM/YY form, and the serial number of the challan at that branch on that day (5 digits). It is generated when the payment is received and credited, and evidences realisation and credit to the correct government account.","why":["Correct — BSR code 7 digits + DD/MM/YY + 5-digit serial.","TAN is a separate 10-character number for tax deductors.","The branch identifier in a CIN is the 7-digit BSR code.","PAN does not form part of the CIN."],"trick":"7 + 6 + 5: branch, date, serial. The BSR code is 7 digits.","takeaway":"CIN = BSR code (7) + date DD/MM/YY + challan serial (5). TAN = 10-character alphanumeric, 4(A) + 5(N) + 1(A). TIN data goes online to NSDL Mumbai; the Bank's Link Cell is at NAGPUR.","src":"pp. 361-385"},
-{"id":"c12-q008","ch":12,"topic":"TIN 2.0","subtopic":"Features","level":3,"type":"direct","q":"Under TIN 2.0, who generates the CRN and who generates the CIN, and what is the over-the-counter cash limit?","options":["Banks generate both; limit Rs. 20,000","TIN 2.0 generates the CRN, BANKS generate the CIN after successful payment; OTC cash limit Rs. 10,000","TIN 2.0 generates both; limit Rs. 10,000","RBI generates both; limit Rs. 50,000"],"answer":1,"explain":"Under TIN 2.0 the CRN is generated by TIN 2.0 itself, while the CIN is generated by BANKS after successful payment. The over-the-counter cash limit is Rs. 10,000, and ALL bank branches are authorised to collect direct taxes through GBSS.","why":["TIN 2.0 generates the CRN, not the banks.","Correct — CRN by TIN 2.0, CIN by banks, OTC cash limit Rs. 10,000.","Banks generate the CIN.","RBI does not generate either."],"trick":"CRN comes before payment (from the portal); CIN comes after payment (from the bank).","takeaway":"TIN 2.0: CRN by TIN 2.0, CIN by BANKS after successful payment, OTC cash limit Rs. 10,000, all branches authorised through GBSS. Added modes: UPI, debit/credit cards, other bank internet banking, NEFT, RTGS.","src":"pp. 361-385"},
-{"id":"c12-q009","ch":12,"topic":"Settlement norms","subtopic":"Remittance timelines","level":4,"type":"exception","q":"All Central Government receipts are remitted T+1 with effect from 01.10.2019. What is the exception?","options":["There is no exception","Branches in the NORTH EASTERN STATES remit at T+2","Metro branches remit at T+0","Rural branches remit at T+3"],"answer":1,"explain":"The single exception is branches in the NORTH EASTERN STATES, which remit at T+2. INB and online receipts are settled T+1 working day with effect from 01.01.2008. State Government settlement follows the MOU and applicable State treasury rules.","why":["There is a defined exception.","Correct — North Eastern States branches at T+2.","There is no T+0 category.","There is no rural T+3 category."],"trick":"Everyone at T+1 except the North East, which gets one extra day.","takeaway":"Central Government receipts T+1 w.e.f. 01.10.2019, EXCEPT North Eastern States branches at T+2. INB/online receipts T+1 working day w.e.f. 01.01.2008.","src":"pp. 361-385"},
-{"id":"c12-q010","ch":12,"topic":"Delayed period interest","subtopic":"Penal interest","level":4,"type":"numerical","q":"For a delayed remittance of Rs. 50,000 delayed by 8 calendar days, what interest applies?","options":["Bank Rate for the full period","Bank Rate + 2% for the full period of delay","Bank Rate for 5 days and Bank Rate + 2% for 3 days","No interest, as the amount is below Rs. 1 lakh"],"answer":1,"explain":"Below Rs. 1 lakh, Bank Rate applies for delays up to 5 calendar days, but once the delay EXCEEDS 5 calendar days, Bank Rate + 2% applies for the FULL period of delay — not merely the excess days. At Rs. 1 lakh and above it is Bank Rate + 2% for the period of delay in all cases.","why":["Bank Rate alone applies only where the delay is up to 5 days.","Correct — delay above 5 days attracts Bank Rate + 2% for the FULL period.","The higher rate applies to the full period, not just the days beyond five.","Interest applies regardless of amount."],"trick":"Cross five days and the higher rate bites from day one, not day six.","takeaway":"Rs. 1 lakh and above: Bank Rate + 2% for the delay. Below Rs. 1 lakh: Bank Rate up to 5 calendar days; above 5 days, Bank Rate + 2% for the FULL period.","src":"pp. 361-385"},
-{"id":"c12-q011","ch":12,"topic":"Pension","subtopic":"March pension and commutation","level":3,"type":"numerical","q":"March pension is payable on which date, and the commuted portion is restored after how long?","options":["31 March; restored after 10 years","1 APRIL; restored after 15 YEARS from commutation","1 March; restored after 12 years","1 April; restored after 20 years"],"answer":1,"explain":"March pension is payable on 1 APRIL. The commuted portion is restored after 15 YEARS from the date of commutation. Pension is payable into a joint account with the spouse in whose favour a family pension authorisation exists in the PPO.","why":["March pension falls due on 1 April and restoration is after 15 years.","Correct — 1 April; commutation restored after 15 years.","The restoration period is 15 years.","The restoration period is 15 years, not 20."],"trick":"March pension arrives in April — it is paid in arrears. Commutation comes back after 15 years.","takeaway":"March pension payable 1 APRIL. Commuted portion restored after 15 YEARS. Excess pension recovered immediately from available balance, else in instalments not exceeding 1/3rd of net pension.","src":"pp. 361-385"},
-{"id":"c12-q012","ch":12,"topic":"Pensioner certificates","subtopic":"Frequency","level":4,"type":"match","q":"The non-marriage/non-remarriage declaration from a family pensioner other than the spouse is required:","options":["Once a year in November","Every SIX MONTHS","Once every 5 years","Only at commencement"],"answer":1,"explain":"The non-marriage/non-remarriage declaration is required every SIX MONTHS from a family pensioner other than the spouse. The life certificate, re-employment declaration and non-earning declaration are each required once a year in November. A spouse recipient gives only an undertaking at commencement to report a remarriage promptly.","why":["The annual November cycle covers the life certificate, re-employment and non-earning declarations.","Correct — every six months.","The 5-year cycle applies to a disability certificate where disability is temporary.","A declaration at commencement alone applies to the spouse, not to other family pensioners."],"trick":"Most certificates are annual in November; only non-marriage is half-yearly.","takeaway":"November annually: life certificate, re-employment declaration, non-earning declaration. Every SIX MONTHS: non-marriage/non-remarriage (family pensioner other than spouse). Every 5 years: disability certificate where disability is temporary. A childless widow and a disabled child CONTINUE to draw family pension even on marriage/remarriage.","src":"pp. 361-385","retest":{"q":"A childless widow who remarries:","options":["Loses family pension immediately","CONTINUES to draw family pension","Draws half the pension","Must reapply through the PPO"],"answer":1,"explain":"A childless widow and a disabled child CONTINUE to draw family pension even on marriage or remarriage — an important exception to the general rule that pension stops on remarriage."}},
-{"id":"c12-q013","ch":12,"topic":"Additional pension","subtopic":"Age-based increase","level":4,"type":"numerical","q":"A pensioner aged 92 receives additional pension of what percentage of basic pension, taking the total to what?","options":["30%, total 130%","40%, total 140%","50%, total 150%","20%, total 120%"],"answer":1,"explain":"The additional pension slabs on BASIC pension are: 80 to under 85 — 20% (total 120%); 85 to under 90 — 30% (130%); 90 to under 95 — 40% (140%); 95 to under 100 — 50% (150%); 100 and above — 100% (200%). A 92-year-old falls in the 90 to under 95 band at 40%.","why":["30% applies to the 85 to under 90 band.","Correct — age 92 falls in the 90 to under 95 band at 40%, total 140%.","50% applies to the 95 to under 100 band.","20% applies to the 80 to under 85 band."],"trick":"20-30-40-50 at 80-85-90-95, then it doubles at 100.","takeaway":"Additional pension on BASIC: 80–<85 20% · 85–<90 30% · 90–<95 40% · 95–<100 50% · 100+ 100% (total 200%).","src":"pp. 361-385"},
-{"id":"c12-q014","ch":12,"topic":"Family pension","subtopic":"Age limit for children","level":3,"type":"direct","q":"Family pension is now payable to a son and a daughter up to what age?","options":["21 years for both","25 years for both; for a daughter, till 25 or MARRIAGE, whichever is earlier","25 for a son, 21 for a daughter","Until employment in both cases"],"answer":1,"explain":"Family pension is payable up to 25 YEARS of age to BOTH son and daughter. For a daughter it runs till 25 or MARRIAGE, whichever is earlier. Employment is no bar.","why":["The age limit is 25, not 21.","Correct — 25 for both; for a daughter, till 25 or marriage, whichever is earlier.","Both son and daughter have the same age limit of 25.","Employment is expressly no bar."],"trick":"25 for both, but marriage cuts a daughter's entitlement short. Employment does not.","takeaway":"Family pension up to 25 years for BOTH son and daughter; for a daughter till 25 or MARRIAGE, whichever is earlier; EMPLOYMENT IS NO BAR.","src":"pp. 361-385"},
-{"id":"c12-q015","ch":12,"topic":"Life certificate","subtopic":"Drive and deadlines","level":3,"type":"sequence","q":"Life certificate reminders are sent on which dates, with submission due by when, and the defaulter list prepared on which date?","options":["24 October, 1, 15 and 25 November; due by 30 November; defaulter list on 1 December","1 and 15 November only; due by 30 November; list on 5 December","1 October to 31 October; due by 31 October; list on 1 November","Only on 30 November; list on 31 December"],"answer":0,"explain":"SMS and emails go out on 24 October, 1 November, 15 November and 25 November, reminding submission by 30 NOVEMBER. A list of defaulters is prepared on 1 DECEMBER with another SMS/email. Pensioners are asked whether they want a chargeable doorstep service at a nominal charge NOT EXCEEDING Rs. 60.","why":["Correct — four reminders, due 30 November, defaulter list 1 December.","Four reminder dates are prescribed, not two.","The cycle runs into November, not October.","Multiple reminders are prescribed."],"trick":"Four reminders, deadline 30 November, defaulters listed the very next day.","takeaway":"Reminders 24 Oct, 1, 15 and 25 Nov; due 30 NOVEMBER; defaulter list 1 DECEMBER. Doorstep service charge not exceeding Rs. 60. JEEVAN PRAMAN is the Aadhaar-based Digital Life Certificate alternative.","src":"pp. 361-385"}
+{
+"id": "c12-q001",
+"ch": 12,
+"topic": "Agency basis",
+"subtopic": "Statutory authority",
+"level": 3,
+"type": "direct",
+"q": "SBI conducts Government business as RBI's agent under which provisions, and where is RBI's Central Accounts Office located?",
+"options": [
+"Section 45 RBI Act and Section 32 SBI Act; CAO at Nagpur",
+"Section 35A BR Act and Section 33 SBI Act; CAO at Mumbai",
+"Section 42 RBI Act and Section 49 SBI Act; CAO at Delhi",
+"Section 24 BR Act and Section 32 SBI Act; CAO at Kolkata"
+],
+"answer": 0,
+"explain": "SBI acts as RBI's AGENT wherever RBI's Banking Department is not established, under Section 45 of the RBI Act and Section 32 of the SBI Act. RBI's Central Accounts Office is at NAGPUR, holding the accounts of individual Ministries and Departments.",
+"why": [
+"Correct — Sec 45 RBI Act and Sec 32 SBI Act; CAO at Nagpur.",
+"These sections and the location are incorrect.",
+"Section 42 is CRR and Section 49 is rule-making; the CAO is at Nagpur.",
+"Section 24 is SLR; the CAO is at Nagpur, not Kolkata."
+],
+"trick": "Nagpur for Central Government claims; the respective RBI Regional Office for State Government.",
+"takeaway": "Agency under Sec 45 RBI Act + Sec 32 SBI Act, where RBI's Banking Department is absent. CAS NAGPUR for Central Government; RBI Regional Office for State Government. GBSS launched 1 February 2009.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q002",
+"ch": 12,
+"topic": "Agency commission",
+"subtopic": "Ineligible items",
+"level": 4,
+"type": "incorrect",
+"q": "Which of the following is NOT eligible for agency commission?",
+"options": [
+"Pension payments",
+"PPF Scheme 1968 transactions",
+"TDS, the Bank's own taxes and pension RECOVERIES",
+"Sukanya Samriddhi Account transactions"
+],
+"answer": 2,
+"explain": "TDS, the Bank's own taxes, taxes deposited by OTHER banks into our branches, reversal transactions (rectification of accounting errors), pension RECOVERIES and returns in respect of e-payments by CMP are all ineligible. Pension PAYMENTS, PPF and Sukanya Samriddhi are eligible.",
+"why": [
+"Pension payments are eligible.",
+"PPF Scheme 1968 is eligible.",
+"Correct — these are the ineligible categories.",
+"Sukanya Samriddhi Account is eligible."
+],
+"trick": "Pension PAYMENT earns commission; pension RECOVERY does not. One word changes the answer.",
+"takeaway": "Ineligible: TDS · Bank's own taxes · taxes deposited by OTHER banks · reversal transactions · pension RECOVERIES · returns on e-payments by CMP.",
+"src": "pp. 361-385",
+"retest": {
+"q": "Pension RECOVERIES are:",
+"options": [
+"Eligible for agency commission",
+"NOT eligible for agency commission",
+"Eligible at half rate",
+"Eligible only above Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "Pension recoveries are expressly INELIGIBLE for agency commission, although pension payments are eligible."
+}
+},
+{
+"id": "c12-q003",
+"ch": 12,
+"topic": "Commission rates",
+"subtopic": "Receipts and payments",
+"level": 3,
+"type": "numerical",
+"q": "The agency commission for a physical receipt, an electronic receipt and a pension payment respectively is:",
+"options": [
+"Rs. 40 per challan, Rs. 12 per transaction, Rs. 80 per payment",
+"Rs. 12 per challan, Rs. 40 per transaction, Rs. 80 per payment",
+"Rs. 40, Rs. 12, Rs. 50",
+"Rs. 50, Rs. 20, Rs. 80"
+],
+"answer": 0,
+"explain": "Physical receipts earn Rs. 40 per challan irrespective of amount; electronic receipts Rs. 12 per receipt transaction irrespective of amount; and pension Rs. 80 per payment, subject to a maximum of 14 a year. Non-pension payments and commutation/gratuity earn 7.0 paise per Rs. 100 of turnover.",
+"why": [
+"Correct — Rs. 40 physical, Rs. 12 electronic, Rs. 80 pension.",
+"This reverses the physical and electronic rates.",
+"The pension rate is Rs. 80, not Rs. 50.",
+"The physical and electronic rates are Rs. 40 and Rs. 12."
+],
+"trick": "Paper costs more to handle: Rs. 40 physical versus Rs. 12 electronic.",
+"takeaway": "e-receipts Rs. 12 · physical receipts Rs. 40 · pension Rs. 80 per payment (max 14 a year) · non-pension payments and commutation/gratuity 7.0 paise per Rs. 100.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q004",
+"ch": 12,
+"topic": "Commission claims",
+"subtopic": "Pension transactions",
+"level": 4,
+"type": "numerical",
+"q": "The maximum number of commissionable pension transactions in a year is 14. How is that made up?",
+"options": [
+"14 monthly credits",
+"12 monthly net-pension credits plus a maximum of 2 for DR-increase arrears",
+"12 monthly credits plus 2 bonus payments",
+"10 monthly credits plus 4 arrears"
+],
+"answer": 1,
+"explain": "The 14 comprises 12 monthly net-pension credits PLUS a maximum of 2 transactions for Dearness Relief increase arrears. Commission claims are furnished to RBI up to 90 DAYS from the end of the quarter.",
+"why": [
+"There are only 12 months in a year.",
+"Correct — 12 monthly credits + maximum 2 DR-increase arrears.",
+"There are no 'bonus payments' in this computation.",
+"The monthly credits number 12, not 10."
+],
+"trick": "12 months + 2 DR arrears = 14. DR is revised twice a year.",
+"takeaway": "Max 14 commissionable pension transactions: 12 monthly net-pension credits + max 2 for DR-increase arrears. Claims to RBI up to 90 days from quarter end.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q005",
+"ch": 12,
+"topic": "Commission claims",
+"subtopic": "GST challans",
+"level": 4,
+"type": "conceptual",
+"q": "A GST challan with a CPIN and CIN credits CGST, SGST, IGST and Cess. For agency commission, how many transactions is this?",
+"options": [
+"Four transactions",
+"Two transactions",
+"ONE transaction",
+"It depends on the amount"
+],
+"answer": 2,
+"explain": "A challan with a CPIN and CIN counts as ONE transaction even though CGST, SGST, IGST and Cess are each credited — a rule effective from 1 July 2017. Similarly, a single non-GST challan, electronic or physical, is one transaction even with multiple heads.",
+"why": [
+"The number of tax heads does not multiply the transaction count.",
+"It is one transaction, not two.",
+"Correct — one challan, one transaction, whatever the number of heads.",
+"The amount is irrelevant to the transaction count."
+],
+"trick": "One challan = one transaction. The heads inside it do not matter.",
+"takeaway": "GST challan with CPIN and CIN = ONE transaction regardless of CGST/SGST/IGST/Cess, w.e.f. 1 July 2017. Non-GST single challan likewise ONE transaction even with multiple heads.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q006",
+"ch": 12,
+"topic": "Government payments",
+"subtopic": "Pension commission condition",
+"level": 4,
+"type": "tricky",
+"q": "When does the Bank earn Rs. 80 per pension transaction rather than the turnover-based rate?",
+"options": [
+"On every pension credit",
+"ONLY where the Bank does the ENTIRE work including pension CALCULATION",
+"Only for Central Government pensioners",
+"Only where the pension exceeds Rs. 10,000"
+],
+"answer": 1,
+"explain": "Rs. 80 per transaction is earned ONLY where the Bank does the ENTIRE work including pension CALCULATION. Where the Department or Treasury calculates the pension and the branch merely credits it by a single debit to the Government Account, it is treated as 'other than pension payment' and earns 7.0 paise per Rs. 100 of turnover, with effect from 16 JUNE 2025.",
+"why": [
+"The Rs. 80 rate is conditional on the Bank doing the calculation.",
+"Correct — only where the Bank does the entire work including calculation.",
+"The distinction is about who calculates, not which government.",
+"The pension amount does not determine the rate."
+],
+"trick": "If the Bank does the maths, it gets Rs. 80. If it only credits, it gets the turnover rate.",
+"takeaway": "Rs. 80 per pension payment ONLY where the Bank does the ENTIRE work including CALCULATION; otherwise 7.0 paise per Rs. 100 of turnover w.e.f. 16 June 2025.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q007",
+"ch": 12,
+"topic": "CIN",
+"subtopic": "Structure",
+"level": 4,
+"type": "numerical",
+"q": "The Challan Identification Number (CIN) is made up of:",
+"options": [
+"BSR code (7 digits) + date of presentation DD/MM/YY + challan serial number at that branch that day (5 digits)",
+"TAN (10 characters) + date + serial number",
+"Branch code (5 digits) + date + serial number (4 digits)",
+"PAN + date of payment"
+],
+"answer": 0,
+"explain": "The CIN comprises the BSR code of the branch (7 digits), the date of presentation in DD/MM/YY form, and the serial number of the challan at that branch on that day (5 digits). It is generated when the payment is received and credited, and evidences realisation and credit to the correct government account.",
+"why": [
+"Correct — BSR code 7 digits + DD/MM/YY + 5-digit serial.",
+"TAN is a separate 10-character number for tax deductors.",
+"The branch identifier in a CIN is the 7-digit BSR code.",
+"PAN does not form part of the CIN."
+],
+"trick": "7 + 6 + 5: branch, date, serial. The BSR code is 7 digits.",
+"takeaway": "CIN = BSR code (7) + date DD/MM/YY + challan serial (5). TAN = 10-character alphanumeric, 4(A) + 5(N) + 1(A). TIN data goes online to NSDL Mumbai; the Bank's Link Cell is at NAGPUR.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q008",
+"ch": 12,
+"topic": "TIN 2.0",
+"subtopic": "Features",
+"level": 3,
+"type": "direct",
+"q": "Under TIN 2.0, who generates the CRN and who generates the CIN, and what is the over-the-counter cash limit?",
+"options": [
+"Banks generate both; limit Rs. 20,000",
+"TIN 2.0 generates the CRN, BANKS generate the CIN after successful payment; OTC cash limit Rs. 10,000",
+"TIN 2.0 generates both; limit Rs. 10,000",
+"RBI generates both; limit Rs. 50,000"
+],
+"answer": 1,
+"explain": "Under TIN 2.0 the CRN is generated by TIN 2.0 itself, while the CIN is generated by BANKS after successful payment. The over-the-counter cash limit is Rs. 10,000, and ALL bank branches are authorised to collect direct taxes through GBSS.",
+"why": [
+"TIN 2.0 generates the CRN, not the banks.",
+"Correct — CRN by TIN 2.0, CIN by banks, OTC cash limit Rs. 10,000.",
+"Banks generate the CIN.",
+"RBI does not generate either."
+],
+"trick": "CRN comes before payment (from the portal); CIN comes after payment (from the bank).",
+"takeaway": "TIN 2.0: CRN by TIN 2.0, CIN by BANKS after successful payment, OTC cash limit Rs. 10,000, all branches authorised through GBSS. Added modes: UPI, debit/credit cards, other bank internet banking, NEFT, RTGS.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q009",
+"ch": 12,
+"topic": "Settlement norms",
+"subtopic": "Remittance timelines",
+"level": 4,
+"type": "exception",
+"q": "All Central Government receipts are remitted T+1 with effect from 01.10.2019. What is the exception?",
+"options": [
+"There is no exception",
+"Branches in the NORTH EASTERN STATES remit at T+2",
+"Metro branches remit at T+0",
+"Rural branches remit at T+3"
+],
+"answer": 1,
+"explain": "The single exception is branches in the NORTH EASTERN STATES, which remit at T+2. INB and online receipts are settled T+1 working day with effect from 01.01.2008. State Government settlement follows the MOU and applicable State treasury rules.",
+"why": [
+"There is a defined exception.",
+"Correct — North Eastern States branches at T+2.",
+"There is no T+0 category.",
+"There is no rural T+3 category."
+],
+"trick": "Everyone at T+1 except the North East, which gets one extra day.",
+"takeaway": "Central Government receipts T+1 w.e.f. 01.10.2019, EXCEPT North Eastern States branches at T+2. INB/online receipts T+1 working day w.e.f. 01.01.2008.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q010",
+"ch": 12,
+"topic": "Delayed period interest",
+"subtopic": "Penal interest",
+"level": 4,
+"type": "numerical",
+"q": "For a delayed remittance of Rs. 50,000 delayed by 8 calendar days, what interest applies?",
+"options": [
+"Bank Rate for the full period",
+"Bank Rate + 2% for the full period of delay",
+"Bank Rate for 5 days and Bank Rate + 2% for 3 days",
+"No interest, as the amount is below Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "Below Rs. 1 lakh, Bank Rate applies for delays up to 5 calendar days, but once the delay EXCEEDS 5 calendar days, Bank Rate + 2% applies for the FULL period of delay — not merely the excess days. At Rs. 1 lakh and above it is Bank Rate + 2% for the period of delay in all cases.",
+"why": [
+"Bank Rate alone applies only where the delay is up to 5 days.",
+"Correct — delay above 5 days attracts Bank Rate + 2% for the FULL period.",
+"The higher rate applies to the full period, not just the days beyond five.",
+"Interest applies regardless of amount."
+],
+"trick": "Cross five days and the higher rate bites from day one, not day six.",
+"takeaway": "Rs. 1 lakh and above: Bank Rate + 2% for the delay. Below Rs. 1 lakh: Bank Rate up to 5 calendar days; above 5 days, Bank Rate + 2% for the FULL period.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q011",
+"ch": 12,
+"topic": "Pension",
+"subtopic": "March pension and commutation",
+"level": 3,
+"type": "numerical",
+"q": "March pension is payable on which date, and the commuted portion is restored after how long?",
+"options": [
+"31 March; restored after 10 years",
+"1 APRIL; restored after 15 YEARS from commutation",
+"1 March; restored after 12 years",
+"1 April; restored after 20 years"
+],
+"answer": 1,
+"explain": "March pension is payable on 1 APRIL. The commuted portion is restored after 15 YEARS from the date of commutation. Pension is payable into a joint account with the spouse in whose favour a family pension authorisation exists in the PPO.",
+"why": [
+"March pension falls due on 1 April and restoration is after 15 years.",
+"Correct — 1 April; commutation restored after 15 years.",
+"The restoration period is 15 years.",
+"The restoration period is 15 years, not 20."
+],
+"trick": "March pension arrives in April — it is paid in arrears. Commutation comes back after 15 years.",
+"takeaway": "March pension payable 1 APRIL. Commuted portion restored after 15 YEARS. Excess pension recovered immediately from available balance, else in instalments not exceeding 1/3rd of net pension.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q012",
+"ch": 12,
+"topic": "Pensioner certificates",
+"subtopic": "Frequency",
+"level": 4,
+"type": "match",
+"q": "The non-marriage/non-remarriage declaration from a family pensioner other than the spouse is required:",
+"options": [
+"Once a year in November",
+"Every SIX MONTHS",
+"Once every 5 years",
+"Only at commencement"
+],
+"answer": 1,
+"explain": "The non-marriage/non-remarriage declaration is required every SIX MONTHS from a family pensioner other than the spouse. The life certificate, re-employment declaration and non-earning declaration are each required once a year in November. A spouse recipient gives only an undertaking at commencement to report a remarriage promptly.",
+"why": [
+"The annual November cycle covers the life certificate, re-employment and non-earning declarations.",
+"Correct — every six months.",
+"The 5-year cycle applies to a disability certificate where disability is temporary.",
+"A declaration at commencement alone applies to the spouse, not to other family pensioners."
+],
+"trick": "Most certificates are annual in November; only non-marriage is half-yearly.",
+"takeaway": "November annually: life certificate, re-employment declaration, non-earning declaration. Every SIX MONTHS: non-marriage/non-remarriage (family pensioner other than spouse). Every 5 years: disability certificate where disability is temporary. A childless widow and a disabled child CONTINUE to draw family pension even on marriage/remarriage.",
+"src": "pp. 361-385",
+"retest": {
+"q": "A childless widow who remarries:",
+"options": [
+"Loses family pension immediately",
+"CONTINUES to draw family pension",
+"Draws half the pension",
+"Must reapply through the PPO"
+],
+"answer": 1,
+"explain": "A childless widow and a disabled child CONTINUE to draw family pension even on marriage or remarriage — an important exception to the general rule that pension stops on remarriage."
+}
+},
+{
+"id": "c12-q013",
+"ch": 12,
+"topic": "Additional pension",
+"subtopic": "Age-based increase",
+"level": 4,
+"type": "numerical",
+"q": "A pensioner aged 92 receives additional pension of what percentage of basic pension, taking the total to what?",
+"options": [
+"30%, total 130%",
+"40%, total 140%",
+"50%, total 150%",
+"20%, total 120%"
+],
+"answer": 1,
+"explain": "The additional pension slabs on BASIC pension are: 80 to under 85 — 20% (total 120%); 85 to under 90 — 30% (130%); 90 to under 95 — 40% (140%); 95 to under 100 — 50% (150%); 100 and above — 100% (200%). A 92-year-old falls in the 90 to under 95 band at 40%.",
+"why": [
+"30% applies to the 85 to under 90 band.",
+"Correct — age 92 falls in the 90 to under 95 band at 40%, total 140%.",
+"50% applies to the 95 to under 100 band.",
+"20% applies to the 80 to under 85 band."
+],
+"trick": "20-30-40-50 at 80-85-90-95, then it doubles at 100.",
+"takeaway": "Additional pension on BASIC: 80–<85 20% · 85–<90 30% · 90–<95 40% · 95–<100 50% · 100+ 100% (total 200%).",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q014",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Age limit for children",
+"level": 3,
+"type": "direct",
+"q": "Family pension is now payable to a son and a daughter up to what age?",
+"options": [
+"21 years for both",
+"25 years for both; for a daughter, till 25 or MARRIAGE, whichever is earlier",
+"25 for a son, 21 for a daughter",
+"Until employment in both cases"
+],
+"answer": 1,
+"explain": "Family pension is payable up to 25 YEARS of age to BOTH son and daughter. For a daughter it runs till 25 or MARRIAGE, whichever is earlier. Employment is no bar.",
+"why": [
+"The age limit is 25, not 21.",
+"Correct — 25 for both; for a daughter, till 25 or marriage, whichever is earlier.",
+"Both son and daughter have the same age limit of 25.",
+"Employment is expressly no bar."
+],
+"trick": "25 for both, but marriage cuts a daughter's entitlement short. Employment does not.",
+"takeaway": "Family pension up to 25 years for BOTH son and daughter; for a daughter till 25 or MARRIAGE, whichever is earlier; EMPLOYMENT IS NO BAR.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q015",
+"ch": 12,
+"topic": "Life certificate",
+"subtopic": "Drive and deadlines",
+"level": 3,
+"type": "sequence",
+"q": "Life certificate reminders are sent on which dates, with submission due by when, and the defaulter list prepared on which date?",
+"options": [
+"24 October, 1, 15 and 25 November; due by 30 November; defaulter list on 1 December",
+"1 and 15 November only; due by 30 November; list on 5 December",
+"1 October to 31 October; due by 31 October; list on 1 November",
+"Only on 30 November; list on 31 December"
+],
+"answer": 0,
+"explain": "SMS and emails go out on 24 October, 1 November, 15 November and 25 November, reminding submission by 30 NOVEMBER. A list of defaulters is prepared on 1 DECEMBER with another SMS/email. Pensioners are asked whether they want a chargeable doorstep service at a nominal charge NOT EXCEEDING Rs. 60.",
+"why": [
+"Correct — four reminders, due 30 November, defaulter list 1 December.",
+"Four reminder dates are prescribed, not two.",
+"The cycle runs into November, not October.",
+"Multiple reminders are prescribed."
+],
+"trick": "Four reminders, deadline 30 November, defaulters listed the very next day.",
+"takeaway": "Reminders 24 Oct, 1, 15 and 25 Nov; due 30 NOVEMBER; defaulter list 1 DECEMBER. Doorstep service charge not exceeding Rs. 60. JEEVAN PRAMAN is the Aadhaar-based Digital Life Certificate alternative.",
+"src": "pp. 361-385"
+},
+{
+"id": "c12-q101",
+"ch": 12,
+"topic": "GBSS",
+"subtopic": "Launch and purpose",
+"level": 3,
+"type": "direct",
+"q": "Government Business Software Solution (GBSS) was launched with effect from which date, and for what purpose?",
+"options": [
+"1st February 2008, for State Government transactions only",
+"1st February 2009, as a process of Accounting, Settlement and Reconciliation in respect of Government Transactions",
+"1st April 2009, as a replacement for the Core Banking System",
+"1st January 2008, for settlement of Internet Banking receipts"
+],
+"answer": 1,
+"explain": "The unit states that GBSS (Govt. Business Software Solution) has been launched w.e.f 1st Feb 2009 for Central Govt transactions, and separately that 'Government Business Software Solution (GBSS) has been launched on 1st February 2009 as a process of Accounting, Settlement and Reconciliation in respect of Government Transactions.'",
+"why": [
+"The launch date is 1st February 2009, and GBSS was launched for Central Government transactions.",
+"Correct - GBSS was launched w.e.f. 1st FEBRUARY 2009 as a process of ACCOUNTING, SETTLEMENT and RECONCILIATION of Government Transactions.",
+"GBSS is a frontend interface that integrates with CBS; it does not replace CBS.",
+"01.01.2008 is the date from which INB/Online receipt transactions are settled on a T+1 working day basis."
+],
+"trick": "GBSS = 1 Feb 2009, and it does the A-S-R job: Accounting, Settlement, Reconciliation.",
+"takeaway": "GBSS (Government Business Software Solution) launched w.e.f. 1st FEBRUARY 2009 for CENTRAL GOVT transactions, as a process of ACCOUNTING, SETTLEMENT and RECONCILIATION. It is a FRONTEND INTERFACE built for a robust system with additional SAFETY FEATURES and user-friendly menu options to meet the growing MIS requirement of Government agencies. ALL BANK BRANCHES are authorised to collect DIRECT TAXES through GBSS software.",
+"src": "pp. 182-194",
+"retest": {
+"q": "In the integration of GBSS and CBS, which system holds what data?",
+"options": [
+"CBS holds financial data; GBSS holds financial as well as non-financial data",
+"GBSS holds only financial data; CBS holds non-financial data",
+"Both hold only financial data",
+"GBSS holds only non-financial data; CBS holds all financial data"
+],
+"answer": 0,
+"explain": "The unit states that the process provides for seamless integration of GBSS and CBS wherein CBS holds financial data in respect of Government Transactions and GBSS holds Financial as well as Non-Financial Data."
+}
+},
+{
+"id": "c12-q102",
+"ch": 12,
+"topic": "Agency commission",
+"subtopic": "Eligible schemes and their years",
+"level": 4,
+"type": "match",
+"q": "Match the small savings schemes eligible for agency commission with the years given in the unit.",
+"options": [
+"PPF 1975, SDS 1968, SCSS 2004, KVP 2014",
+"PPF 1968, SDS 1975, SCSS 2014, KVP 2004",
+"PPF 1968, SDS 1981, SCSS 2004, KVP 1989",
+"PPF 1968, SDS 1975, SCSS 2004, KVP 2014"
+],
+"answer": 3,
+"explain": "The eligible list in the unit reads: Public Provident Fund (PPF) Scheme, 1968; Special Deposit Scheme (SDS) 1975; National Saving Time Deposit Scheme, 1981; National Saving Recurring Deposit Scheme, 1981; National Saving (Monthly Income Account) Scheme, 1987; National Saving Certificates (VIII Issue) Scheme, 1989; Senior Citizen Savings Scheme (SCSS), 2004; Kisan Vikas Patra (KVP), 2014; Sukanya Samriddhi Account; and NPS Vatsalya.",
+"why": [
+"PPF is 1968 and SDS is 1975; these two are swapped.",
+"SCSS is 2004 and KVP is 2014; these two are swapped.",
+"SDS is 1975, not 1981, and KVP is 2014, not 1989.",
+"Correct - PPF 1968, SDS 1975, SCSS 2004 and KVP 2014, exactly as listed in the unit."
+],
+"trick": "Ladder of years: PPF 1968, SDS 1975, Time/Recurring Deposit 1981, MIA 1987, NSC VIII 1989, SCSS 2004, KVP 2014.",
+"takeaway": "AGENCY COMMISSION ELIGIBLE: Central/State revenue receipts and payments, PENSION payments, PPF 1968, SDS 1975, National Saving TIME DEPOSIT 1981, National Saving RECURRING DEPOSIT 1981, National Saving (MONTHLY INCOME ACCOUNT) 1987, NSC (VIII ISSUE) 1989, SCSS 2004, KVP 2014, SUKANYA SAMRIDDHI ACCOUNT and NPS VATSALYA, plus any other item specifically advised by RBI (e.g. Relief/Savings Bonds).",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q103",
+"ch": 12,
+"topic": "Government receipts",
+"subtopic": "Challan and GAR 7",
+"level": 3,
+"type": "direct",
+"q": "What is a credit voucher to the Government Account called, and what must support all credits to the Government Account?",
+"options": [
+"Government Challan; all credits must be supported by Challans or Government Account Receipt (GAR) 7",
+"Government Scroll; all credits must be supported by Form 15G",
+"Treasury Voucher; all credits must be supported by GAR 9",
+"Government Memo; all credits must be supported by a CPIN advice"
+],
+"answer": 0,
+"explain": "The unit states: 'Credit voucher to Govt. Account is called Government Challan' and 'All credits to the Government Account should be supported by Challans or Government Account Receipt (GAR) 7'.",
+"why": [
+"Correct - the credit voucher is the GOVERNMENT CHALLAN, and credits must be supported by Challans or GOVERNMENT ACCOUNT RECEIPT (GAR) 7.",
+"Form 15G is a declaration for non-deduction of tax at source, not a credit support document.",
+"The unit names GAR 7, not GAR 9.",
+"CPIN relates to the GST payment process, not to the general support requirement for credits."
+],
+"trick": "Challan in, GAR 7 behind it. GAR = Government Account Receipt.",
+"takeaway": "A CREDIT VOUCHER to the Government Account = GOVERNMENT CHALLAN. All credits to the Government Account must be supported by CHALLANS or GOVERNMENT ACCOUNT RECEIPT (GAR) 7. There are 2 TYPES of Government Receipts: PHYSICAL RECEIPTS (challans paid in cash / clearing cheque / transfer cheque at the branch) and ELECTRONIC RECEIPTS (Internet Banking, Debit/Credit Cards etc.).",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q104",
+"ch": 12,
+"topic": "Government receipts",
+"subtopic": "E-receipt settlement",
+"level": 3,
+"type": "conceptual",
+"q": "E-receipts need to be settled on a T+1 basis. What does 'T' stand for?",
+"options": [
+"The day the taxpayer initiates the transaction on the portal",
+"The day the challan is generated by TIN 2.0",
+"The day the money is received by the accredited Bank branch",
+"The day the amount is credited to the Government Account at RBI"
+],
+"answer": 2,
+"explain": "The unit states that e-receipts 'need to be settled on T+1 basis where T stands for the day the money is received by the accredited Bank branch'.",
+"why": [
+"T is tied to receipt of money by the accredited Bank branch, not to the taxpayer's initiation.",
+"Challan generation by TIN 2.0 produces the CRN; it is not the reference point for T.",
+"Correct - T is the day the MONEY IS RECEIVED BY THE ACCREDITED BANK BRANCH.",
+"Credit to the Government Account at RBI is the settlement itself, which happens on T+1."
+],
+"trick": "The clock starts when the bank's hands touch the money - T = day received by the accredited branch.",
+"takeaway": "E-RECEIPTS are settled on T+1, where T = the day the MONEY IS RECEIVED BY THE ACCREDITED BANK BRANCH. Commission is Rs. 12/- per e-receipt transaction and Rs. 40/- per physical challan, IRRESPECTIVE OF AMOUNT. INB/Online receipt transactions are settled on a T+1 WORKING DAY basis w.e.f. 01.01.2008.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q105",
+"ch": 12,
+"topic": "Government payments",
+"subtopic": "Government cheques",
+"level": 4,
+"type": "statement",
+"q": "Which statement about Government cheques is correct as per the unit?",
+"options": [
+"They are issued transferable and payable to bearer, and are not negotiable instruments",
+"They are issued non-transferable and 'to order', and when drawn on a bank are treated as Negotiable Instruments",
+"They carry a uniform validity of three months across all issuing departments",
+"They are issued only by State Government departments and never by Central Government departments"
+],
+"answer": 1,
+"explain": "The unit states that Government cheques are issued by all Central Govt. and some State Government departments, that 'Govt cheques are issued non transferable and to order', that 'Govt cheques drawn on bank are treated as Negotiable Instruments', and that the validity of these cheques varies vis-a-vis the issuing department.",
+"why": [
+"They are non-transferable and 'to order', and cheques drawn on a bank ARE treated as Negotiable Instruments.",
+"Correct - NON-TRANSFERABLE and 'TO ORDER', and when drawn on a bank they are treated as NEGOTIABLE INSTRUMENTS.",
+"Validity VARIES vis-a-vis the issuing department; it is not uniform.",
+"They are issued by ALL Central Government departments and SOME State Government departments."
+],
+"trick": "Government cheque: non-transferable, to order, still a negotiable instrument, and validity depends on who issued it.",
+"takeaway": "MODES OF GOVERNMENT PAYMENT: (1) GOVERNMENT CHEQUES, (2) INCOME TAX REFUND ORDER, (3) PENSION PAYMENT, (4) ELECTRONIC PAYMENT. Government cheques are issued by ALL CENTRAL and SOME STATE Government departments, are NON-TRANSFERABLE and 'TO ORDER', are treated as NEGOTIABLE INSTRUMENTS when drawn on a bank, and their VALIDITY VARIES by issuing department. The Bank maintains MIRROR ACCOUNTS of various ministries / government departments.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q106",
+"ch": 12,
+"topic": "Income Tax Refund Order",
+"subtopic": "Refund Banker",
+"level": 4,
+"type": "numerical",
+"q": "SBI has been appointed Refund Banker under the CBDT scheme. At what rate does RBI pay commission on this payment business?",
+"options": [
+"Rs. 40 per refund order",
+"Rs. 12 per refund order",
+"7.0 paise per Rs. 1,000 (Rs. 7,000 per Rs. Ten Crore)",
+"7.0 paise per Rs. 100 (Rs. 7,000 per Rs. One Crore)"
+],
+"answer": 3,
+"explain": "The unit states that the CBDT has introduced a scheme of Refund Banker, SBI has been appointed as Refund Banker, it makes tax refunds on behalf of CBDT and gets reimbursed by CBDT, and 'RBI pays commission @ 7.0 paise per Rs. 100/- (Rs. 7000/- per Rs. One Crore) on this payment business'.",
+"why": [
+"Rs. 40 per transaction is the commission for a PHYSICAL receipt challan.",
+"Rs. 12 per transaction is the commission for an ELECTRONIC receipt.",
+"The rate is 7.0 paise per Rs. 100, which works out to Rs. 7,000 per ONE crore, not per ten crore.",
+"Correct - 7.0 PAISE PER Rs. 100/-, i.e. Rs. 7,000/- PER Rs. ONE CRORE."
+],
+"trick": "7 paise per hundred = Rs. 7,000 per crore. Same turnover rate as non-pension payments.",
+"takeaway": "INCOME TAX REFUND ORDER (ITRO): CBDT introduced the REFUND BANKER scheme and SBI is the appointed REFUND BANKER; it makes refunds on behalf of CBDT and is REIMBURSED BY CBDT. RBI pays commission @ 7.0 PAISE PER Rs. 100/- (Rs. 7,000/- PER Rs. ONE CRORE). The same 7.0 paise per Rs. 100 rate applies to NON-PENSION PAYMENTS, COMMUTATION and GRATUITY payments.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q107",
+"ch": 12,
+"topic": "Agency commission",
+"subtopic": "Pension vs other than pension payment",
+"level": 5,
+"type": "exception",
+"q": "Where pension calculation is done by the Government Department / Treasury and branches merely credit pension to pensioners' accounts by a single debit to the Government Account, how is the transaction categorised and at what rate is commission paid?",
+"options": [
+"Categorised as 'other than pension payment', eligible at 7.0 paise per Rs. 100 turnover w.e.f. JUNE 16, 2025",
+"Categorised as pension payment, eligible at Rs. 80 per transaction",
+"Categorised as 'other than pension payment', eligible at Rs. 40 per transaction",
+"Not eligible for agency commission at all"
+],
+"answer": 0,
+"explain": "The unit states that agency banks can claim Rs. 80/- per transaction for pension only when the ENTIRE work relating to disbursement of pension, including pension calculation, is attended to by the Bank. If pension calculation etc. is attended to by the Government Department / Treasury and branches are required only to credit the pension by a single debit to the Government Account, such a transaction is categorised under 'other than pension payment' and is eligible for agency commission @ 7.0 paise per Rs. 100 turnover w.e.f. JUNE 16, 2025.",
+"why": [
+"Correct - it falls under 'OTHER THAN PENSION PAYMENT' and earns 7.0 PAISE PER Rs. 100 TURNOVER w.e.f. JUNE 16, 2025.",
+"Rs. 80 per transaction applies only when the Bank does the ENTIRE pension work including the calculation.",
+"Rs. 40 per transaction is the physical receipt challan rate, not a payment rate.",
+"It is eligible for commission, but on the turnover basis rather than the per-transaction basis."
+],
+"trick": "Bank does the maths -> Rs. 80 a transaction. Government does the maths -> 7 paise per hundred, from 16 June 2025.",
+"takeaway": "PENSION AGENCY COMMISSION: Rs. 80/- PER TRANSACTION only where the ENTIRE pension disbursement work INCLUDING PENSION CALCULATION is done by the BANK (maximum 14 payments a year). Where CALCULATION is done by the GOVERNMENT DEPARTMENT / TREASURY and the branch only credits pension by a SINGLE DEBIT to the Government Account, it is 'OTHER THAN PENSION PAYMENT' at 7.0 PAISE PER Rs. 100 TURNOVER w.e.f. JUNE 16, 2025.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q108",
+"ch": 12,
+"topic": "Electronic payments",
+"subtopic": "PFMS",
+"level": 3,
+"type": "direct",
+"q": "Which centralized platform of the Central Government is now used for routing all electronic transactions, and which earlier platform is being migrated to it?",
+"options": [
+"GBSS, with CBS being migrated to it in a phased manner",
+"TIN 2.0, with OLTAS being migrated to it in a phased manner",
+"Public Financial Management System (PFMS), with Ministries/Departments on the Government Electronic Payment Gateway (GEPG) platform being migrated to it in a phased manner",
+"State Bank Multi Option Payment System (SBMOPS), with SBI e-Pay being migrated to it"
+],
+"answer": 2,
+"explain": "The unit states that the Public Financial Management System (PFMS) of the Central Government has been developed and is being used as a centralized platform for routing all electronic transactions, and that the Ministries/Departments already on the GEPG (Government Electronic Payment gateway) platform are being migrated to PFMS in a phased manner.",
+"why": [
+"GBSS is the Bank's own frontend interface for Government transactions; CBS is not being migrated to it.",
+"TIN 2.0 relates to direct tax collection, payment and accounting, not to routing all Government electronic payments.",
+"Correct - PFMS is the centralized platform, and Ministries/Departments on GEPG are being MIGRATED TO PFMS IN A PHASED MANNER.",
+"SBMOPS backs State Bank Collect; it is not the Central Government's routing platform."
+],
+"trick": "GEPG is the old gate; PFMS is the new highway - everything electronic moves across in phases.",
+"takeaway": "PUBLIC FINANCIAL MANAGEMENT SYSTEM (PFMS) of the Central Government is the CENTRALIZED PLATFORM for routing ALL ELECTRONIC TRANSACTIONS; Ministries/Departments on the GEPG (GOVERNMENT ELECTRONIC PAYMENT GATEWAY) platform are being MIGRATED TO PFMS IN A PHASED MANNER.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q109",
+"ch": 12,
+"topic": "Electronic payments",
+"subtopic": "FIGS",
+"level": 4,
+"type": "direct",
+"q": "Payment files for transfer of funds to beneficiaries of various government sponsored schemes are processed by which newly created department, and where is it located?",
+"options": [
+"Government Accounts Department (GAD), at Mumbai",
+"Financial Inclusion & Government Schemes (FIGS), at GITC",
+"Central Accounts Section, at Nagpur",
+"Funds Settlement Link Office (FSLO), at the State Capital"
+],
+"answer": 1,
+"explain": "The unit states: 'The payment files relating to various governments sponsored schemes for transfer of funds to beneficiaries of the schemes are processed by a newly created department at GITC, namely, Financial Inclusion & Government Schemes (FIGS).'",
+"why": [
+"GAD at Mumbai receives end-of-day Government transaction reports from Focal Point / Link Branches; it does not process scheme payment files.",
+"Correct - FINANCIAL INCLUSION & GOVERNMENT SCHEMES (FIGS), a newly created department at GITC.",
+"Central Accounts Section of RBI at Nagpur receives agency commission claims for Central Government transactions.",
+"FSLO handles settlement and reconciliation of State Government transactions."
+],
+"trick": "Scheme beneficiary payment files -> FIGS at GITC. Financial Inclusion & Government Schemes.",
+"takeaway": "FINANCIAL INCLUSION & GOVERNMENT SCHEMES (FIGS) is the newly created department at GITC that processes PAYMENT FILES of various GOVERNMENT SPONSORED SCHEMES for transfer of funds to BENEFICIARIES.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q110",
+"ch": 12,
+"topic": "Agency commission",
+"subtopic": "Claim timeline",
+"level": 4,
+"type": "numerical",
+"q": "Agency banks must furnish their agency commission claim to the Reserve Bank within what period?",
+"options": [
+"Within 30 days from the end of the quarter in which the transactions were conducted",
+"Within 45 days from the end of the financial year",
+"Within 60 days from the end of the quarter in which the transactions were conducted",
+"Up to 90 days from the end of the quarter in which the transactions have been conducted"
+],
+"answer": 3,
+"explain": "The unit states: 'Agency banks are advised to furnish their claim on agency commission to Reserve Bank up to 90 days from the end of the quarter in which the transactions have been conducted.'",
+"why": [
+"The outer limit is 90 days from the end of the quarter, not 30 days.",
+"The reference period is the quarter, not the financial year, and the limit is 90 days.",
+"The limit is 90 days, not 60.",
+"Correct - UP TO 90 DAYS from the END OF THE QUARTER in which the transactions have been conducted."
+],
+"trick": "Claim window: 90 days after the quarter closes - a full quarter to claim for a quarter.",
+"takeaway": "AGENCY COMMISSION CLAIMS go in the prescribed format to the CENTRAL ACCOUNTS SECTION of RBI, NAGPUR for CENTRAL Government transactions and to the respective REGIONAL OFFICE of RBI for STATE Government transactions, UP TO 90 DAYS from the END OF THE QUARTER in which the transactions were conducted. Commissionable PENSION transactions must not exceed 14 in a year.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q111",
+"ch": 12,
+"topic": "Agency commission",
+"subtopic": "Single challan rule",
+"level": 4,
+"type": "conceptual",
+"q": "For transactions NOT covered under GST, how is a single challan containing multiple major / sub major / minor heads of account to be treated for agency commission?",
+"options": [
+"As a single transaction only, and not as multiple transactions, whether the challan is electronic or physical",
+"As one transaction per major head credited",
+"As one transaction per head only if the challan is electronic",
+"As ineligible for agency commission altogether"
+],
+"answer": 0,
+"explain": "The unit states: 'in case of transactions not covered under GST, a single challan (electronic or physical) should be treated as single transaction only and not multiple transactions, even if the challan contains multiple major heads/sub major head/minor head of accounts that will get credited.' The same single-transaction principle applies to GST challans generated through CPIN with CIN, w.e.f. 1st July 2017.",
+"why": [
+"Correct - a SINGLE CHALLAN, electronic or physical, is ONE TRANSACTION ONLY, however many heads of account it credits.",
+"The number of major heads credited does not multiply the transaction count.",
+"The rule applies equally to electronic and physical challans.",
+"Such challans are eligible; only the counting is restricted to one transaction."
+],
+"trick": "One challan = one transaction, no matter how many heads it feeds. Same for GST and non-GST.",
+"takeaway": "ONE CHALLAN = ONE TRANSACTION for agency commission, whether ELECTRONIC or PHYSICAL and however many MAJOR / SUB MAJOR / MINOR HEADS are credited. For GST, a challan generated through CPIN (Common Portal Identification Number) with CIN is a SINGLE TRANSACTION even if CGST, SGST, IGST and Cess are all paid through it - w.e.f. 1st JULY 2017.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q112",
+"ch": 12,
+"topic": "State Government business",
+"subtopic": "Transfer of balance",
+"level": 4,
+"type": "numerical",
+"q": "The balance in the State Government Account is transferred to the FSLO once a year as on which date, and what happens if that date is a holiday?",
+"options": [
+"31st March; transferred on 30th March if it is a holiday",
+"30th June; transferred on 29th June if it is a holiday",
+"30th September; transferred on 29th September if it is a holiday",
+"31st December; transferred on 30th December if it is a holiday"
+],
+"answer": 2,
+"explain": "The unit states: 'Transfer of Balance: Once a year as on 30th September. The balance in the State Govt. A/c should be transferred to the FSLO. If 30th September is a holiday; the balance would be transferred on 29th September. Of late, Corporate Centre GAD advises the date of transfer.'",
+"why": [
+"The prescribed date is 30th September, not 31st March.",
+"The prescribed date is 30th September, not 30th June.",
+"Correct - ONCE A YEAR as on 30th SEPTEMBER, and on 29th SEPTEMBER if the 30th is a holiday; of late Corporate Centre GAD advises the date.",
+"The prescribed date is 30th September, not 31st December."
+],
+"trick": "State balance sweeps to FSLO on 30 September - one day earlier if that is a holiday.",
+"takeaway": "TRANSFER OF BALANCE in the STATE GOVT ACCOUNT to the FSLO: ONCE A YEAR as on 30th SEPTEMBER, or on 29th SEPTEMBER if the 30th is a HOLIDAY; of late CORPORATE CENTRE GAD advises the date of transfer. All Government transactions for a FINANCIAL YEAR must be accounted for WITHIN THE SAME FINANCIAL YEAR.",
+"src": "pp. 182-194",
+"retest": {
+"q": "Government Drafts are issued on what basis?",
+"options": [
+"At a concessional commission of 50 per cent",
+"'At Par'",
+"At the applicable demand draft commission plus GST",
+"Free only for amounts above Rs. 10 lakh"
+],
+"answer": 1,
+"explain": "The unit states simply: 'Government Drafts are issued At Par.'"
+}
+},
+{
+"id": "c12-q113",
+"ch": 12,
+"topic": "Government business",
+"subtopic": "Grant and subsidy accounts",
+"level": 3,
+"type": "direct",
+"q": "What is the position on balance requirements for Savings Bank accounts opened for depositing grants / subsidies released for Central or State Government sponsored programmes and schemes?",
+"options": [
+"A minimum balance of Rs. 1,000 must be maintained, with charges on default",
+"Such accounts are opened with zero balance and minimum balance charges are waived",
+"Such accounts must be opened as Current Accounts with a minimum balance of Rs. 5,000",
+"Such accounts must be converted to BSBD accounts within 30 days"
+],
+"answer": 1,
+"explain": "The unit states: 'Savings Bank accounts are opened with zero balance and minimum balance charges are waived in respect of such SB accounts opened for the purpose of depositing grants / subsidies released for implementation of various programmes / schemes sponsored by Central Government / State Government.'",
+"why": [
+"No minimum balance is required; such accounts are zero balance accounts.",
+"Correct - opened with ZERO BALANCE and MINIMUM BALANCE CHARGES ARE WAIVED.",
+"They are Savings Bank accounts opened with zero balance, not Current Accounts with a minimum balance.",
+"No such conversion requirement appears in the unit."
+],
+"trick": "Grant and subsidy money sits in a zero balance SB account with no minimum balance charges.",
+"takeaway": "SB accounts opened to deposit GRANTS / SUBSIDIES released for implementation of CENTRAL or STATE GOVERNMENT sponsored programmes / schemes are opened with ZERO BALANCE and MINIMUM BALANCE CHARGES ARE WAIVED.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q114",
+"ch": 12,
+"topic": "Government payments",
+"subtopic": "Cheque payment safeguards",
+"level": 4,
+"type": "numerical",
+"q": "Government cheques for more than what amount must bear two authorized signatures, and where must such cheques be paid?",
+"options": [
+"More than Rs. 2 lacs; at any CBS branch",
+"More than Rs. 5 lacs; at the home branch of the department",
+"More than Rs. 50 lacs; at any Focal Point Branch",
+"More than Rs. 10 lacs; at the drawee branch only"
+],
+"answer": 3,
+"explain": "The unit states that the cheque should be drawn/endorsed properly and be paid in due course through cheque mode, that a 'Cheque for more than Rs 10 lacs should bear two authorized signatures', and that 'The cheque should be paid at the drawee branch only.'",
+"why": [
+"The threshold in the unit is more than Rs. 10 lacs, and the cheque must be paid at the drawee branch only.",
+"The threshold in the unit is more than Rs. 10 lacs, not Rs. 5 lacs.",
+"The threshold in the unit is more than Rs. 10 lacs, and payment is restricted to the drawee branch.",
+"Correct - MORE THAN Rs. 10 LACS requires TWO AUTHORIZED SIGNATURES, and the cheque is to be paid at the DRAWEE BRANCH ONLY."
+],
+"trick": "Above Rs. 10 lacs: two signatures, and only the drawee branch pays.",
+"takeaway": "GOVERNMENT CHEQUE SAFEGUARDS: properly drawn/endorsed and paid in due course through CHEQUE MODE; cheques for MORE THAN Rs. 10 LACS must bear TWO AUTHORIZED SIGNATURES; the cheque is to be paid at the DRAWEE BRANCH ONLY. In cases of ONE DEBIT AND MULTIPLE CREDITS (cheques / ECS / trickle feed / Core Power etc.) the CREDIT LIST / VOUCHERS must also be SIGNED BY THE CHEQUE DRAWING AUTHORITY to avoid conversions.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q115",
+"ch": 12,
+"topic": "Government accounts",
+"subtopic": "Letter of Credit limits",
+"level": 4,
+"type": "application",
+"q": "In Government payment accounts having allocated limits (LOC), what is the position on drawls and on unpaid balances of cash assignment such as in the Ministry of Defence?",
+"options": [
+"Drawls should not exceed the limit fixed for the FY / Quarter, and any unpaid balance of cash assignment will lapse on the last day of the financial year",
+"Drawls may exceed the limit up to 10 per cent, and the unpaid balance is carried forward to the next financial year",
+"Drawls are unlimited, and the unpaid balance is transferred to the FSLO on 30th September",
+"Drawls should not exceed the limit, and the unpaid balance is refunded to the Pay & Accounts Officer by banker's cheque"
+],
+"answer": 0,
+"explain": "The unit states: 'In Govt. payments accounts having allocated limits (LOC), the drawls should not exceed the limit fixed for the FY/ Quarter, etc. Any unpaid balance of cash assignment (like in Ministry of Defence) will lapse on last day of the financial year.'",
+"why": [
+"Correct - DRAWLS MUST NOT EXCEED the limit fixed for the FY / QUARTER, and any UNPAID BALANCE of cash assignment LAPSES on the LAST DAY OF THE FINANCIAL YEAR.",
+"There is no 10 per cent tolerance and the unpaid balance lapses rather than being carried forward.",
+"LOC accounts are by definition limited; the 30th September transfer relates to State Government account balances.",
+"The unpaid balance lapses; no refund mechanism by banker's cheque is prescribed."
+],
+"trick": "LOC = a ceiling you cannot cross, and whatever is left of a cash assignment dies on 31 March.",
+"takeaway": "In GOVERNMENT PAYMENT ACCOUNTS with ALLOCATED LIMITS (LOC), DRAWLS must NOT EXCEED the limit fixed for the FY / QUARTER; any UNPAID BALANCE OF CASH ASSIGNMENT (as in the MINISTRY OF DEFENCE) LAPSES ON THE LAST DAY OF THE FINANCIAL YEAR. All Government transactions of a financial year must be accounted for within the SAME FINANCIAL YEAR.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q116",
+"ch": 12,
+"topic": "Government payments",
+"subtopic": "One debit multiple credits",
+"level": 4,
+"type": "direct",
+"q": "In the case of one debit and multiple credits through cheques, ECS, trickle feed or Core Power, what additional safeguard is required?",
+"options": [
+"The credit list must be verified under a UV lamp",
+"The credit list must be authorised by two officials of the Focal Point Branch",
+"The credit list / vouchers should also be signed by the cheque drawing authority, to avoid any conversions",
+"Each credit must be supported by a separate GAR 7 challan"
+],
+"answer": 2,
+"explain": "The unit states: 'In case of one debit and multiple credits (through cheques/ ECS/ trickle feed/ Core Power etc.), the credit list/ vouchers should also be signed by the cheque drawing authority to avoid any conversions.'",
+"why": [
+"UV lamp verification belongs to the general cheque scrutiny checkpoints, not to this safeguard.",
+"The signature required is that of the cheque drawing authority, not two FPB officials.",
+"Correct - the CREDIT LIST / VOUCHERS must ALSO be SIGNED BY THE CHEQUE DRAWING AUTHORITY, to avoid any CONVERSIONS.",
+"GAR 7 supports credits to the Government Account, not the credit list in a one-debit-multiple-credit payment."
+],
+"trick": "Same hand that drew the cheque must sign the list of who gets the money - that blocks conversion.",
+"takeaway": "ONE DEBIT AND MULTIPLE CREDITS (cheques / ECS / TRICKLE FEED / CORE POWER etc.): the CREDIT LIST / VOUCHERS must ALSO BE SIGNED BY THE CHEQUE DRAWING AUTHORITY to avoid any CONVERSIONS.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q117",
+"ch": 12,
+"topic": "Tax Information Network",
+"subtopic": "TIN and CIN",
+"level": 4,
+"type": "direct",
+"q": "Online tax data is sent to TIN, which is maintained by whom and where, and what does the taxpayer need to quote instead of attaching a copy of the challan?",
+"options": [
+"CERSAI at Mumbai; the taxpayer must quote the CPIN",
+"NSDL at Mumbai; the taxpayer must quote the CIN",
+"CCIL at Nagpur; the taxpayer must quote the CRN",
+"RBI at Nagpur; the taxpayer must quote the TAN"
+],
+"answer": 1,
+"explain": "The unit states: 'TIN (Tax Information Network) The online data is sent to TIN (NSDL at Mumbai). The Bank's Link Cell at Nagpur will get complete data electronically. Taxpayers will no longer need to attach a copy of challan with their Income Tax Returns. Instead, they need to mention their CIN.' The normal practice of sending paper scrolls and challans to the ZAO and IT Dept is continued.",
+"why": [
+"CERSAI performs CKYCR functions; TIN is with NSDL, and the taxpayer quotes the CIN.",
+"Correct - TIN is with NSDL at MUMBAI, the Bank's LINK CELL at NAGPUR gets the complete data electronically, and the taxpayer quotes the CIN instead of attaching the challan.",
+"CCIL is the Local Operating Unit for LEI; the CRN is generated by TIN 2.0.",
+"TAN is the Tax Account Number of a tax deducting authority, not what replaces the challan copy."
+],
+"trick": "TIN sits with NSDL in Mumbai, the Link Cell sits in Nagpur, and the taxpayer carries only the CIN.",
+"takeaway": "TIN (TAX INFORMATION NETWORK): online data goes to NSDL AT MUMBAI; the Bank's LINK CELL AT NAGPUR gets the complete data electronically; taxpayers need only MENTION THEIR CIN instead of attaching a challan copy with the Income Tax Return, while paper SCROLLS and CHALLANS continue to be sent to the ZAO and IT DEPT. CIN is generated by the AUTHORISED BANKS / RBI when payment is received and credited to the relevant government account, and is an indication that the payment has been REALISED and CREDITED.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q118",
+"ch": 12,
+"topic": "Tax Account Number",
+"subtopic": "TAN structure",
+"level": 3,
+"type": "numerical",
+"q": "TAN is allotted to a tax deducting authority for deduction of tax at source. What is its length and structure?",
+"options": [
+"20 characters, structured as 4 alphabets + 15 numerals + 1 alphabet",
+"10 characters, structured as 5 alphabets + 4 numerals + 1 alphabet",
+"12 characters, structured as 4 alphabets + 7 numerals + 1 alphabet",
+"10 characters, structured as 4 alphabets + 5 numerals + 1 alphabet, i.e. 4(A) + 5(N) + 1(A)"
+],
+"answer": 3,
+"explain": "The unit states: 'TAN Tax Account Number is a 10-character alpha numeric number allotted to a tax deducting authority for deduction of tax at source. The structure of the TAN is as per the following format: 4(A) + 5(N)+1(A).'",
+"why": [
+"20 characters alphanumeric is the LEI format, not TAN.",
+"The structure is 4 alphabets then 5 numerals then 1 alphabet, not 5 + 4 + 1.",
+"TAN is 10 characters, not 12.",
+"Correct - TAN is a 10-CHARACTER alphanumeric number structured as 4(A) + 5(N) + 1(A)."
+],
+"trick": "TAN = 4 letters, 5 digits, 1 letter = 10 in all. PAN is 10 too, but LEI is 20.",
+"takeaway": "TAN (TAX ACCOUNT NUMBER) is a 10-CHARACTER ALPHANUMERIC number allotted to a TAX DEDUCTING AUTHORITY for DEDUCTION OF TAX AT SOURCE, structured as 4(A) + 5(N) + 1(A). Under TDS, the paying person/entity must deduct tax while making or releasing payments such as INTEREST, RENT and COMMISSION as per the Income Tax Act.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q119",
+"ch": 12,
+"topic": "Types of Government accounts",
+"subtopic": "Classification",
+"level": 3,
+"type": "direct",
+"q": "What are the three types of Government accounts named in the unit?",
+"options": [
+"Cash Assignment or Letter of Credit A/c, Drawing Account, and Personal Ledger Account",
+"Main Account, Subsidiary Account and Pool Account",
+"Mirror Account, Focal Point Account and Link Account",
+"Cash Assignment A/c, GeM Pool Account and Drawing Account"
+],
+"answer": 0,
+"explain": "The unit states: 'Types of Government Accounts: There are three types of Government accounts: a) Cash Assignment or Letter of Credit A/c b) Drawing Account c) Personal Ledger Accounts.'",
+"why": [
+"Correct - CASH ASSIGNMENT or LETTER OF CREDIT A/c, DRAWING ACCOUNT and PERSONAL LEDGER ACCOUNTS.",
+"Main and Subsidiary Accounts belong to the CFDL product; the GeM Pool Account is a separate special purpose account.",
+"Mirror, Focal Point and Link relate to accounts and branch roles, not to the three types of Government accounts.",
+"The GeM Pool Account is not one of the three types of Government accounts."
+],
+"trick": "Three Government accounts: LOC (limited), Drawing (unlimited), Personal Ledger (only up to balance).",
+"takeaway": "THREE TYPES OF GOVERNMENT ACCOUNTS: (a) CASH ASSIGNMENT or LETTER OF CREDIT A/c - drawings limited to the LOC allotment, never to be exceeded; (b) DRAWING ACCOUNT - the Government authorises drawings WITHOUT LIMIT, usually operated by Accounts Officers of the Pay & Accounts Office; (c) PERSONAL LEDGER ACCOUNTS - like a regular current account for booking receipts and drawings, where DRAWINGS SHALL NOT EXCEED THE BALANCE in the account.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q120",
+"ch": 12,
+"topic": "Types of Government accounts",
+"subtopic": "Cash Assignment / Letter of Credit",
+"level": 5,
+"type": "sequence",
+"q": "In a Cash Assignment or Letter of Credit account, who makes the budget allocation of departments, who issues the letters of credit and to whom, and who advises the Bank of the allotment?",
+"options": [
+"The Drawing and Disbursing Officer allocates; the Bank issues the LOC; RBI advises the Bank",
+"The Pay & Accounts Officer allocates; the Integrated Financial Adviser issues the LOC to the Accounts Officer; GAD advises the Bank",
+"The Integrated Financial Adviser of the Ministry makes the budget allocation; the Accounts Officers issue letters of credit assigning the amount available to the Drawing and Disbursing Officers (DDO); the Bank is advised directly by the Pay & Accounts Officer",
+"The Accounts Officer allocates; the DDO issues the LOC; the FSLO advises the Bank"
+],
+"answer": 2,
+"explain": "The unit states that every Ministry has an Integrated Financial Adviser who makes budget allocation of the various departments under the Ministry; on the strength of this, the Accounts Officers issue letters of credit (LOC) assigning the amount available to the Drawing and Disbursing Officers (DDO); and the Bank is advised directly by the Pay & Accounts Officer of the allotment under the letter of credit. Drawings must not be permitted in excess of the allotment under any circumstances.",
+"why": [
+"The DDO is the recipient of the LOC, not the allocator, and the Bank does not issue the LOC.",
+"The Integrated Financial Adviser makes the allocation; the Accounts Officers issue the LOC to the DDO; the Pay & Accounts Officer advises the Bank.",
+"Correct - INTEGRATED FINANCIAL ADVISER allocates -> ACCOUNTS OFFICERS issue the LOC to the DDO -> the PAY & ACCOUNTS OFFICER advises the Bank directly.",
+"The sequence is reversed; Accounts Officers issue the LOC to the DDO."
+],
+"trick": "IFA budgets -> Accounts Officer issues LOC -> DDO draws -> Pay & Accounts Officer tells the Bank the limit.",
+"takeaway": "CASH ASSIGNMENT / LETTER OF CREDIT A/c: every Ministry has an INTEGRATED FINANCIAL ADVISER who makes the BUDGET ALLOCATION of departments; on that strength the ACCOUNTS OFFICERS issue LETTERS OF CREDIT (LOC) assigning the available amount to the DRAWING AND DISBURSING OFFICERS (DDO); the BANK is advised DIRECTLY BY THE PAY & ACCOUNTS OFFICER of the allotment. DRAWINGS MUST NOT BE PERMITTED IN EXCESS OF THE ALLOTMENT UNDER ANY CIRCUMSTANCES.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q121",
+"ch": 12,
+"topic": "Types of Government accounts",
+"subtopic": "Drawing Account",
+"level": 3,
+"type": "difference",
+"q": "What distinguishes a 'Drawing Account' from a 'Personal Ledger Account'?",
+"options": [
+"A Drawing Account is limited to the LOC allotment, while a Personal Ledger Account has no limit",
+"In a Drawing Account the Government authorises the Bank to permit drawings without limit, while in a Personal Ledger Account drawings shall not exceed the balance in the account",
+"A Drawing Account can be opened only at the Focal Point Branch, while a Personal Ledger Account can be opened anywhere",
+"A Drawing Account is a savings account, while a Personal Ledger Account is a cash credit account"
+],
+"answer": 1,
+"explain": "The unit states that in a Drawing Account 'The Government may authorize the Bank to permit drawings without limit' and these are usually operated by Accounts Officers of the Pay & Accounts Office, whereas Personal Ledger Accounts are 'of the nature of regular current account with the Bank to book receipt and drawings and drawings shall not exceed the balance in the account'.",
+"why": [
+"The LOC-limited account is the Cash Assignment / Letter of Credit account, not the Drawing Account.",
+"Correct - DRAWING ACCOUNT allows drawings WITHOUT LIMIT; in a PERSONAL LEDGER ACCOUNT drawings SHALL NOT EXCEED THE BALANCE.",
+"No such branch restriction is stated in the unit.",
+"A Personal Ledger Account is of the nature of a regular CURRENT account, not a cash credit account."
+],
+"trick": "Drawing Account draws without a limit; Personal Ledger Account can only draw what is actually there.",
+"takeaway": "DRAWING ACCOUNT: the Government may authorise the Bank to permit DRAWINGS WITHOUT LIMIT, usually operated by ACCOUNTS OFFICERS of the PAY & ACCOUNTS OFFICE. PERSONAL LEDGER ACCOUNT: opened by authorised Government Officers, of the nature of a REGULAR CURRENT ACCOUNT to book receipts and drawings, where DRAWINGS SHALL NOT EXCEED THE BALANCE in the account.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q122",
+"ch": 12,
+"topic": "State Government transactions",
+"subtopic": "FSLO",
+"level": 4,
+"type": "direct",
+"q": "What is the FSLO and how is it set up?",
+"options": [
+"The Focal Point Settlement Link Office, a wing of GAD Mumbai",
+"A department of RBI's Central Accounts Section at Nagpur",
+"A clearing house for Central Government receipts only, located at GITC",
+"The Funds Settlement Link Office - a separate department with a separate branch clearing code and postal address, set up at the RBI Centre / LHO / State Capitals"
+],
+"answer": 3,
+"explain": "The unit states: 'FSLO (Funds Settlement Link Office) - A separate department called FSLO has been set up, with a separate branch clearing code, postal address etc. at RBI Centre/LHO/State Capitals.'",
+"why": [
+"FSLO stands for Funds Settlement Link Office and is not a wing of GAD Mumbai.",
+"FSLO is the Bank's own separate department, not a department of RBI's Central Accounts Section.",
+"FSLO is set up for State Government settlement at RBI Centre / LHO / State Capitals, not at GITC for Central receipts.",
+"Correct - FUNDS SETTLEMENT LINK OFFICE, a SEPARATE DEPARTMENT with a SEPARATE BRANCH CLEARING CODE and postal address, at the RBI CENTRE / LHO / STATE CAPITALS."
+],
+"trick": "FSLO = Funds Settlement Link Office - its own clearing code, at the RBI Centre / LHO / State Capital.",
+"takeaway": "FSLO (FUNDS SETTLEMENT LINK OFFICE): a SEPARATE DEPARTMENT with its own BRANCH CLEARING CODE and POSTAL ADDRESS at the RBI CENTRE / LHO / STATE CAPITALS. At the State Capital a branch is designated the STATE GOVT LINK BRANCH / OFFICE (SGLO) for SETTLEMENT and RECONCILIATION of State Government transactions, and ALL branches conducting State Govt business REPORT their transactions to that link branch (REPORTING BRANCHES).",
+"src": "pp. 182-194",
+"retest": {
+"q": "At the State Capital, a branch is designated for settlement and reconciliation of State Government transactions. What is it called?",
+"options": [
+"State Govt Link Branch/Office (SGLO)",
+"Focal Point Branch (FPB)",
+"Funds Settlement Link Office (FSLO)",
+"Government Accounts Department (GAD)"
+],
+"answer": 0,
+"explain": "The unit states that at the State Capital, a branch is designated as State Govt Link Branch/office (SGLO) for the purpose of settlement and reconciliation of State Govt transactions, and all branches conducting State Govt business report their transactions to that link branch."
+}
+},
+{
+"id": "c12-q123",
+"ch": 12,
+"topic": "State Government transactions",
+"subtopic": "Commission claim timeline",
+"level": 5,
+"type": "numerical",
+"q": "By when must quarterly commission formats be submitted to the FSLO, and by when must the claim be made with the local office of RBI?",
+"options": [
+"To FSLO within a week from the end of the quarter, so that the claim with the local office of RBI is made before the 10th date of the month succeeding the quarter",
+"To FSLO within 30 days from the end of the quarter, with the RBI claim before the 15th of the next month",
+"To FSLO within 90 days from the end of the quarter, with the RBI claim before the end of the next quarter",
+"To FSLO on the last day of the quarter, with the RBI claim on the same day"
+],
+"answer": 0,
+"explain": "The unit states: 'Quarterly Commission formats should be submitted to the FSLO within a week from the end of the quarter, so that the claim with local office of RBI is made before 10th date of the month succeeding the quarter.'",
+"why": [
+"Correct - to the FSLO WITHIN A WEEK from the end of the quarter, so the RBI local office claim goes in BEFORE THE 10th of the month succeeding the quarter.",
+"The FSLO deadline is one week and the RBI claim date is the 10th, not the 15th.",
+"90 days is the outer limit for furnishing the agency commission claim to the Reserve Bank, not the FSLO submission timeline.",
+"The format goes to the FSLO within a week after the quarter ends, not on the last day of the quarter."
+],
+"trick": "One week to the FSLO, then the RBI claim before the 10th of the next month.",
+"takeaway": "STATE GOVT COMMISSION CLAIMS: Agency Commission claim formats carry details of RECEIPTS, PAYMENTS and PENSION PAID amounts plus the NUMBER of transactions for receipts and pension. QUARTERLY formats go to the FSLO WITHIN A WEEK from the end of the quarter, so the claim with the LOCAL OFFICE OF RBI is made BEFORE THE 10th of the month SUCCEEDING THE QUARTER.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q124",
+"ch": 12,
+"topic": "Settlement norms",
+"subtopic": "INB / Online receipts",
+"level": 3,
+"type": "numerical",
+"q": "INB / Online receipt transactions are to be settled on what basis, and with effect from which date?",
+"options": [
+"T+2 working day basis w.e.f. 01.10.2019",
+"T+1 calendar day basis w.e.f. 01.02.2009",
+"T+1 working day basis w.e.f. 01.01.2008",
+"Same day basis w.e.f. 01.07.2017"
+],
+"answer": 2,
+"explain": "The unit states: 'INB/Online Receipt transitions are to be settled on T+1 working day basis w.e.f., 01.01.2008.'",
+"why": [
+"T+2 applies to receipts of branches falling under North Eastern States, from 01.10.2019.",
+"01.02.2009 is the GBSS launch date, and the basis is a working day, not a calendar day.",
+"Correct - T+1 WORKING DAY basis w.e.f. 01.01.2008.",
+"01.07.2017 is the date from which a GST challan with CPIN/CIN counts as a single transaction."
+],
+"trick": "Online receipts have settled T+1 working day since the very start of 2008.",
+"takeaway": "SETTLEMENT NORMS: ALL CENTRAL GOVERNMENT RECEIPTS are remitted on the NEXT WORKING DAY, T+1 (including put through), w.e.f. 01.10.2019, EXCEPT branches in NORTH EASTERN STATES which remit on T+2 (including put through). INB/ONLINE RECEIPTS settle on a T+1 WORKING DAY basis w.e.f. 01.01.2008. STATE GOVT settlement norms follow the MOU with the State Govt for specified transactions or the applicable STATE GOVT TREASURY RULES.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q125",
+"ch": 12,
+"topic": "Delayed period interest",
+"subtopic": "Rs. 1 lakh and above",
+"level": 4,
+"type": "numerical",
+"q": "For a delayed Government transaction of Rs. 1 lakh and above, what rate of delayed period interest applies?",
+"options": [
+"The Bank Rate for delays up to 5 calendar days and Bank Rate + 2% beyond that",
+"Bank Rate + 2% for the period of delay",
+"A fixed rate of 8 per cent",
+"Repo Rate + 2% for the period of delay"
+],
+"answer": 1,
+"explain": "The unit states: 'The period of delay in a transaction of Rs 1 lakh and above shall attract delayed period interest at Bank Rate + 2%.' For transactions below Rs. 1 lakh each, delayed period interest is levied at the Bank Rate for delays up to 5 calendar days and at Bank Rate + 2% for delays above 5 calendar days, for the full period of delay.",
+"why": [
+"The graded 5-day treatment applies to transactions BELOW Rs. 1 lakh, not to those of Rs. 1 lakh and above.",
+"Correct - Rs. 1 LAKH AND ABOVE attracts BANK RATE + 2% for the period of delay, with no 5-day grace treatment.",
+"The fixed 8 per cent rate is the compensation for delay in pension payments after the due date.",
+"The benchmark in the unit is the Bank Rate, not the Repo Rate."
+],
+"trick": "Big transactions (Rs. 1 lakh and above) pay Bank Rate + 2% from day one; small ones get 5 calendar days at plain Bank Rate.",
+"takeaway": "DELAYED PERIOD INTEREST: Rs. 1 LAKH AND ABOVE -> BANK RATE + 2% for the period of delay. BELOW Rs. 1 LAKH each -> BANK RATE for delays UP TO 5 CALENDAR DAYS, and BANK RATE + 2% where the delay EXCEEDS 5 CALENDAR DAYS, charged FOR THE FULL PERIOD OF DELAY.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q126",
+"ch": 12,
+"topic": "Central Government business",
+"subtopic": "Government Accounts Department",
+"level": 4,
+"type": "numerical",
+"q": "In which year was the Government Accounts Department (GAD) established as an independent accounting unit, and what is its branch code number?",
+"options": [
+"2009, branch code 09595",
+"1987, branch code 09959",
+"1975, branch code 05959",
+"1987, branch code 09595"
+],
+"answer": 3,
+"explain": "The unit states: 'The Bank established Government Accounts Department (GAD) in 1987 as an independent accounting unit (branch code no. 09595).' SBI acts as an agent of RBI in carrying out Government Business in Central Government Ministries / Departments.",
+"why": [
+"GAD was established in 1987; 2009 is the GBSS launch year.",
+"The branch code is 09595, not 09959.",
+"GAD was established in 1987, not 1975, and the branch code is 09595.",
+"Correct - GAD was established in 1987 as an INDEPENDENT ACCOUNTING UNIT with BRANCH CODE 09595."
+],
+"trick": "GAD: 1987, code 09595 - the independent accounting unit for Central Government business.",
+"takeaway": "SBI acts as AGENT OF RBI for Government Business in Central Government Ministries / Departments. The GOVERNMENT ACCOUNTS DEPARTMENT (GAD) was established in 1987 as an INDEPENDENT ACCOUNTING UNIT with BRANCH CODE NO. 09595.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q127",
+"ch": 12,
+"topic": "Central Government business",
+"subtopic": "Branch classification",
+"level": 4,
+"type": "difference",
+"q": "How are branches classified for handling Government transactions, and what does the Focal Point Branch do on receipt of the daily memo?",
+"options": [
+"Dealing or Receiving branches and Focal Point branches (FPBs); the FPB includes its own branch figures with the daily memo received from Dealing / Receiving branches and settles the funds with RBI expeditiously",
+"Home branches and Non-Home branches; the FPB forwards the memo to RBI without adding its own figures",
+"Nodal branches and Local branches; the FPB allocates overdraft limits through file upload",
+"Link branches and Reporting branches; the FPB transfers the balance to the FSLO"
+],
+"answer": 0,
+"explain": "The unit states that branches are classified based on their role in handling Govt. transactions as (a) Dealing or Receiving branches, which route their transactions through the Focal Point / Link Branches, and (b) Focal Point branches (FPBs), which on receipt of the daily memo from Dealing / Receiving Branches will include their own branch figures and settle the funds with RBI expeditiously.",
+"why": [
+"Correct - DEALING or RECEIVING branches and FOCAL POINT BRANCHES (FPBs); the FPB ADDS ITS OWN BRANCH FIGURES to the daily memo and SETTLES THE FUNDS WITH RBI expeditiously.",
+"Home and Non-Home is a general branch distinction, and the FPB does include its own figures.",
+"Nodal and Local branches with file-upload overdraft limits belong to the CFDL product.",
+"Transfer of balance to the FSLO is the annual 30th September State Government account action, not the FPB's daily memo role."
+],
+"trick": "Dealing branch sends the memo; Focal Point Branch adds its own figures and settles with RBI.",
+"takeaway": "BRANCH CLASSIFICATION for Government transactions: (a) DEALING / RECEIVING BRANCHES route transactions through the FOCAL POINT / LINK BRANCHES; (b) FOCAL POINT BRANCHES (FPBs) add their OWN BRANCH FIGURES to the daily memo and SETTLE FUNDS WITH RBI expeditiously. The FPB / Link Branches report Government Transactions to GAD, MUMBAI at the END OF EACH DAY, enabling GAD to report to RBI, CAS, NAGPUR for FINAL RECONCILIATION.",
+"src": "pp. 182-194",
+"retest": {
+"q": "The Focal Point / Link Branches report the Government Transaction to which office at the end of each day, and for onward reporting to whom?",
+"options": [
+"To FSLO, for onward reporting to the State Government treasury",
+"To GITC FIGS, for onward reporting to PFMS",
+"To GAD, Mumbai, which reports to RBI, CAS, Nagpur for final reconciliation of all government transactions",
+"To the Regional Office of RBI, which reports to CBDT"
+],
+"answer": 2,
+"explain": "The unit states that the Focal Point / Link Branches report the Government Transaction to GAD, Mumbai at the end of each day to enable it to report to RBI, CAS, Nagpur for final reconciliation of all government transactions."
+}
+},
+{
+"id": "c12-q128",
+"ch": 12,
+"topic": "Commission sharing",
+"subtopic": "e-Receipts",
+"level": 5,
+"type": "numerical",
+"q": "For e-Receipts, OLTAS, EASeR, EASeR-C, MCA-21, UPSC, SSC National Permit and CRIS Rly e-freight, how is the commission shared?",
+"options": [
+"Customer Home Branch 100 per cent",
+"Customer Home Branch 50 per cent and e-FPB 50 per cent",
+"Customer Home Branch 75 per cent and e-FPB 25 per cent",
+"Dealing Branch 25 per cent and FPB 75 per cent"
+],
+"answer": 2,
+"explain": "The commission sharing table in the unit shows that for e-Receipts, OLTAS, EASeR, EASeR-C, MCA-21, UPSC, SSC National Permit and CRIS Rly e-freight, the Customer Home Branch gets 75% and the e-FPB gets 25%; where the Dealing Branch is itself the FPB (DB=FPB), it gets 100%.",
+"why": [
+"100 per cent to the Customer Home Branch is the sharing for PPF e-receipts.",
+"The split is 75:25, not 50:50.",
+"Correct - CUSTOMER HOME BRANCH 75% and e-FPB 25%, with 100% where DB = FPB.",
+"The split is 75 per cent to the branch that deals with the customer and 25 per cent to the FPB, not the other way round."
+],
+"trick": "Three quarters to the branch that owns the customer, one quarter to the FPB. If they are the same branch, it keeps the lot.",
+"takeaway": "COMMISSION SHARING: e-RECEIPTS / OLTAS / EASeR / EASeR-C / MCA-21 / UPSC / SSC NATIONAL PERMIT / CRIS Rly e-FREIGHT -> CUSTOMER HOME BRANCH 75%, e-FPB 25%, and 100% where DB = FPB. PHYSICAL RECEIPTS of Central & State Govt -> DEALING BRANCH 75%, FPB 25%. PPF e-RECEIPTS -> CUSTOMER HOME BRANCH 100%. PPF / SCSS / SSA -> the DB, since GAD is the FPB for PPF and is not a profit-earning centre.",
+"src": "pp. 182-194",
+"retest": {
+"q": "Where the Dealing Branch is itself the Focal Point Branch (DB = FPB) for e-Receipts, what share of commission does it get?",
+"options": [
+"75 per cent",
+"25 per cent",
+"100 per cent",
+"50 per cent"
+],
+"answer": 2,
+"explain": "The commission sharing table shows DB=FPB getting 100% of the commission, since no separate FPB has to be compensated."
+}
+},
+{
+"id": "c12-q129",
+"ch": 12,
+"topic": "Commission sharing",
+"subtopic": "Physical receipts",
+"level": 4,
+"type": "numerical",
+"q": "For Physical Receipts of Central and State Government, how is the commission shared between the Dealing Branch and the Focal Point Branch?",
+"options": [
+"Dealing Branch 100 per cent; FPB nil",
+"Dealing Branch 75 per cent; FPB 25 per cent",
+"Dealing Branch 50 per cent; FPB 50 per cent",
+"Dealing Branch 25 per cent; FPB 75 per cent"
+],
+"answer": 1,
+"explain": "The commission sharing table in the unit shows Physical Receipts of Central & State Govt. shared as Dealing Branch 75% and FPB 25%.",
+"why": [
+"The FPB does receive a 25 per cent share for physical receipts.",
+"Correct - DEALING BRANCH 75% and FPB 25% for PHYSICAL RECEIPTS of Central & State Government.",
+"The split is 75:25, not 50:50.",
+"The larger share goes to the Dealing Branch, not the FPB."
+],
+"trick": "Physical or electronic, the branch that handles the customer keeps 75% and the FPB takes 25%.",
+"takeaway": "PHYSICAL RECEIPTS of Central & State Govt: commission shared DEALING BRANCH 75% / FPB 25%. Commission RATES: e-RECEIPTS Rs. 12 per transaction, PHYSICAL RECEIPTS Rs. 40 per transaction, PENSION PAYMENTS Rs. 80 per pension payment (maximum 14 payments a year), NON-PENSION PAYMENTS and COMMUTATION / GRATUITY payments 7.0 PAISE PER Rs. 100.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q130",
+"ch": 12,
+"topic": "Commission sharing",
+"subtopic": "PPF, SCSS and SSA",
+"level": 5,
+"type": "tricky",
+"q": "How is commission on PPF / SCSS / SSA and on PPF e-receipts shared, and why?",
+"options": [
+"PPF/SCSS/SSA to the FPB and PPF e-receipts 75% to the Customer Home Branch, because GAD is a profit centre",
+"PPF/SCSS/SSA shared 75:25 between DB and FPB, and PPF e-receipts 50:50",
+"Both go entirely to GAD as the Focal Point Branch for PPF",
+"PPF/SCSS/SSA goes to the DB, as GAD is the FPB for PPF and is not a profit-earning centre, and PPF e-receipts go 100% to the Customer Home Branch"
+],
+"answer": 3,
+"explain": "The commission sharing table shows PPF / SCSS / SSA going to the DB, with the remark 'As GAD is FPB for PPF & GAD is not a profit-earning center', and PPF e-receipts going 100% to the Customer Home Branch.",
+"why": [
+"The unit states the opposite - GAD is NOT a profit-earning centre, which is why the DB takes the commission.",
+"No 75:25 or 50:50 split is shown for these items.",
+"GAD is the FPB for PPF but is not a profit-earning centre, so the commission does not stay with it.",
+"Correct - PPF/SCSS/SSA goes to the DB because GAD is the FPB for PPF and is NOT A PROFIT-EARNING CENTRE, and PPF e-RECEIPTS go 100% to the CUSTOMER HOME BRANCH."
+],
+"trick": "GAD is the FPB for PPF but earns no profit, so the dealing branch keeps the commission; PPF e-receipts go wholly to the customer's home branch.",
+"takeaway": "PPF / SCSS / SSA commission goes to the DEALING BRANCH because GAD is the FPB for PPF and is NOT A PROFIT-EARNING CENTRE. PPF e-RECEIPTS commission goes 100% to the CUSTOMER HOME BRANCH.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q131",
+"ch": 12,
+"topic": "Pension payment",
+"subtopic": "Joint account",
+"level": 3,
+"type": "eligibility",
+"q": "Into what kind of joint account can pension payment be made?",
+"options": [
+"A joint account opened by a pensioner with his/her spouse in whose favour an authorization of family pension exists in the PPO",
+"Any joint account with 'either or survivor' mandate, regardless of the co-holder",
+"A joint account with any legal heir named in the will",
+"Pension can never be credited to a joint account"
+],
+"answer": 0,
+"explain": "The unit states: 'Pension payment can be made into a joint account opened by a pensioner with his/her spouse in whose favour an authorization of family pension exists in the PPO.' Nomination and cheque facility are also available.",
+"why": [
+"Correct - a JOINT ACCOUNT with the SPOUSE in whose favour an AUTHORIZATION OF FAMILY PENSION exists in the PPO.",
+"The co-holder must be the spouse with a family pension authorization in the PPO.",
+"The unit ties the joint account to the spouse with a PPO family pension authorization, not to legal heirs under a will.",
+"Pension can be credited to such a joint account, so this is wrong."
+],
+"trick": "Pension joins only one other name: the spouse whom the PPO already authorises for family pension.",
+"takeaway": "PENSION can be credited to a JOINT ACCOUNT of the pensioner with the SPOUSE in whose favour an AUTHORIZATION OF FAMILY PENSION EXISTS IN THE PPO; NOMINATION and CHEQUE facility are available. Pension for the month of MARCH is payable on 1st APRIL and the COMMUTED portion can be RESTORED AFTER 15 YEARS from the date of commutation. A LETTER OF UNDERTAKING is obtained from the pensioner protecting the Bank against excess / wrong payment.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q132",
+"ch": 12,
+"topic": "Pension payment",
+"subtopic": "Recovery of excess pension",
+"level": 4,
+"type": "application",
+"q": "Excess pension has been paid and the account balance is insufficient to recover it. How is the recovery made?",
+"options": [
+"The excess is written off and reported to CPPC",
+"The excess is recovered from the family pension after the pensioner's death",
+"In instalments from future payable pension, each instalment not exceeding one-third of net pension, though the pensioner may repay a higher amount",
+"In equal instalments over 14 months, matching the commissionable pension transactions"
+],
+"answer": 2,
+"explain": "The unit states that recovery of excess pension paid is to be made from the available balance in the account immediately on detection, and 'In case it is not possible then to be recovered in instalment from the future payable pension. Such instalment should not exceed 1/3rd of net pension. Pensioner may, however, repay higher amount.'",
+"why": [
+"No write-off is provided; the amount is recovered in instalments from future pension.",
+"Recovery is from future payable pension of the pensioner, not deferred to the family pension.",
+"Correct - in INSTALMENTS from FUTURE PAYABLE PENSION, each NOT EXCEEDING 1/3rd OF NET PENSION, though the pensioner may VOLUNTARILY REPAY A HIGHER AMOUNT.",
+"The 14 figure is the annual cap on commissionable pension transactions, not an instalment schedule."
+],
+"trick": "Take it from the balance at once; otherwise never bite off more than a third of net pension each month.",
+"takeaway": "EXCESS PENSION RECOVERY: FIRST from the AVAILABLE BALANCE in the account IMMEDIATELY ON DETECTION; if not possible, in INSTALMENTS from FUTURE PAYABLE PENSION, each instalment NOT EXCEEDING 1/3rd OF NET PENSION, with the pensioner free to repay MORE. A LETTER OF UNDERTAKING is obtained from the pensioner protecting the Bank against EXCESS / WRONG PAYMENT.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q133",
+"ch": 12,
+"topic": "Pension payment",
+"subtopic": "Pension Sewa",
+"level": 2,
+"type": "direct",
+"q": "What facility has the Bank launched to let pensioners view transaction details, generate pension slips and see arrear calculation sheets from home?",
+"options": [
+"The Jeevan Praman portal and mobile app",
+"The Pension Sewa website www.pensionseva.sbi and the Pensionseva Mobile App",
+"The PFMS beneficiary portal",
+"The State Bank Collect pension module"
+],
+"answer": 1,
+"explain": "The unit states: 'Bank has also launched Pension Sewa website www.pensionseva.sbi & Pensionseva Mobile App. enabling pensioners to login and view their pension details viz transaction details, generation of pension slips, arrear calculation sheet, amongst others, from the comfort of their home.'",
+"why": [
+"Jeevan Praman is the Government's Aadhaar based digital life certificate, not the Bank's pension details portal.",
+"Correct - the PENSION SEWA website www.pensionseva.sbi and the PENSIONSEVA MOBILE APP.",
+"PFMS is the Central Government's centralized platform for routing electronic transactions.",
+"State Bank Collect is an online collection solution for dues, fees and other payments."
+],
+"trick": "Pension Sewa = pensioner self-service: transactions, pension slips and arrear sheets from home.",
+"takeaway": "PENSION SEWA website www.pensionseva.sbi and the PENSIONSEVA MOBILE APP let pensioners log in and view TRANSACTION DETAILS, generate PENSION SLIPS and see the ARREAR CALCULATION SHEET from home. Receipt of LIFE CERTIFICATES may be entered in the PENSION APPLICATION on the CBS platform with a SYSTEM GENERATED ACKNOWLEDGEMENT, serving as both acknowledgement and REAL TIME UPDATION of records.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q134",
+"ch": 12,
+"topic": "Pension certificates",
+"subtopic": "Re-employment declaration",
+"level": 3,
+"type": "numerical",
+"q": "How often and in which month must a pensioner furnish a re-employment declaration?",
+"options": [
+"Every six months, in June and December",
+"Once in two years, in the month of April",
+"Once in five years, in the month of November",
+"Once in a year, in the month of November"
+],
+"answer": 3,
+"explain": "The unit states: 'A pensioner is required to furnish a re-employment declaration once in a year i.e. in the month of November every year.' The life certificate and non-employment certificate are also to be submitted in November each year.",
+"why": [
+"The six-monthly declaration is the non-marriage / non re-marriage declaration by a family pensioner other than the spouse.",
+"The re-employment declaration is annual, in November.",
+"The five-yearly certificate is the disability certificate for a disabled child with temporary disability.",
+"Correct - ONCE IN A YEAR, in the MONTH OF NOVEMBER every year."
+],
+"trick": "November is pension paperwork month: life certificate, non-employment certificate and re-employment declaration.",
+"takeaway": "NOVEMBER EVERY YEAR: RE-EMPLOYMENT DECLARATION (once a year), LIFE CERTIFICATE and NON-EMPLOYMENT CERTIFICATE. A family pensioner OTHER THAN THE SPOUSE submits a NON-EARNING declaration EVERY YEAR IN NOVEMBER and a NON-MARRIAGE / NON RE-MARRIAGE declaration EVERY SIX MONTHS. A guardian of a disabled child with TEMPORARY disability produces a DISABILITY CERTIFICATE ONCE EVERY 5 YEARS.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q135",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Employment of spouse",
+"level": 4,
+"type": "conceptual",
+"q": "What is the effect of the employment or re-employment of a spouse on his/her family pension?",
+"options": [
+"It does not affect the family pension, and Dearness Relief will continue to be paid with the family pension",
+"The family pension is suspended for the period of employment",
+"The family pension continues but Dearness Relief is withdrawn",
+"The family pension is reduced by one-third of net pension"
+],
+"answer": 0,
+"explain": "The unit states: 'Employment / re-employment of spouse does not affect his /her family pension. Therefore, Dearness Relief will continue to be paid with family pension to the spouse who is employed / re-employed in the aforesaid organisation.'",
+"why": [
+"Correct - employment / re-employment of the SPOUSE does NOT AFFECT the family pension, and DEARNESS RELIEF CONTINUES to be paid with it.",
+"There is no suspension on account of the spouse's employment.",
+"Dearness Relief expressly continues to be paid.",
+"The one-third limit relates to instalment recovery of excess pension, not to a reduction of family pension."
+],
+"trick": "A working spouse keeps the full family pension and the Dearness Relief with it.",
+"takeaway": "EMPLOYMENT / RE-EMPLOYMENT of the SPOUSE does NOT AFFECT family pension, and DEARNESS RELIEF CONTINUES to be paid with the family pension. The NON-EARNING declaration is NOT required from the SPOUSE, and no CERTIFICATE OF REMARRIAGE is required from a spouse receiving family pension - only an UNDERTAKING at commencement to report any RE-MARRIAGE promptly to the pension disbursing bank.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q136",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Non-earning certificate",
+"level": 5,
+"type": "direct",
+"q": "Under which rule is family pension allowed to a son, daughter, disabled sibling or parents of a deceased pensioner until he/she starts earning a livelihood?",
+"options": [
+"Section 197A of the Income Tax Act",
+"Payment of Arrears of Pension (nomination) Rules, 1983",
+"Rule 54(6) of the CCS (Pension) Rules, 1972",
+"Section 45 of the RBI Act"
+],
+"answer": 2,
+"explain": "The unit states: 'As per rule 54(6) of CCS (Pension) Rules, 1972, family pension is allowed to a son, daughter, disabled sibling or parents of a deceased pensioner or a deceased Government servant until he / she starts earning his/ her livelihood.' A family pensioner other than the spouse must submit a declaration of non-earning every year in November, but this declaration is not required from the spouse.",
+"why": [
+"Section 197A of the Income Tax Act governs Form 15G / 15H declarations for non-deduction of tax at source.",
+"The 1983 nomination Rules govern payment of arrears of pension to a nominee after the pensioner's death.",
+"Correct - RULE 54(6) of the CCS (PENSION) RULES, 1972.",
+"Section 45 of the RBI Act is one of the provisions under which SBI conducts Government business as agent of RBI."
+],
+"trick": "54(6) of CCS (Pension) Rules 1972 - family pension lasts only until the earner starts earning.",
+"takeaway": "RULE 54(6) of the CCS (PENSION) RULES, 1972 allows family pension to a SON, DAUGHTER, DISABLED SIBLING or PARENTS of a deceased pensioner or Government servant UNTIL HE/SHE STARTS EARNING A LIVELIHOOD. A family pensioner OTHER THAN THE SPOUSE files a NON-EARNING declaration EVERY YEAR IN NOVEMBER; the SPOUSE does NOT need it.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q137",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Marriage and remarriage",
+"level": 4,
+"type": "exception",
+"q": "Family pension is normally discontinued if the recipient marries or remarries. Who continues to receive it even after marriage / remarriage?",
+"options": [
+"Any unmarried daughter above 25 years of age",
+"A childless widow of a deceased Government servant and a disabled child of a pensioner / Government servant",
+"Any son who is still studying",
+"Parents of the deceased pensioner"
+],
+"answer": 1,
+"explain": "The unit states that family pension is discontinued if the recipient gets married / re-married, but 'childless widow of deceased Government servant and disabled child of a pensioner / Government servant will continue to get family pension even if they get married / re-married'.",
+"why": [
+"Family pension to a daughter can be paid till 25 years or marriage, whichever is earlier; there is no post-25 exception for an unmarried daughter here.",
+"Correct - a CHILDLESS WIDOW of a deceased Government servant and a DISABLED CHILD of a pensioner / Government servant continue to get family pension even after marriage / re-marriage.",
+"No such exception is stated for a studying son.",
+"No such exception is stated for parents."
+],
+"trick": "Two keep the pension through a wedding: the childless widow and the disabled child.",
+"takeaway": "FAMILY PENSION is DISCONTINUED on MARRIAGE / RE-MARRIAGE, EXCEPT for a CHILDLESS WIDOW of a deceased Government servant and a DISABLED CHILD of a pensioner / Government servant, who continue to receive it. Family pension can now be paid UP TO 25 YEARS OF AGE to both SON and DAUGHTER - for a daughter till 25 YEARS OR MARRIAGE, WHICHEVER IS EARLIER - and GETTING EMPLOYMENT IS NO BAR.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q138",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Disability certificate",
+"level": 4,
+"type": "numerical",
+"q": "Where family pension has been sanctioned to a disabled child whose disability is temporary, how often must the guardian produce a disability certificate?",
+"options": [
+"Every year in the month of November",
+"Every six months",
+"Every two years",
+"Once in every 5 years"
+],
+"answer": 3,
+"explain": "The unit states: 'If family pension has been sanctioned to a disabled child and the disability is temporary, the guardian of such disabled child shall produce disability certificate once in every 5 years to the effect that he / she continues to suffer from such disorder / disability in order to continue family pension. No fresh certificate of disability would be required to self-certify every year that he / she has not started earning his / her livelihood.'",
+"why": [
+"November is for the annual life, non-employment and re-employment certificates, not for the disability certificate.",
+"Six-monthly is the frequency for the non-marriage / non re-marriage declaration by a family pensioner other than the spouse.",
+"The prescribed frequency is once in every 5 years.",
+"Correct - ONCE IN EVERY 5 YEARS where the disability is TEMPORARY."
+],
+"trick": "Temporary disability needs re-proof every 5 years; the yearly self-certification is only about not earning.",
+"takeaway": "DISABLED CHILD with TEMPORARY disability: the guardian produces a DISABILITY CERTIFICATE ONCE IN EVERY 5 YEARS confirming the disorder / disability continues, in order to continue family pension; NO FRESH DISABILITY CERTIFICATE is needed for the ANNUAL SELF-CERTIFICATION that he/she has not started earning a livelihood.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q139",
+"ch": 12,
+"topic": "Family pension",
+"subtopic": "Form 14",
+"level": 4,
+"type": "case",
+"q": "A pensioner dies. The spouse held a joint account with the pensioner and an authorisation for family pension exists in the PPO in the spouse's favour. What must the spouse submit?",
+"options": [
+"Only a copy of the death certificate to the pension paying branch, with no Form 14 required",
+"Form 14 along with the death certificate and a fresh account opening form",
+"Form 14 only, with physical presence at the paying branch",
+"A fresh PPO obtained from CPAO along with Form 14"
+],
+"answer": 0,
+"explain": "The unit states that on the death of a pensioner, the spouse is not required to submit Form 14 if he/she was having a joint account with the pensioner and authorisation for payment of family pension exists in the PPO in his/her favour; in such cases the spouse need only provide a copy of the death certificate to the pension paying branch to commence the family pension. The branch identifies the family pensioner from the PPO and its own KYC procedure without insisting on physical presence, and will not insist on opening a new account.",
+"why": [
+"Correct - ONLY A COPY OF THE DEATH CERTIFICATE is needed, with NO FORM 14, where there was a joint account and a PPO authorisation.",
+"Neither Form 14 nor a fresh account opening form is required in this situation.",
+"Form 14 is not required, and physical presence must not be insisted upon.",
+"No fresh PPO from CPAO is called for in this situation."
+],
+"trick": "Joint account + PPO authorisation = no Form 14, no new account, no personal appearance - just the death certificate.",
+"takeaway": "On a pensioner's death, where the SPOUSE held a JOINT ACCOUNT and the PPO authorises family pension in his/her favour: NO FORM 14 is required and ONLY A COPY OF THE DEATH CERTIFICATE need be given to the pension paying branch. The branch identifies the family pensioner from the PPO and its OWN KYC PROCEDURE WITHOUT insisting on PHYSICAL PRESENCE, and will NOT insist on OPENING A NEW ACCOUNT.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q140",
+"ch": 12,
+"topic": "Pension payment",
+"subtopic": "Additional pension for the very old",
+"level": 4,
+"type": "numerical",
+"q": "A pensioner attains the age of 100 years. What additional quantum of pension is payable, and what does the total become?",
+"options": [
+"50% of basic pension, total 150%",
+"70% of basic pension, total 170%",
+"100% of basic pension, total 200%",
+"40% of basic pension, total 140%"
+],
+"answer": 2,
+"explain": "The additional pension table in the unit reads: 80 to below 85 years - 20% of BASIC pension (total 120%); 85 to below 90 years - 30% (total 130%); 90 to below 95 years - 40% (total 140%); 95 to below 100 years - 50% (total 150%); 100 years or more - 100% of BASIC pension (total 200%).",
+"why": [
+"50% / total 150% applies to the 95 to below 100 years band.",
+"No 70% slab appears in the table.",
+"Correct - at 100 YEARS OR MORE the additional quantum is 100% OF BASIC PENSION, taking the TOTAL TO 200%.",
+"40% / total 140% applies to the 90 to below 95 years band."
+],
+"trick": "20-30-40-50 for each five-year step from 80, then the pension doubles at 100.",
+"takeaway": "ADDITIONAL PENSION / FAMILY PENSION on BASIC pension: 80 to <85 yrs = 20% (total 120%); 85 to <90 yrs = 30% (total 130%); 90 to <95 yrs = 40% (total 140%); 95 to <100 yrs = 50% (total 150%); 100 YRS OR MORE = 100% (TOTAL 200%).",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q141",
+"ch": 12,
+"topic": "Life certificate",
+"subtopic": "Doorstep service",
+"level": 4,
+"type": "numerical",
+"q": "Pensioners may be asked whether they wish to submit the Life Certificate through a chargeable doorstep service. What is the maximum charge?",
+"options": [
+"A nominal charge not exceeding Rs. 40",
+"A nominal charge not exceeding Rs. 60",
+"A nominal charge not exceeding Rs. 80",
+"A nominal charge not exceeding Rs. 100"
+],
+"answer": 1,
+"explain": "The unit states that pensioners are to be asked through SMS/Email whether they are interested in submission of Life Certificate through a chargeable Door Step service, 'on a nominal charge not exceeding Rs.60/-'.",
+"why": [
+"Rs. 40 is the agency commission for a physical receipt challan, not the doorstep life certificate charge.",
+"Correct - a NOMINAL CHARGE NOT EXCEEDING Rs. 60/- for the chargeable DOOR STEP LIFE CERTIFICATE service.",
+"Rs. 80 is the agency commission per pension payment transaction.",
+"The cap in the unit is Rs. 60, not Rs. 100."
+],
+"trick": "Doorstep life certificate costs no more than Rs. 60 - not to be confused with Rs. 40 physical receipts or Rs. 80 pension commission.",
+"takeaway": "DOORSTEP LIFE CERTIFICATE: offered to pensioners by SMS/Email as a CHARGEABLE service on a NOMINAL CHARGE NOT EXCEEDING Rs. 60/-. Banks send SMS/Emails on 24 OCTOBER, 1 NOVEMBER, 15 NOVEMBER and 25 NOVEMBER every year reminding pensioners to submit the ANNUAL LIFE CERTIFICATE by 30 NOVEMBER, and make a list on 1 DECEMBER every year of those who failed to submit, issuing another SMS/Email to them.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q142",
+"ch": 12,
+"topic": "Life certificate",
+"subtopic": "Jeevan Praman",
+"level": 3,
+"type": "direct",
+"q": "What is JEEVAN PRAMAN, and what must branches endeavour to obtain while taking physical Life Certificates?",
+"options": [
+"A mobile app for generating pension slips; branches must obtain the PPO number",
+"A doorstep life certificate service; branches must obtain the pensioner's PAN",
+"A scheme for payment of pension arrears; branches must obtain Form 14",
+"The Aadhaar based digital life certificate launched by the Government of India as an alternate to the physical life certificate; branches must endeavour to obtain Aadhaar numbers so as to seed them in pension accounts"
+],
+"answer": 3,
+"explain": "The unit states that pension payment rules provide for submission of a life certificate during the month of November every year for uninterrupted pension payment, and that the Government of India has launched an Aadhar based digital life certificate for pensioners as an alternate to the physical life certificate; while obtaining physical Life Certificates, branches must also endeavour to obtain Aadhar numbers so as to seed them in their pension accounts.",
+"why": [
+"Pension slips are generated through the Pension Sewa website / Pensionseva Mobile App.",
+"The doorstep service is a separate chargeable facility capped at Rs. 60; Jeevan Praman is the digital life certificate.",
+"Form 14 relates to commencement of family pension, not to the life certificate.",
+"Correct - JEEVAN PRAMAN is the AADHAAR BASED DIGITAL LIFE CERTIFICATE launched by the Government of India as an ALTERNATE to the physical life certificate, and branches must endeavour to obtain AADHAAR NUMBERS for SEEDING in pension accounts."
+],
+"trick": "Jeevan Praman = Aadhaar-based proof of life, submitted in November like the physical certificate.",
+"takeaway": "JEEVAN PRAMAN is the GOVERNMENT OF INDIA's AADHAAR BASED DIGITAL LIFE CERTIFICATE, an ALTERNATE to the PHYSICAL life certificate that pension payment rules require to be submitted during the MONTH OF NOVEMBER every year for uninterrupted pension. While taking physical Life Certificates, branches must endeavour to obtain AADHAAR NUMBERS and SEED them in pension accounts.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q143",
+"ch": 12,
+"topic": "Pensionary dues",
+"subtopic": "Settlement timelines",
+"level": 5,
+"type": "numerical",
+"q": "What are the timelines for affording credit on a NEW PPO and on a REVISED PPO authorised by CPAO?",
+"options": [
+"New PPO within a week from the date of despatch of PPO / Revision / Commutation Authorities by CPPC to the pension paying branch; Revised PPO within five days from the date of receipt of manual revision / Commutation authority from CPAO",
+"New PPO within five days of despatch; Revised PPO within a week of receipt",
+"Both within 30 days of receipt by the paying branch",
+"New PPO within 10 days; Revised PPO within 30 days"
+],
+"answer": 0,
+"explain": "The unit states: (a) New PPO - credit on account of pension / family pension should be afforded within a week from the date of despatch of PPO / Revision / Commutation Authorities by CPPC to the Pension paying branch for completion of procedural requirement; (b) Revised PPO - within five days from the date of receipt of manual revision / Commutation authority from CPAO.",
+"why": [
+"Correct - NEW PPO within A WEEK from the date of DESPATCH by CPPC; REVISED PPO within FIVE DAYS from the date of RECEIPT of the manual revision / Commutation authority from CPAO.",
+"The timelines are the other way round - a week for a new PPO and five days for a revised PPO.",
+"The unit prescribes a week and five days respectively, not 30 days.",
+"The unit prescribes a week and five days respectively."
+],
+"trick": "New PPO: one week from despatch. Revised PPO: five days from receipt.",
+"takeaway": "PENSIONARY DUES TIMELINES: NEW PPO - credit WITHIN A WEEK from the date of DESPATCH of PPO / Revision / Commutation Authorities by CPPC to the pension paying branch. REVISED PPO - WITHIN FIVE DAYS from the date of RECEIPT of the manual revision / Commutation authority from CPAO. PENSION REVISION ORDERS / DA - copies to be obtained immediately from the pension paying authorities DIRECTLY and payment made so the pensioner gets the benefit in the SUCCEEDING MONTH'S pension itself. COMPENSATION FOR DELAY - a FIXED INTEREST RATE OF 8 PER CENT for delay after the due date on all delayed pension payments.",
+"src": "pp. 182-194",
+"retest": {
+"q": "What compensation is payable for delay after the due date in respect of all delayed pension payments made?",
+"options": [
+"Bank Rate + 2% for the period of delay",
+"A fixed interest rate of 8 per cent",
+"Savings Bank rate of interest",
+"A flat Rs. 80 per delayed pension payment"
+],
+"answer": 1,
+"explain": "The unit states 'Compensation for Delay - at a fixed interest rate of 8 percent for the delay after the due date in respect of all delayed pension payment made.' Bank Rate + 2% is the delayed period interest on delayed Government transactions of Rs. 1 lakh and above."
+}
+},
+{
+"id": "c12-q144",
+"ch": 12,
+"topic": "Arrears of deceased pensioners",
+"subtopic": "Authority limits",
+"level": 5,
+"type": "numerical",
+"q": "Where a valid nomination exists, the Accounts Officer may issue the authority for payment of life time arrears to the PDA directly if the amount does not exceed what figure, and whose orders are needed where it exceeds that figure?",
+"options": [
+"Rs. 25,000; the orders of the Head of Department for amounts above Rs. 25,000 up to Rs. 1,00,000",
+"Rs. 1,00,000; the orders of CPAO for amounts above Rs. 1,00,000",
+"Rs. 50,000; the orders of the Head of Department where the amount exceeds Rs. 50,000 but does not exceed Rs. 2,50,000",
+"Rs. 2,50,000; the orders of the Head of Department for amounts above Rs. 2,50,000"
+],
+"answer": 2,
+"explain": "The unit states that where a valid nomination has been made under the Payment of Arrears of Pension (nomination) Rules, 1983, all moneys payable to the pensioner on account of pension are paid to the nominee; the Accounts Officer, on receipt of the application with a copy of the PPO and other documents from the PDA, will calculate the arrears and issue the necessary authority for payment of life time arrears to the PDA if the case presents no peculiar features and the amount does not exceed Rs. 50,000. Where the amount exceeds Rs. 50,000 but does not exceed Rs. 2,50,000, the Accounts Officer will obtain the orders of the Head of Department.",
+"why": [
+"The direct-authority limit is Rs. 50,000, not Rs. 25,000.",
+"The direct-authority limit is Rs. 50,000 and the next tier requires the Head of Department's orders.",
+"Correct - up to Rs. 50,000 the Accounts Officer issues the authority directly; ABOVE Rs. 50,000 and UP TO Rs. 2,50,000 the orders of the HEAD OF DEPARTMENT are obtained.",
+"Rs. 2,50,000 is the upper end of the Head of Department tier, not the direct-authority limit."
+],
+"trick": "Up to Rs. 50,000 the Accounts Officer signs alone; Rs. 50,000 to Rs. 2.5 lakh needs the Head of Department.",
+"takeaway": "ARREARS OF DECEASED PENSIONERS: with a valid nomination under the PAYMENT OF ARREARS OF PENSION (NOMINATION) RULES, 1983, all pension moneys go to the NOMINEE. The ACCOUNTS OFFICER calculates the arrears and issues the authority to the PDA directly where there are no peculiar features and the amount DOES NOT EXCEED Rs. 50,000; where it EXCEEDS Rs. 50,000 BUT DOES NOT EXCEED Rs. 2,50,000, the orders of the HEAD OF DEPARTMENT must be obtained.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q145",
+"ch": 12,
+"topic": "Pension grievance redressal",
+"subtopic": "CPPC escalation",
+"level": 4,
+"type": "sequence",
+"q": "A pension complaint cannot be resolved at the Home Branch. The branch contacts the CPPC but gets no reply. After what period must the case be referred to Controllers, and within what period must the grievance be sorted out?",
+"options": [
+"No reply within 7 days - refer to Controllers; sort out within 15 days",
+"No reply within 10 days - refer to Controllers (Branch/CPPC); the pensioner's grievance to be sorted out within 30 days",
+"No reply within 15 days - refer to LHO; sort out within 45 days",
+"No reply within 30 days - refer to Corporate Centre; sort out within 60 days"
+],
+"answer": 1,
+"explain": "The unit states that where the complaint cannot be resolved at Home Branch level the branch should contact the CPPC and offer a resolution; 'If no reply is received from CPPC within a period of 10 days, such cases should be refer to Controllers (Branch/CPPC) and the pensioner's grievance should be sorted out within 30 days.'",
+"why": [
+"The escalation trigger is 10 days and the resolution window is 30 days.",
+"Correct - NO REPLY FROM CPPC WITHIN 10 DAYS -> refer to CONTROLLERS (Branch/CPPC), and the grievance must be SORTED OUT WITHIN 30 DAYS.",
+"The escalation trigger is 10 days, not 15.",
+"The escalation trigger is 10 days, not 30."
+],
+"trick": "10 days of CPPC silence sends it to the Controllers; 30 days is the outer limit to settle it.",
+"takeaway": "PENSION GRIEVANCE REDRESSAL: on receipt of a complaint - (a) minimum courtesy of an ACKNOWLEDGEMENT by way of a RECEIPT, (b) an INTERIM REPLY if final resolution will take time, (c) use the BRANCH LEVEL UTILITIES of the PENSION APPLICATION SOFTWARE to solve most grievances instantaneously. If CPPC does not reply within 10 DAYS, refer to CONTROLLERS (Branch/CPPC) and sort the grievance out WITHIN 30 DAYS. All referrals / direct communications received at an ADMINISTRATIVE OFFICE are to be settled WITHIN 10 DAYS MAXIMUM.",
+"src": "pp. 182-194",
+"retest": {
+"q": "Referrals and direct communications received at an Administrative Office in pension grievance cases are to be settled within what maximum period?",
+"options": [
+"5 days",
+"10 days maximum, even if a reference to the Branch/CPPC/CDC-CPPC or the customer is needed",
+"30 days",
+"45 days"
+],
+"answer": 1,
+"explain": "The unit states that all referrals / direct communication received at Administrative Office are to be settled within 10 days maximum, even if it needs a reference to the Branch/CPPC/CDC-CPPC or the customer for any clarity."
+}
+},
+{
+"id": "c12-q146",
+"ch": 12,
+"topic": "GeM Pool Account",
+"subtopic": "GeM portal",
+"level": 4,
+"type": "numerical",
+"q": "The Government e-Marketplace portal was launched on which date, and what percentage of the projected value must NPAEs credit to their GeM Pool Account?",
+"options": [
+"1st February 2009; 75% of the projected value",
+"9th August 2015; 50% of the projected value",
+"1st January 2015; 25% of the projected value",
+"9th August 2016; 100% of the projected value of the goods / services"
+],
+"answer": 3,
+"explain": "The unit states that the GeM portal (https://gem.gov.in) was launched on 9th August 2016, and that while procuring goods and services through GeM, the NPAEs (Non-PFMS Agencies/Entities) will credit 100% of the projected value of the goods / services in their GPA, which will not be withdrawn for any purpose other than that for which it is credited.",
+"why": [
+"1st February 2009 is the GBSS launch date, and the credit requirement is 100%.",
+"The launch date is 9th August 2016 and the credit requirement is 100%.",
+"1st January 2015 is the date from which NITI Aayog maintains the NGO-DARPAN website.",
+"Correct - GeM was launched on 9th AUGUST 2016 and NPAEs credit 100% of the projected value of the goods / services into the GPA."
+],
+"trick": "GeM: 9 August 2016, and the buyer must pre-fund 100% of the order value in the pool account.",
+"takeaway": "GeM POOL ACCOUNT (GPA) is a SPECIAL PURPOSE ACCOUNT for procurement on the GOVERNMENT e-MARKETPLACE (https://gem.gov.in), the NATIONAL PROCUREMENT PORTAL for Central & State Government Departments, PSUs, Autonomous Institutions and Local Bodies, LAUNCHED ON 9th AUGUST 2016. NPAEs (NON-PFMS AGENCIES/ENTITIES) credit 100% OF THE PROJECTED VALUE into the GPA, which cannot be withdrawn for any other purpose; on successful supply and acceptance the Bank receives ONLINE INSTRUCTIONS THROUGH THE GeM PORTAL to pay vendors / suppliers, and the PRE-FUNDED amount stays in the GPA from order placement till payment.",
+"src": "pp. 182-194"
+},
+{
+"id": "c12-q147",
+"ch": 12,
+"topic": "CFDL",
+"subtopic": "Account structure",
+"level": 5,
+"type": "direct",
+"q": "Under Centralised Funding cum Distributed Limits (CFDL), how are the accounts structured?",
+"options": [
+"A 'Main Account' (Savings or Current) at the Nodal Branch holds all funds, and zero balance Current Accounts with cheque book facility called 'Subsidiary Accounts' are opened at Local Branches under the same CIF with a Parent/Child relationship",
+"A 'Main Account' (Current only) at the Local Branch, with Savings 'Subsidiary Accounts' at the Nodal Branch under separate CIFs",
+"A single pooled account at GITC from which all branches draw",
+"A 'Main Account' at the Focal Point Branch with mirror accounts at Dealing Branches"
+],
+"answer": 0,
+"explain": "The unit states that a branch identified for overall control is the 'Nodal Branch' which holds a Main Account for the customer, other branches providing services at other locations are 'Local Branches', the Main Account can be a Savings or Current Account with MODS/CLTD facility activatable, all funds are maintained in the Main Account by the Client Department, and 'Subsidiary Accounts' at Local Branches are Current Accounts with zero balance and cheque book facility, all opened under the same CIF with a Parent/Child relationship.",
+"why": [
+"Correct - MAIN ACCOUNT (Savings or Current) at the NODAL BRANCH holding all funds, and ZERO BALANCE CURRENT ACCOUNTS with cheque book facility as SUBSIDIARY ACCOUNTS at LOCAL BRANCHES, all under the SAME CIF with a PARENT/CHILD relationship.",
+"The Main Account sits at the Nodal Branch and may be Savings or Current, and all accounts are under the SAME CIF.",
+"CFDL is not a single pooled account at GITC; GITC is only the channel through which the specialized product is made available.",
+"Mirror accounts relate to ministries / government departments in Government payments, not to CFDL."
+],
+"trick": "Nodal branch holds the Main Account and the money; Local branches get zero balance Current Account children on the same CIF.",
+"takeaway": "CFDL (CENTRALIZED FUNDING CUM DISTRIBUTED LIMITS - SB & CA): NODAL BRANCH holds the MAIN ACCOUNT (SAVINGS or CURRENT, with MODS/CLTD activatable) where the Client Department keeps ALL FUNDS; LOCAL BRANCHES hold SUBSIDIARY ACCOUNTS - CURRENT ACCOUNTS with ZERO BALANCE and CHEQUE BOOK facility - all under the SAME CIF with a PARENT/CHILD relationship. OVERDRAFT LIMITS are allocated to Subsidiary Accounts CENTRALLY by the Nodal Branch through a FILE UPLOAD system against the corpus in the Main Account, with PUSH AND PULL SWEEP set up to sweep Subsidiary balances to the Main Account at END OF DAY.",
+"src": "pp. 182-194",
+"retest": {
+"q": "CFDL is a specialized product. What approval level is required before it is made available to select customers at branches through GITC?",
+"options": [
+"Branch Manager",
+"Regional Manager",
+"Competent authority not below the rank of Assistant General Manager",
+"Deputy Managing Director"
+],
+"answer": 2,
+"explain": "The unit states that as a specialized product, CFDL may be made available to select customers at Branches through GITC only after approval from a competent authority not below the rank of Asst. General Manager, and that operating units must ensure Main and Subsidiary Accounts are KYC compliant with signatures of all authorized signatories recorded in the system."
+}
+},
+{
+"id": "c12-q148",
+"ch": 12,
+"topic": "Tax deduction at source",
+"subtopic": "Form 15G and 15H",
+"level": 4,
+"type": "difference",
+"q": "Under Section 197A of the Income Tax Act, who files Form 15G and who files Form 15H?",
+"options": [
+"Form 15G by senior citizens of 60 years or more; Form 15H by individuals below 60 years",
+"Both are filed only by non-residents, 15G for interest and 15H for rent",
+"Form 15G by an individual of less than 60 years of age or a person resident in India; Form 15H by a resident senior citizen of 60 years or more anytime during the previous year",
+"Form 15G by companies; Form 15H by individuals"
+],
+"answer": 2,
+"explain": "The unit states that under Section 197A, an individual of less than 60 years of age or a person resident in India can request the Bank not to deduct tax at source on interest paid/payable on time deposits and rent payable by furnishing a declaration in Form No. 15G that tax on their estimated total income for the relevant financial year will be Nil; and a resident senior citizen (60 years or more anytime during the previous year) can furnish a similar undertaking in Form 15H certifying that estimated taxable income is below the maximum amount not chargeable to tax and tax thereon would be NIL.",
+"why": [
+"The forms are the other way round - 15H is for senior citizens of 60 years or more.",
+"Both forms are for residents, and the split is by age, not by type of income.",
+"Correct - FORM 15G for an individual of LESS THAN 60 YEARS or a person RESIDENT IN INDIA; FORM 15H for a RESIDENT SENIOR CITIZEN of 60 YEARS OR MORE anytime during the previous year.",
+"Neither form is for companies; both are declarations by individuals / persons as described."
+],
+"trick": "15H has the H for 'higher age' - 60 and above. 15G is for the rest.",
+"takeaway": "SECTION 197A of the INCOME TAX ACT: FORM 15G - individual of LESS THAN 60 YEARS of age or a person RESIDENT IN INDIA, declaring tax on estimated total income for the financial year will be NIL, to stop TDS on INTEREST on TIME DEPOSITS and RENT PAYABLE. FORM 15H - RESIDENT SENIOR CITIZEN (60 YEARS OR MORE anytime during the previous year), certifying estimated taxable income is BELOW the maximum amount NOT CHARGEABLE TO TAX. The declaration is NOT VALID unless a VALID PAN is furnished in it, and it is VALID FOR A FINANCIAL YEAR.",
+"src": "pp. 182-194",
+"retest": {
+"q": "A declaration in Form 15G or 15H is not valid unless what is furnished, and for how long does it remain valid?",
+"options": [
+"Aadhaar number; valid for three financial years",
+"Valid PAN in the declaration; valid for a financial year",
+"TAN of the deductor; valid until withdrawn",
+"A copy of the time deposit receipt; valid for the tenure of the deposit"
+],
+"answer": 1,
+"explain": "The unit states that the declaration filed in 15G and 15H is not valid unless the person filing it furnishes his valid PAN in the declaration, and that the declaration given in the Form is valid for a financial year."
+}
+},
+{
+"id": "c12-q149",
+"ch": 12,
+"topic": "Electronic products",
+"subtopic": "SBI e-Pay",
+"level": 3,
+"type": "direct",
+"q": "What distinguishes SBI e-Pay among aggregator services?",
+"options": [
+"It is a collection solution backed by SBMOPS for collection of dues and fees",
+"It is the only Bank based aggregator, catering to Government departments, Government undertakings, Public Sector Undertakings and other merchants",
+"It is a technology driven platform for bulk transaction processing",
+"It is a facility for rail freight users to pay freight charges electronically"
+],
+"answer": 1,
+"explain": "The unit states: 'SBI e-Pay is the aggregator service started by State Bank of India which facilitates payment by multiple channels, multiple banks through one integration. SBI e-Pay is the only Bank based aggregator, to cater to the needs of Government departments, Government undertakings, Public Sector Undertakings and other merchants.'",
+"why": [
+"That describes State Bank Collect, which is backed by SBMOPS.",
+"Correct - SBI e-Pay is the ONLY BANK BASED AGGREGATOR, serving Government departments, Government undertakings, PSUs and other merchants, with payment by MULTIPLE CHANNELS and MULTIPLE BANKS through ONE INTEGRATION.",
+"That describes the Cash Management Product (CMP).",
+"That describes the E-Freight scheme."
+],
+"trick": "Only a bank runs SBI e-Pay - the one bank-based aggregator, many channels and banks through one integration.",
+"takeaway": "SBI e-PAY: the AGGREGATOR SERVICE started by SBI enabling payment by MULTIPLE CHANNELS and MULTIPLE BANKS through ONE INTEGRATION; the ONLY BANK BASED AGGREGATOR, catering to GOVERNMENT DEPARTMENTS, GOVERNMENT UNDERTAKINGS, PSUs and other MERCHANTS. e-PROCUREMENT is the G2B, B2B or B2C purchase and sale of supplies, works and services over the Internet plus exchange of information through ELECTRONIC DATA INTERCHANGE; the e-Procurement product of onlinesbi.com offers TWO services - e-TENDERING and e-AUCTION.",
+"src": "pp. 182-194",
+"retest": {
+"q": "The e-Procurement product of onlinesbi.com offers which two services to Government Departments / PSUs?",
+"options": [
+"e-Tendering and e-Auction",
+"e-Freight and e-Receipts",
+"GINB and CMP",
+"State Bank Collect and SBI e-Pay"
+],
+"answer": 0,
+"explain": "The unit states that the e-Procurement product of onlinesbi.com offers two services to Government Departments / PSUs: 1. e-Tendering and 2. e-auction, covering online collection of Tender Fee and EMD from bidders, settlement of funds, refund to unsuccessful bidders and handling of auctions."
+}
+},
+{
+"id": "c12-q150",
+"ch": 12,
+"topic": "Electronic products",
+"subtopic": "State Bank Collect",
+"level": 3,
+"type": "direct",
+"q": "'State Bank Collect' is a collection solution supported by backend integration with which system?",
+"options": [
+"Public Financial Management System (PFMS)",
+"Government Business Software Solution (GBSS)",
+"Tax Information Network 2.0 (TIN 2.0)",
+"State Bank Multi Option Payment System (SBMOPS)"
+],
+"answer": 3,
+"explain": "The unit states: \"'State Bank Collect' is a collection solution, which provides an online interface for collection of dues/fee/other payments supported by backend integration with State Bank Multi Option Payment System (SBMOPS) which facilitate payment through cash, debit & credit cards and Internet Banking of SBI and other banks.\"",
+"why": [
+"PFMS is the Central Government's centralized platform for routing electronic transactions.",
+"GBSS is the Bank's frontend interface for Government transactions and direct tax collection.",
+"TIN 2.0 relates to direct tax collection, payment and accounting.",
+"Correct - State Bank Collect is backed by the STATE BANK MULTI OPTION PAYMENT SYSTEM (SBMOPS), enabling payment through CASH, DEBIT & CREDIT CARDS and INTERNET BANKING of SBI and other banks."
+],
+"trick": "State Bank Collect collects; SBMOPS is the engine behind it - multi option means cash, cards and INB of SBI and other banks.",
+"takeaway": "ELECTRONIC PRODUCTS FOR GOVERNMENT DEPARTMENTS: GINB (GOVERNMENT INTERNET BANKING) for salary and vendor payments; CMP (CASH MANAGEMENT PRODUCT), a technology driven platform for BULK TRANSACTION PROCESSING; cash management services to corporates under the brand SBI F.A.S.T (FUNDS AVAILABLE IN SHORTEST TIME); STATE BANK COLLECT, backed by SBMOPS (STATE BANK MULTI OPTION PAYMENT SYSTEM) accepting CASH, DEBIT & CREDIT CARDS and INB of SBI and other banks; SBI e-PAY; e-PROCUREMENT (e-Tendering and e-Auction); and the E-FREIGHT scheme for rail freight users to pay freight charges directly from their bank account to the Railway's bank account electronically.",
+"src": "pp. 182-194",
+"retest": {
+"q": "SBI provides cash management services to Corporate Clients under which brand name, and what does it stand for?",
+"options": [
+"SBI F.A.S.T - Funds Available in Shortest Time",
+"SBI CMP - Cash Management Platform",
+"SBI e-Pay - Electronic Payments Anytime",
+"SBI GINB - Government Internet Net Banking"
+],
+"answer": 0,
+"explain": "The unit states that SBI provides cash management services to Corporate Clients under the brand name SBI F.A.S.T (Funds Available in Shortest Time)."
+}
+}
 ]

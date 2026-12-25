@@ -1,18 +1,1894 @@
 [
-{"id":"c08-q001","ch":8,"topic":"Effect of death","subtopic":"Individual accounts","level":3,"type":"application","q":"A customer dies on 10 March. A cheque dated 5 March is presented on 12 March. What should the branch do?","options":["Pay it, since the cheque predates the death","Return it unpaid with appropriate remarks, as notice of death ends the contract","Pay it only up to Rs. 50,000","Pay it with the legal heirs' consent"],"answer":1,"explain":"Notice of death terminates the banker-customer contract. No further cheques may be paid EVEN IF dated before the death; they are returned with appropriate remarks. The only exception is a cheque purchased as a DD, or one encashed under an arrangement already paid in advance, which may be put through at the drawee branch.","why":["The date on the cheque is irrelevant once notice of death is received.","Correct — the contract ends on notice of death; the cheque is returned.","There is no such monetary threshold.","Consent of heirs does not revive the mandate; a proper claim settlement is needed."],"trick":"Death ends the mandate the moment the Bank knows. The cheque's date does not save it.","takeaway":"Notice of death ends the contract — no cheques paid even if dated before death. Exception: cheques purchased as DDs or encashed under a pre-paid arrangement, at the drawee branch.","src":"pp. 251-270","retest":{"q":"On the death of an office bearer of a Club or Trust, cheques issued BEFORE the death:","options":["Cannot be paid","Can be paid, though subsequent operations are stopped","Require a court order","Are paid only up to Rs. 1 lakh"],"answer":1,"explain":"For a Club, Association or Trust, cheques issued before the office bearer's or trustee's death CAN be paid; only subsequent operations are stopped. This differs from an individual account."}},
-{"id":"c08-q002","ch":8,"topic":"Effect of death","subtopic":"HUF and partnership","level":3,"type":"difference","q":"Which statement correctly distinguishes the effect of death in an HUF and a partnership?","options":["Death of a co-parcener stops HUF operations; death of a partner does not affect the firm","Death of the Karta stops HUF operations, but a co-parcener's death does not (if he left no Will); death of a partner ends the partnership","Both continue unaffected","Both require a court order to continue"],"answer":1,"explain":"In an HUF, the Karta's death stops operations, while a co-parcener's death does not, provided he left no Will. In a partnership, the death of ANY partner ends the partnership — a new account is opened, the old one frozen, fresh documents taken and a balance certificate obtained; Clayton's Rule applies.","why":["This reverses both propositions.","Correct — Karta's death stops HUF operations; a partner's death ends the partnership.","A partnership does not continue unaffected on a partner's death.","No court order is required in either case."],"trick":"HUF survives a co-parcener but not the Karta. A partnership survives neither — any partner's death ends it.","takeaway":"HUF: Karta's death stops operations; co-parcener's death does not (no Will). Partnership: any partner's death ends it — new account, old frozen, fresh documents, balance certificate, Clayton's Rule.","src":"pp. 251-270"},
-{"id":"c08-q003","ch":8,"topic":"Settlement scenarios","subtopic":"Nomination","level":3,"type":"conceptual","q":"Payment to a nominee is a valid discharge for the Bank:","options":["Only if there is no Will","Irrespective of any Will or rival claim, and may be withheld only on a court injunction","Only if all legal heirs consent","Only up to Rs. 15 lakh"],"answer":1,"explain":"Payment per the nomination is a valid discharge irrespective of any Will or competing claim. It can be withheld only on a court injunction, and only during the pendency of that injunction. The nominee nevertheless receives as a TRUSTEE for the legal heirs.","why":["A Will does not displace the Bank's discharge on paying the nominee.","Correct — valid discharge irrespective of any Will or claim; withheld only on court injunction.","Consent of heirs is not required.","There is no monetary cap on this discharge."],"trick":"Only a judge can stop a nominee payment. But the nominee holds the money in trust for the heirs.","takeaway":"Nominee payment = valid discharge irrespective of Will or claim; withheld only on court injunction. The nominee is a trustee for the legal heirs.","src":"pp. 251-270"},
-{"id":"c08-q004","ch":8,"topic":"Settlement scenarios","subtopic":"Joint without survivorship","level":4,"type":"conceptual","q":"In a joint account WITHOUT a survivorship clause, on the death of one holder the balance is:","options":["Paid to the survivor alone, who takes full title","Paid jointly to the survivors and the legal heirs; the survivor gets no title and holds as trustee","Frozen until a succession certificate is produced in every case","Paid equally to all account holders' heirs"],"answer":1,"explain":"Without survivorship, the balance is paid jointly to the survivors AND the legal heirs. The survivor acquires no title to the deceased's share and holds as a trustee. Rival claimants are told to proceed against the survivors, not against the Bank.","why":["The survivor takes no title in the absence of a survivorship clause.","Correct — paid jointly to survivors and legal heirs; survivor holds as trustee.","A succession certificate is not required in every case.","The deceased's share goes to the deceased's heirs, not equally across all."],"trick":"No survivorship clause means no automatic title — the survivor is just a trustee.","takeaway":"Joint without survivorship: pay jointly to survivors AND legal heirs; survivor holds as trustee, gets no title; rival claimants proceed against the survivors, not the Bank.","src":"pp. 251-270"},
-{"id":"c08-q005","ch":8,"topic":"Legal representation","subtopic":"Succession Certificate","level":4,"type":"exception","q":"A Succession Certificate does NOT cover which of the following?","options":["Debts due to the deceased","Securities held by the deceased","Gold loan ornaments, safe custody articles and locker contents","Bank deposits"],"answer":2,"explain":"A Succession Certificate covers debts and securities ONLY, and applies only to intestate estates. It does NOT cover gold loan ornaments, safe custody articles or locker contents — for those a Letter of Administration is required. A Succession Certificate is valid throughout India even when issued by a District Court.","why":["Debts are expressly covered.","Securities are expressly covered.","Correct — ornaments, safe custody and lockers are outside its scope.","Deposits are in the nature of debts and are covered."],"trick":"Succession Certificate = debts and securities (paper). Physical things need a Letter of Administration.","takeaway":"Succession Certificate: debts and securities only, intestate only, NOT gold ornaments/safe custody/lockers; valid all-India even from a District Court.","src":"pp. 251-270","retest":{"q":"A Letter of Administration covers:","options":["Debts and securities only","All movable and immovable property, including pledged gold ornaments and locker contents","Only immovable property","Only testate estates"],"answer":1,"explain":"A Letter of Administration covers ALL movable and immovable property including pledged gold ornaments and locker contents — which a Succession Certificate does not."}},
-{"id":"c08-q006","ch":8,"topic":"Legal representation","subtopic":"Muslim Will","level":4,"type":"exception","q":"Under Muslim personal law, a Will cannot dispose of more than:","options":["One-half of the estate","One-third of the estate","Two-thirds of the estate","The whole estate may be disposed of"],"answer":1,"explain":"A Muslim Will cannot dispose of more than one-third of the estate; any excess is void. The safest banking practice is to IGNORE a Muslim's Will unless all the other heirs consent by undertakings.","why":["The limit is one-third, not one-half.","Correct — not more than one-third; the excess is void.","Two-thirds exceeds the permitted limit.","There is a clear statutory limit."],"trick":"One-third is the Muslim testamentary limit. Beyond it, the Will simply fails.","takeaway":"Muslim Will: cannot dispose of more than 1/3rd, excess void; safest to ignore unless all other heirs consent by undertakings.","src":"pp. 251-270"},
-{"id":"c08-q007","ch":8,"topic":"Special categories","subtopic":"Missing persons","level":4,"type":"numerical","q":"For a missing-person claim up to Rs. 1,00,000, what is required?","options":["A court order presuming death","The person missing for at least one year, with FIR, police non-traceable report and indemnity","A death certificate in all cases","Seven years' absence"],"answer":1,"explain":"Up to Rs. 1,00,000, no death certificate is needed where the person has been missing for at least ONE year, supported by an FIR, a police non-traceable report and an indemnity. Above Rs. 1 lakh, the whereabouts must be unknown for more than SEVEN years and a court order or certificate of legal death is required.","why":["A court order is needed only above Rs. 1 lakh.","Correct — one year missing, FIR, police non-traceable report and indemnity.","No death certificate is required at this level.","Seven years applies above Rs. 1 lakh, not up to Rs. 1 lakh."],"trick":"One lakh, one year. Above a lakh, seven years and a court.","takeaway":"Missing person: up to Rs. 1 lakh — 1 year + FIR + non-traceable report + indemnity. Above Rs. 1 lakh — 7 years + court order. Presumption of death under Sections 107 & 108 Indian Evidence Act.","src":"pp. 251-270"},
-{"id":"c08-q008","ch":8,"topic":"Documentation","subtopic":"Rs. 15 lakh threshold","level":4,"type":"numerical","q":"For settlement without legal representation, what additional requirement applies ABOVE Rs. 15 lakh?","options":["Nothing further is required","The declaration must be sworn as an affidavit on COS-539 before a Judicial Magistrate or Notary, plus a stamped Letter of Indemnity on COS 540 with one surety good for the amount or two jointly good","Only a court order is acceptable","Two death certificates are required"],"answer":1,"explain":"Above Rs. 15 lakh the declaration must be sworn as an AFFIDAVIT on COS-539 (Annexure-B) before a Judicial Magistrate or Notary Public, and a stamped Letter of Indemnity on COS 540 is required with ONE surety good for the amount or TWO jointly good. Up to Rs. 15 lakh, sureties are NOT insisted upon.","why":["The requirements step up materially above Rs. 15 lakh.","Correct — affidavit on COS-539 plus Letter of Indemnity COS 540 with sureties.","Settlement without legal representation remains available above Rs. 15 lakh.","Only one death certificate is ever needed."],"trick":"Rs. 15 lakh is the line: below it a declaration and no sureties; above it an affidavit and sureties.","takeaway":"Up to Rs. 15 lacs: declaration, stamped Letter of Indemnity, sureties NOT insisted. Above Rs. 15 lacs: affidavit on COS-539 before Judicial Magistrate/Notary + COS 540 with one surety good for the amount or two jointly good. A disclaiming heir may stand surety if independently good.","src":"pp. 251-270"},
-{"id":"c08-q009","ch":8,"topic":"Documentation","subtopic":"Without legal representation","level":4,"type":"eligibility","q":"Settlement without legal representation on an Indemnity-cum-Affidavit is available ONLY where:","options":["The estate is testate and a Will exists","The death was INTESTATE, there is no dispute among heirs, all heirs except disclaimers indemnify, and there is no doubt about genuineness","Any one legal heir applies","The amount is below Rs. 1 lakh"],"answer":1,"explain":"All four conditions must hold: the death must be INTESTATE, there must be no dispute among the heirs, all heirs (except those disclaiming) must indemnify, and there must be no doubt about genuineness. If a Will exists, the estate is testate and this route is not available.","why":["A testate estate must go through probate, not this route.","Correct — intestate, no dispute, all heirs indemnify, no doubt about genuineness.","One heir alone is not enough; all must indemnify.","The route is available well above Rs. 1 lakh, subject to the documentation split at Rs. 15 lakh."],"trick":"Four gates: intestate, no dispute, all indemnify, no doubt. Any one failing sends you to legal representation.","takeaway":"Without legal representation requires: INTESTATE + no dispute + all heirs (except disclaimers) indemnify + no doubt about genuineness.","src":"pp. 251-270"},
-{"id":"c08-q010","ch":8,"topic":"Gold loan","subtopic":"Deceased borrower","level":4,"type":"exception","q":"What is the RBI position on releasing pledged gold ornaments of a deceased borrower?","options":["Legal representation must be insisted upon in every case","Do NOT insist on legal representation irrespective of value, except where there is a dispute among heirs who do not all indemnify, or reasonable doubt about the claimants being the only legal heirs","Legal representation is needed only above Rs. 15 lakh","Ornaments must be sold and the proceeds paid to heirs"],"answer":1,"explain":"RBI directs that legal representation should NOT be insisted upon for release of pledged gold ornaments, irrespective of value. There are two exceptions: a dispute among heirs where not all of them indemnify, and reasonable doubt about whether the claimants are the only legal heirs.","why":["This is contrary to the RBI direction.","Correct — do not insist, irrespective of value, subject to the two stated exceptions.","No value threshold applies to this direction.","Ornaments are released, not sold, once formalities are complete."],"trick":"Gold goes back without legal representation — unless heirs fight, or the Bank genuinely doubts who they are.","takeaway":"RBI: do NOT insist on legal representation for release of pledged gold ornaments irrespective of value; exceptions are (i) dispute where not all indemnify and (ii) reasonable doubt about the claimants.","src":"pp. 251-270"},
-{"id":"c08-q011","ch":8,"topic":"Nomination","subtopic":"Successive vs simultaneous","level":4,"type":"difference","q":"Which statement about nomination types is correct?","options":["Deposits allow successive nomination only; lockers allow both","Deposits allow simultaneous OR successive; lockers and safe custody allow successive only","Both allow simultaneous nomination","Neither allows successive nomination"],"answer":1,"explain":"Deposits may be nominated simultaneously (all nominees in a declared proportion, maximum 4, percentages stated explicitly) OR successively. Lockers and safe custody allow SUCCESSIVE nomination only, because physical contents cannot be divided by percentage.","why":["This reverses the rule.","Correct — deposits: simultaneous or successive; lockers and safe custody: successive only.","Lockers and safe custody cannot use simultaneous nomination.","Successive nomination is available for all three."],"trick":"You can split money by percentage; you cannot split a necklace. So lockers are successive only.","takeaway":"Deposits: simultaneous OR successive (max 4). Lockers and safe custody: SUCCESSIVE only — physical items are indivisible.","src":"pp. 251-270"},
-{"id":"c08-q012","ch":8,"topic":"Nomination","subtopic":"Who cannot nominate","level":3,"type":"incorrect","q":"Nomination is NOT available in which type of account?","options":["A sole proprietary concern's deposit account","An HUF account","An illiterate person's account","A blind person's account"],"answer":1,"explain":"There is NO nomination in an HUF account, because nomination is available only in an INDIVIDUAL capacity and never in a representative capacity — the Karta acts representatively. Sole proprietary concern deposits, illiterate persons and blind persons may all nominate.","why":["Sole proprietary concern deposits may be nominated.","Correct — no nomination in an HUF account; the Karta acts representatively.","An illiterate person may nominate.","A blind person may nominate."],"trick":"Nomination needs an INDIVIDUAL capacity. The Karta acts for the family, so HUF is out.","takeaway":"No nomination in HUF accounts. Cannot nominate: minor, pardanashin woman, drunkard, lunatic, insolvent, attorney, agent (Sec 182 Contract Act), trustee.","src":"pp. 251-270"},
-{"id":"c08-q013","ch":8,"topic":"Nomination","subtopic":"New rules 2025","level":4,"type":"numerical","q":"Under the Banking Laws (Amendment) Act, 2025 effective 1 November 2025, how many nominees are permitted for deposits, and how many does SEBI permit for demat accounts and mutual funds?","options":["Up to 4 for deposits; up to 10 for demat and mutual funds","Up to 2 for deposits; up to 4 for demat","Up to 4 for both","Up to 10 for both"],"answer":0,"explain":"Deposits allow up to 4 nominees, simultaneous (percentages totalling 100%) or successive. Safe custody and lockers allow up to 4, successive only. SEBI permits up to TEN nominees for demat accounts and mutual funds, with nomination or formal opt-out mandatory for single holders, percentages optional (equal division if unspecified), and affidavits and indemnity bonds removed.","why":["Correct — 4 for banking deposits, 10 for SEBI-regulated demat and mutual funds.","These figures understate both limits.","SEBI permits ten, not four.","Banking deposits are capped at four, not ten."],"trick":"Banks four, SEBI ten. The securities regulator is the generous one.","takeaway":"From 01.11.2025: deposits up to 4 (simultaneous or successive); lockers/safe custody up to 4 successive only; SEBI demat and mutual funds up to 10, mandatory nomination or opt-out for single holders.","src":"pp. 251-270"},
-{"id":"c08-q014","ch":8,"topic":"CCSC","subtopic":"Centralised settlement","level":4,"type":"direct","q":"The Centralised Claim Settlement Centre (CCSC), introduced in April 2024, is located where and headed by whom?","options":["At Corporate Centre, headed by a DGM","At LHOs, headed by an AGM with a Chief Manager","At RBOs, headed by a Chief Manager","At each branch, headed by the Branch Manager"],"answer":1,"explain":"CCSCs are located at LHOs, headed by an AGM with a Chief Manager, and staffed by Scale I/II officers. Cases are processed and sanctioned by the Chief Manager (CCSC) and controlled by the AGM (CCSC), and no case may be processed and sanctioned by the same official.","why":["CCSCs sit at LHOs, not Corporate Centre.","Correct — at LHOs, headed by an AGM with a Chief Manager.","They are not located at RBOs.","CCSC is a centralised facility, not a branch function."],"trick":"CCSC sits at the LHO — one per Circle. AGM heads it, CM sanctions, never the same person twice on one case.","takeaway":"CCSC (April 2024): at LHOs, AGM-headed with a CM, Scale I/II staff; auto-closure on the 90th day with reminders on the 30th, 45th and 60th; sanction valid 3 months.","src":"pp. 251-270","retest":{"q":"A CCSC claim case is auto-closed on which day, with reminders on which days?","options":["60th day, reminders on 15th, 30th, 45th","90th day, reminders on 30th, 45th, 60th","30th day, reminders on 10th and 20th","120th day, reminders on 60th and 90th"],"answer":1,"explain":"Auto-closure falls on the 90th day, with reminders on the 30th, 45th and 60th days."}},
-{"id":"c08-q015","ch":8,"topic":"Heirs","subtopic":"Class I and Class II","level":4,"type":"tricky","q":"Under Hindu succession, the MOTHER and the FATHER of the deceased fall into which classes respectively?","options":["Both Class I","Mother Class I; Father Class II","Both Class II","Father Class I; Mother Class II"],"answer":1,"explain":"The MOTHER is a Class I heir, while the FATHER is a Class II heir. This asymmetry is a favourite examination point. Class I also includes son, daughter, widow and specified descendants of predeceased children.","why":["The father is Class II, not Class I.","Correct — mother Class I, father Class II.","The mother is Class I.","This reverses the two."],"trick":"Mother is Class I, Father is Class II. Mother comes first.","takeaway":"Class I (Hindu): son, daughter, widow, MOTHER and specified descendants. Class II: FATHER and others. Agnate (wholly through males) takes if no Class I or II; cognate takes if no agnates.","src":"pp. 251-270"},
-{"id":"c08-q016","ch":8,"topic":"Special categories","subtopic":"Defence personnel","level":3,"type":"exception","q":"Claims of deceased defence personnel are settled:","options":["Only with legal representation above Rs. 15 lakh","Without legal representation irrespective of the amount, under the Army and Air Force (Disposal of Private Property) Act 1950 and the Navy Act 1957","Only through a court order","On the same terms as civilian claims"],"answer":1,"explain":"Defence personnel claims are settled WITHOUT legal representation irrespective of the amount, under the Army and Air Force (Disposal of Private Property) Act 1950 and the Navy Act 1957, Sections 171, 172 and 174.","why":["No amount threshold applies to defence personnel.","Correct — without legal representation irrespective of amount, under the specified Acts.","A court order is not required.","Defence claims receive a distinct, more liberal treatment."],"trick":"Defence personnel: no legal representation, no matter the amount. A special statutory concession.","takeaway":"Defence personnel: settled without legal representation irrespective of amount — Army and Air Force (Disposal of Private Property) Act 1950 and Navy Act 1957, Sections 171, 172, 174.","src":"pp. 251-270"}
+{
+"id": "c08-q001",
+"ch": 8,
+"topic": "Effect of death",
+"subtopic": "Individual accounts",
+"level": 3,
+"type": "application",
+"q": "A customer dies on 10 March. A cheque dated 5 March is presented on 12 March. What should the branch do?",
+"options": [
+"Pay it, since the cheque predates the death",
+"Return it unpaid with appropriate remarks, as notice of death ends the contract",
+"Pay it only up to Rs. 50,000",
+"Pay it with the legal heirs' consent"
+],
+"answer": 1,
+"explain": "Notice of death terminates the banker-customer contract. No further cheques may be paid EVEN IF dated before the death; they are returned with appropriate remarks. The only exception is a cheque purchased as a DD, or one encashed under an arrangement already paid in advance, which may be put through at the drawee branch.",
+"why": [
+"The date on the cheque is irrelevant once notice of death is received.",
+"Correct — the contract ends on notice of death; the cheque is returned.",
+"There is no such monetary threshold.",
+"Consent of heirs does not revive the mandate; a proper claim settlement is needed."
+],
+"trick": "Death ends the mandate the moment the Bank knows. The cheque's date does not save it.",
+"takeaway": "Notice of death ends the contract — no cheques paid even if dated before death. Exception: cheques purchased as DDs or encashed under a pre-paid arrangement, at the drawee branch.",
+"src": "pp. 251-270",
+"retest": {
+"q": "On the death of an office bearer of a Club or Trust, cheques issued BEFORE the death:",
+"options": [
+"Cannot be paid",
+"Can be paid, though subsequent operations are stopped",
+"Require a court order",
+"Are paid only up to Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "For a Club, Association or Trust, cheques issued before the office bearer's or trustee's death CAN be paid; only subsequent operations are stopped. This differs from an individual account."
+}
+},
+{
+"id": "c08-q002",
+"ch": 8,
+"topic": "Effect of death",
+"subtopic": "HUF and partnership",
+"level": 3,
+"type": "difference",
+"q": "Which statement correctly distinguishes the effect of death in an HUF and a partnership?",
+"options": [
+"Death of a co-parcener stops HUF operations; death of a partner does not affect the firm",
+"Death of the Karta stops HUF operations, but a co-parcener's death does not (if he left no Will); death of a partner ends the partnership",
+"Both continue unaffected",
+"Both require a court order to continue"
+],
+"answer": 1,
+"explain": "In an HUF, the Karta's death stops operations, while a co-parcener's death does not, provided he left no Will. In a partnership, the death of ANY partner ends the partnership — a new account is opened, the old one frozen, fresh documents taken and a balance certificate obtained; Clayton's Rule applies.",
+"why": [
+"This reverses both propositions.",
+"Correct — Karta's death stops HUF operations; a partner's death ends the partnership.",
+"A partnership does not continue unaffected on a partner's death.",
+"No court order is required in either case."
+],
+"trick": "HUF survives a co-parcener but not the Karta. A partnership survives neither — any partner's death ends it.",
+"takeaway": "HUF: Karta's death stops operations; co-parcener's death does not (no Will). Partnership: any partner's death ends it — new account, old frozen, fresh documents, balance certificate, Clayton's Rule.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q003",
+"ch": 8,
+"topic": "Settlement scenarios",
+"subtopic": "Nomination",
+"level": 3,
+"type": "conceptual",
+"q": "Payment to a nominee is a valid discharge for the Bank:",
+"options": [
+"Only if there is no Will",
+"Irrespective of any Will or rival claim, and may be withheld only on a court injunction",
+"Only if all legal heirs consent",
+"Only up to Rs. 15 lakh"
+],
+"answer": 1,
+"explain": "Payment per the nomination is a valid discharge irrespective of any Will or competing claim. It can be withheld only on a court injunction, and only during the pendency of that injunction. The nominee nevertheless receives as a TRUSTEE for the legal heirs.",
+"why": [
+"A Will does not displace the Bank's discharge on paying the nominee.",
+"Correct — valid discharge irrespective of any Will or claim; withheld only on court injunction.",
+"Consent of heirs is not required.",
+"There is no monetary cap on this discharge."
+],
+"trick": "Only a judge can stop a nominee payment. But the nominee holds the money in trust for the heirs.",
+"takeaway": "Nominee payment = valid discharge irrespective of Will or claim; withheld only on court injunction. The nominee is a trustee for the legal heirs.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q004",
+"ch": 8,
+"topic": "Settlement scenarios",
+"subtopic": "Joint without survivorship",
+"level": 4,
+"type": "conceptual",
+"q": "In a joint account WITHOUT a survivorship clause, on the death of one holder the balance is:",
+"options": [
+"Paid to the survivor alone, who takes full title",
+"Paid jointly to the survivors and the legal heirs; the survivor gets no title and holds as trustee",
+"Frozen until a succession certificate is produced in every case",
+"Paid equally to all account holders' heirs"
+],
+"answer": 1,
+"explain": "Without survivorship, the balance is paid jointly to the survivors AND the legal heirs. The survivor acquires no title to the deceased's share and holds as a trustee. Rival claimants are told to proceed against the survivors, not against the Bank.",
+"why": [
+"The survivor takes no title in the absence of a survivorship clause.",
+"Correct — paid jointly to survivors and legal heirs; survivor holds as trustee.",
+"A succession certificate is not required in every case.",
+"The deceased's share goes to the deceased's heirs, not equally across all."
+],
+"trick": "No survivorship clause means no automatic title — the survivor is just a trustee.",
+"takeaway": "Joint without survivorship: pay jointly to survivors AND legal heirs; survivor holds as trustee, gets no title; rival claimants proceed against the survivors, not the Bank.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q005",
+"ch": 8,
+"topic": "Legal representation",
+"subtopic": "Succession Certificate",
+"level": 4,
+"type": "exception",
+"q": "A Succession Certificate does NOT cover which of the following?",
+"options": [
+"Debts due to the deceased",
+"Securities held by the deceased",
+"Gold loan ornaments, safe custody articles and locker contents",
+"Bank deposits"
+],
+"answer": 2,
+"explain": "A Succession Certificate covers debts and securities ONLY, and applies only to intestate estates. It does NOT cover gold loan ornaments, safe custody articles or locker contents — for those a Letter of Administration is required. A Succession Certificate is valid throughout India even when issued by a District Court.",
+"why": [
+"Debts are expressly covered.",
+"Securities are expressly covered.",
+"Correct — ornaments, safe custody and lockers are outside its scope.",
+"Deposits are in the nature of debts and are covered."
+],
+"trick": "Succession Certificate = debts and securities (paper). Physical things need a Letter of Administration.",
+"takeaway": "Succession Certificate: debts and securities only, intestate only, NOT gold ornaments/safe custody/lockers; valid all-India even from a District Court.",
+"src": "pp. 251-270",
+"retest": {
+"q": "A Letter of Administration covers:",
+"options": [
+"Debts and securities only",
+"All movable and immovable property, including pledged gold ornaments and locker contents",
+"Only immovable property",
+"Only testate estates"
+],
+"answer": 1,
+"explain": "A Letter of Administration covers ALL movable and immovable property including pledged gold ornaments and locker contents — which a Succession Certificate does not."
+}
+},
+{
+"id": "c08-q006",
+"ch": 8,
+"topic": "Legal representation",
+"subtopic": "Muslim Will",
+"level": 4,
+"type": "exception",
+"q": "Under Muslim personal law, a Will cannot dispose of more than:",
+"options": [
+"One-half of the estate",
+"One-third of the estate",
+"Two-thirds of the estate",
+"The whole estate may be disposed of"
+],
+"answer": 1,
+"explain": "A Muslim Will cannot dispose of more than one-third of the estate; any excess is void. The safest banking practice is to IGNORE a Muslim's Will unless all the other heirs consent by undertakings.",
+"why": [
+"The limit is one-third, not one-half.",
+"Correct — not more than one-third; the excess is void.",
+"Two-thirds exceeds the permitted limit.",
+"There is a clear statutory limit."
+],
+"trick": "One-third is the Muslim testamentary limit. Beyond it, the Will simply fails.",
+"takeaway": "Muslim Will: cannot dispose of more than 1/3rd, excess void; safest to ignore unless all other heirs consent by undertakings.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q007",
+"ch": 8,
+"topic": "Special categories",
+"subtopic": "Missing persons",
+"level": 4,
+"type": "numerical",
+"q": "For a missing-person claim up to Rs. 1,00,000, what is required?",
+"options": [
+"A court order presuming death",
+"The person missing for at least one year, with FIR, police non-traceable report and indemnity",
+"A death certificate in all cases",
+"Seven years' absence"
+],
+"answer": 1,
+"explain": "Up to Rs. 1,00,000, no death certificate is needed where the person has been missing for at least ONE year, supported by an FIR, a police non-traceable report and an indemnity. Above Rs. 1 lakh, the whereabouts must be unknown for more than SEVEN years and a court order or certificate of legal death is required.",
+"why": [
+"A court order is needed only above Rs. 1 lakh.",
+"Correct — one year missing, FIR, police non-traceable report and indemnity.",
+"No death certificate is required at this level.",
+"Seven years applies above Rs. 1 lakh, not up to Rs. 1 lakh."
+],
+"trick": "One lakh, one year. Above a lakh, seven years and a court.",
+"takeaway": "Missing person: up to Rs. 1 lakh — 1 year + FIR + non-traceable report + indemnity. Above Rs. 1 lakh — 7 years + court order. Presumption of death under Sections 107 & 108 Indian Evidence Act.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q008",
+"ch": 8,
+"topic": "Documentation",
+"subtopic": "Rs. 15 lakh threshold",
+"level": 4,
+"type": "numerical",
+"q": "For settlement without legal representation, what additional requirement applies ABOVE Rs. 15 lakh?",
+"options": [
+"Nothing further is required",
+"The declaration must be sworn as an affidavit on COS-539 before a Judicial Magistrate or Notary, plus a stamped Letter of Indemnity on COS 540 with one surety good for the amount or two jointly good",
+"Only a court order is acceptable",
+"Two death certificates are required"
+],
+"answer": 1,
+"explain": "Above Rs. 15 lakh the declaration must be sworn as an AFFIDAVIT on COS-539 (Annexure-B) before a Judicial Magistrate or Notary Public, and a stamped Letter of Indemnity on COS 540 is required with ONE surety good for the amount or TWO jointly good. Up to Rs. 15 lakh, sureties are NOT insisted upon.",
+"why": [
+"The requirements step up materially above Rs. 15 lakh.",
+"Correct — affidavit on COS-539 plus Letter of Indemnity COS 540 with sureties.",
+"Settlement without legal representation remains available above Rs. 15 lakh.",
+"Only one death certificate is ever needed."
+],
+"trick": "Rs. 15 lakh is the line: below it a declaration and no sureties; above it an affidavit and sureties.",
+"takeaway": "Up to Rs. 15 lacs: declaration, stamped Letter of Indemnity, sureties NOT insisted. Above Rs. 15 lacs: affidavit on COS-539 before Judicial Magistrate/Notary + COS 540 with one surety good for the amount or two jointly good. A disclaiming heir may stand surety if independently good.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q009",
+"ch": 8,
+"topic": "Documentation",
+"subtopic": "Without legal representation",
+"level": 4,
+"type": "eligibility",
+"q": "Settlement without legal representation on an Indemnity-cum-Affidavit is available ONLY where:",
+"options": [
+"The estate is testate and a Will exists",
+"The death was INTESTATE, there is no dispute among heirs, all heirs except disclaimers indemnify, and there is no doubt about genuineness",
+"Any one legal heir applies",
+"The amount is below Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "All four conditions must hold: the death must be INTESTATE, there must be no dispute among the heirs, all heirs (except those disclaiming) must indemnify, and there must be no doubt about genuineness. If a Will exists, the estate is testate and this route is not available.",
+"why": [
+"A testate estate must go through probate, not this route.",
+"Correct — intestate, no dispute, all heirs indemnify, no doubt about genuineness.",
+"One heir alone is not enough; all must indemnify.",
+"The route is available well above Rs. 1 lakh, subject to the documentation split at Rs. 15 lakh."
+],
+"trick": "Four gates: intestate, no dispute, all indemnify, no doubt. Any one failing sends you to legal representation.",
+"takeaway": "Without legal representation requires: INTESTATE + no dispute + all heirs (except disclaimers) indemnify + no doubt about genuineness.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q010",
+"ch": 8,
+"topic": "Gold loan",
+"subtopic": "Deceased borrower",
+"level": 4,
+"type": "exception",
+"q": "What is the RBI position on releasing pledged gold ornaments of a deceased borrower?",
+"options": [
+"Legal representation must be insisted upon in every case",
+"Do NOT insist on legal representation irrespective of value, except where there is a dispute among heirs who do not all indemnify, or reasonable doubt about the claimants being the only legal heirs",
+"Legal representation is needed only above Rs. 15 lakh",
+"Ornaments must be sold and the proceeds paid to heirs"
+],
+"answer": 1,
+"explain": "RBI directs that legal representation should NOT be insisted upon for release of pledged gold ornaments, irrespective of value. There are two exceptions: a dispute among heirs where not all of them indemnify, and reasonable doubt about whether the claimants are the only legal heirs.",
+"why": [
+"This is contrary to the RBI direction.",
+"Correct — do not insist, irrespective of value, subject to the two stated exceptions.",
+"No value threshold applies to this direction.",
+"Ornaments are released, not sold, once formalities are complete."
+],
+"trick": "Gold goes back without legal representation — unless heirs fight, or the Bank genuinely doubts who they are.",
+"takeaway": "RBI: do NOT insist on legal representation for release of pledged gold ornaments irrespective of value; exceptions are (i) dispute where not all indemnify and (ii) reasonable doubt about the claimants.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q011",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Successive vs simultaneous",
+"level": 4,
+"type": "difference",
+"q": "Which statement about nomination types is correct?",
+"options": [
+"Deposits allow successive nomination only; lockers allow both",
+"Deposits allow simultaneous OR successive; lockers and safe custody allow successive only",
+"Both allow simultaneous nomination",
+"Neither allows successive nomination"
+],
+"answer": 1,
+"explain": "Deposits may be nominated simultaneously (all nominees in a declared proportion, maximum 4, percentages stated explicitly) OR successively. Lockers and safe custody allow SUCCESSIVE nomination only, because physical contents cannot be divided by percentage.",
+"why": [
+"This reverses the rule.",
+"Correct — deposits: simultaneous or successive; lockers and safe custody: successive only.",
+"Lockers and safe custody cannot use simultaneous nomination.",
+"Successive nomination is available for all three."
+],
+"trick": "You can split money by percentage; you cannot split a necklace. So lockers are successive only.",
+"takeaway": "Deposits: simultaneous OR successive (max 4). Lockers and safe custody: SUCCESSIVE only — physical items are indivisible.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q012",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Who cannot nominate",
+"level": 3,
+"type": "incorrect",
+"q": "Nomination is NOT available in which type of account?",
+"options": [
+"A sole proprietary concern's deposit account",
+"An HUF account",
+"An illiterate person's account",
+"A blind person's account"
+],
+"answer": 1,
+"explain": "There is NO nomination in an HUF account, because nomination is available only in an INDIVIDUAL capacity and never in a representative capacity — the Karta acts representatively. Sole proprietary concern deposits, illiterate persons and blind persons may all nominate.",
+"why": [
+"Sole proprietary concern deposits may be nominated.",
+"Correct — no nomination in an HUF account; the Karta acts representatively.",
+"An illiterate person may nominate.",
+"A blind person may nominate."
+],
+"trick": "Nomination needs an INDIVIDUAL capacity. The Karta acts for the family, so HUF is out.",
+"takeaway": "No nomination in HUF accounts. Cannot nominate: minor, pardanashin woman, drunkard, lunatic, insolvent, attorney, agent (Sec 182 Contract Act), trustee.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q013",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "New rules 2025",
+"level": 4,
+"type": "numerical",
+"q": "Under the Banking Laws (Amendment) Act, 2025 effective 1 November 2025, how many nominees are permitted for deposits, and how many does SEBI permit for demat accounts and mutual funds?",
+"options": [
+"Up to 4 for deposits; up to 10 for demat and mutual funds",
+"Up to 2 for deposits; up to 4 for demat",
+"Up to 4 for both",
+"Up to 10 for both"
+],
+"answer": 0,
+"explain": "Deposits allow up to 4 nominees, simultaneous (percentages totalling 100%) or successive. Safe custody and lockers allow up to 4, successive only. SEBI permits up to TEN nominees for demat accounts and mutual funds, with nomination or formal opt-out mandatory for single holders, percentages optional (equal division if unspecified), and affidavits and indemnity bonds removed.",
+"why": [
+"Correct — 4 for banking deposits, 10 for SEBI-regulated demat and mutual funds.",
+"These figures understate both limits.",
+"SEBI permits ten, not four.",
+"Banking deposits are capped at four, not ten."
+],
+"trick": "Banks four, SEBI ten. The securities regulator is the generous one.",
+"takeaway": "From 01.11.2025: deposits up to 4 (simultaneous or successive); lockers/safe custody up to 4 successive only; SEBI demat and mutual funds up to 10, mandatory nomination or opt-out for single holders.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q014",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "Centralised settlement",
+"level": 4,
+"type": "direct",
+"q": "The Centralised Claim Settlement Centre (CCSC), introduced in April 2024, is located where and headed by whom?",
+"options": [
+"At Corporate Centre, headed by a DGM",
+"At LHOs, headed by an AGM with a Chief Manager",
+"At RBOs, headed by a Chief Manager",
+"At each branch, headed by the Branch Manager"
+],
+"answer": 1,
+"explain": "CCSCs are located at LHOs, headed by an AGM with a Chief Manager, and staffed by Scale I/II officers. Cases are processed and sanctioned by the Chief Manager (CCSC) and controlled by the AGM (CCSC), and no case may be processed and sanctioned by the same official.",
+"why": [
+"CCSCs sit at LHOs, not Corporate Centre.",
+"Correct — at LHOs, headed by an AGM with a Chief Manager.",
+"They are not located at RBOs.",
+"CCSC is a centralised facility, not a branch function."
+],
+"trick": "CCSC sits at the LHO — one per Circle. AGM heads it, CM sanctions, never the same person twice on one case.",
+"takeaway": "CCSC (April 2024): at LHOs, AGM-headed with a CM, Scale I/II staff; auto-closure on the 90th day with reminders on the 30th, 45th and 60th; sanction valid 3 months.",
+"src": "pp. 251-270",
+"retest": {
+"q": "A CCSC claim case is auto-closed on which day, with reminders on which days?",
+"options": [
+"60th day, reminders on 15th, 30th, 45th",
+"90th day, reminders on 30th, 45th, 60th",
+"30th day, reminders on 10th and 20th",
+"120th day, reminders on 60th and 90th"
+],
+"answer": 1,
+"explain": "Auto-closure falls on the 90th day, with reminders on the 30th, 45th and 60th days."
+}
+},
+{
+"id": "c08-q015",
+"ch": 8,
+"topic": "Heirs",
+"subtopic": "Class I and Class II",
+"level": 4,
+"type": "tricky",
+"q": "Under Hindu succession, the MOTHER and the FATHER of the deceased fall into which classes respectively?",
+"options": [
+"Both Class I",
+"Mother Class I; Father Class II",
+"Both Class II",
+"Father Class I; Mother Class II"
+],
+"answer": 1,
+"explain": "The MOTHER is a Class I heir, while the FATHER is a Class II heir. This asymmetry is a favourite examination point. Class I also includes son, daughter, widow and specified descendants of predeceased children.",
+"why": [
+"The father is Class II, not Class I.",
+"Correct — mother Class I, father Class II.",
+"The mother is Class I.",
+"This reverses the two."
+],
+"trick": "Mother is Class I, Father is Class II. Mother comes first.",
+"takeaway": "Class I (Hindu): son, daughter, widow, MOTHER and specified descendants. Class II: FATHER and others. Agnate (wholly through males) takes if no Class I or II; cognate takes if no agnates.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q016",
+"ch": 8,
+"topic": "Special categories",
+"subtopic": "Defence personnel",
+"level": 3,
+"type": "exception",
+"q": "Claims of deceased defence personnel are settled:",
+"options": [
+"Only with legal representation above Rs. 15 lakh",
+"Without legal representation irrespective of the amount, under the Army and Air Force (Disposal of Private Property) Act 1950 and the Navy Act 1957",
+"Only through a court order",
+"On the same terms as civilian claims"
+],
+"answer": 1,
+"explain": "Defence personnel claims are settled WITHOUT legal representation irrespective of the amount, under the Army and Air Force (Disposal of Private Property) Act 1950 and the Navy Act 1957, Sections 171, 172 and 174.",
+"why": [
+"No amount threshold applies to defence personnel.",
+"Correct — without legal representation irrespective of amount, under the specified Acts.",
+"A court order is not required.",
+"Defence claims receive a distinct, more liberal treatment."
+],
+"trick": "Defence personnel: no legal representation, no matter the amount. A special statutory concession.",
+"takeaway": "Defence personnel: settled without legal representation irrespective of amount — Army and Air Force (Disposal of Private Property) Act 1950 and Navy Act 1957, Sections 171, 172, 174.",
+"src": "pp. 251-270"
+},
+{
+"id": "c08-q101",
+"ch": 8,
+"topic": "Death Intimation",
+"subtopic": "Death certificate authority",
+"level": 3,
+"type": "direct",
+"q": "Who are the competent authorities for issuing a Death Certificate?",
+"options": [
+"The Registrar of Births and Deaths, and the local Sarpanch duly countersigned by the BDO or Tehsildar in case of death in a remote village",
+"Only the Registrar of Births and Deaths",
+"The Branch Manager and a Notary Public jointly",
+"The local police station and the District Collector"
+],
+"answer": 0,
+"explain": "The competent authorities for issuing the Death Certificate are (i) the Registrar of Births and Deaths, and (ii) the Local Sarpanch, duly countersigned by the BDO or Tehsildar, in case of death in a remote village.",
+"why": [
+"Correct - the Registrar of Births and Deaths, plus the local Sarpanch countersigned by the BDO or Tehsildar for a remote village death",
+"Wrong - the Sarpanch route countersigned by BDO/Tehsildar is also recognised",
+"Wrong - the bank only verifies and retains a photocopy; it does not issue the certificate",
+"Wrong - these are not the authorities listed"
+],
+"trick": "Registrar always; Sarpanch only with BDO/Tehsildar counter-signature.",
+"takeaway": "DEATH CERTIFICATE AUTHORITIES: REGISTRAR OF BIRTHS AND DEATHS; or LOCAL SARPANCH COUNTERSIGNED by BDO or TEHSILDAR (remote village). Branch retains a PHOTOCOPY after verifying with the ORIGINAL and records it in the BRANCH SUNDRY DOCUMENT REGISTER.",
+"src": "pp. 94-112",
+"retest": {
+"q": "In which register must the Death Certificate be recorded?",
+"options": [
+"Safe Custody Register",
+"Branch Sundry Document Register, which is part of the Branch Document Register",
+"Claim Settlement Register",
+"Locker Key Register"
+],
+"answer": 1,
+"explain": "The Death Certificate should be recorded in the Branch Sundry Document Register, which is part of the Branch Document Register."
+}
+},
+{
+"id": "c08-q102",
+"ch": 8,
+"topic": "Death Intimation",
+"subtopic": "Revised guideline",
+"level": 4,
+"type": "difference",
+"q": "How does the revised guideline on oral intimation of a customer's death differ from the existing guideline?",
+"options": [
+"The revised guideline shifts verification of authenticity to the Controlling Authority",
+"Oral intimation is no longer accepted at all under the revised guideline",
+"Written confirmation is no longer required once the CIF is flagged",
+"The revised guideline requires written confirmation along with documented evidenced proof of death to be obtained from the nominee/legal heirs/family members of the deceased"
+],
+"answer": 3,
+"explain": "Existing guideline: information of death may be oral and/or in writing; if received orally the authenticity must be verified and a written confirmation obtained. Revised guideline: the authenticity must be verified and a written confirmation ALONG WITH DOCUMENTED EVIDENCED PROOF OF DEATH should be obtained from the nominee/legal heirs/family members of the deceased.",
+"why": [
+"Wrong - verification of authenticity stays with the branch",
+"Wrong - oral information is still received; it is the follow-up proof that has been strengthened",
+"Wrong - written confirmation remains and is now backed by documentary proof",
+"Correct - written confirmation PLUS documented evidenced proof of death from the nominee/legal heirs/family members"
+],
+"trick": "Revised rule adds paper to the promise - proof of death, not just a letter.",
+"takeaway": "DEATH INTIMATION may be ORAL and/or WRITTEN. Oral -> VERIFY AUTHENTICITY + obtain WRITTEN CONFIRMATION with DOCUMENTED EVIDENCED PROOF OF DEATH from NOMINEE/LEGAL HEIRS/FAMILY MEMBERS (revised guideline). Branch retains verified PHOTOCOPY of the death certificate, does FLAGGING and MESSAGE in CBS, and sends a CONDOLENCE LETTER.",
+"src": "pp. 94-112",
+"retest": {
+"q": "On receiving intimation of a customer's death, what two internal actions must the branch take?",
+"options": [
+"Freeze all group accounts and inform the Controlling Authority",
+"Make proper 'Flagging' and 'Message' in CBS, and send a condolence letter to the family of the deceased for formal verification",
+"Close the account and transfer the balance to sundry deposits",
+"Issue a public notice in two newspapers"
+],
+"answer": 1,
+"explain": "Proper 'Flagging' and 'Message' should be made in Core Banking Solution (CBS), and a condolence letter must be sent by the Branch to the family of the deceased for formal verification."
+}
+},
+{
+"id": "c08-q103",
+"ch": 8,
+"topic": "Cheques after Death",
+"subtopic": "Exceptions",
+"level": 5,
+"type": "exception",
+"q": "Which instruments can still be put through the account of a deceased individual at the drawee branch if received after the death?",
+"options": [
+"All cheques dated before the date of death",
+"Only cheques below Rs.15,000",
+"Cheques purchased as Demand Drafts or encashed under an arrangement such as authority to encash cheques or State Bank Card, where the Bank would have paid such instruments in advance",
+"Only cheques presented in clearing, not those presented across the counter"
+],
+"answer": 2,
+"explain": "Notice or knowledge of death prevents the Bank from paying further cheques even if dated prior to death, and such cheques are returned with appropriate remarks. The exception is cheques that are purchased as Demand Drafts or are encashed under an arrangement such as authority to encash cheques, State Bank Card etc., where the Bank would have paid such instruments in advance; these can be put through the account at the drawee branch if received subsequent to the death of the customer.",
+"why": [
+"Wrong - cheques dated prior to death must still be returned once death is known",
+"Wrong - no rupee threshold exists for this purpose",
+"Correct - instruments ALREADY PAID IN ADVANCE by the Bank (cheques purchased as DDs, or encashed under an authority-to-encash/State Bank Card arrangement) go through at the drawee branch",
+"Wrong - the mode of presentation is irrelevant"
+],
+"trick": "If the Bank has already parted with the money, the entry still goes through.",
+"takeaway": "INDIVIDUAL ACCOUNT: notice/knowledge of DEATH ENDS the contract -> further cheques RETURNED with appropriate remarks EVEN IF DATED BEFORE DEATH. EXCEPTION: cheques PURCHASED AS DEMAND DRAFTS or encashed under an arrangement (AUTHORITY TO ENCASH CHEQUES, STATE BANK CARD) already paid in advance -> put through at the DRAWEE BRANCH.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q104",
+"ch": 8,
+"topic": "Partnership Accounts",
+"subtopic": "Death of a partner",
+"level": 4,
+"type": "situation",
+"q": "A partner dies. Besides stopping transactions in the existing account and opening a fresh account with the remaining partners on fresh documents, what must the branch obtain?",
+"options": [
+"A certificate confirming the balance from the remaining partners as on the date of freezing of operations in the old account",
+"A letter of disclaimer from all surviving partners",
+"An indemnity from the deceased partner's legal heirs for the full debit balance",
+"A succession certificate from the legal heirs of the deceased partner"
+],
+"answer": 0,
+"explain": "In the case of Partnership Accounts, the death of a partner brings the partnership to an end. A new account should be opened and all transactions to the existing account stopped. A fresh account may be opened with the remaining partners with fresh documents, and a certificate confirming the balance is to be obtained from the remaining partners as on the date of the freezing of the operations in the old account consequent on the death of one of the partners.",
+"why": [
+"Correct - a BALANCE CONFIRMATION CERTIFICATE from the remaining partners as on the DATE OF FREEZING of the old account",
+"Wrong - letters of disclaimer belong to deceased claim settlement among legal heirs",
+"Wrong - no such indemnity is prescribed here",
+"Wrong - a succession certificate is not the requirement in the firm's account"
+],
+"trick": "Freeze the old, open the new, and get the balance certified as on the freeze date.",
+"takeaway": "DEATH OF A PARTNER ends the PARTNERSHIP: STOP all transactions in the existing account, OPEN A FRESH ACCOUNT with remaining partners on FRESH DOCUMENTS, and obtain a CERTIFICATE CONFIRMING THE BALANCE from the remaining partners AS ON THE DATE OF FREEZING. For cheques in partnership accounts, CLAYTON'S RULE applies.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q105",
+"ch": 8,
+"topic": "Cheques after Death",
+"subtopic": "Partnership",
+"level": 3,
+"type": "direct",
+"q": "For payment of cheques in the case of Partnership Accounts on the death of a partner, which rule applies?",
+"options": [
+"The rule of ultra vires",
+"The doctrine of indoor management",
+"The rule in Garner vs Murray",
+"Clayton's rule"
+],
+"answer": 3,
+"explain": "For payment of cheques of a deceased entity, in the case of Partnership Accounts Clayton's rule applies.",
+"why": [
+"Wrong - ultra vires relates to company powers",
+"Wrong - indoor management concerns dealings with companies",
+"Wrong - this is not the rule cited in the source for partnership accounts",
+"Correct - CLAYTON'S RULE applies to payment of cheques in partnership accounts on the death of a partner"
+],
+"trick": "Partner dies -> Clayton's rule (first in, first out) rules the running account.",
+"takeaway": "PAYMENT OF CHEQUES OF A DECEASED ENTITY: INDIVIDUAL - contract ends, cheques returned; PARTNERSHIP - CLAYTON'S RULE applies; HUF - KARTA dies, operations STOPPED; CLUB/ASSOCIATION/TRUST - cheques ISSUED BEFORE death of the office bearer/trustee CAN BE PAID, subsequent operations stopped.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q106",
+"ch": 8,
+"topic": "HUF Accounts",
+"subtopic": "Death of co-parcener",
+"level": 4,
+"type": "situation",
+"q": "A co-parcener of an HUF dies. Can operations in the HUF account continue?",
+"options": [
+"No - operations must be stopped exactly as on the death of the Karta",
+"Yes - operations can be carried on by the Karta, subject to the co-parcener not having left any will",
+"Yes - unconditionally, since only the Karta's death matters",
+"Only after a fresh HUF account is opened with the remaining co-parceners"
+],
+"answer": 1,
+"explain": "In the case of a Hindu Undivided Family Account, if the Karta dies the operations in the account should be stopped. In case a co-parcener has died, operations can be carried on by the Karta, subject to the co-parcener not having left any will.",
+"why": [
+"Wrong - the stoppage rule is triggered by the Karta's death, not a co-parcener's",
+"Correct - the KARTA may continue operations provided the deceased co-parcener left NO WILL",
+"Wrong - the continuation is conditional on there being no will left by the co-parcener",
+"Wrong - no fresh HUF account is required in this situation"
+],
+"trick": "Karta dies - account stops. Co-parcener dies - account runs, unless he left a will.",
+"takeaway": "HUF: KARTA's death -> OPERATIONS STOPPED. CO-PARCENER's death -> KARTA MAY CONTINUE, subject to the co-parcener NOT HAVING LEFT ANY WILL. Nomination CANNOT be made in an HUF account, since nomination is only for deposits held in INDIVIDUAL CAPACITY.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q107",
+"ch": 8,
+"topic": "Club and Trust Accounts",
+"subtopic": "Death of office bearer",
+"level": 3,
+"type": "direct",
+"q": "An office bearer of a club dies. What is the position of cheques and operations?",
+"options": [
+"Both cheques issued before and after the death can be paid without restriction",
+"Cheques can be paid only after a new office bearer is elected and documents are replaced",
+"All cheques must be returned and the account closed immediately",
+"Cheques issued before the death of the office bearer/Trustee can be paid, although subsequent operations should be stopped"
+],
+"answer": 3,
+"explain": "In the case of Club, Association and Trust Accounts, cheques issued before the death of the office bearer/Trustee can be paid, although subsequent operations should be stopped.",
+"why": [
+"Wrong - subsequent operations must be stopped",
+"Wrong - pre-death cheques do not wait for a new office bearer",
+"Wrong - cheques issued before the death remain payable",
+"Correct - pre-death cheques are PAYABLE; SUBSEQUENT OPERATIONS are STOPPED"
+],
+"trick": "Club or trust: honour what was signed before the death, freeze everything after.",
+"takeaway": "CLUB, ASSOCIATION AND TRUST ACCOUNTS: cheques ISSUED BEFORE the death of the OFFICE BEARER/TRUSTEE CAN BE PAID; SUBSEQUENT OPERATIONS STOPPED. Contrast INDIVIDUAL accounts, where even cheques dated BEFORE death are RETURNED once death is known.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q108",
+"ch": 8,
+"topic": "Joint Accounts",
+"subtopic": "Survivorship - time deposits",
+"level": 4,
+"type": "application",
+"q": "A term deposit is held jointly with a survivorship clause and one depositor dies. How is it dealt with?",
+"options": [
+"The deposit must be closed and the proceeds paid to the legal heirs",
+"The survivors can continue with the account simply by deleting the deceased depositor's name from the TDR/STDR/other FD, and no penalty is levied on interest if premature payment is involved",
+"The deposit continues but a penalty applies if it is prematurely paid",
+"The deposit is frozen until a succession certificate is produced"
+],
+"answer": 1,
+"explain": "For time deposits held in joint names with a survivorship clause (E or S, F or S, L or S etc.), the survivors can continue with the account just by deleting the deceased depositor's name from the TDR/STDR/other FDs. No penalty should be levied on the interest if it involves premature payment of the FD.",
+"why": [
+"Wrong - the survivorship clause lets the survivors continue the deposit",
+"Correct - DELETE the deceased's NAME from the TDR/STDR and continue; NO PENALTY on interest even on premature payment",
+"Wrong - no penalty is to be levied in such a premature payment",
+"Wrong - a survivorship clause removes the need for legal representation"
+],
+"trick": "Survivorship on an FD: strike out the name, charge no penalty.",
+"takeaway": "JOINT WITH SURVIVORSHIP (E or S, F or S, L or S): TIME DEPOSITS continue by DELETING the deceased's NAME from the TDR/STDR; NO PENALTY on interest on premature payment. CA/SB: record the DEATH CERTIFICATE, take a letter from survivors and TRANSFER the balance to a NEW ACCOUNT on a FRESH ACCOUNT OPENING FORM, or simply close it.",
+"src": "pp. 94-112",
+"retest": {
+"q": "A TDR is held jointly under 'Either or Survivor' and one depositor dies. What is the position for payment BEFORE maturity?",
+"options": [
+"Prepayment may be allowed to the survivor alone",
+"No prepayment may be allowed without the concurrence of the legal heirs of the deceased joint holder",
+"Prepayment is allowed only with the Branch Manager's approval",
+"Prepayment is barred altogether until maturity"
+],
+"answer": 1,
+"explain": "For a TDR in joint names under 'Either or Survivor', payment on maturity can be made to either depositor, and to the survivor if one depositor expires. For payment BEFORE maturity the signatures of both depositors must be obtained, and if one depositor expires no prepayment may be allowed without the concurrence of the legal heirs of the deceased joint holder. The same rule applies to 'Former or Survivor' deposits."
+}
+},
+{
+"id": "c08-q109",
+"ch": 8,
+"topic": "Joint Accounts",
+"subtopic": "Survivorship - SB/CA",
+"level": 3,
+"type": "application",
+"q": "In a Savings Bank or Current Account held with a survivorship clause, what does the branch do on the death of one holder if the survivor wishes to continue banking?",
+"options": [
+"Pay the balance jointly to the survivor and the legal heirs",
+"Convert the account into a term deposit in the survivor's name",
+"Allow the survivor to operate the same account after noting the death",
+"Record the death certificate, obtain an appropriate letter from the survivors and transfer the balance to a new account in the name of the survivor after obtaining a fresh account opening form"
+],
+"answer": 3,
+"explain": "In case of Current Account/Savings Bank Account held with a survivorship clause, the branch records the Death Certificate, gets an appropriate letter from the survivors and transfers the balance to a new account in the name of the survivor after obtaining a fresh account opening form. If the survivor simply wants to close the account, they can do so.",
+"why": [
+"Wrong - joint payment with legal heirs applies where there is NO survivorship clause",
+"Wrong - no such conversion is prescribed",
+"Wrong - the balance moves to a NEW account opened on a fresh AOF, not the old one",
+"Correct - death certificate recorded, letter from survivors, balance TRANSFERRED to a NEW ACCOUNT on a FRESH ACCOUNT OPENING FORM"
+],
+"trick": "SB/CA with survivorship: new account, fresh AOF - or close it if they prefer.",
+"takeaway": "SB/CA WITH SURVIVORSHIP: record DEATH CERTIFICATE + letter from survivors -> TRANSFER balance to a NEW ACCOUNT on a FRESH AOF, or CLOSE the account at the survivor's option. WITHOUT a survivorship clause the balance is paid JOINTLY to the SURVIVORS and the LEGAL HEIRS.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q110",
+"ch": 8,
+"topic": "Contested Claims",
+"subtopic": "Survivor as trustee",
+"level": 5,
+"type": "conceptual",
+"q": "A rival claimant contests payment to the survivor of a joint account. What is the legal position the branch must explain?",
+"options": [
+"The survivor is entitled by the survivorship clause only to receive the money from the Bank but gets no title to it, holding it as trustee for the legal heirs; rival claimants must proceed directly against the survivor without involving the Bank",
+"The Bank must withhold payment until all rival claimants sign a consent letter",
+"The Bank must pay the money into court in every contested case",
+"The survivor becomes the absolute owner of the money and rival claimants have no remedy"
+],
+"answer": 0,
+"explain": "The legal position is that the survivor is entitled by the survivorship clause only to receive the money from the Bank, but he does not get any title to it - the survivor holds the money thus received as trustee for the legal heirs. This must be explained to rival claimants, who should be asked to proceed directly against the survivors without involving the Bank. If a court order restraining payment is received it must be carried out; if payment has not been made it should be stopped, and such cases reported to the Controlling Authority.",
+"why": [
+"Correct - the survivor RECEIVES but holds as TRUSTEE for the legal heirs; rivals must sue the survivor, not the Bank",
+"Wrong - consent of rival claimants is not a condition for payment",
+"Wrong - the Bank acts on a court order if one is received; it does not pay into court as a matter of course",
+"Wrong - the survivor gets no title, only the right to receive"
+],
+"trick": "Survivor = postman, not owner - the money is held in trust for the heirs.",
+"takeaway": "CONTESTED CLAIM: SURVIVOR may RECEIVE but gets NO TITLE - holds as TRUSTEE for the LEGAL HEIRS; rivals proceed AGAINST THE SURVIVOR, not the Bank. A COURT ORDER restraining payment must be CARRIED OUT, unpaid amounts STOPPED, and the case REPORTED TO THE CONTROLLING AUTHORITY. A NOMINEE likewise receives for and on behalf of the LEGAL HEIRS.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q111",
+"ch": 8,
+"topic": "Locker Claim Inventory",
+"subtopic": "Witnesses",
+"level": 4,
+"type": "direct",
+"q": "Before a Safe Deposit Locker claim is processed where there is neither a survivorship clause nor nomination, the inventory must be prepared in whose presence?",
+"options": [
+"One officer of the branch and the claimant alone",
+"The locker custodian and a Notary Public only",
+"Two officers of the Branch and two independent witnesses, one of them being a Notary Public if available, and the claimants who affix their signatures on the inventory report",
+"The Branch Manager and two officials of the Controlling Office"
+],
+"answer": 2,
+"explain": "Before the claim in respect of a Safe Deposit Locker is processed, an inventory should be prepared in the presence of two officers of the Branch and two Independent Witnesses (one of them being a Notary Public, if available) and in the presence of the claimants, who should affix their respective signatures on the inventory report. The report should ascertain the value of the contents in the locker.",
+"why": [
+"Wrong - two officers and two independent witnesses are required",
+"Wrong - branch officers and claimants must also be present and sign",
+"Correct - 2 BRANCH OFFICERS + 2 INDEPENDENT WITNESSES (one a NOTARY PUBLIC if available) + the CLAIMANTS, who sign the report",
+"Wrong - Controlling Office officials are not part of the inventory panel"
+],
+"trick": "2 officers + 2 witnesses (one a Notary if available) + claimants who sign - and value the contents.",
+"takeaway": "LOCKER CLAIM INVENTORY (no survivorship, no nomination): 2 BRANCH OFFICERS + 2 INDEPENDENT WITNESSES (one a NOTARY PUBLIC if available) + CLAIMANTS who AFFIX SIGNATURES; the report must ASCERTAIN THE VALUE of the contents.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q112",
+"ch": 8,
+"topic": "Legal Representation",
+"subtopic": "Probate validity",
+"level": 5,
+"type": "numerical",
+"q": "What is the territorial validity of a Probate issued by a High Court and by a District Court?",
+"options": [
+"Both are valid throughout India",
+"High Court probate is valid throughout India; District Court probate is valid within the State, and even outside the State if the value of property outside the State does not exceed Rs.10,000",
+"High Court probate is valid within the State only; District Court probate is valid in the district only",
+"Both are valid only within the State of issue, with no exception"
+],
+"answer": 1,
+"explain": "A Probate issued by a High Court is valid throughout India. Probate issued by the District Court is valid within the State. In case the value of property outside the state does not exceed Rs.10,000/-, it is even valid outside the state.",
+"why": [
+"Wrong - District Court probate is restricted to the State, subject to the Rs.10,000 relaxation",
+"Correct - HIGH COURT probate = ALL INDIA; DISTRICT COURT probate = WITHIN STATE, extending outside where outside-State property does not exceed Rs.10,000",
+"Wrong - High Court probate runs throughout India",
+"Wrong - the High Court probate is all-India and the Rs.10,000 relaxation exists"
+],
+"trick": "High Court - whole country. District Court - own State, plus Rs.10,000 worth beyond it.",
+"takeaway": "PROBATE / LETTER OF ADMINISTRATION: HIGH COURT -> valid THROUGHOUT INDIA; DISTRICT COURT -> valid WITHIN THE STATE, and OUTSIDE the State if outside-State property value does NOT EXCEED Rs.10,000. A TESTATE customer's WILL must be PROBATED before execution, though probate is not compulsory in all States. SUCCESSION CERTIFICATE is valid THROUGHOUT INDIA even if granted by a DISTRICT COURT.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q113",
+"ch": 8,
+"topic": "Legal Representation",
+"subtopic": "Letter of Administration",
+"level": 4,
+"type": "conceptual",
+"q": "When does a Court issue a Letter of Administration (LOA) in favour of an Administrator?",
+"options": [
+"Only when the deceased has died testate leaving a registered will",
+"Only when the claim amount exceeds Rs.15 lakh",
+"When the deceased has died intestate, or has left a Will without naming an Executor, or where the Executor named refuses to act or is himself dead",
+"Whenever the legal heirs are in dispute, irrespective of the existence of a will"
+],
+"answer": 2,
+"explain": "A Letter of Administration is issued by a Court in favour of an Administrator when the deceased has died intestate, or when the deceased has left a Will but has not named an Executor, or when the Executor named therein refuses to act or himself is dead.",
+"why": [
+"Wrong - a will naming a willing executor leads to probate, not an LOA",
+"Wrong - the LOA has nothing to do with the Rs.15 lakh settlement threshold",
+"Correct - INTESTATE death, a WILL WITHOUT AN EXECUTOR, or an EXECUTOR who REFUSES or is DEAD",
+"Wrong - a dispute by itself is not the test for an LOA"
+],
+"trick": "No will, no executor, or no willing executor -> LOA.",
+"takeaway": "LOA is granted when the deceased dies INTESTATE, leaves a WILL WITHOUT NAMING AN EXECUTOR, or the NAMED EXECUTOR REFUSES or is DEAD. LOA covers DEBTS, TRANSFERABLE SECURITIES and ALL MOVABLE AND IMMOVABLE PROPERTY, including delivery of PLEDGED GOLD ORNAMENTS and LOCKER CONTENTS.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q114",
+"ch": 8,
+"topic": "Legal Representation",
+"subtopic": "LOA coverage",
+"level": 4,
+"type": "difference",
+"q": "How does the coverage of a Letter of Administration differ from that of a Succession Certificate?",
+"options": [
+"Both cover exactly the same assets",
+"An LOA covers only locker contents and nothing else",
+"An LOA covers only debts and securities while a Succession Certificate covers immovable property",
+"An LOA covers not only debts and transferable securities but also all kinds of movable and immovable properties, and is applicable to delivery of pledged gold ornaments and locker contents"
+],
+"answer": 3,
+"explain": "The LOA covers not only debts and transferable securities but also all kinds of movable and immovable properties, and is also applicable in respect of delivery of pledged gold ornaments or contents of the safe deposit locker to the legal heirs. A Succession Certificate, by contrast, is granted only in respect of debts and securities and does not cover gold loan ornaments, articles in safe custody and safe deposit lockers.",
+"why": [
+"Wrong - their coverage is markedly different",
+"Wrong - locker contents are only one part of what an LOA covers",
+"Wrong - it is the Succession Certificate that is limited to debts and securities",
+"Correct - the LOA extends to ALL MOVABLE AND IMMOVABLE property including PLEDGED GOLD ORNAMENTS and LOCKER CONTENTS"
+],
+"trick": "Succession Certificate = debts and securities only; LOA = everything, lockers and gold included.",
+"takeaway": "SUCCESSION CERTIFICATE: only DEBTS and SECURITIES, only on INTESTATE death; does NOT cover GOLD LOAN ORNAMENTS, SAFE CUSTODY ARTICLES or SAFE DEPOSIT LOCKERS; valid THROUGHOUT INDIA even from a DISTRICT COURT. LOA: debts, transferable securities AND all MOVABLE and IMMOVABLE property, including PLEDGED GOLD and LOCKER CONTENTS.",
+"src": "pp. 94-112",
+"retest": {
+"q": "A Succession Certificate granted by a District Court is valid:",
+"options": [
+"Only within the district of the issuing court",
+"Only within the State of the issuing court",
+"Throughout India",
+"Throughout India only if countersigned by the High Court"
+],
+"answer": 2,
+"explain": "A Succession Certificate is valid throughout India even if granted by a District Court - unlike Probate or an LOA from a District Court, which is valid only within the State (and outside it only where outside-State property does not exceed Rs.10,000)."
+}
+},
+{
+"id": "c08-q115",
+"ch": 8,
+"topic": "Legal Representation",
+"subtopic": "Administrator General",
+"level": 5,
+"type": "numerical",
+"q": "The Administrator General attached to a High Court can grant a certificate equivalent to a Succession Certificate where the amount of the deposit does not exceed:",
+"options": [
+"Rs.10,000",
+"Rs.1,00,000",
+"Rs.50,000",
+"Rs.15,00,000"
+],
+"answer": 2,
+"explain": "The Administrator General attached to a High Court has the powers to grant a Certificate (which is equivalent to a Succession Certificate) where the amount of the deposit does not exceed Rs.50,000/-, and the amount is paid to the grantee(s) of the Certificate in the same manner as provided in the case of a Succession Certificate.",
+"why": [
+"Wrong - Rs.10,000 is the outside-State property limit for District Court probate/LOA validity",
+"Wrong - Rs.1,00,000 is the missing-person claim limit without a death certificate",
+"Correct - the Administrator General's certificate applies where the DEPOSIT does NOT EXCEED Rs.50,000",
+"Wrong - Rs.15 lakh is the threshold for sureties in settlement without legal representation"
+],
+"trick": "Administrator General's ceiling = Rs.50,000 - half a lakh, half a Succession Certificate.",
+"takeaway": "DECEASED CLAIM MONEY LIMITS: ADMINISTRATOR GENERAL certificate (equivalent to Succession Certificate) up to Rs.50,000 deposit; MISSING PERSON claim without death certificate up to Rs.1,00,000; SURETIES waived up to Rs.15 LAKH; District Court probate/LOA valid outside State where property there is up to Rs.10,000.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q116",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "Missing persons",
+"level": 4,
+"type": "direct",
+"q": "Under which law is a person missing for more than 7 years presumed dead, and what procedural care is required?",
+"options": [
+"Sections 107 and 108 of the Indian Evidence Act, with the settlement handled with due caution and prior reference to the Controlling Authorities",
+"Section 228 of the Indian Succession Act, with settlement at branch level",
+"Sections 151 and 152 of the Indian Contract Act, with settlement by the nominee",
+"Section 45ZA of the Banking Regulation Act, with settlement by the CCSC alone"
+],
+"answer": 0,
+"explain": "A person missing for more than 7 years is presumed dead under Sections 107 and 108 of the Indian Evidence Act. The settlement in the case of missing persons requires to be handled with due caution and with prior reference to the Controlling Authorities.",
+"why": [
+"Correct - SECTIONS 107 and 108 of the INDIAN EVIDENCE ACT, with DUE CAUTION and PRIOR REFERENCE to the CONTROLLING AUTHORITIES",
+"Wrong - Section 228 of the Indian Succession Act deals with ancillary orders on foreign court orders",
+"Wrong - Sections 151 and 152 of the Contract Act govern bailment of safe custody articles",
+"Wrong - Section 45ZA relates to nomination in deposit accounts"
+],
+"trick": "7 years missing = presumed dead under Evidence Act 107-108.",
+"takeaway": "MISSING PERSON: presumed DEAD after 7 YEARS under SECTIONS 107 & 108 of the INDIAN EVIDENCE ACT; settle with DUE CAUTION and PRIOR REFERENCE to CONTROLLING AUTHORITIES. Claims up to Rs.1,00,000 are entertained WITHOUT a death certificate where the person is missing for a MINIMUM 1 YEAR, on FIR + NON-TRACEABLE REPORT + INDEMNITY.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q117",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "Attorney Administrator",
+"level": 5,
+"type": "case",
+"q": "A foreigner dies leaving assets in India, having named in his will an executor who does not reside in India. What is the procedure?",
+"options": [
+"The Indian branch may settle directly with the named executor on production of the will",
+"Legal representation must be obtained first in the foreigner's country, and on the strength of that a letter of administration has to be obtained in India",
+"A succession certificate from an Indian District Court is sufficient",
+"The assets escheat to the Government of India"
+],
+"answer": 1,
+"explain": "Attorney Administrator - if a foreigner dies leaving some assets in India but having named a person not residing in India as the executor in his will, legal representation will have to be obtained first in the foreigner's country, and on the strength of that letter of administration has to be obtained in India.",
+"why": [
+"Wrong - direct settlement with a non-resident executor is not permitted",
+"Correct - legal representation FIRST in the FOREIGNER'S COUNTRY, then an LOA OBTAINED IN INDIA on its strength",
+"Wrong - a succession certificate does not meet this requirement",
+"Wrong - escheat is not the prescribed consequence"
+],
+"trick": "Home country first, Indian LOA second.",
+"takeaway": "ATTORNEY ADMINISTRATOR: foreigner dies with Indian assets and a NON-RESIDENT EXECUTOR -> legal representation obtained in the FOREIGNER'S COUNTRY FIRST, then an LOA IN INDIA on its strength. For a FOREIGN COURT ORDER, ANCILLARY ORDERS/RESEALING must be obtained from an INDIAN COURT u/s 228 of the INDIAN SUCCESSION ACT.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q118",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "Title deeds",
+"level": 3,
+"type": "direct",
+"q": "What document can be used for handing over title deeds of a deceased borrower to the legal heirs?",
+"options": [
+"A succession certificate only",
+"A probated will only",
+"An order of the Administrator General",
+"An indemnity cum affidavit"
+],
+"answer": 3,
+"explain": "Release of Title Deeds of Deceased borrowers: indemnity cum affidavit can be used for handing over of such title deeds to the legal heirs.",
+"why": [
+"Wrong - a succession certificate is not required for release of title deeds",
+"Wrong - probate is not insisted upon for this purpose",
+"Wrong - the Administrator General's certificate relates to deposits up to Rs.50,000",
+"Correct - an INDEMNITY CUM AFFIDAVIT suffices for handing over title deeds of deceased borrowers to legal heirs"
+],
+"trick": "Title deeds travel on an indemnity cum affidavit.",
+"takeaway": "TITLE DEEDS of a DECEASED BORROWER -> released to LEGAL HEIRS on an INDEMNITY CUM AFFIDAVIT. The same indemnity-cum-affidavit route settles deposit claims WITHOUT legal representation, but ONLY where the customer died INTESTATE, there is NO DISPUTE among legal heirs, ALL heirs (other than disclaimers) INDEMNIFY the Bank and there is NO REASONABLE DOUBT about genuineness.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q119",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "Imprisoned constituents",
+"level": 5,
+"type": "situation",
+"q": "Ornaments are to be delivered to a constituent who is under imprisonment. Besides a letter of indemnity and other verifications, what is required?",
+"options": [
+"A police escort must accompany the delivery",
+"The ornaments must be auctioned and the proceeds credited to the borrower's account",
+"Written permission of the trial court",
+"The borrower must give a clear authority in favour of a third person, and the authority should be identified by the Jail Superintendent"
+],
+"answer": 3,
+"explain": "For disposal of assets (ornaments) to constituents who are under imprisonment, besides obtaining a letter of indemnity and other verifications, the borrower should give a clear authority in favour of a third person, and the authority should be identified by the Jail Superintendent.",
+"why": [
+"Wrong - no escort requirement is prescribed",
+"Wrong - auction is not the prescribed course",
+"Wrong - the identification requirement is on the Jail Superintendent, not a court permission",
+"Correct - a CLEAR AUTHORITY in favour of a THIRD PERSON, IDENTIFIED BY THE JAIL SUPERINTENDENT, in addition to the letter of indemnity"
+],
+"trick": "Prisoner's authority needs the Jail Superintendent's identification.",
+"takeaway": "CONSTITUENT UNDER IMPRISONMENT: LETTER OF INDEMNITY + other verifications + a CLEAR AUTHORITY by the borrower in favour of a THIRD PERSON, that authority IDENTIFIED BY THE JAIL SUPERINTENDENT.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q120",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "NRI customers",
+"level": 4,
+"type": "case",
+"q": "Under which law are the assets of a deceased NRI account holder settled?",
+"options": [
+"Under the law of the country of residence of the claimants",
+"Under Indian law only if the claimants are resident Indians",
+"As per the Personal Law of succession (Hindu, Muslim, Christian or other community) applicable to the depositor, irrespective of whether the claimants are resident Indian, NRI, PIO or foreign national",
+"Under FEMA provisions applicable to NRE accounts"
+],
+"answer": 2,
+"explain": "The assets of a deceased NRI account holder should be settled to the legal heirs as per the Personal Law of succession (Hindu, Muslim, Christian or any other community) applicable to the depositor. This is irrespective of whether the claimants happen to be a resident Indian, NRI, PIO or a foreign national. Where claimants cannot come to India, the documents can be executed in the presence of Embassy Officials.",
+"why": [
+"Wrong - the depositor's personal law governs, not the claimants' country of residence",
+"Wrong - the claimants' residential status is immaterial",
+"Correct - the DEPOSITOR'S PERSONAL LAW of succession governs, whatever the claimants' status",
+"Wrong - FEMA does not determine succession of the assets"
+],
+"trick": "Follow the depositor's personal law, never the claimant's passport.",
+"takeaway": "DECEASED NRI: assets settled per the DEPOSITOR'S PERSONAL LAW OF SUCCESSION (Hindu, Muslim, Christian or other), IRRESPECTIVE of the claimants being RESIDENT INDIAN, NRI, PIO or FOREIGN NATIONAL. If claimants cannot come to India, documents may be EXECUTED BEFORE EMBASSY OFFICIALS.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q121",
+"ch": 8,
+"topic": "Special Categories",
+"subtopic": "Foreign court order",
+"level": 5,
+"type": "direct",
+"q": "In the case of a foreign court order, what must be obtained from an Indian Court and under which section?",
+"options": [
+"A fresh succession certificate under Section 107 of the Indian Evidence Act",
+"Ancillary Orders/resealing under Section 228 of the Indian Succession Act",
+"A probate under Section 52 of the Banking Regulation Act",
+"An injunction under Section 182 of the Indian Contract Act"
+],
+"answer": 1,
+"explain": "In the case of a foreign court order, ancillary Orders/resealing should be obtained from an Indian Court under Section 228 of the Indian Succession Act.",
+"why": [
+"Wrong - Sections 107/108 of the Evidence Act deal with presumption of death",
+"Correct - ANCILLARY ORDERS / RESEALING from an Indian Court u/s 228 of the INDIAN SUCCESSION ACT",
+"Wrong - Section 52 of the BR Act empowers the Central Government to frame nomination rules",
+"Wrong - Section 182 of the Contract Act defines an agent"
+],
+"trick": "Foreign order -> reseal it in India under Sec 228 Succession Act.",
+"takeaway": "FOREIGN COURT ORDER -> ANCILLARY ORDERS/RESEALING from an INDIAN COURT u/s 228 of the INDIAN SUCCESSION ACT. Other sections: 107 & 108 INDIAN EVIDENCE ACT (presumption of death after 7 years); 182 INDIAN CONTRACT ACT (agent); 52 read with 45ZA to 45ZF of the BR ACT 1949 (nomination rules).",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q122",
+"ch": 8,
+"topic": "Letter of Indemnity",
+"subtopic": "Sureties",
+"level": 4,
+"type": "exception",
+"q": "Why can foreign nationals not be accepted as sureties while obtaining a Letter of Indemnity?",
+"options": [
+"Because they cannot hold a bank account in India",
+"Because their net worth cannot be verified by the Bank",
+"Because they will not be governed by Indian law",
+"Because the Letter of Indemnity requires stamping outside India"
+],
+"answer": 2,
+"explain": "Foreign nationals cannot be accepted as sureties while obtaining a Letter of Indemnity as he/she will not be governed by Indian law.",
+"why": [
+"Wrong - the bar rests on the applicable law, not on account eligibility",
+"Wrong - the stated reason is the inapplicability of Indian law",
+"Correct - a foreign national will NOT BE GOVERNED BY INDIAN LAW, so the indemnity would be unenforceable against him",
+"Wrong - stamping is not the reason given"
+],
+"trick": "No Indian law over him, no surety from him.",
+"takeaway": "FOREIGN NATIONALS CANNOT be SURETIES for a LETTER OF INDEMNITY (not governed by INDIAN LAW). Above Rs.15 LAKH the LOI needs ONE SURETY good for the amount or TWO SURETIES jointly good; up to Rs.15 LAKH production of sureties may NOT be insisted upon.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q123",
+"ch": 8,
+"topic": "Death Certificate",
+"subtopic": "Attestation abroad",
+"level": 4,
+"type": "rapidfire",
+"q": "A death certificate issued abroad is accepted for processing a claim if attested/certified by whom?",
+"options": [
+"By a Notary Public in that country, the Indian Embassy/High Commission in that country, or SBI's Foreign Office - and also where attested by that country's Embassy/High Commission in India",
+"Only by the Registrar of Births and Deaths of that country",
+"Only by the Ministry of External Affairs, Government of India",
+"Only by an Indian Court"
+],
+"answer": 0,
+"explain": "A death certificate attested/certified by a Notary Public in that country, the Indian Embassy/High Commission in that country, or SBI's Foreign Office (wherever possible/permissible as per local regulations) should be accepted as such for processing the claim. A death certificate attested/certified by the Embassy/High Commission of that country in India should likewise be accepted as such.",
+"why": [
+"Correct - Notary Public abroad, Indian Embassy/High Commission abroad, SBI's Foreign Office, or that country's Embassy/High Commission in India",
+"Wrong - the list of acceptable attesting authorities is wider",
+"Wrong - MEA attestation is not the prescribed route",
+"Wrong - no Indian court attestation is required for the certificate itself"
+],
+"trick": "Notary there, our Embassy there, our Foreign Office there - or their Embassy here.",
+"takeaway": "DEATH CERTIFICATE ISSUED ABROAD accepted if attested by: NOTARY PUBLIC in that country; INDIAN EMBASSY/HIGH COMMISSION in that country; SBI's FOREIGN OFFICE (where permissible); or the EMBASSY/HIGH COMMISSION OF THAT COUNTRY IN INDIA. Veracity guidelines are in Circular NBG/PBBU/NRIDEPOSIT/38/2014-15 dated 24.01.2015.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q124",
+"ch": 8,
+"topic": "Claim Settlement",
+"subtopic": "BCSBI timeline",
+"level": 3,
+"type": "numerical",
+"q": "As per BCSBI, settlement of a deceased customer's accounts must be completed within:",
+"options": [
+"15 days",
+"30 days",
+"90 days",
+"3 months"
+],
+"answer": 0,
+"explain": "Settlement of deceased customer's accounts as per BCSBI is 15 days.",
+"why": [
+"Correct - BCSBI prescribes 15 DAYS for settlement of a deceased customer's accounts",
+"Wrong - 30 days is the public notice period for untraceable locker hirers",
+"Wrong - 90 days is the CRM auto-closure period on non-submission of documents",
+"Wrong - 3 months is the validity period of a CCSC sanction"
+],
+"trick": "BCSBI settles in 15 days; CRM closes in 90; sanction lives 3 months.",
+"takeaway": "BCSBI SETTLEMENT TIMELINE = 15 DAYS. Compare: CRM case AUTO-CLOSED on the 90TH DAY with reminders on the 30TH, 45TH and 60TH day; CCSC SANCTION VALIDITY 3 MONTHS; FULL AND FINAL PAYMENT within 7 DAYS of completion of branch formalities.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q125",
+"ch": 8,
+"topic": "Claim Documents",
+"subtopic": "Declaration signatories",
+"level": 4,
+"type": "direct",
+"q": "The declaration in the Revised Claim Form regarding the legal heirs of the deceased may be signed by whom?",
+"options": [
+"By any two of the claimants jointly",
+"Only by a gazetted officer of the Central Government",
+"Only by the senior-most legal heir of the deceased",
+"By one independent person well known to the family of the deceased but unconnected with it and acceptable to the Bank, OR by any account holder of the Bank known to the family but unconnected with it, OR by any Govt. official whose signature is verifiable by the Bank"
+],
+"answer": 3,
+"explain": "The Declaration in the Revised Claim Form regarding the legal heirs of the deceased is to be signed by one independent person well known to the family of the deceased but unconnected with it and acceptable to the Bank, OR by any account holder of the Bank known to the family of the deceased but unconnected with it, OR by any Govt. official whose signature is verifiable by the Bank.",
+"why": [
+"Wrong - claimants themselves cannot give this independent declaration",
+"Wrong - any Govt. official with a verifiable signature qualifies, and two other routes exist",
+"Wrong - the declarant must be unconnected with the family",
+"Correct - an independent person unconnected with but known to the family and acceptable to the Bank, OR a Bank account holder similarly placed, OR a Govt. official whose signature is verifiable"
+],
+"trick": "Known to the family, unconnected with it - independent person, Bank account holder, or Govt official.",
+"takeaway": "DECLARATION ON LEGAL HEIRS signed by: (1) an INDEPENDENT PERSON well known to but UNCONNECTED with the family and ACCEPTABLE TO THE BANK, or (2) any ACCOUNT HOLDER of the Bank (KYC complied) similarly placed, or (3) any GOVT. OFFICIAL whose SIGNATURE IS VERIFIABLE. ABOVE Rs.15 LAKH the same declaration must be SWORN AS AN AFFIDAVIT before a JUDICIAL MAGISTRATE or NOTARY PUBLIC.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q126",
+"ch": 8,
+"topic": "Claim Documents",
+"subtopic": "COS forms",
+"level": 4,
+"type": "direct",
+"q": "Which COS forms are used for the Letter of Indemnity and for the affidavit on legal heirs in claims above Rs.15 lakh?",
+"options": [
+"COS 404 for the indemnity and COS 405 for the affidavit",
+"COS 539 for the indemnity and COS 540 for the affidavit",
+"COS 540 for the Letter of Indemnity and COS 539 (Annexure-B) for the affidavit format",
+"COS 406 for the indemnity and COS 539 for the affidavit"
+],
+"answer": 2,
+"explain": "For settlement amounts above Rs.15 lakh the stamped Letter of Indemnity from claimant(s) is on COS 540, and the declaration regarding the legal heirs of the deceased has to be sworn as an affidavit before the Judicial Magistrate or Notary Public as per format COS-539 (Annexure-B).",
+"why": [
+"Wrong - COS 404/405 belong to the locker agreement and locker reminder notices",
+"Wrong - the two numbers are interchanged",
+"Correct - COS 540 = LETTER OF INDEMNITY; COS 539 (Annexure-B) = AFFIDAVIT format for the legal-heir declaration",
+"Wrong - COS 406 is the final notice for locker rent"
+],
+"trick": "539 swears, 540 secures - affidavit then indemnity.",
+"takeaway": "COS 540 = STAMPED LETTER OF INDEMNITY; COS 539 (ANNEXURE-B) = AFFIDAVIT format for the legal-heir declaration, sworn before a JUDICIAL MAGISTRATE or NOTARY PUBLIC. Threshold for these extras: ABOVE Rs.15 LAKH (principal + interest).",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q127",
+"ch": 8,
+"topic": "Claim Settlement",
+"subtopic": "Disclaimer and surety",
+"level": 5,
+"type": "application",
+"q": "In a claim above Rs.15 lakh, can a legal heir who has signed a Letter of Disclaimer in favour of other legal heirs stand as surety?",
+"options": [
+"Yes - but only jointly with one more surety in every case",
+"No - only Bank account holders can be sureties",
+"No - a disclaimer signatory is permanently disqualified as a surety",
+"Yes - such a legal heir may stand as surety if he/she is independently good for the amount of the claim"
+],
+"answer": 3,
+"explain": "Any legal heir(s) who has signed the Letter of Disclaimer in favour of other legal heir(s) may stand as surety if he/she is independently good for the amount of claim. For claims above Rs.15 lakh a stamped Letter of Indemnity from the claimant(s) plus one surety good for the amount, or two sureties jointly good for the amount, is required, along with details of sureties (with proof) for compilation of the Opinion Report on Sureties.",
+"why": [
+"Wrong - one surety good for the amount is sufficient; two are needed only if jointly good",
+"Wrong - sureties are not restricted to Bank account holders",
+"Wrong - signing a disclaimer does not disqualify a legal heir from standing surety",
+"Correct - a DISCLAIMER-SIGNING LEGAL HEIR may be a SURETY if INDEPENDENTLY GOOD for the claim amount"
+],
+"trick": "Disclaim your share, you may still stand surety - if you are good for the money.",
+"takeaway": "ABOVE Rs.15 LAKH: stamped LOI (COS 540) + ONE surety GOOD FOR THE AMOUNT or TWO sureties JOINTLY GOOD; DETAILS OF SURETIES with proof for the OPINION REPORT ON SURETIES; a DISCLAIMER-SIGNING LEGAL HEIR may stand SURETY if INDEPENDENTLY GOOD. Affidavit sworn before JUDICIAL MAGISTRATE or NOTARY PUBLIC on COS 539.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q128",
+"ch": 8,
+"topic": "Claim Process Flow",
+"subtopic": "Legal representation route",
+"level": 4,
+"type": "conceptual",
+"q": "In the process flow for claim settlement of deceased constituents, when is the claim routed through the 'With Legal Representation' branch?",
+"options": [
+"Whenever the settlement amount exceeds Rs.15 lakh",
+"Whenever there is no nomination in the account",
+"Where there IS a dispute among the legal heirs, in which case the claim proceeds as per legal procedure",
+"Whenever the deceased was an NRI"
+],
+"answer": 2,
+"explain": "The process flow runs: WITH NOMINATION -> make payment to the nominee after due diligence. WITHOUT NOMINATION -> either 'Without Legal Representation' where there is NO dispute among legal heirs (settlement amount up to Rs.15 lacs or above Rs.15 lacs), or 'With Legal Representation' where there IS a dispute among legal heirs, which proceeds as per legal procedure.",
+"why": [
+"Wrong - above Rs.15 lakh is still settled without legal representation where there is no dispute",
+"Wrong - absence of nomination alone leads to the 'without legal representation' route if there is no dispute",
+"Correct - the DISPUTE among LEGAL HEIRS is what forces the LEGAL REPRESENTATION route",
+"Wrong - NRI status does not by itself require legal representation"
+],
+"trick": "Dispute decides: no dispute = indemnity route; dispute = legal representation.",
+"takeaway": "CLAIM FLOW: WITH NOMINATION -> pay NOMINEE after DUE DILIGENCE. WITHOUT NOMINATION -> NO DISPUTE: settle WITHOUT legal representation (UP TO Rs.15 LACS - sureties NOT insisted; ABOVE Rs.15 LACS - affidavit COS 539 + LOI COS 540 + sureties). DISPUTE -> WITH LEGAL REPRESENTATION, as per LEGAL PROCEDURE.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q129",
+"ch": 8,
+"topic": "Succession Terms",
+"subtopic": "Agnates and Cognates",
+"level": 4,
+"type": "difference",
+"q": "What distinguishes an 'agnate' from a 'cognate'?",
+"options": [
+"An agnate is related by blood or adoption wholly through males, while a cognate is related by blood or adoption but not wholly through males",
+"An agnate is related only by adoption, a cognate only by blood",
+"An agnate is a Class I heir and a cognate is a Class II heir",
+"An agnate is related through females and a cognate through males"
+],
+"answer": 0,
+"explain": "A person is said to be an 'agnate' of another if the two are related by blood or adoption wholly through males. One is a 'cognate' of another if the two are related by blood or adoption, but not wholly through males. If there are no heirs of Class I and Class II, the agnates claim; if there are no agnates, then the cognates of the deceased can claim.",
+"why": [
+"Correct - AGNATE = wholly through MALES; COGNATE = by blood or adoption but NOT wholly through males",
+"Wrong - both relationships arise by blood or adoption",
+"Wrong - agnates and cognates come after both Class I and Class II heirs",
+"Wrong - the definitions are reversed here"
+],
+"trick": "Agnate = All males in the chain; Cognate = Can include females.",
+"takeaway": "AGNATE: related by BLOOD or ADOPTION WHOLLY THROUGH MALES. COGNATE: related by blood or adoption NOT WHOLLY through males. ORDER OF CLAIM: CLASS I HEIRS -> CLASS II HEIRS -> AGNATES -> COGNATES.",
+"src": "pp. 94-112",
+"retest": {
+"q": "What is the correct order in which heirs claim under Hindu succession as given in the source?",
+"options": [
+"Agnates -> Cognates -> Class I heirs -> Class II heirs",
+"Class I heirs -> Class II heirs -> Agnates -> Cognates",
+"Class II heirs -> Class I heirs -> Cognates -> Agnates",
+"Cognates -> Agnates -> Class II heirs -> Class I heirs"
+],
+"answer": 1,
+"explain": "If there are no heirs of Class I and Class II, then the agnates of the deceased can claim; and if there are no agnates, then the cognates can claim. The order is therefore Class I -> Class II -> Agnates -> Cognates."
+}
+},
+{
+"id": "c08-q130",
+"ch": 8,
+"topic": "Personal Law Heirs",
+"subtopic": "Muslim heirs",
+"level": 4,
+"type": "difference",
+"q": "Who are the primary heirs in the death case of a Muslim male as against a Muslim female?",
+"options": [
+"Male: husband, sons, daughters; Female: wife, sons, daughters, father, mother",
+"Male: wife/wives, sons, daughters, father, mother; Female: husband, sons, daughters",
+"Both: only sons and daughters in equal shares",
+"Male: only wife and sons; Female: only husband and daughters"
+],
+"answer": 1,
+"explain": "In a Muslim male death case the primary heirs are Wife/Wives, Son(s), Daughter(s), Father and Mother. In a Muslim female death case the primary heirs are Husband, Son(s) and Daughter(s).",
+"why": [
+"Wrong - the two lists are interchanged",
+"Correct - MUSLIM MALE: wife/wives, sons, daughters, FATHER and MOTHER; MUSLIM FEMALE: husband, sons, daughters",
+"Wrong - spouses and, for a male, parents are included",
+"Wrong - both sons and daughters figure in each case"
+],
+"trick": "Muslim male's list adds the parents; the female's list stops at spouse and children.",
+"takeaway": "MUSLIM MALE death: WIFE/WIVES, SON(S), DAUGHTER(S), FATHER, MOTHER. MUSLIM FEMALE death: HUSBAND, SON(S), DAUGHTER(S). CHRISTIAN MALE: WIFE, SONS, DAUGHTERS; CHRISTIAN FEMALE: HUSBAND, SONS, DAUGHTERS - all entitled to EQUAL SHARE. A MUSLIM cannot WILL away more than 1/3rd of his property.",
+"src": "pp. 94-112",
+"retest": {
+"q": "In the death case of a Christian, the wife/husband, sons and daughters are:",
+"options": [
+"Entitled to equal shares",
+"Entitled in the ratio 2:1 between sons and daughters",
+"Entitled only after agnates and cognates are exhausted",
+"Entitled only if a will has been probated"
+],
+"answer": 0,
+"explain": "In the death case of a Christian male the wife, son(s) and daughter(s) are entitled to equal shares, and in the death case of a Christian female the husband, son(s) and daughter(s) are entitled to equal shares."
+}
+},
+{
+"id": "c08-q131",
+"ch": 8,
+"topic": "Guardianship",
+"subtopic": "Natural guardians",
+"level": 4,
+"type": "match",
+"q": "Match the natural guardian correctly as per the source.",
+"options": [
+"Muslims - grandfather first; Hindu married woman - eldest son; insane person - Court-appointed officer",
+"Muslims - father only; Hindu married woman - no guardian recognised; insane person - Jail Superintendent",
+"Muslims - mother first, then father; Hindu married woman - father; insane person - any relative",
+"Muslims - father first, in his absence the grandfather; Hindu married woman - husband; insane (unsound mind) person - close blood relative only"
+],
+"answer": 3,
+"explain": "Natural guardians in the case of Muslims: first the Father, and in the absence of the Father, the Grandfather. Natural guardian under Hindu Law in the case of married women: Husband. Guardian in the case of an insane (unsound mind) person: close blood relative only.",
+"why": [
+"Wrong - the grandfather acts only in the father's absence",
+"Wrong - the husband is the recognised guardian and the Jail Superintendent has no such role",
+"Wrong - the father comes first for Muslims and the husband is the guardian of a Hindu married woman",
+"Correct - MUSLIMS: FATHER, then GRANDFATHER; HINDU MARRIED WOMAN: HUSBAND; INSANE PERSON: CLOSE BLOOD RELATIVE ONLY"
+],
+"trick": "Father then grandfather; husband for a married woman; blood relative for the unsound mind.",
+"takeaway": "NATURAL GUARDIANS: MUSLIMS - 1st FATHER, in his absence the GRANDFATHER. HINDU LAW, MARRIED WOMEN - HUSBAND. INSANE/UNSOUND MIND PERSON - CLOSE BLOOD RELATIVE ONLY.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q132",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "Lodging channels",
+"level": 4,
+"type": "direct",
+"q": "Where can claimants lodge a deceased deposit claim under the CCSC process, and where is the link placed?",
+"options": [
+"Only at the home branch, with no digital channel",
+"At the Branch or at CCSC through the website, with the link also placed at the RINB site, YONO and YONO Lite (CRM)",
+"Only through the Contact Centre",
+"Only at the LHO counter of the CCSC"
+],
+"answer": 1,
+"explain": "Claimants can lodge the claim at the Branch or at CCSC through the website. The link will also be placed at the RINB site, YONO and YONO Lite link (CRM). All deceased claims pertaining to deposit accounts received at either the Bank Website or branches will be routed to the concerned CCSC.",
+"why": [
+"Wrong - a website channel is expressly provided",
+"Correct - BRANCH or CCSC through the WEBSITE, with the link also on RINB, YONO and YONO LITE (CRM)",
+"Wrong - the Contact Centre guides claimants but is not the lodging channel",
+"Wrong - claims may be lodged at branches and online, not only at the LHO"
+],
+"trick": "Branch or website - and the link lives on RINB, YONO and YONO Lite.",
+"takeaway": "CCSC (April 2024): claims lodged at BRANCH or at CCSC THROUGH THE WEBSITE; link also on the RINB SITE, YONO and YONO LITE (CRM). ALL deceased DEPOSIT claims from the website or branches are ROUTED TO THE CONCERNED CCSC, which sits at the LHO headed by an AGM with a CM and scale I/II officers.",
+"src": "pp. 94-112",
+"retest": {
+"q": "Which accounts are covered by the CCSC deceased claim process for deposit accounts?",
+"options": [
+"Only Savings Bank and Current Accounts",
+"Savings Bank, Term Deposit, Special Term Deposit, Recurring Deposit, Current Account (Individual), Public Provident Fund, Senior Citizen Savings Scheme, Sukanya Samriddhi Account etc.",
+"Only term deposits and recurring deposits",
+"Only government scheme accounts such as PPF and SCSS"
+],
+"answer": 1,
+"explain": "Deposit accounts covered include Savings Bank Account, Term Deposit Accounts, Special Term Deposit Accounts, Recurring Deposit Accounts, Current Account (Individual), Public Provident Fund, Senior Citizen Savings Scheme, Sukanya Samriddhi Account, etc."
+}
+},
+{
+"id": "c08-q133",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "Multiple accounts",
+"level": 4,
+"type": "situation",
+"q": "A claimant has claims on multiple accounts of the deceased held at different branches in the same account category. How are they handled?",
+"options": [
+"Only the account with the largest balance can be claimed first",
+"Each branch settles independently without CRM",
+"A separate CRM case must be raised for each branch",
+"They are added in the CRM case ID and processed under a single claim proposal"
+],
+"answer": 3,
+"explain": "Multiple accounts at different branches (same Claimant - Account Category) are to be added in the CRM case ID and processed under a single claim proposal.",
+"why": [
+"Wrong - no priority by balance is prescribed",
+"Wrong - all claims are processed in CRM through the CCSC",
+"Wrong - a single claim proposal covers them, unlike locker claims which need a separate request per locker/branch",
+"Correct - added in the CRM CASE ID and processed under a SINGLE CLAIM PROPOSAL"
+],
+"trick": "One claimant, one category, many branches - one claim proposal.",
+"takeaway": "CCSC: MULTIPLE ACCOUNTS at DIFFERENT BRANCHES for the SAME CLAIMANT and ACCOUNT CATEGORY -> added to the SAME CRM CASE ID and processed under a SINGLE CLAIM PROPOSAL. Contrast LOCKER claims, where a SEPARATE request is created for EACH LOCKER/BRANCH.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q134",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "Processing authority",
+"level": 4,
+"type": "direct",
+"q": "Who processes and sanctions CCSC claim proposals in CRM, and who controls them?",
+"options": [
+"The Chief Manager (CCSC) processes and sanctions in CRM, controlled by AGM (CCSC), and no CRM case may be processed and sanctioned by the same official",
+"The DGM (CX) processes and the GM (NW) sanctions",
+"Any CCSC officer may both process and sanction the same case",
+"The Branch Head processes and the Regional Manager controls"
+],
+"answer": 0,
+"explain": "All claim proposals will be processed and sanctioned in CRM by Chief Manager (CCSC) and controlled by AGM (CCSC). No CRM case will be processed and sanctioned by the same official.",
+"why": [
+"Correct - CHIEF MANAGER (CCSC) processes and sanctions, AGM (CCSC) controls, and the SAME OFFICIAL cannot do both",
+"Wrong - DGM (CX) features as CCSC Head in CRM roles and in escalation, not as processor",
+"Wrong - the same official is expressly barred from processing and sanctioning one case",
+"Wrong - CCSC proposals move out of the branch hierarchy to the CM and AGM at CCSC"
+],
+"trick": "CM does it, AGM controls it - and never the same hands twice.",
+"takeaway": "CCSC: proposals PROCESSED and SANCTIONED in CRM by the CHIEF MANAGER (CCSC), CONTROLLED by AGM (CCSC); NO case processed AND sanctioned by the SAME OFFICIAL. CRM ROLES: Processing and Sanctioning Officers = CCSC OFFICER; AGM CCSC = CCSC OFFICER and CCSC HEAD; DGM (CX) = CCSC HEAD.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q135",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "TAT",
+"level": 5,
+"type": "sequence",
+"q": "In the CCSC TAT, by when must the case be allotted, scrutinised, processed and sanctioned, and when must payment follow?",
+"options": [
+"Allotment T+1, scrutiny T+2, processing T1+5, sanction T1+7, and full and final payment within 7 days after all formalities are completed at the branch",
+"Allotment T+1, scrutiny T+3, processing T1+5, sanction T1+7, payment within 15 days",
+"Allotment T+2, scrutiny T+5, processing T1+7, sanction T1+10, payment within 7 days",
+"Allotment T+1, scrutiny T+2, processing T1+2, sanction T1+5, payment within 3 days"
+],
+"answer": 0,
+"explain": "CCSC TAT: allotment of the case to a CCSC official on T+1 day; scrutiny of the case and advising the claimant about the requirements by the CCSC official on T+2 days; once the claimant uploads documents a fresh TAT starts on T1 day; scrutiny of documents and advising requirements on T1+2 days; processing of the case in T1+5 days; sanction in T1+7 days; and after sanction, once all formalities are completed at the branch, full and final payment within 7 days.",
+"why": [
+"Correct - T+1 allotment, T+2 scrutiny, T1+2 document scrutiny, T1+5 processing, T1+7 sanction, PAYMENT within 7 DAYS of completing branch formalities",
+"Wrong - T+3 scrutiny belongs to the locker claim TAT at the branch, not the CCSC deposit TAT",
+"Wrong - these intervals are not prescribed",
+"Wrong - processing is T1+5 and sanction T1+7"
+],
+"trick": "CCSC: 1 allot, 2 scrutinise, 5 process, 7 sanction, then pay in 7.",
+"takeaway": "CCSC TAT: T+1 ALLOTMENT -> T+2 SCRUTINY/advice -> T1 (documents uploaded) -> T1+2 DOCUMENT SCRUTINY -> T1+5 PROCESS -> T1+7 SANCTION -> FULL AND FINAL PAYMENT within 7 DAYS of branch formalities. The LOCKER claim TAT at the branch differs: scrutiny on T+3 days.",
+"src": "pp. 94-112",
+"retest": {
+"q": "Under the CCSC escalation matrix, where does a breach of TAT by the Sanctioning Authority (AGM) escalate?",
+"options": [
+"To the DGM (CX) on the next day of breach and to the GM (NW) of the selected branch after 5 days of breach",
+"To the Branch Head on the next day and the Regional Manager after 5 days",
+"To the Chief Manager (CCSC) only",
+"There is no escalation for the AGM"
+],
+"answer": 0,
+"explain": "On breach of TAT, escalation happens to the next higher authority on the 1st and 5th day of breach. For the Sanctioning Authority (AGM): on the next day of breach to the DGM (CX), and after 5 days of breach to the GM (NW) of the selected branch. For the Processing Officer and the Sanctioning Authority, escalation runs to the AGM on the next day and to the DGM (CX) after 5 days."
+}
+},
+{
+"id": "c08-q136",
+"ch": 8,
+"topic": "CCSC",
+"subtopic": "Validity of sanction",
+"level": 4,
+"type": "numerical",
+"q": "For how long is the amount mentioned in a CCSC claim proposal (principal + interest) on the date of sanction valid for payment by branches?",
+"options": [
+"15 days",
+"90 days from lodgement of the claim",
+"During the validity period of the sanction, which is 3 months",
+"Till the end of the financial year"
+],
+"answer": 2,
+"explain": "The amount mentioned in the proposal (Principal + interest) on the date of sanction is to be valid during the validity period of sanction, which is 3 months, for payment by the branches.",
+"why": [
+"Wrong - 15 days is the BCSBI settlement timeline",
+"Wrong - the 90-day clock relates to auto-closure on non-submission of documents",
+"Correct - valid during the SANCTION VALIDITY PERIOD of 3 MONTHS",
+"Wrong - no financial-year linkage exists"
+],
+"trick": "Sanction holds its figure for 3 months.",
+"takeaway": "CCSC SANCTION: amount (PRINCIPAL + INTEREST) as on the DATE OF SANCTION remains valid for payment during the SANCTION VALIDITY PERIOD of 3 MONTHS. CRM case AUTO-CLOSES on the 90TH DAY of raising requirements, with REMINDERS on the 30TH, 45TH and 60TH day.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q137",
+"ch": 8,
+"topic": "Missing Persons",
+"subtopic": "Claims above Rs.1 lakh",
+"level": 4,
+"type": "numerical",
+"q": "For a missing-person claim above Rs.1 lakh, what is required for settlement?",
+"options": [
+"FIR and a non-traceable report from the police, with an indemnity",
+"An order/certificate of legal death or presumption of death issued by a Court, the whereabouts of the person being unknown for more than 7 years",
+"A declaration by two independent witnesses acceptable to the Bank",
+"Approval of the Controlling Authority alone"
+],
+"answer": 1,
+"explain": "For claim amounts above Rs.1 lakh, where the person is missing/not traceable (whereabouts unknown for more than 7 years), an order/certificate of legal death/presumption of death issued by a Court is required for settlement. Claims up to Rs.1,00,000 are entertained without insisting on a valid death certificate where the person has been reported missing for a minimum period of one year, on production of FIR, a non-traceable report issued by the police authorities, and an indemnity from the claimant.",
+"why": [
+"Wrong - FIR, non-traceable report and indemnity suffice only up to Rs.1,00,000",
+"Correct - above Rs.1 lakh a COURT ORDER/CERTIFICATE of LEGAL DEATH or PRESUMPTION OF DEATH is needed, the person being untraceable for MORE THAN 7 YEARS",
+"Wrong - witness declarations do not replace the court order",
+"Wrong - Controlling Authority reference is procedural caution, not a substitute for the court order"
+],
+"trick": "Up to 1 lakh: FIR + police report + indemnity. Above 1 lakh: court says dead.",
+"takeaway": "MISSING PERSONS: UP TO Rs.1,00,000 - no death certificate insisted, person missing MINIMUM 1 YEAR, on FIR + NON-TRACEABLE REPORT + INDEMNITY. ABOVE Rs.1 LAKH - COURT ORDER/CERTIFICATE of LEGAL DEATH/PRESUMPTION OF DEATH (whereabouts unknown MORE THAN 7 YEARS, presumption under SEC 107 & 108 INDIAN EVIDENCE ACT).",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q138",
+"ch": 8,
+"topic": "Gold Loan Claims",
+"subtopic": "Interest and custody",
+"level": 4,
+"type": "direct",
+"q": "In a gold loan account of a deceased borrower, how is interest charged and how are the ornaments held pending completion of formalities?",
+"options": [
+"Interest is charged at the penal rate and the ornaments are auctioned",
+"Interest stops and the ornaments are sent to the Currency Chest",
+"Interest is waived from the date of death and the ornaments are kept in the locker room",
+"Interest is charged as per the contracted rate in the usual manner, and the gold ornaments are held as safe deposit articles under joint custody"
+],
+"answer": 3,
+"explain": "Interest on the account of the deceased borrower is charged as per the contracted rate in the usual manner. Pending completion of the formalities/production of legal representation and delivery, the gold ornaments should be held as safe deposit articles under joint custody.",
+"why": [
+"Wrong - no penal rate or auction is prescribed on the borrower's death",
+"Wrong - interest does not stop and the Currency Chest has no role",
+"Wrong - interest continues at the contracted rate",
+"Correct - interest at the CONTRACTED RATE in the usual manner; ornaments held as SAFE DEPOSIT ARTICLES under JOINT CUSTODY"
+],
+"trick": "Death does not stop the clock - contracted interest runs, gold waits in joint custody.",
+"takeaway": "DECEASED GOLD LOAN BORROWER: INTEREST at the CONTRACTED RATE in the usual manner; pending formalities the ORNAMENTS are held as SAFE DEPOSIT ARTICLES under JOINT CUSTODY; a LETTER OF UNDERTAKING is taken where heirs liquidate the dues, making clear that ornaments go only against LEGAL REPRESENTATION and the amount is NOT REFUNDABLE if they fail to obtain it.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q139",
+"ch": 8,
+"topic": "Gold Loan Claims",
+"subtopic": "Sureties",
+"level": 5,
+"type": "numerical",
+"q": "What is the surety requirement on the stamped letter of indemnity executed by claimants for release of a deceased borrower's gold ornaments?",
+"options": [
+"One surety good for the amount, who may be any legal heir",
+"No surety is required in any case",
+"Two sureties, being persons other than those swearing to the affidavits, considered individually good for the amount involved, including the person(s) who repaid the advance",
+"Three sureties, at least one being a Bank account holder"
+],
+"answer": 2,
+"explain": "A stamped letter of indemnity should be executed by the claimants with two sureties (persons other than those swearing to the affidavits) who are considered individually good for the amount involved, including the person(s) who repaid the advance. Where delivery is made in lieu of proper legal representation, the person(s) liquidating the loan amount should be made to sign the letter of indemnity as one of the sureties.",
+"why": [
+"Wrong - two sureties are required and they must be other than the affidavit swearers",
+"Wrong - a stamped indemnity with sureties is expressly required",
+"Correct - TWO SURETIES, OTHER than those SWEARING THE AFFIDAVITS, INDIVIDUALLY GOOD for the amount, INCLUDING the person(s) who REPAID the advance",
+"Wrong - three sureties are not prescribed"
+],
+"trick": "Two sureties, individually good, and never the same people who swore the affidavit.",
+"takeaway": "DECEASED GOLD LOAN: STAMPED LETTER OF INDEMNITY with TWO SURETIES - persons OTHER THAN THOSE SWEARING THE AFFIDAVITS - INDIVIDUALLY GOOD for the amount, INCLUDING the person(s) who REPAID the advance. KYC of ALL legal heirs/executants of the indemnity, affidavit and letter of disclaimer must be completed.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q140",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Successive nomination",
+"level": 4,
+"type": "conceptual",
+"q": "How does Successive Nomination operate?",
+"options": [
+"All nominees receive the deposit simultaneously in equal shares",
+"The nomination is effective only in favour of one person in the order of priority specified, each nominee having a 100 percent share, the second becoming effective only after the death of the first",
+"Only the last named nominee is effective",
+"The nomination is effective in favour of the nominee chosen by the Bank"
+],
+"answer": 1,
+"explain": "Where the nomination is made successively in favour of more than one person, the nomination shall be effective only in favour of one person in the order of priority specified; where 'Successive Nomination' is selected, more than one nominee is allowed with each having a 100% share. The first nominee's nomination is effective if that nominee survives the person(s) who made the nomination; the second nominee's nomination becomes effective only after the death of the first; and any nominee lower in the order becomes effective only after the death of all the nominees higher in the order.",
+"why": [
+"Wrong - simultaneous sharing is the other type of nomination",
+"Correct - ONE person effective at a time in the ORDER OF PRIORITY, each nominee carrying a 100 PERCENT share, the next becoming effective only on the DEATH of the preceding one",
+"Wrong - priority runs from the first named downward",
+"Wrong - the depositor fixes the order, not the Bank"
+],
+"trick": "Successive = a queue of 100 percent shares; only one stands at the counter at a time.",
+"takeaway": "SUCCESSIVE NOMINATION: effective for ONE PERSON AT A TIME in the ORDER OF PRIORITY, each nominee with a 100 PERCENT share; a lower nominee becomes effective only after the DEATH of ALL HIGHER nominees. Where the ORDER IS NOT MENTIONED, nominees are deemed nominated in the ORDER THEIR NAMES APPEAR.",
+"src": "pp. 94-112",
+"retest": {
+"q": "In a successive nomination where the order of nomination is not mentioned, how is priority determined?",
+"options": [
+"By the age of the nominees, eldest first",
+"Persons shall be deemed to have been nominated in the order in which their names appear in the nomination",
+"By the Bank, at the time of settlement",
+"The nomination becomes void for uncertainty"
+],
+"answer": 1,
+"explain": "Where the order of nomination is not mentioned, persons shall be deemed to have been nominated in the order in which their names appear in the nomination."
+}
+},
+{
+"id": "c08-q141",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Simultaneous nomination",
+"level": 5,
+"type": "direct",
+"q": "Which conditions apply to Simultaneous Nomination?",
+"options": [
+"Nomination in favour of not more than four persons, explicitly stating the proportion of the deposit in percentage for each nominee, and made in respect of the whole amount of the deposit",
+"Nomination in favour of up to ten persons, with proportions optional",
+"Nomination in favour of not more than two persons in equal shares",
+"Nomination in respect of any part of the deposit, with no limit on the number of nominees"
+],
+"answer": 0,
+"explain": "Where the nomination is made simultaneously in favour of more than one person it is effective in favour of all such persons in the proportion declared, subject to: the nomination shall not be made in favour of more than four persons; it shall explicitly state the proportion of the amount of deposit in percentage in favour of each nominee; and it shall be made in respect of the whole amount of deposit. If any nominee dies before receiving the deposit, the nomination in respect of that nominee alone becomes ineffective and that portion is treated as if no nomination had been made.",
+"why": [
+"Correct - MAXIMUM FOUR persons, EXPLICIT PERCENTAGE for each, covering the WHOLE AMOUNT of the deposit",
+"Wrong - ten nominees is the SEBI rule for demat accounts and mutual funds",
+"Wrong - the ceiling is four, with declared proportions rather than compulsory equality",
+"Wrong - the nomination must cover the whole amount and is capped at four nominees"
+],
+"trick": "Simultaneous: 4 names, stated percentages, whole deposit - nothing part-way.",
+"takeaway": "SIMULTANEOUS NOMINATION: NOT MORE THAN 4 PERSONS; PERCENTAGE proportion EXPLICITLY STATED for each; must cover the WHOLE AMOUNT of deposit. If a nominee DIES BEFORE RECEIVING, that nominee's portion ALONE becomes ineffective and is treated as UN-NOMINATED. Premature payment of a time deposit after the depositor's death is allowed only if the NOMINEE gets SIMILAR RIGHTS as the depositor.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q142",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Lockers and safe custody",
+"level": 4,
+"type": "difference",
+"q": "Which type of nomination is NOT applicable to Safe Custody Articles and Safe Deposit Lockers?",
+"options": [
+"Both successive and simultaneous nomination",
+"Neither - both are freely available",
+"Successive nomination",
+"Simultaneous nomination"
+],
+"answer": 3,
+"explain": "Either simultaneous or successive nomination is allowed for deposit accounts. Simultaneous nomination is not applicable in the Safe Custody Article / Safe Deposit lockers - for physical assets only successive nomination operates, since physical items are indivisible.",
+"why": [
+"Wrong - successive nomination is permitted for these",
+"Wrong - simultaneous nomination is excluded",
+"Wrong - successive nomination is precisely what applies to lockers and safe custody",
+"Correct - SIMULTANEOUS nomination is NOT applicable to SAFE CUSTODY ARTICLES and SAFE DEPOSIT LOCKERS"
+],
+"trick": "You cannot split a locker into percentages - lockers go successive only.",
+"takeaway": "DEPOSITS: SIMULTANEOUS or SUCCESSIVE nomination, up to 4 nominees. SAFE CUSTODY ARTICLES and SAFE DEPOSIT LOCKERS: up to 4 nominees but ONLY SUCCESSIVE - SIMULTANEOUS NOT ALLOWED, physical items being indivisible. A PASSPORT SIZE PHOTO of the nominee attested by the customer may be obtained AT THEIR OPTION and preserved in records.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q143",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Who can nominate",
+"level": 4,
+"type": "eligibility",
+"q": "Who can make a nomination as per the source?",
+"options": [
+"Only adult single account holders",
+"Single account holders including adults, married women, illiterate persons, blind persons, proprietors and guardians of minors; joint account holders in deposit accounts only; and safe deposit locker hirers under joint operation only",
+"Any joint hirer of a locker, including those with an Either or Survivor mandate",
+"Only persons holding accounts at the home branch"
+],
+"answer": 1,
+"explain": "The following can nominate: single account holders (deposit accounts, safe custody of articles, safe deposit lockers) - adult, married women, illiterate persons, blind person, proprietor, guardian of a minor; joint account holders in deposit accounts only (joint operation or with survivorship clause); and safe deposit lockers - joint operation only.",
+"why": [
+"Wrong - married women, illiterate persons, blind persons, proprietors and guardians of minors are expressly included",
+"Correct - single holders of all three facilities, joint holders in DEPOSIT ACCOUNTS ONLY, and lockers under JOINT OPERATION ONLY",
+"Wrong - joint locker hirers with an E or S mandate get no nomination at all",
+"Wrong - nomination can even be submitted at a non-home branch and authorised"
+],
+"trick": "Lockers: single hirer or joint operation only - never E or S.",
+"takeaway": "WHO CAN NOMINATE: SINGLE holders (ADULT, MARRIED WOMEN, ILLITERATE, BLIND, PROPRIETOR, GUARDIAN OF A MINOR) for deposits, safe custody and lockers; JOINT holders in DEPOSIT ACCOUNTS ONLY (joint operation or survivorship); LOCKERS - JOINT OPERATION ONLY. Nomination may be SUBMITTED AT A NON-HOME BRANCH and authorised there.",
+"src": "pp. 94-112",
+"retest": {
+"q": "Can a nomination be submitted at a branch other than the home branch?",
+"options": [
+"No - nomination is accepted only at the home branch",
+"Yes - nomination can be submitted in a non-home branch and got authorised",
+"Only for deposit accounts above Rs.1 lakh",
+"Only through the YONO app"
+],
+"answer": 1,
+"explain": "Nomination can be submitted in a non-home branch and got authorised, unlike locker transactions and lodgment/withdrawal of safe custody goods, which are allowed only at the home branch."
+}
+},
+{
+"id": "c08-q144",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Who cannot nominate",
+"level": 4,
+"type": "eligibility",
+"q": "Which of the following CAN validly make a nomination?",
+"options": [
+"An agent as defined in Section 182 of the Indian Contract Act 1872",
+"A trustee holding assets for the benefit of a third party",
+"A proprietor of a sole proprietary concern",
+"A pardanashin woman"
+],
+"answer": 2,
+"explain": "Those who cannot nominate include a minor (below 18, or below 21 where a court has appointed a guardian), a pardanashin woman, a drunkard, a lunatic, an insolvent, an attorney, an agent (Section 182 of the Indian Contract Act 1872), and a trustee; nor can nomination be made in an HUF account. Those who can nominate include single account holders such as adults, married women, illiterate persons, blind persons, proprietors and guardians of minors.",
+"why": [
+"Wrong - an agent under Sec 182 of the Indian Contract Act 1872 cannot nominate",
+"Wrong - a trustee holds in a fiduciary capacity and cannot nominate",
+"Correct - a PROPRIETOR can nominate; nomination is available on deposits of a SOLE PROPRIETARY CONCERN",
+"Wrong - a pardanashin woman is in the list of those who cannot nominate"
+],
+"trick": "Representatives cannot nominate - attorney, agent, trustee and the HUF Karta are all out.",
+"takeaway": "CANNOT NOMINATE: MINOR (under 18, or under 21 where a COURT-APPOINTED GUARDIAN exists), PARDANASHIN WOMAN, DRUNKARD, LUNATIC, INSOLVENT, ATTORNEY, AGENT (Sec 182 Indian Contract Act 1872), TRUSTEE; and NO nomination in an HUF ACCOUNT. For PPF/SSA/SCSS/MSSC nomination use FORM-10; the Rs.50 service charge for CANCELLATION or CHANGE is WAIVED vide e-Gazette GSR 214(E) dated 02.04.2025.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q145",
+"ch": 8,
+"topic": "Locker Nomination",
+"subtopic": "Either or Survivor bar",
+"level": 5,
+"type": "exception",
+"q": "A safe deposit locker is hired jointly by two persons with an 'Either or Survivor' operation. What nomination is permitted?",
+"options": [
+"Nomination in favour of up to four persons successively",
+"Nomination in favour of one individual only",
+"No nomination is permitted, even for a single nominee",
+"Nomination in favour of two persons with equal shares"
+],
+"answer": 2,
+"explain": "In case of joint hirers (joint operation) of a safe deposit locker, nomination can be made in favour of more than one person. However, if the joint hirers are of E or S operation, then no nomination is permitted, even for a single nominee. In the case of a sole hirer, nomination shall be made in favour of only one individual.",
+"why": [
+"Wrong - that applies to joint hirers operating under joint signatures, not E or S hirers",
+"Wrong - one nominee is the rule for a SOLE hirer, not for E or S joint hirers",
+"Correct - for E or S joint locker hirers NO NOMINATION is permitted, not even a single nominee",
+"Wrong - no nomination at all is permitted in this case"
+],
+"trick": "Either or Survivor locker already has its survivor - so no nominee at all.",
+"takeaway": "LOCKER NOMINATION: SOLE HIRER -> ONLY ONE individual. JOINT HIRERS under JOINT OPERATION -> MORE THAN ONE, up to 4 SUCCESSIVELY, access given JOINTLY with the surviving joint hirers. JOINT HIRERS under E or S -> NO NOMINATION PERMITTED, even for a single nominee. Locker in a MINOR's name -> nomination by a person LAWFULLY ENTITLED to act on his behalf.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q146",
+"ch": 8,
+"topic": "SEBI Nomination Rules",
+"subtopic": "Demat and mutual funds",
+"level": 4,
+"type": "numerical",
+"q": "Under the updated SEBI rules for demat accounts and mutual funds, how many nominees are permitted and what is mandatory for single holders?",
+"options": [
+"Up to ten nominees, and it is mandatory for single account holders either to nominate or to opt out formally",
+"Up to ten nominees, with nomination optional for all holders",
+"Up to four nominees, with opting out not permitted",
+"Up to four nominees, with nomination optional"
+],
+"answer": 0,
+"explain": "SEBI has updated its rules for the securities market: for Demat Accounts and Mutual Funds the maximum number of nominees is up to Ten individuals, and it is mandatory for single account holders either to nominate or to opt out formally.",
+"why": [
+"Correct - UP TO TEN nominees, and single holders must NOMINATE or FORMALLY OPT OUT",
+"Wrong - the nominate-or-opt-out action is mandatory for single holders",
+"Wrong - the ceiling is ten and formal opting out is specifically provided",
+"Wrong - four is the banking ceiling for deposits, lockers and safe custody"
+],
+"trick": "Banks four, SEBI ten - and single holders must say yes or no formally.",
+"takeaway": "SEBI (DEMAT & MUTUAL FUNDS): up to 10 NOMINEES; MANDATORY for SINGLE HOLDERS to NOMINATE or OPT OUT FORMALLY; percentage share may be specified, else assets DIVIDED EQUALLY; SIMPLIFIED CLAIM needs only a DEATH CERTIFICATE and UPDATED KYC, with AFFIDAVITS and INDEMNITY BONDS REMOVED. BANK deposits/lockers/safe custody: up to 4 NOMINEES.",
+"src": "pp. 94-112",
+"retest": {
+"q": "Under the SEBI rules, what happens if an investor does not specify the percentage share for each nominee?",
+"options": [
+"The nomination becomes invalid",
+"The assets will be divided equally among the nominees",
+"The first nominee takes the whole amount",
+"The depository decides the shares"
+],
+"answer": 1,
+"explain": "Investors can specify the percentage share for each nominee; if it is not specified, the assets will be divided equally. Nominees generally need only a death certificate and updated KYC to claim, requirements such as affidavits or indemnity bonds having been removed."
+}
+},
+{
+"id": "c08-q147",
+"ch": 8,
+"topic": "Nomination Systems",
+"subtopic": "CBS screens",
+"level": 4,
+"type": "match",
+"q": "Which CBS screen numbers are used for creation, enquiry and deletion of nomination in deposit accounts?",
+"options": [
+"7773 creation, 7774 enquiry, 7775 deletion",
+"7773 deletion, 7774 creation, 7775 enquiry",
+"67050 creation, 35500 enquiry, 7775 deletion",
+"7771 creation, 7772 enquiry, 7773 deletion"
+],
+"answer": 0,
+"explain": "The CBS screen numbers for nomination in deposit accounts are 7773 for creation of nomination, 7774 for enquiry of nomination and 7775 for deletion of nomination.",
+"why": [
+"Correct - 7773 CREATION, 7774 ENQUIRY, 7775 DELETION",
+"Wrong - the activities are shuffled against the screen numbers",
+"Wrong - 67050 marks a CIF as deceased and 35500 flags the locker ID status",
+"Wrong - these screen numbers are not the ones prescribed"
+],
+"trick": "7773 create, 7774 check, 7775 cancel - in rising order.",
+"takeaway": "CBS NOMINATION SCREENS: 7773 = CREATION, 7774 = ENQUIRY, 7775 = DELETION. LOCKER nomination is done in LAMP ONLY: LAMP > SELECT CABINET > SELECT LOCKER > ADD/AMEND CIF > UPDATE NOMINATION. Deceased marking uses CBS 67050 (CIF) and 35500 (Locker ID status).",
+"src": "pp. 94-112",
+"retest": {
+"q": "Nomination in safe deposit locker accounts is to be done in which system and by what path?",
+"options": [
+"In CBS using screen 7773",
+"In CRM using the claim case ID",
+"In LAMP only: LAMP > Select Cabinet > Select Locker > Add/Amend CIF > Update Nomination",
+"In the Deceased Claim Settlement portal"
+],
+"answer": 2,
+"explain": "Nomination in Safe Deposit locker accounts is to be done in LAMP only, under the path LAMP > Select Cabinet > Select Locker > Add/Amend CIF > Update Nomination."
+}
+},
+{
+"id": "c08-q148",
+"ch": 8,
+"topic": "Nomination Forms",
+"subtopic": "Witnesses",
+"level": 4,
+"type": "tricky",
+"q": "When must a nomination form be attested by witnesses?",
+"options": [
+"Every nomination form must be attested by two witnesses",
+"Where the customer gives a thumb-impression on the Nomination Form (Annexure-I), it must be attested by two witnesses; signatures of account holders need not be attested",
+"Only nominations for safe deposit lockers need attestation",
+"Attestation by one witness is enough in all cases"
+],
+"answer": 1,
+"explain": "In case of thumb-impression(s) given by the customer in the Nomination Form (Annexure-I) for Bank Deposits, Articles in Safe Custody and for Safety Lockers, it shall be required to be attested by two witnesses. Signatures of the account holders need not be attested by witnesses.",
+"why": [
+"Wrong - signed nomination forms need no attestation",
+"Correct - THUMB IMPRESSIONS need TWO WITNESSES; SIGNATURES need NO attestation",
+"Wrong - the rule covers deposits, safe custody articles and lockers alike",
+"Wrong - two witnesses are required where there is a thumb impression"
+],
+"trick": "Thumb needs two witnesses; a signature needs none.",
+"takeaway": "NOMINATION FORM (ANNEXURE-I) for DEPOSITS, SAFE CUSTODY ARTICLES and LOCKERS: THUMB-IMPRESSION must be ATTESTED BY TWO WITNESSES; SIGNATURES of account holders need NO attestation. Branches must generate the forwarding letter for MIGRATION of physical nomination forms to LCPC within T+2 DAYS of approval by the Branch checker.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q149",
+"ch": 8,
+"topic": "Nomination Law",
+"subtopic": "Statutory basis",
+"level": 5,
+"type": "direct",
+"q": "Under which provisions did the Central Government introduce the Banking Companies (Nomination) Rules, 1985?",
+"options": [
+"Section 45ZA alone of the Banking Regulation Act 1949, without consulting RBI",
+"Section 52 read with Sections 45ZA to 45ZF of the Banking Regulation Act, 1949 (10 of 1949), after consultation with the Reserve Bank of India",
+"Sections 107 and 108 of the Indian Evidence Act, after consultation with SEBI",
+"Section 228 of the Indian Succession Act, after consultation with the Central Board"
+],
+"answer": 1,
+"explain": "Nomination facilities in banks were introduced by the Central Government and these rules are called the Banking Companies (Nomination) Rules, 1985. They were made in exercise of the powers conferred by Section 52 read with Sections 45ZA to 45ZF of the Banking Regulation Act, 1949 (10 of 1949), and after consultation with the Reserve Bank of India.",
+"why": [
+"Wrong - Section 52 is the enabling provision and RBI was consulted",
+"Correct - SECTION 52 read with SECTIONS 45ZA to 45ZF of the BR ACT 1949 (10 of 1949), AFTER CONSULTATION WITH THE RBI",
+"Wrong - the Evidence Act governs presumption of death, and SEBI was not consulted",
+"Wrong - Section 228 of the Indian Succession Act deals with resealing foreign orders"
+],
+"trick": "52 opens the door; 45ZA to 45ZF furnish the room - RBI consulted throughout.",
+"takeaway": "BANKING COMPANIES (NOMINATION) RULES, 1985 - made by the CENTRAL GOVERNMENT under SECTION 52 read with SECTIONS 45ZA TO 45ZF of the BANKING REGULATION ACT 1949 (10 of 1949), after CONSULTATION WITH THE RBI. If the Bank has granted a LOAN AGAINST A DEPOSIT, it is NOT DISCHARGED of liability by granting a loan to the NOMINEE against the security of that deposit.",
+"src": "pp. 94-112"
+},
+{
+"id": "c08-q150",
+"ch": 8,
+"topic": "Nomination",
+"subtopic": "Rival claims",
+"level": 5,
+"type": "situation",
+"q": "On the death of a depositor, both the nominee and a legal heir lodge claims simultaneously. What should the Bank do?",
+"options": [
+"Pay the nominee at once, since payment to a nominee is a valid discharge",
+"Take note of the legal heir holding a succession certificate, and advise the legal heirs to bring an injunction from the court restraining the Bank from effecting payment to the nominee",
+"Pay the claim in equal halves to the nominee and the legal heir",
+"Transfer the balance to a suspense account and close the file"
+],
+"answer": 1,
+"explain": "If on death of the depositor both the nominee and the legal heir lodge their claims simultaneously in respect of the deposit, the banks should take note of the legal heir holding a succession certificate. However, the legal heirs should be advised to bring from the court an injunction restraining the bank from effecting payment to the nominee. Payment to a nominee is otherwise a valid discharge and is stopped only by a court injunction.",
+"why": [
+"Wrong - a competing claim backed by a succession certificate must be taken note of",
+"Correct - NOTE the legal heir holding a SUCCESSION CERTIFICATE and ADVISE the heirs to obtain a COURT INJUNCTION restraining payment to the nominee",
+"Wrong - no proportionate split is prescribed",
+"Wrong - parking the money in suspense is not the prescribed course"
+],
+"trick": "Only a court injunction can stop a nominee - so point the heirs to the court.",
+"takeaway": "NOMINEE vs LEGAL HEIR claiming together: NOTE the legal heir holding a SUCCESSION CERTIFICATE; ADVISE heirs to obtain a COURT INJUNCTION restraining payment to the nominee. The NOMINEE is a TRUSTEE receiving for and on behalf of the LEGAL HEIRS; payment only on STRICT IDENTIFICATION. In JOINT ACCOUNTS the NOMINEE'S RIGHT ARISES ONLY AFTER THE DEATH OF ALL THE DEPOSITORS.",
+"src": "pp. 94-112",
+"retest": {
+"q": "In the case of a joint deposit account with a nomination, when does the nominee's right arise?",
+"options": [
+"Immediately on the death of any one of the depositors",
+"Only after the death of all the depositors",
+"Only if the account carries an Either or Survivor mandate",
+"Nomination is not available at all in joint deposit accounts"
+],
+"answer": 1,
+"explain": "RBI has clarified that nomination facility is available for joint deposit accounts also, though customers opening joint accounts with or without an 'Either or Survivor' mandate are dissuaded from exercising the nomination facility. In the case of joint accounts, the nominee's right arises only after the death of all the depositors."
+}
+}
 ]

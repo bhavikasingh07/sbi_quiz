@@ -1,28 +1,2110 @@
 [
-{"id":"c21-q001","ch":21,"topic":"Debit card basics","subtopic":"Validity and minimum","level":2,"type":"direct","q":"All VISA/MasterCard Debit Cards are valid for how long, and what is the minimum ATM cash withdrawal?","options":["3 years; Rs. 500","5 YEARS from date of issue; RS. 100 for all variants","10 years; Rs. 100","5 years; Rs. 500"],"answer":1,"explain":"All VISA/MasterCard Debit Cards are valid 5 YEARS FROM DATE OF ISSUE, with the validity PRINTED ON THE CARD. The minimum ATM cash withdrawal is RS. 100 FOR ALL VARIANTS; there is NO MINIMUM for PoS or e-commerce.","why":["Neither figure matches.","Correct — 5 years, Rs. 100 minimum at ATM.","10 years applies to prepaid cards, not debit cards.","The ATM minimum is Rs. 100, not Rs. 500."],"trick":"Five years on the card, a hundred rupees at the ATM, no floor at the shop.","takeaway":"Debit cards: valid 5 YEARS from date of issue, validity PRINTED ON THE CARD; minimum ATM withdrawal Rs. 100 for ALL variants; NO MINIMUM for PoS/e-commerce.","src":"pp. 326-345"},
-{"id":"c21-q002","ch":21,"topic":"Card insurance","subtopic":"Eligible variants","level":4,"type":"exception","q":"Personal Accidental Insurance and Purchase Protection are available on which debit card variants?","options":["All debit cards","GOLD, PRIDE (Business Gold), PLATINUM, PREMIUM (Business Platinum) and SIGNATURE only","Only Platinum and Signature","Only RuPay cards"],"answer":1,"explain":"The two covers — Personal Accidental Insurance (PAI) with its add-ons, and Purchase Protection — are available on GOLD, PRIDE (Business Gold), PLATINUM, PREMIUM (Business Platinum) and SIGNATURE ONLY. The add-ons are Family Transportation & Transportation of Mortal Remains, and Checked-in Baggage Loss.","why":["Classic and basic variants carry no such cover.","Correct — these five variants only.","Gold, Pride and Premium also carry the cover.","It is not network-restricted in this way."],"trick":"Gold and above — the plain variants carry no insurance.","takeaway":"PAI and Purchase Protection on GOLD · PRIDE (Business Gold) · PLATINUM · PREMIUM (Business Platinum) · SIGNATURE only. Add-ons: FAMILY TRANSPORTATION & TRANSPORTATION OF MORTAL REMAINS Rs. 50,000 and CHECKED-IN BAGGAGE Rs. 25,000 throughout.","src":"pp. 326-345"},
-{"id":"c21-q003","ch":21,"topic":"Card insurance","subtopic":"Usage condition","level":4,"type":"numerical","q":"The '*' condition on debit card insurance requires the card to have been used:","options":["Once for any transaction in the last 30 days","At least ONCE for a FINANCIAL transaction on any channel (ATM/PoS/eCom) in the LAST 90 DAYS from the date of accident","At least once in the last 45 days","Only at a PoS terminal"],"answer":1,"explain":"The '*' condition requires the card to have been used at least ONCE for a FINANCIAL transaction on ANY CHANNEL (ATM, PoS or e-Com) in the LAST 90 DAYS from the date of the accident. The '#' condition is the same, PLUS the AIR TICKET PURCHASED USING THAT DEBIT CARD.","why":["The period is 90 days, and the transaction must be financial.","Correct — one financial transaction on any channel in the last 90 days.","45 days is the RuPay Platinum NPCI condition, not this one.","Any channel qualifies, not only PoS."],"trick":"Ninety days, and it must have moved money — a balance enquiry will not do.","takeaway":"'*' = at least ONE FINANCIAL transaction on any channel in the LAST 90 DAYS from the date of accident. '#' = the same condition PLUS the AIR TICKET PURCHASED USING THAT DEBIT CARD.","src":"pp. 326-345","retest":{"q":"Which transaction satisfies the '*' insurance condition?","options":["A balance enquiry at an ATM","A PIN change","A PoS PURCHASE 60 days before the accident","A mini statement"],"answer":2,"explain":"Only a FINANCIAL transaction counts for the '*' condition. A PoS purchase 60 days before the accident is financial and within the 90-day window. Balance enquiry, PIN change and mini statement are non-financial."}},
-{"id":"c21-q004","ch":21,"topic":"Card insurance","subtopic":"Amounts by variant","level":5,"type":"match","q":"For a VISA Signature / Mastercard World debit card, the Non-Air / Air / Purchase Protection amounts are:","options":["Rs. 2,00,000 / Rs. 4,00,000 / Rs. 5,000","Rs. 5,00,000 / Rs. 10,00,000 / Rs. 50,000","RS. 10,00,000 / RS. 20,00,000 / RS. 1,00,000","Rs. 10,00,000 / Rs. 50,00,000 / Rs. 2,00,000"],"answer":2,"explain":"VISA Signature / Mastercard World carries Non-Air Rs. 10,00,000, Air Rs. 20,00,000 and Purchase Protection Rs. 1,00,000. Gold and Pride carry Rs. 2,00,000 / Rs. 4,00,000 / Rs. 5,000; Platinum and Premium carry Rs. 5,00,000 / Rs. 10,00,000 / Rs. 50,000.","why":["These are the Gold and Pride figures.","These are the Platinum and Premium figures.","Correct — Rs. 10 lakh / Rs. 20 lakh / Rs. 1 lakh.","These are the RuPay Platinum general-card figures."],"trick":"Air cover is always double the non-air cover in this table.","takeaway":"Non-Air / Air / Purchase Protection — GOLD Rs. 2,00,000 / 4,00,000 / 5,000 · PRIDE same as Gold · PLATINUM Rs. 5,00,000 / 10,00,000 / 50,000 · PREMIUM same as Platinum · VISA SIGNATURE / MASTERCARD WORLD Rs. 10,00,000 / 20,00,000 / 1,00,000. SALARY PACKAGE holders: Purchase Protection Rs. 2,00,000 on ALL MasterCard/VISA variants.","src":"pp. 326-345"},
-{"id":"c21-q005","ch":21,"topic":"NPCI cover","subtopic":"RuPay conditions","level":5,"type":"tricky","q":"The NPCI cover on SBI RuPay Platinum is Rs. 2,00,000. Which transaction qualifies, and within what period?","options":["A financial transaction within 90 days","One successful FINANCIAL OR NON-FINANCIAL transaction at any channel, intra or inter bank, within 45 DAYS prior to the accident","Only a PoS transaction within 30 days","Any transaction within 45 days, financial only"],"answer":1,"explain":"SBI RuPay Platinum carries NPCI cover of Rs. 2,00,000 for ACCIDENTAL DEATH or PERMANENT TOTAL DISABILITY ONLY, and needs a minimum of one successful FINANCIAL OR NON-FINANCIAL transaction at any channel, INTRA OR INTER BANK, WITHIN 45 DAYS prior to the accident. Other SBI RuPay cards use a 90-DAY window.","why":["90 days applies to other SBI RuPay cards, not Platinum.","Correct — financial or non-financial, any channel, intra or inter bank, 45 days.","The channel is not restricted to PoS and the period is 45 days.","A NON-FINANCIAL transaction also qualifies here."],"trick":"RuPay Platinum is the generous one — even a balance enquiry counts, but only 45 days back.","takeaway":"NPCI COVER (Accidental Death or PERMANENT TOTAL DISABILITY only): SBI RuPay PLATINUM Rs. 2,00,000, one successful FINANCIAL OR NON-FINANCIAL transaction, any channel, INTRA OR INTER BANK, within 45 DAYS prior. OTHER SBI RuPay: PMJDY issued UP TO 28-Aug-2018 Rs. 1,00,000; issued AFTER 28-Aug-2018 Rs. 2,00,000 — within 90 DAYS prior.","src":"pp. 326-345"},
-{"id":"c21-q006","ch":21,"topic":"Prepaid cards","subtopic":"Validity and load","level":4,"type":"match","q":"Among eZ-pay, Achiever, Gift and Imprest cards, which has a validity of only 3 years and a maximum load of Rs. 10,000?","options":["eZ-pay","Achiever","GIFT CARD","Imprest"],"answer":2,"explain":"The GIFT CARD alone has a 3-YEAR validity and a maximum load of RS. 10,000, with a minimum at issue of Rs. 500 — and it is NOT RE-LOADABLE. eZ-pay, Achiever and Imprest are all 10 years, minimum Rs. 100, maximum load Rs. 2 lakh.","why":["eZ-pay is 10 years with a Rs. 2 lakh maximum.","Achiever is 10 years with a Rs. 2 lakh maximum.","Correct — Gift Card: 3 years, Rs. 10,000, non-reloadable.","Imprest is 10 years with a Rs. 2 lakh maximum."],"trick":"The Gift Card is the odd one out on every row — shortest validity, smallest load, and no reload.","takeaway":"PREPAID CARDS — validity eZ-pay/Achiever/Imprest 10 YEARS, GIFT 3 YEARS. Minimum at issue 100/100/500/100, then multiples of Rs. 1. Maximum load 2 Lac / 2 Lac / 10,000 / 2 Lac. GIFT CARD IS NOT RE-LOADABLE. Cash withdrawal only on eZ-PAY and IMPREST: PoS Rs. 2,000/txn and Rs. 10,000/month; ATM Rs. 40,000.","src":"pp. 326-345"},
-{"id":"c21-q007","ch":21,"topic":"Prepaid cards","subtopic":"Charges","level":4,"type":"numerical","q":"Prepaid card issuance/replacement is Rs. 150 + GST, except for the Gift Card at:","options":["NIL","RS. 100 + GST, default Mag-Stripe","Rs. 200 + GST","Rs. 10 + GST"],"answer":1,"explain":"Issuance and replacement cost Rs. 150 + GST, but the Gift Card costs RS. 100 + GST with a DEFAULT MAG-STRIPE. Reload is Rs. 10 + GST. Withdrawal at another bank's ATM is Rs. 20 + GST and an enquiry at another bank's ATM is Rs. 9 + GST.","why":["There is a charge for the Gift Card.","Correct — Rs. 100 + GST, default Mag-Stripe.","Not the prescribed figure.","Rs. 10 + GST is the reload charge."],"trick":"Reload Rs. 10, other-bank enquiry Rs. 9, other-bank withdrawal Rs. 20 — all plus GST.","takeaway":"Prepaid charges: ISSUANCE/REPLACEMENT Rs. 150 + GST (GIFT Rs. 100 + GST, default MAG-STRIPE) · RELOAD Rs. 10 + GST · OTHER-BANK ATM WITHDRAWAL Rs. 20 + GST · OTHER-BANK ATM ENQUIRY Rs. 9 + GST.","src":"pp. 326-345"},
-{"id":"c21-q008","ch":21,"topic":"NCMC cards","subtopic":"Common limits","level":4,"type":"direct","q":"Across all five Metro/NCMC cards, the maximum total balance and minimum top-up are:","options":["Rs. 10,000 and Rs. 500","RS. 2,000 maximum total balance and RS. 100 minimum top-up","Rs. 2,000 and Rs. 10","Rs. 5,000 and Rs. 100"],"answer":1,"explain":"All five Metro/NCMC cards — Singara Chennai, GoSmart Kanpur, MMRDA Mumbai1, NMRC City1 and Nagpur MAHA — share a MAXIMUM TOTAL BALANCE OF RS. 2,000 and a MINIMUM TOP-UP OF RS. 100. The charges, by contrast, differ card by card.","why":["Neither figure matches.","Correct — Rs. 2,000 balance, Rs. 100 top-up, on all five.","The minimum top-up is Rs. 100, not Rs. 10.","The maximum balance is Rs. 2,000."],"trick":"The charges differ, the two limits never do: Rs. 2,000 and Rs. 100.","takeaway":"NCMC — issuance NIL/100/NIL/100/150 · AMC NIL/25/NIL/25/75 · replacement 100/100/100/100/150 · reload NIL / 1.8% or Rs. 12 whichever is less / NIL / 1.8% or Rs. 12 / 1.8% or Rs. 12. MAX TOTAL BALANCE Rs. 2,000 and MIN TOP-UP Rs. 100 on ALL FIVE.","src":"pp. 326-345"},
-{"id":"c21-q009","ch":21,"topic":"Green Remit Card","subtopic":"Nature and limits","level":4,"type":"conceptual","q":"The Green Remit Card is:","options":["A debit card with PIN for withdrawals","MAGSTRIPE with NO PIN, for DEPOSIT of cash (INR) to a designated beneficiary's SBI account, mapped to ONE beneficiary account","A prepaid travel card","A credit card for rural customers"],"answer":1,"explain":"The Green Remit Card is MAGSTRIPE with NO PIN, used for the DEPOSIT of cash (INR) to a DESIGNATED BENEFICIARY'S SBI ACCOUNT, and is mapped to ONE beneficiary account. Issuance Rs. 20; validity 10 years; Rs. 25,000 per transaction; Rs. 49,999 per day; Rs. 1,00,000 per month.","why":["It has no PIN and is not for withdrawals.","Correct — magstripe, no PIN, deposit-only, one mapped beneficiary.","It is not a foreign-currency product.","It is not a credit card."],"trick":"Green Remit sends money in, never takes it out — and it has no PIN at all.","takeaway":"GREEN REMIT CARD: MAGSTRIPE, NO PIN; DEPOSIT of INR cash to ONE designated beneficiary's SBI account. ISSUANCE Rs. 20 · VALIDITY 10 YEARS · Rs. 25,000 PER TRANSACTION · Rs. 49,999 PER DAY · Rs. 1,00,000 PER MONTH.","src":"pp. 326-345"},
-{"id":"c21-q010","ch":21,"topic":"Virtual Debit Card","subtopic":"Limits and blocking","level":4,"type":"exception","q":"What is the daily ATM cash limit on the Virtual Debit Card, and after what cooling period can it be permanently blocked?","options":["Rs. 5,000; 7 days","NIL at ATMs; a COOLING PERIOD OF 15 DAYS, requestable TWICE PER YEAR","Rs. 50,000; 30 days","Rs. 15,000; no cooling period"],"answer":1,"explain":"The Virtual Debit Card allows NIL daily cash at ATMs — it cannot be used to withdraw cash at all. It can be permanently blocked after a COOLING PERIOD OF 15 DAYS, and the request may be made TWICE PER YEAR. Contactless tokenised use is Rs. 5,000 per transaction and Rs. 15,000 per day; daily e-Com is Rs. 50,000; validity 5 years; issuance and AMC NIL.","why":["Cash at ATMs is NIL, not Rs. 5,000.","Correct — NIL at ATMs, 15-day cooling period, twice a year.","Rs. 50,000 is the e-Com limit, not the ATM limit.","There is a 15-day cooling period."],"trick":"A virtual card has no plastic, so it draws no cash — NIL at every ATM.","takeaway":"VIRTUAL DEBIT CARD: global at RuPay/VISA/Master, for NORMAL SAVING BANK (NON-FI). DAILY CASH AT ATMs NIL. Contactless tokenised min NIL, MAX Rs. 5,000/txn and Rs. 15,000/day. DAILY e-COM Rs. 50,000. VALIDITY 5 YEARS. ISSUANCE & AMC NIL. Permanently blockable after a COOLING PERIOD OF 15 DAYS, requestable TWICE PER YEAR.","src":"pp. 326-345"},
-{"id":"c21-q011","ch":21,"topic":"RuPay Platinum","subtopic":"Women vs general","level":5,"type":"difference","q":"The RuPay Platinum Women's Card charges Rs. 499 + GST issuance. What does the RuPay Platinum General Card charge?","options":["Rs. 499 + GST — the same","RS. 399 + GST issuance, with AMC Rs. 349 + GST at the start of the 2nd year","Rs. 349 + GST","NIL"],"answer":1,"explain":"The WOMEN'S card is Rs. 499 + GST issuance with AMC Rs. 399 + GST; the GENERAL card is RS. 399 + GST issuance with AMC RS. 349 + GST, both recovered at the START OF THE 2ND YEAR. Eligibility also differs: the Women's card is for WOMEN ACCOUNT HOLDERS EXCEPT FI; the General card is for ALL ACCOUNT HOLDERS INCLUDING WOMEN EXCEPT FI.","why":["The general card is cheaper than the women's card.","Correct — Rs. 399 + GST issuance, Rs. 349 + GST AMC from year 2.","Rs. 349 + GST is the General card's AMC, not its issuance.","Both cards carry an issuance fee."],"trick":"Women's 499/399, General 399/349 — the general card is a hundred rupees cheaper on both rows.","takeaway":"RUPAY PLATINUM WOMEN'S: women account holders EXCEPT FI; issuance Rs. 499+GST, AMC Rs. 399+GST from year 2; lounge 1 VISIT/YEAR; WOMEN'S HEALTH PACKAGE INCLUDING PAP SMEAR once a year; PAI up to Rs. 10 lakh. GENERAL: all account holders INCLUDING WOMEN except FI; issuance Rs. 399+GST, AMC Rs. 349+GST; lounge EVERY QUARTER; AMAZON PRIME 12 months 1/year; SWIGGY ONE 3-month membership 1/year; PAI Rs. 10 lakh, AIR ACCIDENTAL Rs. 50 lakh, PURCHASE PROTECTION Rs. 2 lakh. BOTH: validity 5 years; ATM min Rs. 100 / max Rs. 1,00,000 per day; PoS Rs. 5,00,000/day; e-Com domestic Rs. 5,00,000/day; e-Com international Rs. 1,00,000/day and Rs. 1,50,000/month; contactless Rs. 5,000/txn; 30-DAY prior-transaction condition for PAI.","src":"pp. 326-345"},
-{"id":"c21-q012","ch":21,"topic":"RuPay Platinum","subtopic":"PAI condition","level":4,"type":"numerical","q":"The RuPay Platinum PAI requires a qualifying transaction within what period?","options":["90 days prior","45 days prior","WITHIN 30 DAYS PRIOR to the date of accident, INCLUDING the date of accident","60 days prior"],"answer":2,"explain":"RuPay Platinum PAI requires a minimum of one successful PoS transaction with the PHYSICAL RuPay card, or an e-commerce transaction using RuPay card details, WITHIN 30 DAYS PRIOR TO THE DATE OF ACCIDENT, INCLUDING THE DATE OF ACCIDENT.","why":["90 days is the VISA/MasterCard '*' condition.","45 days is the NPCI cover condition on RuPay Platinum.","Correct — 30 days prior, including the date of accident.","60 days is not a prescribed window."],"trick":"Three different windows in one unit — 90 days VISA/Master, 45 days NPCI, 30 days RuPay Platinum PAI.","takeaway":"RuPay Platinum PAI: one successful PoS transaction with the PHYSICAL card, or an e-commerce transaction using RuPay card details, WITHIN 30 DAYS PRIOR to the date of accident, INCLUDING the date of accident.","src":"pp. 326-345"},
-{"id":"c21-q013","ch":21,"topic":"Business debit cards","subtopic":"HUF codes","level":4,"type":"match","q":"The card code 'RHP' denotes:","options":["RuPay Pride HUF","RUPAY PREMIUM HUF","Mastercard Premium HUF","Visa Pride HUF"],"answer":1,"explain":"Business Debit Cards have been extended to HUF (SB and Current) in the Pride and Premium variants across Mastercard, Visa and RuPay. MHG/VHG = PRIDE HUF; MHP/VHP = PREMIUM HUF; RHP = RUPAY PREMIUM HUF.","why":["RuPay Pride HUF is not among the listed codes.","Correct — RHP is RuPay Premium HUF.","Mastercard Premium HUF is MHP.","Visa Pride HUF is VHG."],"trick":"First letter the network, last letter the variant — R for RuPay, P for Premium.","takeaway":"BUSINESS DEBIT CARDS EXTENDED TO HUF (SB and Current), variants PRIDE and PREMIUM across Mastercard, Visa and RuPay. MHG/VHG = PRIDE HUF · MHP/VHP = PREMIUM HUF · RHP = RUPAY PREMIUM HUF. Issuance NIL for all; AMC 425; replacement 300; daily cash DEPOSIT 49,900; daily cash WITHDRAWAL 1,00,000 (Pride) / 2,00,000 (Premium, both networks); daily PoS/e-Comm 2,00,000 / 5,00,000 / 5,00,000.","src":"pp. 326-345"},
-{"id":"c21-q014","ch":21,"topic":"SBI Rewards","subtopic":"Activation bonus","level":4,"type":"numerical","q":"The debit card activation bonus requires using the card three times within two months of issuance, with a minimum of Rs. 2,000 each. The points awarded are:","options":["50, 50 and 50","1st use 50, 2nd use 100, 3rd use 150","100, 100 and 100","150, 100 and 50"],"answer":1,"explain":"The activation bonus is awarded on using the card THREE TIMES WITHIN TWO MONTHS of issuance with a MINIMUM OF RS. 2,000 EACH: 1st use 50 points, 2nd use 100 points, 3rd use 150 points. The base earn rate is 2 POINTS PER RS. 200 on PoS/e-Commerce, and 1,000 BONUS POINTS on PoS and e-comm spends of Rs. 1 LAKH OR MORE IN A MONTH, with MCC-6540 EXCLUDED.","why":["The awards escalate with each use.","Correct — 50, then 100, then 150.","The awards escalate with each use.","The order is ascending, not descending."],"trick":"50-100-150 climbing with each of the three uses, each at least Rs. 2,000.","takeaway":"SBI REWARDS: 2 POINTS PER RS. 200 on PoS/e-Commerce; ACTIVATION BONUS on using the card 3 TIMES WITHIN TWO MONTHS of issuance with min Rs. 2,000 each — 1st 50, 2nd 100, 3rd 150; 1,000 BONUS POINTS on PoS and e-comm spends of Rs. 1 LAKH OR MORE IN A MONTH (MCC-6540 EXCLUDED).","src":"pp. 326-345"},
-{"id":"c21-q015","ch":21,"topic":"Braille cards","subtopic":"Codes and charges","level":4,"type":"match","q":"The Braille debit card code 'RBI' denotes the card:","options":["Without photograph","WITH PHOTOGRAPH — RUPAY GLOBAL BRAILLE IMAGE CARD_DI","With contactless disabled","For staff only"],"answer":1,"explain":"RBD = RUPAY GLOBAL BRAILLE CARD_DI, WITHOUT photograph; RBI = RUPAY GLOBAL BRAILLE IMAGE CARD_DI, WITH photograph. Both are valid 5 years, EMV Chip and PIN plus Contactless, International; ATM min Rs. 100 / max Rs. 40,000 per day; PoS and e-Com Rs. 75,000 per day; ISSUANCE NIL; AMC WAIVED.","why":["RBD is the card without a photograph.","Correct — 'I' for Image, the card with a photograph.","Both carry contactless.","They are for visually impaired customers, not staff."],"trick":"'I' for Image means the photograph is on it.","takeaway":"BRAILLE DEBIT CARDS: RBD = RuPay Global Braille Card_DI (WITHOUT photograph) · RBI = RuPay Global Braille IMAGE Card_DI (WITH photograph). Validity 5 YEARS; EMV Chip and PIN + Contactless; International; ATM min Rs. 100 / MAX Rs. 40,000 PER DAY; PoS & e-Com Rs. 75,000 PER DAY; ISSUANCE NIL; AMC WAIVED.","src":"pp. 326-345"},
-{"id":"c21-q016","ch":21,"topic":"Virtual Gift Card","subtopic":"Limits","level":4,"type":"numerical","q":"The SBI Virtual Gift Card may be issued how many times per day, month and year?","options":["1, 5 and 50","5 PER DAY, 10 PER MONTH, 120 PER YEAR","10, 20 and 100","Unlimited"],"answer":1,"explain":"The SBI Virtual Gift Card may be issued 5 PER DAY, 10 PER MONTH and 120 PER YEAR. It is a Gift Card by VISA, issued in a Saving Bank Account having access to RINB, DOMESTIC ONLY for e-Commerce payment, minimum Rs. 500 and maximum Rs. 10,000, NON-RELOADABLE, validity 3 years, and CANNOT BE CANCELLED ONCE ISSUED. Issuance fee NIL.","why":["Neither figure matches.","Correct — 5 per day, 10 per month, 120 per year.","Neither figure matches.","There are explicit caps."],"trick":"Five a day, ten a month, a hundred and twenty a year — and once issued it cannot be cancelled.","takeaway":"SBI VIRTUAL GIFT CARD: Gift Card by VISA in a SB account with RINB access; DOMESTIC ONLY, e-Commerce payment; MIN Rs. 500, MAX Rs. 10,000; NON-RELOADABLE; purchase limit up to available balance; VALIDITY 3 YEARS; 5 PER DAY, 10 PER MONTH, 120 PER YEAR; CANNOT BE CANCELLED ONCE ISSUED; ISSUANCE FEE NIL. Generated instantly through RINB with a 16-DIGIT ALPHA-NUMERIC TOKEN sent to the beneficiary's mobile/e-mail, used to register at https://prepaid.sbi.bank.in.","src":"pp. 326-345"},
-{"id":"c21-q017","ch":21,"topic":"VISA Infinite","subtopic":"Metal variant","level":4,"type":"tricky","q":"The VISA Infinite Debit Card is notable as:","options":["The cheapest SBI debit card","The FIRST SBI DEBIT CARD IN A METAL VARIANT, issued THROUGH BRANCH CHANNEL ONLY","The only RuPay premium card","A card with no AMC"],"answer":1,"explain":"The VISA Infinite Debit Card is the FIRST SBI DEBIT CARD IN A METAL VARIANT, and is issued THROUGH BRANCH CHANNEL ONLY. Codes: VIP (Plastic), VIM (Metal). Issuance INR 800 + GST (plastic) / INR 3,000 + GST (metal); AMC INR 800 + GST FOR BOTH; replacement INR 300 + GST / INR 3,000 + GST. Critically, the Issuance Fee, AMC and Replacement Charges apply to ALL CATEGORIES OF CUSTOMERS INCLUDING STAFF, PENSIONERS AND SALARY PACKAGE CUSTOMERS.","why":["It is among the most expensive.","Correct — first metal variant, branch channel only.","It is a VISA card, not RuPay.","AMC is INR 800 + GST for both variants."],"trick":"Metal card, branch only, and nobody — not even staff — escapes the fees.","takeaway":"VISA INFINITE: FIRST SBI debit card in a METAL variant; BRANCH CHANNEL ONLY. VIP = Plastic, VIM = Metal. Issuance INR 800+GST / INR 3,000+GST; AMC INR 800+GST FOR BOTH; replacement INR 300+GST / INR 3,000+GST. ATM domestic INR 2,00,000/day; international USD equivalent to INR 2,00,000/day. PoS INR 5,00,000/day domestic and international. Online INR 5,00,000/day domestic; international USD equivalent to INR 1,50,000/day and Rs. 2,00,000/month. 2 COMPLIMENTARY LOUNGE ACCESSES PER QUARTER. Insurance BORNE BY THE BANK with the same * and # 90-day conditions. FEES APPLY TO ALL CATEGORIES INCLUDING STAFF / PENSIONERS / SALARY PACKAGE.","src":"pp. 326-345"},
-{"id":"c21-q018","ch":21,"topic":"SBFTC","subtopic":"Validity and PIN","level":4,"type":"exception","q":"The State Bank Foreign Travel Card is valid worldwide EXCEPT in:","options":["Pakistan and Bangladesh","INDIA, NEPAL and BHUTAN","Only India","Sri Lanka and Maldives"],"answer":1,"explain":"The SBFTC is a prepaid foreign currency card, Chip-based EMV compliant, valid WORLDWIDE EXCEPT IN INDIA, NEPAL AND BHUTAN. It is issued in association with VISA INTERNATIONAL and operates on a 4-DIGIT PIN, with ADD-ON CARDS NOT EXCEEDING TWO IN NUMBER. All available currencies may be loaded on a SINGLE CARD.","why":["These are not the excluded countries.","Correct — India, Nepal and Bhutan.","Nepal and Bhutan are also excluded.","These are not the excluded countries."],"trick":"The rupee zone is out — India, Nepal, Bhutan.","takeaway":"SBFTC: prepaid foreign currency card, EMV chip-based, valid WORLDWIDE EXCEPT INDIA, NEPAL AND BHUTAN; in association with VISA INTERNATIONAL; 4-DIGIT PIN; ADD-ON CARDS NOT EXCEEDING TWO; all available currencies on a SINGLE CARD. MAXIMUM ISSUE as prescribed by RBI/LRS/FEMA Act 1999 — PRESENTLY USD 2,50,000 EQUIVALENT PER FINANCIAL YEAR for education / employment / medical / business trip / tourism / pilgrimage.","src":"pp. 326-345"},
-{"id":"c21-q019","ch":21,"topic":"SBFTC","subtopic":"Currency variants","level":5,"type":"difference","q":"Which currency is in the VISA Multicurrency variant but NOT in the VISA Single Currency variant?","options":["SGD","AED","SAR","JPY"],"answer":1,"explain":"VISA Multicurrency covers 9 CURRENCIES — USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD and AED. VISA Single Currency covers 8 — the SAME MINUS AED. MasterCard Multicurrency covers 7 — USD, GBP, EUR, CAD, AUD, SGD and AED.","why":["SGD appears in both VISA variants.","Correct — AED is the one dropped from the Single Currency variant.","SAR appears in both VISA variants.","JPY appears in both VISA variants."],"trick":"VISA Single is VISA Multi minus the dirham.","takeaway":"SBFTC variants: VISA MULTICURRENCY 9 currencies (USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD, AED) · VISA SINGLE CURRENCY 8 (same MINUS AED) · MASTERCARD MULTICURRENCY 7 (USD, GBP, EUR, CAD, AUD, SGD, AED). Minimum load/re-load: USD 200 · GBP 120 · EUR 150 · CAD 200 · AUD 200 · YEN 15,800 · SAR 750 · SGD 250 · AED 750.","src":"pp. 326-345"},
-{"id":"c21-q020","ch":21,"topic":"CDM / ADWM","subtopic":"Limits","level":4,"type":"numerical","q":"At a CDM/ADWM, the maximum number of notes at one instance and the maximum deposit per transaction are:","options":["100 pieces and Rs. 49,900","200 PIECES at any one instance and RS. 1 LAKH per transaction","200 pieces and Rs. 49,000","500 pieces and Rs. 2 lakh"],"answer":1,"explain":"A CDM/ADWM accepts a MAXIMUM OF 200 PIECES AT ANY ONE INSTANCE with a MAXIMUM DEPOSIT PER TRANSACTION OF RS. 1 LAKH. A cardless or debit-card deposit to a THIRD-PARTY account is Rs. 49,000 per transaction; GRC-linked accounts Rs. 25,000 (monthly Rs. 1,00,000); cash into Loan, PPF and RD accounts up to Rs. 49,900 per transaction. Suspect or counterfeit notes are retracted into the UPPER REJECT BOX (URJB).","why":["Rs. 49,900 is the Loan/PPF/RD limit, not the general maximum.","Correct — 200 pieces, Rs. 1 lakh per transaction.","Rs. 49,000 is the third-party limit.","Neither figure matches."],"trick":"Two hundred notes a go, one lakh a transaction; third party drops to 49,000, loan/PPF/RD to 49,900.","takeaway":"CDM/ADWM: MAX 200 PIECES at any one instance; MAX DEPOSIT PER TRANSACTION Rs. 1 LAKH; cardless/debit-card deposit to a THIRD-PARTY account Rs. 49,000 per transaction; GRC-LINKED Rs. 25,000 (monthly Rs. 1,00,000); cash into LOAN, PPF and RD up to Rs. 49,900 per transaction. Also Balance Enquiry, Mini Statement and PIN Change. Suspect/counterfeit notes retracted into the UPPER REJECT BOX (URJB).","src":"pp. 326-345"},
-{"id":"c21-q021","ch":21,"topic":"ATM transaction types","subtopic":"On Us / Off Us","level":3,"type":"difference","q":"An SBI ATM used by a non-SBI customer is classified as:","options":["On Us","Off Us","NOT ON US","Inter Us"],"answer":2,"explain":"ON US means the issuing and acquiring bank are the same — an SBI customer at an SBI ATM. OFF US means different banks — an SBI customer at another bank's ATM. NOT ON US means an SBI ATM used by NON-SBI customers.","why":["On Us is an SBI customer at an SBI ATM.","Off Us is an SBI customer at another bank's ATM.","Correct — Not On Us: our ATM, someone else's customer.","There is no such classification."],"trick":"On Us = ours and ours. Off Us = ours at theirs. Not On Us = theirs at ours.","takeaway":"ON US: issuing and acquiring bank the same (SBI customer at SBI ATM) · OFF US: different banks (SBI customer at another bank's ATM) · NOT ON US: SBI ATM used by NON-SBI customers. ATM iALERTS URL: https://atmialerts.onlinesbi.com:7002/Home/ATMWebHome","src":"pp. 326-345"},
-{"id":"c21-q022","ch":21,"topic":"ATM cash verification","subtopic":"Quarterly certificate","level":5,"type":"sequence","q":"The quarterly ATM cash verification certificate's TRIPLICATE copy goes to:","options":["The branch","RBO/Controllers","THE AUDIT DEPARTMENT AT LHO","NPCI"],"answer":2,"explain":"On the last date of each quarter the Branch Manager/authorised official and the Joint Custodians sign an ATM cash verification certificate: the ORIGINAL is retained at the Branch, the DUPLICATE goes to RBO/Controllers, and the TRIPLICATE goes to the AUDIT DEPARTMENT AT LHO.","why":["The branch keeps the ORIGINAL.","RBO/Controllers receive the DUPLICATE.","Correct — the triplicate goes to the Audit Department at LHO.","NPCI has no role in this certificate."],"trick":"Original stays, duplicate goes up to RBO, triplicate goes to Audit at LHO.","takeaway":"ATM CASH VERIFICATION: DAILY / on every replenishment or evacuation — JOINT CUSTODIANS, photocopy of Admin Slip pasted in the register and signed. EOD DAILY — Joint Custodians tally PHYSICAL CASH, ADMIN BALANCE and BGL 3198. QUARTERLY — an official OTHER THAN the Joint Custodians, nominated by RBO/Controllers. QUARTERLY ON THE LAST DATE and ANNUALLY ON THE LAST DATE — BM/authorised official & Joint Custodians sign the certificate: ORIGINAL at Branch, DUPLICATE to RBO/Controllers, TRIPLICATE to AUDIT DEPARTMENT AT LHO. ATM CASH AUDIT once a quarter — officials other than the Joint Custodian, allotted by ACV-Circle Location through the ATM Cash Audit Tool link in 'ATM iALERTS', PAPERLESS, IN ADDITION to the existing quarterly arrangement.","src":"pp. 326-345"},
-{"id":"c21-q023","ch":21,"topic":"Contact Centre","subtopic":"Project Dhruva","level":4,"type":"direct","q":"SBI's first contact centre was set up where and when, and Phone Banking was launched in which year?","options":["Mumbai 2005; 2010","BENGALURU, 2005; Phone Banking launched in SBI in 2015","Agra 2015; 2005","Kolkata 2005; 2015"],"answer":1,"explain":"The first contact centre was at BENGALURU in 2005, and Phone Banking was launched in SBI in 2015. Centres operate at VADODARA, BANGALORE, AGRA and KOLKATA, presently run by TELEPERFORMANCE, a FRENCH conglomerate.","why":["Neither the city nor the year is correct.","Correct — Bengaluru 2005; Phone Banking 2015.","Agra is a centre, but not the first, and the years are reversed.","Kolkata is a centre, not the first."],"trick":"Centre first (2005, Bengaluru), Phone Banking a decade later (2015).","takeaway":"PROJECT DHRUVA: revamp serving customers through RMN and NON-RMN based services via IVR and agent interaction. Phone Banking launched in SBI 2015; FIRST CONTACT CENTRE BENGALURU 2005; centres at VADODARA, BANGALORE, AGRA and KOLKATA; run by TELEPERFORMANCE (FRENCH); software AVAYA & GENESYS; agents work through CRMNEXT and create a CRM lead post validation; 15 LANGUAGES; approx 1.5 CRORE calls per month; IVR 24×7; PENETRATION BEFORE PROJECT DHRUVA 0.032%; PAPL LEAD CONVERSION 1.7 TIMES; '5x5' refers to the IVR STRUCTURE; AGRA has the LARGEST number of inbound services; the new Contact Centre has INBOUND AND OUTBOUND services.","src":"pp. 326-345"},
-{"id":"c21-q024","ch":21,"topic":"Contact Centre","subtopic":"IVR services","level":5,"type":"tricky","q":"Of the 5 IVR services, how many are available ONLY to single-CIF callers?","options":["All five","FOUR — items (a) to (d): balance & last 5 transactions, card blocking, debit card reissuance and Green PIN generation","Two","None"],"answer":1,"explain":"There are 5 IVR services, of which items (a) to (d) — account balance & last 5 transactions, blocking of Debit/ATM card, debit card reissuance and Green PIN generation, all RMN-based — are available ONLY to SINGLE-CIF callers. The fifth, deposit and loan interest rates, has no such restriction. There are 16 SIMPLIFIED IVR services for MULTIPLE-CIF customers and 12 AGENT services.","why":["Interest-rate enquiry is open to all callers.","Correct — four of the five are single-CIF only.","Four, not two, are restricted.","Four are restricted."],"trick":"Only the interest-rate enquiry needs no single CIF — it touches no account.","takeaway":"5 IVR SERVICES, (a)–(d) SINGLE-CIF ONLY: balance & last 5 transactions (RMN) · blocking of Debit/ATM card (RMN) · debit card reissuance (RMN) · Green PIN generation (RMN); plus deposit/loan interest rates. 16 SIMPLIFIED IVR services for MULTIPLE-CIF customers. 12 AGENT services. Self-service blocking covers ATM CARD, INTERNET BANKING and UPI; CHANNEL-BLOCKING SERVICES ARE PLACED AT THE VERY BEGINNING OF THE IVR. Non-RMN callers must give REGISTERED MOBILE NUMBER, DOB and LAST FOUR DIGITS of the account number. Complex queries go to the HYBRID CONTACT CENTRE (HCC) by REAL-TIME CALL TRANSFER, not redirected to branches. ATM card reissuance available for cards blocked during the PREVIOUS 6 MONTHS. PPF ACCOUNT BALANCE ENQUIRY: NO. STAFF-BEHAVIOUR COMPLAINTS CAN be made through the Contact Centre.","src":"pp. 326-345","retest":{"q":"Can a PPF account balance enquiry be made through the Contact Centre?","options":["Yes, for single-CIF callers","NO","Yes, through an agent only","Yes, with RMN"],"answer":1,"explain":"PPF account balance enquiry is NOT available through the Contact Centre. Staff-behaviour complaints, by contrast, CAN be made through it."}},
-{"id":"c21-q025","ch":21,"topic":"Contact Centre","subtopic":"Numbers","level":4,"type":"match","q":"Which number is used to report an UNAUTHORISED TRANSACTION?","options":["1800 1111 01","1800 1111 09","1800 11 0009","8008202020"],"answer":1,"explain":"Unauthorised transaction reporting is 1800 1111 09. 1800 1111 01 is SBI YONO; 1800 11 0009 is for pensioners; 8008202020 is the SMS 'UNHAPPY' complaint number.","why":["1800 1111 01 is SBI YONO.","Correct — 1800 1111 09 for unauthorised transactions.","1800 11 0009 is the pensioners' line.","8008202020 takes the SMS 'UNHAPPY' complaint."],"trick":"YONO ends 01, unauthorised transactions end 09.","takeaway":"General toll-free 18001234 / 1800 2100 / 1800 112211 / 1800 4253800. UNAUTHORISED TRANSACTION 1800 1111 09 · SBI YONO 1800 1111 01 · PENSIONERS 1800 11 0009 · PMJDY 1800 11 0001 · SBI FASTag 1800 11 0018 · GST 1800 11 2017 · HOME LOAN 1800 11 2018 · ITRO 1800 425 9760 · WEALTH & PLATINUM 1800 8900 · DOORSTEP BANKING 1800 1111 03 · SENIOR CITIZEN & DIFFERENTLY ABLED 1800 8888 · AGRICULTURAL SERVICES 1800 112 211 · INTERNET BANKING 1800 11 1101 · WHATSAPP BANKING 90226 90226 · SMS/MISS-CALL BALANCE ENQUIRY & REGISTRATION 9223766666 / 7208933148 · COMPLAINT BY SMS 'UNHAPPY' 8008202020.","src":"pp. 326-345"},
-{"id":"c21-q026","ch":21,"topic":"Contact Centre","subtopic":"Collections","level":4,"type":"conceptual","q":"A 'voice blast' in contact-centre collections:","options":["Transfers the call to an agent","IDENTIFIES DELINQUENT CUSTOMERS and PUSHES REMINDERS TO PAY ON THE DUE DATE","Blocks the customer's card","Records the customer's complaint"],"answer":1,"explain":"A VOICE BLAST identifies delinquent customers and pushes reminders to pay ON THE DUE DATE. Collections run through SMSs, VOICE BLASTS, AGENT CALLING and BRANCH-LEVEL FOLLOW-UP. The high-risk products for pre-delinquency follow-up are HOME LOANS, PERSONAL LOANS, AUTO LOANS and EDUCATION LOANS.","why":["Agent calling is a separate collections channel.","Correct — identifies delinquents and pushes due-date reminders.","Blocking is a self-service IVR feature, not a collections tool.","Complaint recording is a QRC function."],"trick":"A blast goes out to many at once — a reminder, not a conversation.","takeaway":"Collections: SMSs · VOICE BLASTS (identify delinquent customers, push reminders to pay ON THE DUE DATE) · AGENT CALLING · BRANCH-LEVEL FOLLOW-UP. HIGH-RISK PRODUCTS for pre-delinquency follow-up: HOME, PERSONAL, AUTO and EDUCATION LOANS. Dialling strategies: TRUE CALLER WHITE-LISTING (verified business, green badge) and SKIP TRACING via CRIF and EXPERIAN bureau data. QRC = Query/Request/Complaint · ITFN = International Toll Free Number · IVR = Interactive Voice Response · DEMS = Desktop Enterprise Middleware System · HCC = Hybrid Contact Centre.","src":"pp. 326-345"}
+{
+"id": "c21-q001",
+"ch": 21,
+"topic": "Debit card basics",
+"subtopic": "Validity and minimum",
+"level": 2,
+"type": "direct",
+"q": "All VISA/MasterCard Debit Cards are valid for how long, and what is the minimum ATM cash withdrawal?",
+"options": [
+"3 years; Rs. 500",
+"5 YEARS from date of issue; RS. 100 for all variants",
+"10 years; Rs. 100",
+"5 years; Rs. 500"
+],
+"answer": 1,
+"explain": "All VISA/MasterCard Debit Cards are valid 5 YEARS FROM DATE OF ISSUE, with the validity PRINTED ON THE CARD. The minimum ATM cash withdrawal is RS. 100 FOR ALL VARIANTS; there is NO MINIMUM for PoS or e-commerce.",
+"why": [
+"Neither figure matches.",
+"Correct — 5 years, Rs. 100 minimum at ATM.",
+"10 years applies to prepaid cards, not debit cards.",
+"The ATM minimum is Rs. 100, not Rs. 500."
+],
+"trick": "Five years on the card, a hundred rupees at the ATM, no floor at the shop.",
+"takeaway": "Debit cards: valid 5 YEARS from date of issue, validity PRINTED ON THE CARD; minimum ATM withdrawal Rs. 100 for ALL variants; NO MINIMUM for PoS/e-commerce.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q002",
+"ch": 21,
+"topic": "Card insurance",
+"subtopic": "Eligible variants",
+"level": 4,
+"type": "exception",
+"q": "Personal Accidental Insurance and Purchase Protection are available on which debit card variants?",
+"options": [
+"All debit cards",
+"GOLD, PRIDE (Business Gold), PLATINUM, PREMIUM (Business Platinum) and SIGNATURE only",
+"Only Platinum and Signature",
+"Only RuPay cards"
+],
+"answer": 1,
+"explain": "The two covers — Personal Accidental Insurance (PAI) with its add-ons, and Purchase Protection — are available on GOLD, PRIDE (Business Gold), PLATINUM, PREMIUM (Business Platinum) and SIGNATURE ONLY. The add-ons are Family Transportation & Transportation of Mortal Remains, and Checked-in Baggage Loss.",
+"why": [
+"Classic and basic variants carry no such cover.",
+"Correct — these five variants only.",
+"Gold, Pride and Premium also carry the cover.",
+"It is not network-restricted in this way."
+],
+"trick": "Gold and above — the plain variants carry no insurance.",
+"takeaway": "PAI and Purchase Protection on GOLD · PRIDE (Business Gold) · PLATINUM · PREMIUM (Business Platinum) · SIGNATURE only. Add-ons: FAMILY TRANSPORTATION & TRANSPORTATION OF MORTAL REMAINS Rs. 50,000 and CHECKED-IN BAGGAGE Rs. 25,000 throughout.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q003",
+"ch": 21,
+"topic": "Card insurance",
+"subtopic": "Usage condition",
+"level": 4,
+"type": "numerical",
+"q": "The '*' condition on debit card insurance requires the card to have been used:",
+"options": [
+"Once for any transaction in the last 30 days",
+"At least ONCE for a FINANCIAL transaction on any channel (ATM/PoS/eCom) in the LAST 90 DAYS from the date of accident",
+"At least once in the last 45 days",
+"Only at a PoS terminal"
+],
+"answer": 1,
+"explain": "The '*' condition requires the card to have been used at least ONCE for a FINANCIAL transaction on ANY CHANNEL (ATM, PoS or e-Com) in the LAST 90 DAYS from the date of the accident. The '#' condition is the same, PLUS the AIR TICKET PURCHASED USING THAT DEBIT CARD.",
+"why": [
+"The period is 90 days, and the transaction must be financial.",
+"Correct — one financial transaction on any channel in the last 90 days.",
+"45 days is the RuPay Platinum NPCI condition, not this one.",
+"Any channel qualifies, not only PoS."
+],
+"trick": "Ninety days, and it must have moved money — a balance enquiry will not do.",
+"takeaway": "'*' = at least ONE FINANCIAL transaction on any channel in the LAST 90 DAYS from the date of accident. '#' = the same condition PLUS the AIR TICKET PURCHASED USING THAT DEBIT CARD.",
+"src": "pp. 326-345",
+"retest": {
+"q": "Which transaction satisfies the '*' insurance condition?",
+"options": [
+"A balance enquiry at an ATM",
+"A PIN change",
+"A PoS PURCHASE 60 days before the accident",
+"A mini statement"
+],
+"answer": 2,
+"explain": "Only a FINANCIAL transaction counts for the '*' condition. A PoS purchase 60 days before the accident is financial and within the 90-day window. Balance enquiry, PIN change and mini statement are non-financial."
+}
+},
+{
+"id": "c21-q004",
+"ch": 21,
+"topic": "Card insurance",
+"subtopic": "Amounts by variant",
+"level": 5,
+"type": "match",
+"q": "For a VISA Signature / Mastercard World debit card, the Non-Air / Air / Purchase Protection amounts are:",
+"options": [
+"Rs. 2,00,000 / Rs. 4,00,000 / Rs. 5,000",
+"Rs. 5,00,000 / Rs. 10,00,000 / Rs. 50,000",
+"RS. 10,00,000 / RS. 20,00,000 / RS. 1,00,000",
+"Rs. 10,00,000 / Rs. 50,00,000 / Rs. 2,00,000"
+],
+"answer": 2,
+"explain": "VISA Signature / Mastercard World carries Non-Air Rs. 10,00,000, Air Rs. 20,00,000 and Purchase Protection Rs. 1,00,000. Gold and Pride carry Rs. 2,00,000 / Rs. 4,00,000 / Rs. 5,000; Platinum and Premium carry Rs. 5,00,000 / Rs. 10,00,000 / Rs. 50,000.",
+"why": [
+"These are the Gold and Pride figures.",
+"These are the Platinum and Premium figures.",
+"Correct — Rs. 10 lakh / Rs. 20 lakh / Rs. 1 lakh.",
+"These are the RuPay Platinum general-card figures."
+],
+"trick": "Air cover is always double the non-air cover in this table.",
+"takeaway": "Non-Air / Air / Purchase Protection — GOLD Rs. 2,00,000 / 4,00,000 / 5,000 · PRIDE same as Gold · PLATINUM Rs. 5,00,000 / 10,00,000 / 50,000 · PREMIUM same as Platinum · VISA SIGNATURE / MASTERCARD WORLD Rs. 10,00,000 / 20,00,000 / 1,00,000. SALARY PACKAGE holders: Purchase Protection Rs. 2,00,000 on ALL MasterCard/VISA variants.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q005",
+"ch": 21,
+"topic": "NPCI cover",
+"subtopic": "RuPay conditions",
+"level": 5,
+"type": "tricky",
+"q": "The NPCI cover on SBI RuPay Platinum is Rs. 2,00,000. Which transaction qualifies, and within what period?",
+"options": [
+"A financial transaction within 90 days",
+"One successful FINANCIAL OR NON-FINANCIAL transaction at any channel, intra or inter bank, within 45 DAYS prior to the accident",
+"Only a PoS transaction within 30 days",
+"Any transaction within 45 days, financial only"
+],
+"answer": 1,
+"explain": "SBI RuPay Platinum carries NPCI cover of Rs. 2,00,000 for ACCIDENTAL DEATH or PERMANENT TOTAL DISABILITY ONLY, and needs a minimum of one successful FINANCIAL OR NON-FINANCIAL transaction at any channel, INTRA OR INTER BANK, WITHIN 45 DAYS prior to the accident. Other SBI RuPay cards use a 90-DAY window.",
+"why": [
+"90 days applies to other SBI RuPay cards, not Platinum.",
+"Correct — financial or non-financial, any channel, intra or inter bank, 45 days.",
+"The channel is not restricted to PoS and the period is 45 days.",
+"A NON-FINANCIAL transaction also qualifies here."
+],
+"trick": "RuPay Platinum is the generous one — even a balance enquiry counts, but only 45 days back.",
+"takeaway": "NPCI COVER (Accidental Death or PERMANENT TOTAL DISABILITY only): SBI RuPay PLATINUM Rs. 2,00,000, one successful FINANCIAL OR NON-FINANCIAL transaction, any channel, INTRA OR INTER BANK, within 45 DAYS prior. OTHER SBI RuPay: PMJDY issued UP TO 28-Aug-2018 Rs. 1,00,000; issued AFTER 28-Aug-2018 Rs. 2,00,000 — within 90 DAYS prior.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q006",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Validity and load",
+"level": 4,
+"type": "match",
+"q": "Among eZ-pay, Achiever, Gift and Imprest cards, which has a validity of only 3 years and a maximum load of Rs. 10,000?",
+"options": [
+"eZ-pay",
+"Achiever",
+"GIFT CARD",
+"Imprest"
+],
+"answer": 2,
+"explain": "The GIFT CARD alone has a 3-YEAR validity and a maximum load of RS. 10,000, with a minimum at issue of Rs. 500 — and it is NOT RE-LOADABLE. eZ-pay, Achiever and Imprest are all 10 years, minimum Rs. 100, maximum load Rs. 2 lakh.",
+"why": [
+"eZ-pay is 10 years with a Rs. 2 lakh maximum.",
+"Achiever is 10 years with a Rs. 2 lakh maximum.",
+"Correct — Gift Card: 3 years, Rs. 10,000, non-reloadable.",
+"Imprest is 10 years with a Rs. 2 lakh maximum."
+],
+"trick": "The Gift Card is the odd one out on every row — shortest validity, smallest load, and no reload.",
+"takeaway": "PREPAID CARDS — validity eZ-pay/Achiever/Imprest 10 YEARS, GIFT 3 YEARS. Minimum at issue 100/100/500/100, then multiples of Rs. 1. Maximum load 2 Lac / 2 Lac / 10,000 / 2 Lac. GIFT CARD IS NOT RE-LOADABLE. Cash withdrawal only on eZ-PAY and IMPREST: PoS Rs. 2,000/txn and Rs. 10,000/month; ATM Rs. 40,000.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q007",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Charges",
+"level": 4,
+"type": "numerical",
+"q": "Prepaid card issuance/replacement is Rs. 150 + GST, except for the Gift Card at:",
+"options": [
+"NIL",
+"RS. 100 + GST, default Mag-Stripe",
+"Rs. 200 + GST",
+"Rs. 10 + GST"
+],
+"answer": 1,
+"explain": "Issuance and replacement cost Rs. 150 + GST, but the Gift Card costs RS. 100 + GST with a DEFAULT MAG-STRIPE. Reload is Rs. 10 + GST. Withdrawal at another bank's ATM is Rs. 20 + GST and an enquiry at another bank's ATM is Rs. 9 + GST.",
+"why": [
+"There is a charge for the Gift Card.",
+"Correct — Rs. 100 + GST, default Mag-Stripe.",
+"Not the prescribed figure.",
+"Rs. 10 + GST is the reload charge."
+],
+"trick": "Reload Rs. 10, other-bank enquiry Rs. 9, other-bank withdrawal Rs. 20 — all plus GST.",
+"takeaway": "Prepaid charges: ISSUANCE/REPLACEMENT Rs. 150 + GST (GIFT Rs. 100 + GST, default MAG-STRIPE) · RELOAD Rs. 10 + GST · OTHER-BANK ATM WITHDRAWAL Rs. 20 + GST · OTHER-BANK ATM ENQUIRY Rs. 9 + GST.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q008",
+"ch": 21,
+"topic": "NCMC cards",
+"subtopic": "Common limits",
+"level": 4,
+"type": "direct",
+"q": "Across all five Metro/NCMC cards, the maximum total balance and minimum top-up are:",
+"options": [
+"Rs. 10,000 and Rs. 500",
+"RS. 2,000 maximum total balance and RS. 100 minimum top-up",
+"Rs. 2,000 and Rs. 10",
+"Rs. 5,000 and Rs. 100"
+],
+"answer": 1,
+"explain": "All five Metro/NCMC cards — Singara Chennai, GoSmart Kanpur, MMRDA Mumbai1, NMRC City1 and Nagpur MAHA — share a MAXIMUM TOTAL BALANCE OF RS. 2,000 and a MINIMUM TOP-UP OF RS. 100. The charges, by contrast, differ card by card.",
+"why": [
+"Neither figure matches.",
+"Correct — Rs. 2,000 balance, Rs. 100 top-up, on all five.",
+"The minimum top-up is Rs. 100, not Rs. 10.",
+"The maximum balance is Rs. 2,000."
+],
+"trick": "The charges differ, the two limits never do: Rs. 2,000 and Rs. 100.",
+"takeaway": "NCMC — issuance NIL/100/NIL/100/150 · AMC NIL/25/NIL/25/75 · replacement 100/100/100/100/150 · reload NIL / 1.8% or Rs. 12 whichever is less / NIL / 1.8% or Rs. 12 / 1.8% or Rs. 12. MAX TOTAL BALANCE Rs. 2,000 and MIN TOP-UP Rs. 100 on ALL FIVE.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q009",
+"ch": 21,
+"topic": "Green Remit Card",
+"subtopic": "Nature and limits",
+"level": 4,
+"type": "conceptual",
+"q": "The Green Remit Card is:",
+"options": [
+"A debit card with PIN for withdrawals",
+"MAGSTRIPE with NO PIN, for DEPOSIT of cash (INR) to a designated beneficiary's SBI account, mapped to ONE beneficiary account",
+"A prepaid travel card",
+"A credit card for rural customers"
+],
+"answer": 1,
+"explain": "The Green Remit Card is MAGSTRIPE with NO PIN, used for the DEPOSIT of cash (INR) to a DESIGNATED BENEFICIARY'S SBI ACCOUNT, and is mapped to ONE beneficiary account. Issuance Rs. 20; validity 10 years; Rs. 25,000 per transaction; Rs. 49,999 per day; Rs. 1,00,000 per month.",
+"why": [
+"It has no PIN and is not for withdrawals.",
+"Correct — magstripe, no PIN, deposit-only, one mapped beneficiary.",
+"It is not a foreign-currency product.",
+"It is not a credit card."
+],
+"trick": "Green Remit sends money in, never takes it out — and it has no PIN at all.",
+"takeaway": "GREEN REMIT CARD: MAGSTRIPE, NO PIN; DEPOSIT of INR cash to ONE designated beneficiary's SBI account. ISSUANCE Rs. 20 · VALIDITY 10 YEARS · Rs. 25,000 PER TRANSACTION · Rs. 49,999 PER DAY · Rs. 1,00,000 PER MONTH.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q010",
+"ch": 21,
+"topic": "Virtual Debit Card",
+"subtopic": "Limits and blocking",
+"level": 4,
+"type": "exception",
+"q": "What is the daily ATM cash limit on the Virtual Debit Card, and after what cooling period can it be permanently blocked?",
+"options": [
+"Rs. 5,000; 7 days",
+"NIL at ATMs; a COOLING PERIOD OF 15 DAYS, requestable TWICE PER YEAR",
+"Rs. 50,000; 30 days",
+"Rs. 15,000; no cooling period"
+],
+"answer": 1,
+"explain": "The Virtual Debit Card allows NIL daily cash at ATMs — it cannot be used to withdraw cash at all. It can be permanently blocked after a COOLING PERIOD OF 15 DAYS, and the request may be made TWICE PER YEAR. Contactless tokenised use is Rs. 5,000 per transaction and Rs. 15,000 per day; daily e-Com is Rs. 50,000; validity 5 years; issuance and AMC NIL.",
+"why": [
+"Cash at ATMs is NIL, not Rs. 5,000.",
+"Correct — NIL at ATMs, 15-day cooling period, twice a year.",
+"Rs. 50,000 is the e-Com limit, not the ATM limit.",
+"There is a 15-day cooling period."
+],
+"trick": "A virtual card has no plastic, so it draws no cash — NIL at every ATM.",
+"takeaway": "VIRTUAL DEBIT CARD: global at RuPay/VISA/Master, for NORMAL SAVING BANK (NON-FI). DAILY CASH AT ATMs NIL. Contactless tokenised min NIL, MAX Rs. 5,000/txn and Rs. 15,000/day. DAILY e-COM Rs. 50,000. VALIDITY 5 YEARS. ISSUANCE & AMC NIL. Permanently blockable after a COOLING PERIOD OF 15 DAYS, requestable TWICE PER YEAR.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q011",
+"ch": 21,
+"topic": "RuPay Platinum",
+"subtopic": "Women vs general",
+"level": 5,
+"type": "difference",
+"q": "The RuPay Platinum Women's Card charges Rs. 499 + GST issuance. What does the RuPay Platinum General Card charge?",
+"options": [
+"Rs. 499 + GST — the same",
+"RS. 399 + GST issuance, with AMC Rs. 349 + GST at the start of the 2nd year",
+"Rs. 349 + GST",
+"NIL"
+],
+"answer": 1,
+"explain": "The WOMEN'S card is Rs. 499 + GST issuance with AMC Rs. 399 + GST; the GENERAL card is RS. 399 + GST issuance with AMC RS. 349 + GST, both recovered at the START OF THE 2ND YEAR. Eligibility also differs: the Women's card is for WOMEN ACCOUNT HOLDERS EXCEPT FI; the General card is for ALL ACCOUNT HOLDERS INCLUDING WOMEN EXCEPT FI.",
+"why": [
+"The general card is cheaper than the women's card.",
+"Correct — Rs. 399 + GST issuance, Rs. 349 + GST AMC from year 2.",
+"Rs. 349 + GST is the General card's AMC, not its issuance.",
+"Both cards carry an issuance fee."
+],
+"trick": "Women's 499/399, General 399/349 — the general card is a hundred rupees cheaper on both rows.",
+"takeaway": "RUPAY PLATINUM WOMEN'S: women account holders EXCEPT FI; issuance Rs. 499+GST, AMC Rs. 399+GST from year 2; lounge 1 VISIT/YEAR; WOMEN'S HEALTH PACKAGE INCLUDING PAP SMEAR once a year; PAI up to Rs. 10 lakh. GENERAL: all account holders INCLUDING WOMEN except FI; issuance Rs. 399+GST, AMC Rs. 349+GST; lounge EVERY QUARTER; AMAZON PRIME 12 months 1/year; SWIGGY ONE 3-month membership 1/year; PAI Rs. 10 lakh, AIR ACCIDENTAL Rs. 50 lakh, PURCHASE PROTECTION Rs. 2 lakh. BOTH: validity 5 years; ATM min Rs. 100 / max Rs. 1,00,000 per day; PoS Rs. 5,00,000/day; e-Com domestic Rs. 5,00,000/day; e-Com international Rs. 1,00,000/day and Rs. 1,50,000/month; contactless Rs. 5,000/txn; 30-DAY prior-transaction condition for PAI.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q012",
+"ch": 21,
+"topic": "RuPay Platinum",
+"subtopic": "PAI condition",
+"level": 4,
+"type": "numerical",
+"q": "The RuPay Platinum PAI requires a qualifying transaction within what period?",
+"options": [
+"90 days prior",
+"45 days prior",
+"WITHIN 30 DAYS PRIOR to the date of accident, INCLUDING the date of accident",
+"60 days prior"
+],
+"answer": 2,
+"explain": "RuPay Platinum PAI requires a minimum of one successful PoS transaction with the PHYSICAL RuPay card, or an e-commerce transaction using RuPay card details, WITHIN 30 DAYS PRIOR TO THE DATE OF ACCIDENT, INCLUDING THE DATE OF ACCIDENT.",
+"why": [
+"90 days is the VISA/MasterCard '*' condition.",
+"45 days is the NPCI cover condition on RuPay Platinum.",
+"Correct — 30 days prior, including the date of accident.",
+"60 days is not a prescribed window."
+],
+"trick": "Three different windows in one unit — 90 days VISA/Master, 45 days NPCI, 30 days RuPay Platinum PAI.",
+"takeaway": "RuPay Platinum PAI: one successful PoS transaction with the PHYSICAL card, or an e-commerce transaction using RuPay card details, WITHIN 30 DAYS PRIOR to the date of accident, INCLUDING the date of accident.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q013",
+"ch": 21,
+"topic": "Business debit cards",
+"subtopic": "HUF codes",
+"level": 4,
+"type": "match",
+"q": "The card code 'RHP' denotes:",
+"options": [
+"RuPay Pride HUF",
+"RUPAY PREMIUM HUF",
+"Mastercard Premium HUF",
+"Visa Pride HUF"
+],
+"answer": 1,
+"explain": "Business Debit Cards have been extended to HUF (SB and Current) in the Pride and Premium variants across Mastercard, Visa and RuPay. MHG/VHG = PRIDE HUF; MHP/VHP = PREMIUM HUF; RHP = RUPAY PREMIUM HUF.",
+"why": [
+"RuPay Pride HUF is not among the listed codes.",
+"Correct — RHP is RuPay Premium HUF.",
+"Mastercard Premium HUF is MHP.",
+"Visa Pride HUF is VHG."
+],
+"trick": "First letter the network, last letter the variant — R for RuPay, P for Premium.",
+"takeaway": "BUSINESS DEBIT CARDS EXTENDED TO HUF (SB and Current), variants PRIDE and PREMIUM across Mastercard, Visa and RuPay. MHG/VHG = PRIDE HUF · MHP/VHP = PREMIUM HUF · RHP = RUPAY PREMIUM HUF. Issuance NIL for all; AMC 425; replacement 300; daily cash DEPOSIT 49,900; daily cash WITHDRAWAL 1,00,000 (Pride) / 2,00,000 (Premium, both networks); daily PoS/e-Comm 2,00,000 / 5,00,000 / 5,00,000.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q014",
+"ch": 21,
+"topic": "SBI Rewards",
+"subtopic": "Activation bonus",
+"level": 4,
+"type": "numerical",
+"q": "The debit card activation bonus requires using the card three times within two months of issuance, with a minimum of Rs. 2,000 each. The points awarded are:",
+"options": [
+"50, 50 and 50",
+"1st use 50, 2nd use 100, 3rd use 150",
+"100, 100 and 100",
+"150, 100 and 50"
+],
+"answer": 1,
+"explain": "The activation bonus is awarded on using the card THREE TIMES WITHIN TWO MONTHS of issuance with a MINIMUM OF RS. 2,000 EACH: 1st use 50 points, 2nd use 100 points, 3rd use 150 points. The base earn rate is 2 POINTS PER RS. 200 on PoS/e-Commerce, and 1,000 BONUS POINTS on PoS and e-comm spends of Rs. 1 LAKH OR MORE IN A MONTH, with MCC-6540 EXCLUDED.",
+"why": [
+"The awards escalate with each use.",
+"Correct — 50, then 100, then 150.",
+"The awards escalate with each use.",
+"The order is ascending, not descending."
+],
+"trick": "50-100-150 climbing with each of the three uses, each at least Rs. 2,000.",
+"takeaway": "SBI REWARDS: 2 POINTS PER RS. 200 on PoS/e-Commerce; ACTIVATION BONUS on using the card 3 TIMES WITHIN TWO MONTHS of issuance with min Rs. 2,000 each — 1st 50, 2nd 100, 3rd 150; 1,000 BONUS POINTS on PoS and e-comm spends of Rs. 1 LAKH OR MORE IN A MONTH (MCC-6540 EXCLUDED).",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q015",
+"ch": 21,
+"topic": "Braille cards",
+"subtopic": "Codes and charges",
+"level": 4,
+"type": "match",
+"q": "The Braille debit card code 'RBI' denotes the card:",
+"options": [
+"Without photograph",
+"WITH PHOTOGRAPH — RUPAY GLOBAL BRAILLE IMAGE CARD_DI",
+"With contactless disabled",
+"For staff only"
+],
+"answer": 1,
+"explain": "RBD = RUPAY GLOBAL BRAILLE CARD_DI, WITHOUT photograph; RBI = RUPAY GLOBAL BRAILLE IMAGE CARD_DI, WITH photograph. Both are valid 5 years, EMV Chip and PIN plus Contactless, International; ATM min Rs. 100 / max Rs. 40,000 per day; PoS and e-Com Rs. 75,000 per day; ISSUANCE NIL; AMC WAIVED.",
+"why": [
+"RBD is the card without a photograph.",
+"Correct — 'I' for Image, the card with a photograph.",
+"Both carry contactless.",
+"They are for visually impaired customers, not staff."
+],
+"trick": "'I' for Image means the photograph is on it.",
+"takeaway": "BRAILLE DEBIT CARDS: RBD = RuPay Global Braille Card_DI (WITHOUT photograph) · RBI = RuPay Global Braille IMAGE Card_DI (WITH photograph). Validity 5 YEARS; EMV Chip and PIN + Contactless; International; ATM min Rs. 100 / MAX Rs. 40,000 PER DAY; PoS & e-Com Rs. 75,000 PER DAY; ISSUANCE NIL; AMC WAIVED.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q016",
+"ch": 21,
+"topic": "Virtual Gift Card",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "The SBI Virtual Gift Card may be issued how many times per day, month and year?",
+"options": [
+"1, 5 and 50",
+"5 PER DAY, 10 PER MONTH, 120 PER YEAR",
+"10, 20 and 100",
+"Unlimited"
+],
+"answer": 1,
+"explain": "The SBI Virtual Gift Card may be issued 5 PER DAY, 10 PER MONTH and 120 PER YEAR. It is a Gift Card by VISA, issued in a Saving Bank Account having access to RINB, DOMESTIC ONLY for e-Commerce payment, minimum Rs. 500 and maximum Rs. 10,000, NON-RELOADABLE, validity 3 years, and CANNOT BE CANCELLED ONCE ISSUED. Issuance fee NIL.",
+"why": [
+"Neither figure matches.",
+"Correct — 5 per day, 10 per month, 120 per year.",
+"Neither figure matches.",
+"There are explicit caps."
+],
+"trick": "Five a day, ten a month, a hundred and twenty a year — and once issued it cannot be cancelled.",
+"takeaway": "SBI VIRTUAL GIFT CARD: Gift Card by VISA in a SB account with RINB access; DOMESTIC ONLY, e-Commerce payment; MIN Rs. 500, MAX Rs. 10,000; NON-RELOADABLE; purchase limit up to available balance; VALIDITY 3 YEARS; 5 PER DAY, 10 PER MONTH, 120 PER YEAR; CANNOT BE CANCELLED ONCE ISSUED; ISSUANCE FEE NIL. Generated instantly through RINB with a 16-DIGIT ALPHA-NUMERIC TOKEN sent to the beneficiary's mobile/e-mail, used to register at https://prepaid.sbi.bank.in.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q017",
+"ch": 21,
+"topic": "VISA Infinite",
+"subtopic": "Metal variant",
+"level": 4,
+"type": "tricky",
+"q": "The VISA Infinite Debit Card is notable as:",
+"options": [
+"The cheapest SBI debit card",
+"The FIRST SBI DEBIT CARD IN A METAL VARIANT, issued THROUGH BRANCH CHANNEL ONLY",
+"The only RuPay premium card",
+"A card with no AMC"
+],
+"answer": 1,
+"explain": "The VISA Infinite Debit Card is the FIRST SBI DEBIT CARD IN A METAL VARIANT, and is issued THROUGH BRANCH CHANNEL ONLY. Codes: VIP (Plastic), VIM (Metal). Issuance INR 800 + GST (plastic) / INR 3,000 + GST (metal); AMC INR 800 + GST FOR BOTH; replacement INR 300 + GST / INR 3,000 + GST. Critically, the Issuance Fee, AMC and Replacement Charges apply to ALL CATEGORIES OF CUSTOMERS INCLUDING STAFF, PENSIONERS AND SALARY PACKAGE CUSTOMERS.",
+"why": [
+"It is among the most expensive.",
+"Correct — first metal variant, branch channel only.",
+"It is a VISA card, not RuPay.",
+"AMC is INR 800 + GST for both variants."
+],
+"trick": "Metal card, branch only, and nobody — not even staff — escapes the fees.",
+"takeaway": "VISA INFINITE: FIRST SBI debit card in a METAL variant; BRANCH CHANNEL ONLY. VIP = Plastic, VIM = Metal. Issuance INR 800+GST / INR 3,000+GST; AMC INR 800+GST FOR BOTH; replacement INR 300+GST / INR 3,000+GST. ATM domestic INR 2,00,000/day; international USD equivalent to INR 2,00,000/day. PoS INR 5,00,000/day domestic and international. Online INR 5,00,000/day domestic; international USD equivalent to INR 1,50,000/day and Rs. 2,00,000/month. 2 COMPLIMENTARY LOUNGE ACCESSES PER QUARTER. Insurance BORNE BY THE BANK with the same * and # 90-day conditions. FEES APPLY TO ALL CATEGORIES INCLUDING STAFF / PENSIONERS / SALARY PACKAGE.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q018",
+"ch": 21,
+"topic": "SBFTC",
+"subtopic": "Validity and PIN",
+"level": 4,
+"type": "exception",
+"q": "The State Bank Foreign Travel Card is valid worldwide EXCEPT in:",
+"options": [
+"Pakistan and Bangladesh",
+"INDIA, NEPAL and BHUTAN",
+"Only India",
+"Sri Lanka and Maldives"
+],
+"answer": 1,
+"explain": "The SBFTC is a prepaid foreign currency card, Chip-based EMV compliant, valid WORLDWIDE EXCEPT IN INDIA, NEPAL AND BHUTAN. It is issued in association with VISA INTERNATIONAL and operates on a 4-DIGIT PIN, with ADD-ON CARDS NOT EXCEEDING TWO IN NUMBER. All available currencies may be loaded on a SINGLE CARD.",
+"why": [
+"These are not the excluded countries.",
+"Correct — India, Nepal and Bhutan.",
+"Nepal and Bhutan are also excluded.",
+"These are not the excluded countries."
+],
+"trick": "The rupee zone is out — India, Nepal, Bhutan.",
+"takeaway": "SBFTC: prepaid foreign currency card, EMV chip-based, valid WORLDWIDE EXCEPT INDIA, NEPAL AND BHUTAN; in association with VISA INTERNATIONAL; 4-DIGIT PIN; ADD-ON CARDS NOT EXCEEDING TWO; all available currencies on a SINGLE CARD. MAXIMUM ISSUE as prescribed by RBI/LRS/FEMA Act 1999 — PRESENTLY USD 2,50,000 EQUIVALENT PER FINANCIAL YEAR for education / employment / medical / business trip / tourism / pilgrimage.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q019",
+"ch": 21,
+"topic": "SBFTC",
+"subtopic": "Currency variants",
+"level": 5,
+"type": "difference",
+"q": "Which currency is in the VISA Multicurrency variant but NOT in the VISA Single Currency variant?",
+"options": [
+"SGD",
+"AED",
+"SAR",
+"JPY"
+],
+"answer": 1,
+"explain": "VISA Multicurrency covers 9 CURRENCIES — USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD and AED. VISA Single Currency covers 8 — the SAME MINUS AED. MasterCard Multicurrency covers 7 — USD, GBP, EUR, CAD, AUD, SGD and AED.",
+"why": [
+"SGD appears in both VISA variants.",
+"Correct — AED is the one dropped from the Single Currency variant.",
+"SAR appears in both VISA variants.",
+"JPY appears in both VISA variants."
+],
+"trick": "VISA Single is VISA Multi minus the dirham.",
+"takeaway": "SBFTC variants: VISA MULTICURRENCY 9 currencies (USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD, AED) · VISA SINGLE CURRENCY 8 (same MINUS AED) · MASTERCARD MULTICURRENCY 7 (USD, GBP, EUR, CAD, AUD, SGD, AED). Minimum load/re-load: USD 200 · GBP 120 · EUR 150 · CAD 200 · AUD 200 · YEN 15,800 · SAR 750 · SGD 250 · AED 750.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q020",
+"ch": 21,
+"topic": "CDM / ADWM",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "At a CDM/ADWM, the maximum number of notes at one instance and the maximum deposit per transaction are:",
+"options": [
+"100 pieces and Rs. 49,900",
+"200 PIECES at any one instance and RS. 1 LAKH per transaction",
+"200 pieces and Rs. 49,000",
+"500 pieces and Rs. 2 lakh"
+],
+"answer": 1,
+"explain": "A CDM/ADWM accepts a MAXIMUM OF 200 PIECES AT ANY ONE INSTANCE with a MAXIMUM DEPOSIT PER TRANSACTION OF RS. 1 LAKH. A cardless or debit-card deposit to a THIRD-PARTY account is Rs. 49,000 per transaction; GRC-linked accounts Rs. 25,000 (monthly Rs. 1,00,000); cash into Loan, PPF and RD accounts up to Rs. 49,900 per transaction. Suspect or counterfeit notes are retracted into the UPPER REJECT BOX (URJB).",
+"why": [
+"Rs. 49,900 is the Loan/PPF/RD limit, not the general maximum.",
+"Correct — 200 pieces, Rs. 1 lakh per transaction.",
+"Rs. 49,000 is the third-party limit.",
+"Neither figure matches."
+],
+"trick": "Two hundred notes a go, one lakh a transaction; third party drops to 49,000, loan/PPF/RD to 49,900.",
+"takeaway": "CDM/ADWM: MAX 200 PIECES at any one instance; MAX DEPOSIT PER TRANSACTION Rs. 1 LAKH; cardless/debit-card deposit to a THIRD-PARTY account Rs. 49,000 per transaction; GRC-LINKED Rs. 25,000 (monthly Rs. 1,00,000); cash into LOAN, PPF and RD up to Rs. 49,900 per transaction. Also Balance Enquiry, Mini Statement and PIN Change. Suspect/counterfeit notes retracted into the UPPER REJECT BOX (URJB).",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q021",
+"ch": 21,
+"topic": "ATM transaction types",
+"subtopic": "On Us / Off Us",
+"level": 3,
+"type": "difference",
+"q": "An SBI ATM used by a non-SBI customer is classified as:",
+"options": [
+"On Us",
+"Off Us",
+"NOT ON US",
+"Inter Us"
+],
+"answer": 2,
+"explain": "ON US means the issuing and acquiring bank are the same — an SBI customer at an SBI ATM. OFF US means different banks — an SBI customer at another bank's ATM. NOT ON US means an SBI ATM used by NON-SBI customers.",
+"why": [
+"On Us is an SBI customer at an SBI ATM.",
+"Off Us is an SBI customer at another bank's ATM.",
+"Correct — Not On Us: our ATM, someone else's customer.",
+"There is no such classification."
+],
+"trick": "On Us = ours and ours. Off Us = ours at theirs. Not On Us = theirs at ours.",
+"takeaway": "ON US: issuing and acquiring bank the same (SBI customer at SBI ATM) · OFF US: different banks (SBI customer at another bank's ATM) · NOT ON US: SBI ATM used by NON-SBI customers. ATM iALERTS URL: https://atmialerts.onlinesbi.com:7002/Home/ATMWebHome",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q022",
+"ch": 21,
+"topic": "ATM cash verification",
+"subtopic": "Quarterly certificate",
+"level": 5,
+"type": "sequence",
+"q": "The quarterly ATM cash verification certificate's TRIPLICATE copy goes to:",
+"options": [
+"The branch",
+"RBO/Controllers",
+"THE AUDIT DEPARTMENT AT LHO",
+"NPCI"
+],
+"answer": 2,
+"explain": "On the last date of each quarter the Branch Manager/authorised official and the Joint Custodians sign an ATM cash verification certificate: the ORIGINAL is retained at the Branch, the DUPLICATE goes to RBO/Controllers, and the TRIPLICATE goes to the AUDIT DEPARTMENT AT LHO.",
+"why": [
+"The branch keeps the ORIGINAL.",
+"RBO/Controllers receive the DUPLICATE.",
+"Correct — the triplicate goes to the Audit Department at LHO.",
+"NPCI has no role in this certificate."
+],
+"trick": "Original stays, duplicate goes up to RBO, triplicate goes to Audit at LHO.",
+"takeaway": "ATM CASH VERIFICATION: DAILY / on every replenishment or evacuation — JOINT CUSTODIANS, photocopy of Admin Slip pasted in the register and signed. EOD DAILY — Joint Custodians tally PHYSICAL CASH, ADMIN BALANCE and BGL 3198. QUARTERLY — an official OTHER THAN the Joint Custodians, nominated by RBO/Controllers. QUARTERLY ON THE LAST DATE and ANNUALLY ON THE LAST DATE — BM/authorised official & Joint Custodians sign the certificate: ORIGINAL at Branch, DUPLICATE to RBO/Controllers, TRIPLICATE to AUDIT DEPARTMENT AT LHO. ATM CASH AUDIT once a quarter — officials other than the Joint Custodian, allotted by ACV-Circle Location through the ATM Cash Audit Tool link in 'ATM iALERTS', PAPERLESS, IN ADDITION to the existing quarterly arrangement.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q023",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Project Dhruva",
+"level": 4,
+"type": "direct",
+"q": "SBI's first contact centre was set up where and when, and Phone Banking was launched in which year?",
+"options": [
+"Mumbai 2005; 2010",
+"BENGALURU, 2005; Phone Banking launched in SBI in 2015",
+"Agra 2015; 2005",
+"Kolkata 2005; 2015"
+],
+"answer": 1,
+"explain": "The first contact centre was at BENGALURU in 2005, and Phone Banking was launched in SBI in 2015. Centres operate at VADODARA, BANGALORE, AGRA and KOLKATA, presently run by TELEPERFORMANCE, a FRENCH conglomerate.",
+"why": [
+"Neither the city nor the year is correct.",
+"Correct — Bengaluru 2005; Phone Banking 2015.",
+"Agra is a centre, but not the first, and the years are reversed.",
+"Kolkata is a centre, not the first."
+],
+"trick": "Centre first (2005, Bengaluru), Phone Banking a decade later (2015).",
+"takeaway": "PROJECT DHRUVA: revamp serving customers through RMN and NON-RMN based services via IVR and agent interaction. Phone Banking launched in SBI 2015; FIRST CONTACT CENTRE BENGALURU 2005; centres at VADODARA, BANGALORE, AGRA and KOLKATA; run by TELEPERFORMANCE (FRENCH); software AVAYA & GENESYS; agents work through CRMNEXT and create a CRM lead post validation; 15 LANGUAGES; approx 1.5 CRORE calls per month; IVR 24×7; PENETRATION BEFORE PROJECT DHRUVA 0.032%; PAPL LEAD CONVERSION 1.7 TIMES; '5x5' refers to the IVR STRUCTURE; AGRA has the LARGEST number of inbound services; the new Contact Centre has INBOUND AND OUTBOUND services.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q024",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "IVR services",
+"level": 5,
+"type": "tricky",
+"q": "Of the 5 IVR services, how many are available ONLY to single-CIF callers?",
+"options": [
+"All five",
+"FOUR — items (a) to (d): balance & last 5 transactions, card blocking, debit card reissuance and Green PIN generation",
+"Two",
+"None"
+],
+"answer": 1,
+"explain": "There are 5 IVR services, of which items (a) to (d) — account balance & last 5 transactions, blocking of Debit/ATM card, debit card reissuance and Green PIN generation, all RMN-based — are available ONLY to SINGLE-CIF callers. The fifth, deposit and loan interest rates, has no such restriction. There are 16 SIMPLIFIED IVR services for MULTIPLE-CIF customers and 12 AGENT services.",
+"why": [
+"Interest-rate enquiry is open to all callers.",
+"Correct — four of the five are single-CIF only.",
+"Four, not two, are restricted.",
+"Four are restricted."
+],
+"trick": "Only the interest-rate enquiry needs no single CIF — it touches no account.",
+"takeaway": "5 IVR SERVICES, (a)–(d) SINGLE-CIF ONLY: balance & last 5 transactions (RMN) · blocking of Debit/ATM card (RMN) · debit card reissuance (RMN) · Green PIN generation (RMN); plus deposit/loan interest rates. 16 SIMPLIFIED IVR services for MULTIPLE-CIF customers. 12 AGENT services. Self-service blocking covers ATM CARD, INTERNET BANKING and UPI; CHANNEL-BLOCKING SERVICES ARE PLACED AT THE VERY BEGINNING OF THE IVR. Non-RMN callers must give REGISTERED MOBILE NUMBER, DOB and LAST FOUR DIGITS of the account number. Complex queries go to the HYBRID CONTACT CENTRE (HCC) by REAL-TIME CALL TRANSFER, not redirected to branches. ATM card reissuance available for cards blocked during the PREVIOUS 6 MONTHS. PPF ACCOUNT BALANCE ENQUIRY: NO. STAFF-BEHAVIOUR COMPLAINTS CAN be made through the Contact Centre.",
+"src": "pp. 326-345",
+"retest": {
+"q": "Can a PPF account balance enquiry be made through the Contact Centre?",
+"options": [
+"Yes, for single-CIF callers",
+"NO",
+"Yes, through an agent only",
+"Yes, with RMN"
+],
+"answer": 1,
+"explain": "PPF account balance enquiry is NOT available through the Contact Centre. Staff-behaviour complaints, by contrast, CAN be made through it."
+}
+},
+{
+"id": "c21-q025",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Numbers",
+"level": 4,
+"type": "match",
+"q": "Which number is used to report an UNAUTHORISED TRANSACTION?",
+"options": [
+"1800 1111 01",
+"1800 1111 09",
+"1800 11 0009",
+"8008202020"
+],
+"answer": 1,
+"explain": "Unauthorised transaction reporting is 1800 1111 09. 1800 1111 01 is SBI YONO; 1800 11 0009 is for pensioners; 8008202020 is the SMS 'UNHAPPY' complaint number.",
+"why": [
+"1800 1111 01 is SBI YONO.",
+"Correct — 1800 1111 09 for unauthorised transactions.",
+"1800 11 0009 is the pensioners' line.",
+"8008202020 takes the SMS 'UNHAPPY' complaint."
+],
+"trick": "YONO ends 01, unauthorised transactions end 09.",
+"takeaway": "General toll-free 18001234 / 1800 2100 / 1800 112211 / 1800 4253800. UNAUTHORISED TRANSACTION 1800 1111 09 · SBI YONO 1800 1111 01 · PENSIONERS 1800 11 0009 · PMJDY 1800 11 0001 · SBI FASTag 1800 11 0018 · GST 1800 11 2017 · HOME LOAN 1800 11 2018 · ITRO 1800 425 9760 · WEALTH & PLATINUM 1800 8900 · DOORSTEP BANKING 1800 1111 03 · SENIOR CITIZEN & DIFFERENTLY ABLED 1800 8888 · AGRICULTURAL SERVICES 1800 112 211 · INTERNET BANKING 1800 11 1101 · WHATSAPP BANKING 90226 90226 · SMS/MISS-CALL BALANCE ENQUIRY & REGISTRATION 9223766666 / 7208933148 · COMPLAINT BY SMS 'UNHAPPY' 8008202020.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q026",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Collections",
+"level": 4,
+"type": "conceptual",
+"q": "A 'voice blast' in contact-centre collections:",
+"options": [
+"Transfers the call to an agent",
+"IDENTIFIES DELINQUENT CUSTOMERS and PUSHES REMINDERS TO PAY ON THE DUE DATE",
+"Blocks the customer's card",
+"Records the customer's complaint"
+],
+"answer": 1,
+"explain": "A VOICE BLAST identifies delinquent customers and pushes reminders to pay ON THE DUE DATE. Collections run through SMSs, VOICE BLASTS, AGENT CALLING and BRANCH-LEVEL FOLLOW-UP. The high-risk products for pre-delinquency follow-up are HOME LOANS, PERSONAL LOANS, AUTO LOANS and EDUCATION LOANS.",
+"why": [
+"Agent calling is a separate collections channel.",
+"Correct — identifies delinquents and pushes due-date reminders.",
+"Blocking is a self-service IVR feature, not a collections tool.",
+"Complaint recording is a QRC function."
+],
+"trick": "A blast goes out to many at once — a reminder, not a conversation.",
+"takeaway": "Collections: SMSs · VOICE BLASTS (identify delinquent customers, push reminders to pay ON THE DUE DATE) · AGENT CALLING · BRANCH-LEVEL FOLLOW-UP. HIGH-RISK PRODUCTS for pre-delinquency follow-up: HOME, PERSONAL, AUTO and EDUCATION LOANS. Dialling strategies: TRUE CALLER WHITE-LISTING (verified business, green badge) and SKIP TRACING via CRIF and EXPERIAN bureau data. QRC = Query/Request/Complaint · ITFN = International Toll Free Number · IVR = Interactive Voice Response · DEMS = Desktop Enterprise Middleware System · HCC = Hybrid Contact Centre.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q101",
+"ch": 21,
+"topic": "ATM / Debit Cards",
+"subtopic": "Validity period",
+"level": 2,
+"type": "direct",
+"q": "What is the validity period of all VISA/MASTER Debit Cards issued by SBI?",
+"options": [
+"3 years from the date of issue",
+"7 years from the date of issue",
+"5 years from the date of issue, and validity is printed on the card",
+"10 years from the date of issue"
+],
+"answer": 2,
+"explain": "The source states: The validity period of all VISA/MASTER Debit Cards is 5 years from the date of issue. Validity is printed on your card.",
+"why": [
+"Wrong - 3 years is the validity of the SBI Gift Card and the Virtual Gift Card.",
+"Wrong - 7 years does not appear in the source.",
+"Correct - 5 years from the date of issue, with the validity printed on the card.",
+"Wrong - 10 years is the validity of the eZ-pay, Achiever and Imprest prepaid cards and of the Green Remit Card."
+],
+"trick": "Debit cards live 5 years; prepaid eZ-pay/Achiever/Imprest live 10; Gift cards only 3.",
+"takeaway": "VALIDITY: all VISA/MASTER DEBIT CARDS 5 YEARS from date of issue (printed on card). RuPay Platinum, Braille and Virtual Debit Card also 5 YEARS. eZ-pay / Achiever / Imprest prepaid and GREEN REMIT CARD 10 YEARS. SBI GIFT CARD and VIRTUAL GIFT CARD 3 YEARS.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q102",
+"ch": 21,
+"topic": "ATM / Debit Cards",
+"subtopic": "Withdrawal minimums",
+"level": 3,
+"type": "direct",
+"q": "What is the minimum limit of cash withdrawal and the minimum PoS/e-commerce limit for all variants of SBI Debit Card?",
+"options": [
+"Cash withdrawal Rs.100; PoS/e-commerce has no minimum limit",
+"Cash withdrawal Rs.500; PoS/e-commerce Rs.100",
+"Cash withdrawal Rs.100; PoS/e-commerce Rs.100",
+"Both have no minimum limit"
+],
+"answer": 0,
+"explain": "The source states: Minimum limit of Cash Withdrawal of all variants Debit Card: Rs.100/-; Minimum limit of PoS/e-commerce of all variants Debit Card: No Minimum Limit.",
+"why": [
+"Correct - cash withdrawal minimum Rs.100 and NO minimum limit for PoS/e-commerce.",
+"Wrong - the cash withdrawal minimum is Rs.100, and PoS has no minimum.",
+"Wrong - PoS/e-commerce carries NO minimum limit.",
+"Wrong - cash withdrawal does have a Rs.100 minimum."
+],
+"trick": "Cash needs a floor (Rs.100 - the smallest note dispensed); swiping needs none.",
+"takeaway": "ALL VARIANTS DEBIT CARD: MINIMUM CASH WITHDRAWAL Rs.100; MINIMUM PoS/E-COMMERCE - NO MINIMUM LIMIT.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q103",
+"ch": 21,
+"topic": "Debit card insurance",
+"subtopic": "SBI Gold / Pride",
+"level": 4,
+"type": "numerical",
+"q": "For the SBI Gold (MasterCard/Visa) Debit Card, what are the Personal Accident Insurance covers for non-air (death only) and air (death only), and the Purchase Protection Cover?",
+"options": [
+"Rs.5,00,000; Rs.10,00,000; Rs.50,000",
+"Rs.2,00,000; Rs.4,00,000; Rs.5,000",
+"Rs.10,00,000; Rs.20,00,000; Rs.1,00,000",
+"Rs.1,00,000; Rs.2,00,000; Rs.2,000"
+],
+"answer": 1,
+"explain": "The source table gives SBI Gold (MasterCard/Visa): Personal Accident Insurance Non-Air (Death Only) Rs.2,00,000, Air (Death only) Rs.4,00,000, Purchase Protection Rs.5,000, Family Transportation & Transportation of Mortal Remains Rs.50,000 and Checked-in Baggage Loss Rs.25,000. SBI Pride (Business Debit) carries the same Rs.2,00,000 / Rs.4,00,000 / Rs.5,000 set.",
+"why": [
+"Wrong - those are the SBI Platinum and SBI Premium (Business Debit) figures.",
+"Correct - Gold (and Pride) carry Rs.2,00,000 non-air, Rs.4,00,000 air and Rs.5,000 Purchase Protection.",
+"Wrong - those are the Visa Signature / Mastercard World figures.",
+"Wrong - these figures do not appear in the table."
+],
+"trick": "Air cover is always DOUBLE the non-air cover: 2 -> 4, 5 -> 10, 10 -> 20 lakh.",
+"takeaway": "DEBIT CARD PAI (NON-AIR / AIR / PURCHASE PROTECTION): GOLD and PRIDE (Business Gold) Rs.2,00,000 / Rs.4,00,000 / Rs.5,000; PLATINUM and PREMIUM (Business Platinum) Rs.5,00,000 / Rs.10,00,000 / Rs.50,000; VISA SIGNATURE / MASTERCARD WORLD Rs.10,00,000 / Rs.20,00,000 / Rs.1,00,000. ADD-ON: FAMILY TRANSPORTATION & TRANSPORTATION OF MORTAL REMAINS Rs.50,000, CHECKED-IN BAGGAGE LOSS Rs.25,000.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The Personal Accident Insurance non-air and air covers for the SBI Platinum (MasterCard/Visa) Debit Card are:",
+"options": [
+"Rs.2,00,000 and Rs.4,00,000",
+"Rs.5,00,000 and Rs.10,00,000",
+"Rs.10,00,000 and Rs.20,00,000",
+"Rs.1,00,000 and Rs.2,00,000"
+],
+"answer": 1,
+"explain": "The table gives SBI Platinum Rs.5,00,000 non-air and Rs.10,00,000 air, with Purchase Protection Rs.50,000 - the same set as SBI Premium (Business Debit)."
+}
+},
+{
+"id": "c21-q104",
+"ch": 21,
+"topic": "Debit card insurance",
+"subtopic": "Signature / World",
+"level": 4,
+"type": "numerical",
+"q": "Which debit card variant carries the highest Personal Accident Insurance cover in the table, and what are its figures?",
+"options": [
+"SBI Gold - Rs.2,00,000 non-air and Rs.4,00,000 air",
+"SBI Platinum - Rs.5,00,000 non-air and Rs.10,00,000 air",
+"SBI Premium (Business Debit) - Rs.5,00,000 non-air and Rs.10,00,000 air",
+"SBI Visa Signature / Mastercard World Debit Card - Rs.10,00,000 non-air and Rs.20,00,000 air, with Purchase Protection Rs.1,00,000"
+],
+"answer": 3,
+"explain": "The table gives SBI Visa Signature / Mastercard World Debit Card the top covers: Personal Accident Insurance Non-Air (Death Only) Rs.10,00,000, Air (Death only) Rs.20,00,000 and Purchase Protection Cover Rs.1,00,000 - higher than Gold/Pride (Rs.2,00,000 / Rs.4,00,000) and Platinum/Premium (Rs.5,00,000 / Rs.10,00,000).",
+"why": [
+"Wrong - Gold carries the lowest set in the table.",
+"Wrong - Platinum is the middle tier at Rs.5,00,000 / Rs.10,00,000.",
+"Wrong - Premium (Business Debit) matches Platinum, not the top tier.",
+"Correct - Visa Signature / Mastercard World carries Rs.10,00,000 non-air, Rs.20,00,000 air and Rs.1,00,000 Purchase Protection."
+],
+"trick": "Signature signs the biggest cheque: 10 lakh / 20 lakh / 1 lakh purchase protection.",
+"takeaway": "SBI VISA SIGNATURE / MASTERCARD WORLD DEBIT CARD: PAI NON-AIR Rs.10,00,000, AIR Rs.20,00,000, PURCHASE PROTECTION Rs.1,00,000 - the highest in the debit card insurance table. Insurance covers are available for GOLD, PRIDE (Business Gold), PLATINUM, PREMIUM (Business Platinum) and SIGNATURE variants.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q105",
+"ch": 21,
+"topic": "Debit card insurance",
+"subtopic": "Eligibility conditions",
+"level": 4,
+"type": "eligibility",
+"q": "What is the usage condition for the non-air Personal Accident Insurance cover on a debit card, and what additional condition applies to the air cover?",
+"options": [
+"The card must have been used at least once for a financial transaction on ATM/PoS/eCom during the last 90 days from the date of accident; for air cover, the air ticket for that air travel must also have been purchased using the Debit Card",
+"The card must have been used within 45 days; for air cover, the traveller must be the primary cardholder",
+"The card must have been used within 30 days; for air cover, the ticket must be domestic",
+"Any card is covered regardless of usage; the air cover needs no extra condition"
+],
+"answer": 0,
+"explain": "The source footnotes state: * Available to Debit Cards used at least once for a financial transaction on any channel, viz. ATM/PoS/eCom during the last 90 days from the date of accident. # Same condition, subject to a condition of the air ticket for that air travel being purchased using the Debit Card.",
+"why": [
+"Correct - 90 days usage on ATM/PoS/eCom, and for air cover the air ticket must have been bought with the Debit Card.",
+"Wrong - 45 days is the NPCI RuPay Platinum condition, not the VISA/MasterCard debit card condition.",
+"Wrong - 30 days is the condition for the RuPay Platinum variant insurance described later in the chapter.",
+"Wrong - a usage condition does apply."
+],
+"trick": "90 days to be alive on the card; and to fly, your ticket must be bought on that very card.",
+"takeaway": "DEBIT CARD PAI CONDITION: card used AT LEAST ONCE for a FINANCIAL TRANSACTION on ATM/PoS/eCom in the LAST 90 DAYS from the date of accident. AIR COVER additionally requires the AIR TICKET FOR THAT TRAVEL TO BE PURCHASED USING THE DEBIT CARD.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q106",
+"ch": 21,
+"topic": "Debit card insurance",
+"subtopic": "Salary Package",
+"level": 3,
+"type": "direct",
+"q": "What is the Purchase Protection Cover available on cards issued to Salary Package Account holders across all MasterCard/VISA variants?",
+"options": [
+"Rs.50,000",
+"Rs.2,00,000",
+"Rs.1,00,000",
+"Rs.5,000"
+],
+"answer": 1,
+"explain": "The source states that Purchase Protection Cover is available to Cards issued to Salary Package Account Holders (all MasterCard/VISA variants) at Rs.2,00,000/-. This is additional to the variant-wise covers for Gold, Pride, Platinum, Premium and Signature.",
+"why": [
+"Wrong - Rs.50,000 is the Purchase Protection for Platinum and Premium variants.",
+"Correct - Rs.2,00,000 Purchase Protection Cover for Salary Package Account holders across all MasterCard/VISA variants.",
+"Wrong - Rs.1,00,000 is the Signature/World Purchase Protection.",
+"Wrong - Rs.5,000 is the Gold/Pride Purchase Protection."
+],
+"trick": "Salary Package beats even Signature on purchase protection: Rs.2 lakh against Rs.1 lakh.",
+"takeaway": "PURCHASE PROTECTION COVER for SALARY PACKAGE ACCOUNT HOLDERS (ALL MASTERCARD/VISA VARIANTS): Rs.2,00,000 - an ADDITIONAL cover over the variant-wise table (Gold/Pride Rs.5,000, Platinum/Premium Rs.50,000, Signature/World Rs.1,00,000).",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q107",
+"ch": 21,
+"topic": "RuPay insurance (NPCI)",
+"subtopic": "RuPay Platinum",
+"level": 4,
+"type": "eligibility",
+"q": "The NPCI Personal Accident Insurance cover on the SBI RuPay Platinum Debit Card is Rs.2,00,000. What is the eligibility criterion and what does the cover apply to?",
+"options": [
+"Any transaction within 90 days; covers death, disability and hospitalisation",
+"One financial transaction within 30 days; covers death only",
+"One ATM transaction within 45 days; covers purchase protection as well",
+"Minimum one successful Financial or Non-Financial Transaction at any channel, both Intra and Inter Bank, within 45 days prior to the date of accident; cover is for Accidental Death or Permanent Total Disability only"
+],
+"answer": 3,
+"explain": "The source states the NPCI insurance cover on RuPay Debit Cards is for Accidental Death or Permanent Total Disability only. For the SBI RuPay Platinum Debit Card the cover is Rs.2,00,000 with eligibility of a minimum one successful Financial or Non-Financial Transaction at any channel, both Intra and Inter Bank, within 45 days prior to the date of accident. Other SBI RuPay Debit Cards carry a 90 day criterion.",
+"why": [
+"Wrong - the 90 day criterion applies to OTHER SBI RuPay Debit Cards, and hospitalisation is not covered.",
+"Wrong - 30 days is the condition for the RuPay Platinum variant cards described later, and the cover includes Permanent Total Disability.",
+"Wrong - a NON-financial transaction also qualifies, and NPCI cover does not include purchase protection.",
+"Correct - one successful financial OR non-financial transaction at any channel, intra and inter bank, within 45 days; cover for Accidental Death or Permanent Total Disability only."
+],
+"trick": "PLATINUM = premium, so NPCI asks for activity within just 45 days; everyone else gets 90.",
+"takeaway": "NPCI PAI ON SBI RuPAY DEBIT CARDS - ACCIDENTAL DEATH OR PERMANENT TOTAL DISABILITY ONLY. SBI RuPAY PLATINUM: Rs.2,00,000, needs MIN ONE SUCCESSFUL FINANCIAL OR NON-FINANCIAL TRANSACTION at any channel INTRA and INTER BANK WITHIN 45 DAYS prior to date of accident. OTHER SBI RuPAY DEBIT CARDS: WITHIN 90 DAYS.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q108",
+"ch": 21,
+"topic": "RuPay insurance (NPCI)",
+"subtopic": "PMJDY cards",
+"level": 4,
+"type": "numerical",
+"q": "What are the NPCI insurance covers on PMJDY SBI Debit Cards issued till 28-Aug-18 and those issued after 28-Aug-18?",
+"options": [
+"Rs.2,00,000 and Rs.1,00,000 respectively",
+"Rs.1,00,000 and Rs.5,00,000 respectively",
+"Rs.1,00,000 for cards issued till 28-Aug-18 and Rs.2,00,000 for cards issued after 28-Aug-18",
+"Rs.2,00,000 for both"
+],
+"answer": 2,
+"explain": "The source states for Other SBI RuPay Debit Cards: PMJDY SBI Debit Cards issued till 28-Aug-18: Rs.1,00,000/-; PMJDY SBI Debit Cards issued after 28-Aug-18: Rs.2,00,000/-, with eligibility of a minimum one successful Financial or Non-Financial Transaction at any channel both Intra and Inter Bank within 90 days prior to the date of accident.",
+"why": [
+"Wrong - the figures are reversed; the newer cards carry the higher cover.",
+"Wrong - Rs.5,00,000 does not appear for PMJDY cards.",
+"Correct - Rs.1,00,000 till 28-Aug-18 and Rs.2,00,000 after 28-Aug-18.",
+"Wrong - the covers differ by issue date."
+],
+"trick": "The cut-off 28-AUG-18 DOUBLES the cover: 1 lakh before, 2 lakh after.",
+"takeaway": "PMJDY SBI DEBIT CARDS (NPCI cover): ISSUED TILL 28-AUG-18 Rs.1,00,000; ISSUED AFTER 28-AUG-18 Rs.2,00,000. ELIGIBILITY for other SBI RuPay cards: MIN ONE SUCCESSFUL FINANCIAL OR NON-FINANCIAL TRANSACTION at any channel, INTRA and INTER BANK, WITHIN 90 DAYS prior to date of accident.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q109",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Validity",
+"level": 3,
+"type": "match",
+"q": "Match the validity of the SBI eZ-pay Card, SBI Achiever Card, SBI Gift Card and SBI Imprest Card.",
+"options": [
+"10 years, 10 years, 3 years and 10 years respectively",
+"5 years, 5 years, 3 years and 5 years respectively",
+"10 years, 3 years, 10 years and 3 years respectively",
+"3 years for all four"
+],
+"answer": 0,
+"explain": "The source table gives Validity: SBI eZ-pay Card 10 Years, SBI Achiever Card 10 Years, SBI Gift Card 3 Years, SBI Imprest Card 10 Years.",
+"why": [
+"Correct - 10, 10, 3 and 10 years respectively; only the Gift Card is 3 years.",
+"Wrong - 5 years is the debit card validity, not these prepaid cards.",
+"Wrong - only the Gift Card is 3 years; Achiever and Imprest are 10 years.",
+"Wrong - three of the four run for 10 years."
+],
+"trick": "Only the GIFT is short-lived (3 years) - gifts are meant to be spent; the rest last 10 years.",
+"takeaway": "PREPAID VALIDITY: eZ-PAY 10 YEARS, ACHIEVER 10 YEARS, GIFT CARD 3 YEARS, IMPREST 10 YEARS. VIRTUAL GIFT CARD also 3 YEARS. GREEN REMIT CARD 10 YEARS.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The maximum loaded amount on the SBI Gift Card is:",
+"options": [
+"Rs.10,000",
+"Rs.2 Lac",
+"Rs.50,000",
+"Rs.1 Lac"
+],
+"answer": 0,
+"explain": "The prepaid table gives the Gift Card maximum loaded amount as Rs.10,000, against Rs.2 Lac for the eZ-pay, Achiever and Imprest cards."
+}
+},
+{
+"id": "c21-q110",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Issue and load amounts",
+"level": 4,
+"type": "numerical",
+"q": "What is the minimum amount of issue and the maximum loaded amount for the SBI Gift Card, as against the eZ-pay, Achiever and Imprest cards?",
+"options": [
+"Gift Card Rs.100 and Rs.2 Lac; others Rs.500 and Rs.10,000",
+"Gift Card minimum Rs.500 (thereafter in multiples of Rs.1) with maximum Rs.10,000 and not re-loadable; the other three are minimum Rs.100 (thereafter in multiples of Rs.1) with maximum Rs.2 Lac",
+"All four are minimum Rs.100 with maximum Rs.2 Lac",
+"Gift Card Rs.500 and Rs.2 Lac; others Rs.100 and Rs.10,000"
+],
+"answer": 1,
+"explain": "The source table gives Minimum Amount of Issue: eZ-pay Rs.100 (after that in multiple of Rs.1), Achiever Rs.100 (multiples of Rs.1), Gift Card Rs.500 (multiples of Rs.1), Imprest Rs.100 (multiples of Rs.1). Maximum Loaded amount: eZ-pay Rs.2 Lac, Achiever Rs.2 Lac, Gift Card Rs.10,000, Imprest Rs.2 Lac. The Gift Card is also shown as 'Not re-loadable'.",
+"why": [
+"Wrong - the figures are reversed between the Gift Card and the others.",
+"Correct - Gift Card min Rs.500, max Rs.10,000 and not re-loadable; eZ-pay, Achiever and Imprest min Rs.100, max Rs.2 Lac.",
+"Wrong - the Gift Card starts at Rs.500 and caps at Rs.10,000.",
+"Wrong - the maximums are swapped."
+],
+"trick": "The GIFT is the odd one out everywhere: Rs.500 min, Rs.10,000 max, 3 years, NOT re-loadable.",
+"takeaway": "PREPAID: eZ-PAY / ACHIEVER / IMPREST - MIN ISSUE Rs.100 (thereafter MULTIPLES OF Rs.1), MAX LOADED Rs.2 LAC, RELOAD FEE Rs.10+GST. GIFT CARD - MIN ISSUE Rs.500 (multiples of Rs.1), MAX LOADED Rs.10,000, NOT RE-LOADABLE, issuance DEFAULT MAG-STRIPE Rs.100+GST.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q111",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Cash withdrawal",
+"level": 4,
+"type": "difference",
+"q": "Which prepaid cards permit cash withdrawal, and at what limits?",
+"options": [
+"All four cards, at Rs.2,000 per transaction through PoS and Rs.40,000 through ATM",
+"Only the Achiever and Gift Cards, at Rs.2,000 through PoS",
+"Only the eZ-pay Card, at Rs.40,000 through ATM",
+"Only the eZ-pay and Imprest Cards - Rs.2,000 per transaction through PoS with a monthly limit of Rs.10,000, and Rs.40,000 through ATM; cash withdrawal is NOT allowed on the Achiever and Gift Cards"
+],
+"answer": 3,
+"explain": "The source table shows Cash Withdrawal through PoS of Rs.2000 per transaction with a Monthly Limit of Rs.10000 for the eZ-pay and Imprest cards and 'Cash Withdrawal Not Allowed' for the Achiever and Gift cards; Cash withdrawal through ATM is Rs.40000 for eZ-pay and Imprest and Not Allowed for Achiever and Gift.",
+"why": [
+"Wrong - the Achiever and Gift cards do not permit cash withdrawal at all.",
+"Wrong - it is precisely the Achiever and Gift cards on which cash withdrawal is NOT allowed.",
+"Wrong - the Imprest Card also permits ATM withdrawal of Rs.40,000.",
+"Correct - eZ-pay and Imprest only: PoS Rs.2,000 per transaction with monthly Rs.10,000 and ATM Rs.40,000; Achiever and Gift - cash withdrawal not allowed."
+],
+"trick": "eZ-pay and Imprest are twins on every row; Achiever and Gift are cashless.",
+"takeaway": "CASH WITHDRAWAL: eZ-PAY and IMPREST - PoS Rs.2,000 PER TRANSACTION with MONTHLY LIMIT Rs.10,000, ATM Rs.40,000, other-bank ATM withdrawal fee Rs.20+GST. ACHIEVER and GIFT CARD - CASH WITHDRAWAL NOT ALLOWED.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q112",
+"ch": 21,
+"topic": "Prepaid cards",
+"subtopic": "Fees and charges",
+"level": 4,
+"type": "numerical",
+"q": "For the SBI eZ-pay and Achiever Cards, what are the issuance/replacement fee, reload fee and enquiry at other bank ATM fee?",
+"options": [
+"Rs.150+GST, Rs.10+GST and Rs.9+GST respectively",
+"Rs.100+GST, Rs.20+GST and Rs.10+GST respectively",
+"Rs.200+GST, Rs.15+GST and Rs.5+GST respectively",
+"Rs.150+GST, Rs.20+GST and Rs.20+GST respectively"
+],
+"answer": 0,
+"explain": "The source table gives Issuance and Replacement fee Rs.150+GST for the eZ-pay and Achiever cards (Gift Card: Default Mag-Stripe Rs.100+GST), Reload Fee Rs.10+GST, Cash withdrawal from other bank ATM fee Rs.20+GST (NA for Achiever and Gift) and Enquiry at other Bank ATM fee Rs.9+GST.",
+"why": [
+"Correct - issuance/replacement Rs.150+GST, reload Rs.10+GST and other-bank ATM enquiry Rs.9+GST.",
+"Wrong - Rs.100+GST is the Gift Card default mag-stripe issuance fee and Rs.20+GST is the other-bank ATM withdrawal fee.",
+"Wrong - these figures do not appear in the table.",
+"Wrong - reload is Rs.10+GST and enquiry Rs.9+GST."
+],
+"trick": "150 to issue, 10 to reload, 20 to withdraw elsewhere, 9 just to ask - descending as the service gets smaller.",
+"takeaway": "PREPAID CHARGES (eZ-pay / Achiever / Imprest): ISSUANCE AND REPLACEMENT Rs.150+GST (GIFT CARD default Mag-Stripe Rs.100+GST), RELOAD Rs.10+GST (GIFT CARD NOT RE-LOADABLE), CASH WITHDRAWAL FROM OTHER BANK ATM Rs.20+GST, ENQUIRY AT OTHER BANK ATM Rs.9+GST.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q113",
+"ch": 21,
+"topic": "Metro / NCMC cards",
+"subtopic": "Balance and top-up",
+"level": 3,
+"type": "direct",
+"q": "For the Singara Chennai, GoSmart Kanpur Metro, MMRDA Mumbai1, NMRC City1 and Nagpur Metro Maha Network cards, what are the maximum total balance limit and the minimum top-up amount?",
+"options": [
+"Rs.1,000 and Rs.50 for all five cards",
+"Rs.2,000 maximum total balance and Rs.100 minimum top-up for all five cards",
+"Rs.2,000 and Rs.100 only for the Chennai and Mumbai cards",
+"Rs.10,000 and Rs.500 for all five cards"
+],
+"answer": 1,
+"explain": "The metro card table shows the same figures across all five cards: Maximum Total Balance Limit Rs.2,000 and Minimum Top-up Amount Rs.100.",
+"why": [
+"Wrong - these figures do not appear in the table.",
+"Correct - Maximum Total Balance Limit Rs.2,000 and Minimum Top-up Amount Rs.100, uniform across all five metro cards.",
+"Wrong - the Rs.2,000 / Rs.100 figures apply to all five, not just two.",
+"Wrong - Rs.10,000 is the Gift Card maximum, not a metro card balance limit."
+],
+"trick": "Every metro card carries the same purse: Rs.2,000 maximum, Rs.100 minimum top-up.",
+"takeaway": "METRO/NCMC CARDS (SINGARA CHENNAI, GOSMART KANPUR, MMRDA MUMBAI1, NMRC CITY1, NAGPUR METRO MAHA NETWORK): MAXIMUM TOTAL BALANCE LIMIT Rs.2,000 and MINIMUM TOP-UP Rs.100 for all five.",
+"src": "pp. 326-345",
+"retest": {
+"q": "Which metro card carries a card replacement charge of Rs.150 instead of Rs.100?",
+"options": [
+"Singara Chennai Card",
+"GoSmart Kanpur Metro Card",
+"MMRDA Mumbai1 Card",
+"Nagpur Metro Maha Network Card"
+],
+"answer": 3,
+"explain": "The Nagpur Metro Maha Network Card alone carries a card issuance fee of Rs.150 and card replacement charges of Rs.150; the other four cards carry Rs.100 replacement charges."
+}
+},
+{
+"id": "c21-q114",
+"ch": 21,
+"topic": "Metro / NCMC cards",
+"subtopic": "Issuance fee and AMC",
+"level": 4,
+"type": "match",
+"q": "Which metro cards carry a NIL card issuance fee and NIL annual maintenance charges?",
+"options": [
+"GoSmart Kanpur Metro and NMRC City1",
+"All five metro cards",
+"Singara Chennai Card and MMRDA Mumbai1 Card",
+"Only the Nagpur Metro Maha Network Card"
+],
+"answer": 2,
+"explain": "The table gives Card Issuance Fee: Singara Chennai NIL, GoSmart Kanpur Rs.100, MMRDA Mumbai1 NIL, NMRC City1 Rs.100, Nagpur Metro Maha Network Rs.150. Annual Maintenance Charges: Singara Chennai NIL, GoSmart Rs.25, Mumbai1 NIL, NMRC City1 Rs.25, Nagpur Rs.75.",
+"why": [
+"Wrong - GoSmart and NMRC City1 each carry Rs.100 issuance and Rs.25 AMC.",
+"Wrong - three of the five carry charges.",
+"Correct - Singara Chennai and MMRDA Mumbai1 carry NIL issuance fee and NIL AMC.",
+"Wrong - Nagpur carries the highest charges, Rs.150 issuance and Rs.75 AMC."
+],
+"trick": "Chennai and Mumbai ride free (NIL/NIL); Kanpur and Noida pay 100/25; Nagpur pays the most, 150/75.",
+"takeaway": "METRO CARD ISSUANCE FEE / AMC: SINGARA CHENNAI NIL/NIL; GOSMART KANPUR Rs.100/Rs.25; MMRDA MUMBAI1 NIL/NIL; NMRC CITY1 Rs.100/Rs.25; NAGPUR METRO MAHA NETWORK Rs.150/Rs.75. CARD REPLACEMENT Rs.100 for the first four, Rs.150 for NAGPUR.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q115",
+"ch": 21,
+"topic": "Metro / NCMC cards",
+"subtopic": "Reload and top-up fee",
+"level": 5,
+"type": "numerical",
+"q": "What is the reload and top-up fee for the GoSmart Kanpur Metro Card as against the NMRC City1 and Nagpur Metro Maha Network cards?",
+"options": [
+"GoSmart 8% or Rs.12 whichever is less; NMRC City1 and Nagpur 1.8% or Rs.12 whichever is less; Singara Chennai and Mumbai1 NIL",
+"GoSmart 1.8% or Rs.12; NMRC City1 and Nagpur 8% or Rs.12",
+"All five charge 1.8% or Rs.12 whichever is less",
+"All five charge NIL reload and top-up fee"
+],
+"answer": 0,
+"explain": "The table gives Reload and top-up fee: Singara Chennai NIl, GoSmart Kanpur 8% or Rs.12 (whichever is less), MMRDA Mumbai1 NIL, NMRC City1 1.8% or Rs.12 (whichever is less), Nagpur Metro Maha Network 1.8% or Rs.12 (whichever is less).",
+"why": [
+"Correct - GoSmart 8% or Rs.12 whichever is less; NMRC City1 and Nagpur 1.8% or Rs.12 whichever is less; Chennai and Mumbai1 NIL.",
+"Wrong - the percentages are swapped.",
+"Wrong - GoSmart is 8% and two cards are NIL.",
+"Wrong - three cards do levy a reload fee."
+],
+"trick": "GoSmart is the odd 8%; Noida and Nagpur sit at 1.8%; Chennai and Mumbai are free. The Rs.12 cap applies to all three charged cards.",
+"takeaway": "METRO CARD RELOAD/TOP-UP FEE: SINGARA CHENNAI NIL; GOSMART KANPUR 8% OR Rs.12 WHICHEVER IS LESS; MMRDA MUMBAI1 NIL; NMRC CITY1 1.8% OR Rs.12 WHICHEVER IS LESS; NAGPUR METRO MAHA NETWORK 1.8% OR Rs.12 WHICHEVER IS LESS.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q116",
+"ch": 21,
+"topic": "Green Remit Card",
+"subtopic": "Features and charges",
+"level": 3,
+"type": "conceptual",
+"q": "Which statement about the SBI Green Remit Card (GRC) is correct?",
+"options": [
+"It is a chip based card with PIN, used for withdrawal of cash from any bank account",
+"It is a simple Magstripe based card WITHOUT PIN, used for deposit of cash (INR) to a designated beneficiary's SBI account, with a card issuance charge of Rs.20 and validity of 10 years",
+"It is a prepaid foreign currency card valid worldwide except India, Nepal and Bhutan",
+"It is issued free of charge with a validity of 5 years and can be mapped to any bank's account"
+],
+"answer": 1,
+"explain": "The source states: SBI Green Remit Card is a simple Magstripe based card without PIN. It can be used for deposit of Cash (INR) to the designated beneficiary's SBI account. The card would be mapped to a particular beneficiary account (which has to be an SBI account). Card Issuance Charge Rs.20/-. The validity of the GRC card is 10 Years.",
+"why": [
+"Wrong - GRC is Magstripe WITHOUT PIN and is for DEPOSIT of cash, not withdrawal.",
+"Correct - Magstripe without PIN, for depositing INR cash to a designated beneficiary's SBI account, issuance charge Rs.20, validity 10 years.",
+"Wrong - that describes the State Bank Foreign Travel Card.",
+"Wrong - the issuance charge is Rs.20, validity is 10 years, and the beneficiary account must be an SBI account."
+],
+"trick": "GREEN = money going IN (deposit), no PIN, Rs.20 to issue, 10 years - and strictly to an SBI beneficiary account.",
+"takeaway": "GREEN REMIT CARD (GRC): simple MAGSTRIPE card WITHOUT PIN for DEPOSIT OF CASH (INR) to a DESIGNATED BENEFICIARY'S SBI ACCOUNT (mapped to that account, which must be an SBI account). CARD ISSUANCE CHARGE Rs.20. VALIDITY 10 YEARS.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q117",
+"ch": 21,
+"topic": "Green Remit Card",
+"subtopic": "Deposit limits",
+"level": 4,
+"type": "numerical",
+"q": "What are the per transaction, per day and per month deposit limits for the Green Remit Card?",
+"options": [
+"Rs.49,999, Rs.1,00,000 and Rs.2,00,000",
+"Rs.20,000, Rs.40,000 and Rs.1,00,000",
+"Rs.25,000, Rs.25,000 and Rs.49,999",
+"Rs.25,000 per transaction, Rs.49,999 per day and Rs.1,00,000 per month"
+],
+"answer": 3,
+"explain": "The source table gives GRC Deposit Limits: Per Transaction Limit Rs.25,000, Per Day Limit Rs.49,999 and Per Month Limit Rs.1,00,000. The CDM section echoes this with 'Deposit limit GRC linked accounts = 25000/- (monthly 100000/-)'.",
+"why": [
+"Wrong - Rs.49,999 is the PER DAY limit, not the per transaction limit.",
+"Wrong - these figures belong to the YONO Cash channels, not GRC.",
+"Wrong - the per day limit is Rs.49,999 and the per month limit is Rs.1,00,000.",
+"Correct - per transaction Rs.25,000, per day Rs.49,999 and per month Rs.1,00,000."
+],
+"trick": "25,000 a shot - 49,999 a day (one rupee under 50,000, the PAN threshold) - 1,00,000 a month.",
+"takeaway": "GRC DEPOSIT LIMITS: PER TRANSACTION Rs.25,000; PER DAY Rs.49,999; PER MONTH Rs.1,00,000. At CDM, GRC LINKED ACCOUNTS deposit limit Rs.25,000 (MONTHLY Rs.1,00,000).",
+"src": "pp. 326-345",
+"retest": {
+"q": "At a CDM/ADWM, the per transaction deposit limit for cardless or debit card deposits into a third party account is:",
+"options": [
+"Rs.25,000",
+"Rs.49,000",
+"Rs.49,900",
+"Rs.1,00,000"
+],
+"answer": 1,
+"explain": "The source gives the deposit limit per transaction in Cardless/Debit Card (third party account) as Rs.49,000, distinct from the Rs.49,900 allowed into Loan, PPF and RD accounts and the Rs.1 Lakh maximum deposit per transaction."
+}
+},
+{
+"id": "c21-q118",
+"ch": 21,
+"topic": "Virtual Debit Card",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "For the SBI Virtual Debit Card (VDC), what are the daily cash limit at ATMs, the contactless limit for tokenised payment and the daily e-commerce purchase limit?",
+"options": [
+"Rs.40,000; Rs.5,000 per transaction; Rs.75,000",
+"Rs.1,00,000; Rs.5,000 per transaction; Rs.5,00,000",
+"ATM cash limit Nil; contactless minimum Nil and maximum Rs.5,000 per transaction with a per day limit of Rs.15,000; daily e-com purchase limit Rs.50,000",
+"Nil; Rs.2,000 per transaction; Rs.25,000"
+],
+"answer": 2,
+"explain": "The source table gives the Virtual Debit Card: Type of Card Global at RuPay/VISA/Master Card; Daily Cash Limit at ATMs Nil; Contactless Limit for Tokenised Payment Minimum Nil, Maximum Rs.5,000 per transaction, Per Day Limit Rs.15,000; Daily Purchase Limit e-com Rs.50,000; Validity 5 years; Issuance fee / Annual maintenance Charges Nil.",
+"why": [
+"Wrong - Rs.40,000 and Rs.75,000 are the Braille Debit Card limits.",
+"Wrong - those are the RuPay Platinum variant limits.",
+"Correct - ATM cash Nil, contactless maximum Rs.5,000 per transaction and Rs.15,000 per day, daily e-com purchase Rs.50,000.",
+"Wrong - the contactless limit is Rs.5,000 per transaction and the e-com limit Rs.50,000."
+],
+"trick": "A VIRTUAL card gives NO cash (ATM limit Nil); it taps at 5,000 / 15,000 and shops at 50,000.",
+"takeaway": "SBI VIRTUAL DEBIT CARD (VDC): GLOBAL at RuPAY/VISA/MASTER; ISSUANCE CRITERIA - NORMAL SAVING BANK ACCOUNT (NON-FI) SEGMENT; DAILY CASH LIMIT AT ATMs NIL; CONTACTLESS TOKENISED PAYMENT MIN NIL, MAX Rs.5,000 PER TRANSACTION, PER DAY Rs.15,000; DAILY e-COM PURCHASE Rs.50,000; VALIDITY 5 YEARS; ISSUANCE FEE / AMC NIL.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q119",
+"ch": 21,
+"topic": "Virtual Debit Card",
+"subtopic": "Blocking and reissue",
+"level": 3,
+"type": "direct",
+"q": "After what cooling period can a customer permanently block the Virtual Debit Card, and how often can a new VDC be requested?",
+"options": [
+"After a cooling period of 15 days, and a new VDC can be requested twice per year",
+"After a cooling period of 30 days, and a new VDC can be requested once per year",
+"Immediately, with unlimited reissues",
+"After a cooling period of 45 days, and a new VDC can be requested four times per year"
+],
+"answer": 0,
+"explain": "The source states: Customer can permanently block VDC after cooling period of 15 days and request twice per year for new VDC. The VDC is issued on a Normal Saving Bank account (Non-FI) segment with Nil issuance fee and AMC.",
+"why": [
+"Correct - cooling period of 15 days to permanently block, and a new VDC twice per year.",
+"Wrong - the cooling period is 15 days and two new cards are allowed in a year.",
+"Wrong - a 15 day cooling period applies.",
+"Wrong - neither figure matches the source."
+],
+"trick": "15 days to cool, 2 cards a year.",
+"takeaway": "VIRTUAL DEBIT CARD: customer can PERMANENTLY BLOCK after a COOLING PERIOD OF 15 DAYS and REQUEST TWICE PER YEAR for a new VDC. Issued on a NORMAL SAVING BANK (NON-FI) ACCOUNT, with NIL issuance fee and AMC.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q120",
+"ch": 21,
+"topic": "Exclusive feature bundle",
+"subtopic": "Partner offers",
+"level": 4,
+"type": "match",
+"q": "In the Exclusive Feature Bundle for SBI Customers, which offer and frequency is correctly matched?",
+"options": [
+"Tattva Spa - Rs.500 off, 4 vouchers once per quarter",
+"Yatra - 15% discount on Domestic/International Flight & Hotel Bookings up to INR 3000, with 12 vouchers (once per month)",
+"Zoom Car - 25% off with no minimum duration",
+"Lounge Access - 4 visits per quarter at all domestic lounges"
+],
+"answer": 1,
+"explain": "The feature bundle table gives Yatra: 15% Discount on Domestic/International Flight & Hotel Bookings up to INR 3000, frequency 12 Vouchers (Once per month). Tattva Spa gives Rs.1000 off on 60/90 minute sessions with 2 vouchers (once in 6 months); Zoom Car gives 15% off up to Rs.1000 for new users with a minimum duration of 48 hrs and 10% off up to Rs.500 with no minimum duration, multiple times; Lounge Access is complimentary access to select Domestic Lounges in India at 2 visits per quarter.",
+"why": [
+"Wrong - Tattva Spa is Rs.1000 off on 60/90 min sessions, 2 vouchers once in 6 months.",
+"Correct - Yatra 15% up to INR 3000 with 12 vouchers, once per month.",
+"Wrong - Zoom Car is 15% off up to Rs.1000 for new users (min 48 hrs) and 10% off up to Rs.500 with no minimum duration.",
+"Wrong - lounge access is 2 visits per quarter at SELECT domestic lounges in India."
+],
+"trick": "Yatra = travel every month (12 vouchers); Tattva Spa = pamper twice a year; lounge = 2 visits a quarter.",
+"takeaway": "EXCLUSIVE FEATURE BUNDLE: OTT PLAY 12 MONTHS FREE (SonyLiv + Zee5 + Lionsgate + Fancode + DistroTV), 4 vouchers of 3-month membership; MEDIBUDDY Smart Health Checkup ONCE; CUREFIT 1 MONTH free ONCE; SWIGGY ONE LITE 12 months, 4 vouchers; BOOKMYSHOW buy 1 get Rs.200 off on second ticket, 4 vouchers (once per quarter); TATTVA SPA Rs.1000 off on 60/90 min, 2 vouchers (once in 6 months); YATRA 15% up to INR 3000, 12 vouchers (once per month); ZOOM CAR 15% up to Rs.1000 (new user, min 48 hrs) / 10% up to Rs.500 (no min duration), multiple times; LOUNGE ACCESS 2 VISITS PER QUARTER. PAI NON-AIR Rs.10,00,000 / AIR Rs.20,00,000, PURCHASE PROTECTION Rs.1,00,000, FAMILY TRANSPORTATION Rs.50,000, CHECKED-IN BAGGAGE Rs.25,000.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q121",
+"ch": 21,
+"topic": "RuPay Platinum (women)",
+"subtopic": "Fees and eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "For the RuPay Platinum debit card issued to women account holders (except FI account holders), what are the issuance fee and AMC?",
+"options": [
+"Issuance Rs.399 + GST and AMC Rs.349 + GST",
+"Issuance Rs.800 + GST and AMC Rs.800 + GST",
+"Issuance Rs.499 + GST and AMC Rs.399 + GST, recovered at the start of the second year",
+"Issuance Nil and AMC Rs.425"
+],
+"answer": 2,
+"explain": "The source table for the card whose eligibility is 'Women account holders except FI Account holders' gives Variant RuPay Platinum, Card Validity 5 years, Issuance fee Rs.499/- + GST and AMC Charges Rs.399/- + GST (recovered at the start of second year), Card Type EMV Chip and PIN + Contactless, International.",
+"why": [
+"Wrong - Rs.399/Rs.349 + GST applies to the RuPay Platinum card for all account holders including women except FI customers.",
+"Wrong - Rs.800 + GST is the VISA Infinite plastic card issuance fee and AMC.",
+"Correct - issuance Rs.499 + GST and AMC Rs.399 + GST, recovered at the start of the second year.",
+"Wrong - Nil issuance with AMC Rs.425 applies to the HUF Business Debit Cards."
+],
+"trick": "Women's variant costs Rs.100 more on both lines: 499/399 against 399/349.",
+"takeaway": "RuPAY PLATINUM for WOMEN ACCOUNT HOLDERS (EXCEPT FI): ISSUANCE Rs.499 + GST, AMC Rs.399 + GST recovered at the START OF THE SECOND YEAR, VALIDITY 5 YEARS, EMV CHIP AND PIN + CONTACTLESS, INTERNATIONAL. The RuPay Platinum for ALL ACCOUNT HOLDERS INCLUDING WOMEN EXCEPT FI CUSTOMERS: ISSUANCE Rs.399 + GST, AMC Rs.349 + GST.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The AMC on the RuPay Platinum card for women account holders is recovered:",
+"options": [
+"At the time of issuance",
+"At the start of the second year",
+"At the end of five years",
+"Monthly"
+],
+"answer": 1,
+"explain": "The source states the AMC of Rs.399 + GST is recovered at the start of the second year - the same timing as the Rs.349 + GST AMC on the all-holders RuPay Platinum card."
+}
+},
+{
+"id": "c21-q122",
+"ch": 21,
+"topic": "RuPay Platinum (women)",
+"subtopic": "Additional features",
+"level": 4,
+"type": "direct",
+"q": "Which set of additional features belongs to the RuPay Platinum card for women account holders?",
+"options": [
+"Domestic Lounge Access one visit per year, Flipkart voucher INR 250 once per quarter, a Women's Health Package including Pap Smear once per year, and Nykaa, Ixigo and Giva coupons of INR 500 each once per year",
+"Amazon Prime 12 months subscription and Swiggy One three month membership, with lounge access every quarter",
+"2 complimentary lounge visits per quarter and reward points under the EWLP Debit Card Trigger construct",
+"OTT Play 12 months free and Tattva Spa Rs.1000 off on 60/90 minute sessions"
+],
+"answer": 0,
+"explain": "The women's RuPay Platinum feature list gives: Domestic Lounge Access - one visit per year; Flipkart voucher INR 250 once per quarter; Annual Ganna Subscription once per year; Health checkup - Women's Health Package including Pap Smear one time per year; Book My Show INR 250 off on booking 2 tickets, one voucher per year; Nykaa coupon worth INR 500 once per year; Ixigo coupon worth INR 500 once per year; Zee 5 annual subscription once per year; Giva coupon worth INR 500 once per year; Domestic Concierge - personal 24*7 assistance; exclusive merchant offers; Personal Accidental Insurance cover up to INR 10 lac.",
+"why": [
+"Correct - lounge one visit per year, Flipkart INR 250 per quarter, Women's Health Package with Pap Smear once a year, and Nykaa/Ixigo/Giva INR 500 coupons once per year.",
+"Wrong - Amazon Prime, Swiggy One and quarterly lounge access belong to the all-holders RuPay Platinum card.",
+"Wrong - 2 lounge visits per quarter and EWLP reward points relate to the VISA Infinite Debit Card.",
+"Wrong - OTT Play and Tattva Spa belong to the Exclusive Feature Bundle."
+],
+"trick": "The women's card is the one with the Pap Smear health package, Nykaa and Giva - and only ONE lounge visit a year.",
+"takeaway": "RuPAY PLATINUM (WOMEN) FEATURES: DOMESTIC LOUNGE ACCESS 1 VISIT PER YEAR; FLIPKART VOUCHER INR 250 ONCE PER QUARTER; ANNUAL GANNA SUBSCRIPTION once per year; WOMEN'S HEALTH PACKAGE INCLUDING PAP SMEAR one time per year; BOOK MY SHOW INR 250 off on 2 tickets, 1 voucher per year; NYKAA INR 500, IXIGO INR 500, GIVA INR 500 and ZEE 5 annual subscription - each once per year; DOMESTIC CONCIERGE 24*7; PAI UP TO INR 10 LAC.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q123",
+"ch": 21,
+"topic": "RuPay Platinum (all holders)",
+"subtopic": "Fees and insurance",
+"level": 4,
+"type": "numerical",
+"q": "For the RuPay Platinum card available to all account holders including women except FI Customers, what are the issuance fee, AMC and the Air Accidental Insurance cover?",
+"options": [
+"Rs.499 + GST, Rs.399 + GST and Rs.20 lakh",
+"Issuance Rs.399 + GST, AMC Rs.349 + GST (recovered at the start of the second year), and Air Accidental Insurance cover up to Rs.50 lakh",
+"Rs.800 + GST, Rs.800 + GST and Rs.10 lakh",
+"Nil, Rs.425 and Rs.4 lakh"
+],
+"answer": 1,
+"explain": "The source table for the card whose eligibility is 'All account holders including women except FI Customers' gives Issuance fee Rs.399/- + GST, AMC Charges Rs.349/- + GST (recovered at the start of second year), with Additional Features of Personal Accidental Insurance cover up to Rs.10 lakh, Air Accidental Insurance cover up to Rs.50 lakh and Purchase Protection cover up to Rs.2 Lakh.",
+"why": [
+"Wrong - Rs.499/Rs.399 + GST is the women-only variant, and Rs.20 lakh is the feature bundle air cover.",
+"Correct - issuance Rs.399 + GST, AMC Rs.349 + GST at the start of the second year, and Air Accidental Insurance up to Rs.50 lakh.",
+"Wrong - Rs.800 + GST is the VISA Infinite plastic card.",
+"Wrong - Nil issuance with Rs.425 AMC is the HUF Business Debit Card position."
+],
+"trick": "All-holders RuPay Platinum = 399/349, and it is the one with the big Rs.50 lakh AIR cover plus Rs.2 lakh purchase protection.",
+"takeaway": "RuPAY PLATINUM (ALL ACCOUNT HOLDERS INCLUDING WOMEN EXCEPT FI CUSTOMERS): ISSUANCE Rs.399 + GST, AMC Rs.349 + GST at start of 2nd year, VALIDITY 5 YEARS. INSURANCE: PERSONAL ACCIDENTAL up to Rs.10 LAKH, AIR ACCIDENTAL up to Rs.50 LAKH, PURCHASE PROTECTION up to Rs.2 LAKH. FEATURES: DOMESTIC LOUNGE ACCESS EVERY QUARTER; MAKEMYTRIP FLAT 10% up to INR 1500, no min purchase, once in a quarter; BOOK MY SHOW INR 250 off on min 2 tickets, 1 per quarter; AMAZON PRIME 12 months 1 per year; SWIGGY ONE THREE MONTH MEMBERSHIP 1 per year; DOMESTIC CONCIERGE 24*7.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q124",
+"ch": 21,
+"topic": "RuPay Platinum",
+"subtopic": "Transaction limits",
+"level": 5,
+"type": "match",
+"q": "For the RuPay Platinum debit card variants, what are the daily ATM cash limit, daily PoS limit and the daily/monthly international e-Commerce limits?",
+"options": [
+"Rs.40,000; Rs.75,000; Rs.75,000 per day",
+"Rs.2,00,000; Rs.5,00,000; Rs.1,50,000 per day",
+"Rs.1,00,000; Rs.2,00,000; Rs.1,00,000 per month",
+"Rs.100 minimum and Rs.1,00,000 per day maximum at ATMs; Rs.5,00,000 per day PoS (domestic and international); international e-Com Rs.1,00,000 per day and Rs.1,50,000 per month; contactless Rs.5,000 per transaction"
+],
+"answer": 3,
+"explain": "Both RuPay Platinum tables give: Daily Cash Limit at ATMs Rs.100 (min) and Rs.1,00,000 per day (max); Daily PoS limit (Domestic & International) Rs.5,00,000 per day; Daily e.Com Limit (Domestic) Rs.5,00,000 per day; Daily/Monthly e.Com Limit (International) Rs.1,00,000 per day / Rs.1,50,000 per month; Contactless Limit Rs.5,000 per transaction.",
+"why": [
+"Wrong - Rs.40,000 and Rs.75,000 are the Braille Debit Card limits.",
+"Wrong - Rs.2,00,000 ATM and Rs.5,00,000 PoS with international e-com Rs.1,50,000 per day is the VISA Infinite position.",
+"Wrong - these are not the RuPay Platinum figures.",
+"Correct - ATM Rs.100 min / Rs.1,00,000 per day max, PoS Rs.5,00,000 per day, international e-Com Rs.1,00,000 per day and Rs.1,50,000 per month, contactless Rs.5,000 per transaction."
+],
+"trick": "RuPay Platinum: 1 lakh cash, 5 lakh swipe, but international online only 1 lakh a day and 1.5 lakh a month.",
+"takeaway": "RuPAY PLATINUM LIMITS (both variants): DAILY ATM CASH Rs.100 MIN & Rs.1,00,000 PER DAY MAX; DAILY PoS (DOMESTIC & INTERNATIONAL) Rs.5,00,000 PER DAY; DAILY e.COM (DOMESTIC) Rs.5,00,000 PER DAY; INTERNATIONAL e.COM Rs.1,00,000 PER DAY / Rs.1,50,000 PER MONTH; CONTACTLESS Rs.5,000 PER TRANSACTION. INSURANCE CONDITION: MINIMUM ONE SUCCESSFUL TRANSACTION at any POS using the PHYSICAL RuPAY CARD or an e-commerce transaction using RuPay card details WITHIN 30 DAYS PRIOR TO THE DATE OF ACCIDENT, INCLUDING THE DATE OF ACCIDENT.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q125",
+"ch": 21,
+"topic": "HUF Business Debit Card",
+"subtopic": "Variants and product codes",
+"level": 4,
+"type": "direct",
+"q": "Business Debit Cards have been extended to HUF accounts. In which variants and networks are they issued, and what is the product code for the RuPay Premium HUF card?",
+"options": [
+"Two variants - Pride and Premium - across Mastercard, Visa and RuPay networks, in SB and Current Accounts; RuPay Premium HUF code is RHP",
+"Three variants - Gold, Platinum and Signature - across Visa only; code RGP",
+"Two variants - Khata and Saral - across RuPay only; code RSP",
+"One variant - Premium - across Mastercard only; code MHP"
+],
+"answer": 0,
+"explain": "The source states it has been decided to extend the facility of Business Debit Cards to HUF accounts also in their SB and Current Accounts, and the cards will be issued in two variants (Pride and Premium) across Mastercard, Visa and RuPay networks. The product codes are MHG - MASTERCARD PRIDE HUF_DI, VHG - VISA PRIDE HUF_DI, MHP - MASTERCARD PREMIUM HUF_DI, VHP - VISA PREMIUM HUF_DI and RHP - RUPAY PREMIUM HUF_DI.",
+"why": [
+"Correct - two variants Pride and Premium across Mastercard, Visa and RuPay, in SB and Current Accounts, with RHP for RuPay Premium HUF.",
+"Wrong - Gold, Platinum and Signature are debit card variants, not the HUF business card variants.",
+"Wrong - Khata and Saral are CINB products.",
+"Wrong - there are two variants and three networks; MHP is the Mastercard Premium HUF code."
+],
+"trick": "Codes read network-HUF-variant: M/V/R + H + G(Pride/Gold) or P(Premium/Platinum). RuPay only comes as Premium (RHP).",
+"takeaway": "HUF BUSINESS DEBIT CARDS: extended to HUF accounts in their SB and CURRENT ACCOUNTS, in TWO VARIANTS - PRIDE (Gold) and PREMIUM (Platinum) - across MASTERCARD, VISA and RuPAY networks. PRODUCT CODES: MHG MASTERCARD PRIDE HUF_DI, VHG VISA PRIDE HUF_DI, MHP MASTERCARD PREMIUM HUF_DI, VHP VISA PREMIUM HUF_DI, RHP RUPAY PREMIUM HUF_DI.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q126",
+"ch": 21,
+"topic": "HUF Business Debit Card",
+"subtopic": "Charges and limits",
+"level": 5,
+"type": "numerical",
+"q": "For the HUF Business Debit Cards, what are the issuance charges, AMC, card replacement charges and the daily cash deposit limit?",
+"options": [
+"Rs.150 + GST, Rs.425, Rs.300 and Rs.49,000",
+"Issuance NIL, AMC Rs.425, Card Replacement Rs.300 and Daily Cash Deposit Limit Rs.49,900 for all three variants",
+"NIL, Rs.349, Rs.150 and Rs.25,000",
+"Rs.399 + GST, Rs.349 + GST, Rs.300 and Rs.1,00,000"
+],
+"answer": 1,
+"explain": "The source table gives, uniformly for State Bank Pride (Gold), State Bank Premium (Platinum) and State Bank Premium (RuPay): Issuance Charges NIL, AMC 425/-, Card Replacement Charges 300/- and Daily Cash Deposit Limit 49,900/-. The Daily Cash Withdrawal Limit differs: Pride Rs.1,00,000 and both Premium variants Rs.2,00,000; Daily PoS/E-comm Limit: Pride Rs.2,00,000 and both Premium variants Rs.5,00,000.",
+"why": [
+"Wrong - issuance is NIL and the cash deposit limit is Rs.49,900.",
+"Correct - issuance NIL, AMC Rs.425, replacement Rs.300 and daily cash deposit Rs.49,900 across all three variants.",
+"Wrong - AMC is Rs.425 and replacement Rs.300.",
+"Wrong - Rs.399/Rs.349 + GST belongs to the RuPay Platinum retail card."
+],
+"trick": "Free to issue, 425 a year, 300 to replace, 49,900 a day to deposit - the same across all three HUF variants.",
+"takeaway": "HUF BUSINESS DEBIT CARDS (all three variants): ISSUANCE NIL, AMC Rs.425, CARD REPLACEMENT Rs.300, DAILY CASH DEPOSIT Rs.49,900. DAILY CASH WITHDRAWAL: PRIDE Rs.1,00,000; PREMIUM (Platinum) and PREMIUM (RuPay) Rs.2,00,000. DAILY PoS/E-COMM: PRIDE Rs.2,00,000; both PREMIUM variants Rs.5,00,000.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The daily cash withdrawal limit on the State Bank Pride (Gold) HUF Business Debit Card is:",
+"options": [
+"Rs.49,900",
+"Rs.1,00,000",
+"Rs.2,00,000",
+"Rs.5,00,000"
+],
+"answer": 1,
+"explain": "The table gives Pride a daily cash withdrawal limit of Rs.1,00,000, against Rs.2,00,000 for both Premium variants; Rs.49,900 is the daily cash DEPOSIT limit and Rs.5,00,000 the Premium PoS/e-comm limit."
+}
+},
+{
+"id": "c21-q127",
+"ch": 21,
+"topic": "HUF Business Debit Card",
+"subtopic": "Insurance covers",
+"level": 5,
+"type": "match",
+"q": "For the State Bank Premium (RuPay) HUF Business Debit Card, what are the Personal Accident Insurance covers for non-air and air, and the Purchase Protection Cover?",
+"options": [
+"Rs.2,00,000; Rs.4,00,000; Rs.5,000",
+"Rs.5,00,000; Rs.10,00,000; Rs.50,000",
+"Up to Rs.10,00,000 non-air; up to Rs.50,00,000 air; up to Rs.2,00,000 Purchase Protection",
+"Rs.10,00,000; Rs.20,00,000; Rs.1,00,000"
+],
+"answer": 2,
+"explain": "The HUF table gives State Bank Premium (RuPay): Personal Accident Insurance Cover Non-Air (Death Only) up to 10,00,000/-, Air (Death only) up to 50,00,000/-, Purchase Protection Cover up to 2,00,000/-, Family Transportation & Transportation of Mortal Remains up to 1,00,000/- and Checked in Baggage Loss up to 30,000/-. State Bank Pride carries 2,00,000 / 4,00,000 / 5,000 and State Bank Premium (Platinum) carries 5,00,000 / 10,00,000 / 50,000.",
+"why": [
+"Wrong - those are the State Bank Pride (Gold) figures.",
+"Wrong - those are the State Bank Premium (Platinum) figures.",
+"Correct - RuPay Premium carries up to Rs.10,00,000 non-air, up to Rs.50,00,000 air and up to Rs.2,00,000 Purchase Protection.",
+"Wrong - Rs.20,00,000 air cover belongs to the Visa Signature / Mastercard World retail debit card."
+],
+"trick": "RuPay Premium HUF flies highest: Rs.50 lakh air cover, the biggest figure in the chapter's card tables.",
+"takeaway": "HUF CARDS - PAI NON-AIR / AIR / PURCHASE PROTECTION: PRIDE (Gold) Rs.2,00,000 / Rs.4,00,000 / Rs.5,000; PREMIUM (Platinum) Rs.5,00,000 / Rs.10,00,000 / Rs.50,000; PREMIUM (RuPay) UP TO Rs.10,00,000 / UP TO Rs.50,00,000 / UP TO Rs.2,00,000. FAMILY TRANSPORTATION Rs.50,000 / Rs.50,000 / UP TO Rs.1,00,000. CHECKED IN BAGGAGE LOSS Rs.25,000 / Rs.25,000 / UP TO Rs.30,000.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q128",
+"ch": 21,
+"topic": "SBI Rewards",
+"subtopic": "Debit card trigger construct",
+"level": 4,
+"type": "numerical",
+"q": "Under the Enterprise Wide Loyalty Programme Debit Card Trigger Construct, how many reward points accrue per spend, and what are the activation bonus points?",
+"options": [
+"1 point for every Rs.100 spent; activation bonus 100, 200 and 300",
+"5 points for every Rs.500 spent; activation bonus 25, 50 and 75",
+"2 points for every Rs.100 spent; no activation bonus",
+"2 points for every Rs.200 spent on Point of Sale/e-Commerce; activation bonus on using the card 3 times within two months of card issuance with a minimum transaction of Rs.2,000 each - 1st use 50, 2nd use 100, 3rd use 150"
+],
+"answer": 3,
+"explain": "The source states: 2 points for every Rs.200/- spent on Point of Sale/e-Commerce. Activation Bonus points on usage of card 3 times within two month of card issuance with minimum transaction of Rs 2,000/- each: 1st Use - 50, 2nd Use - 100, 3rd Use - 150. Also, 1,000 Bonus Reward Points on PoS and E-comm spends of Rs.1 lakh or more in a month (spends on MCC-6540 excluded).",
+"why": [
+"Wrong - the accrual is 2 points per Rs.200 and the bonus points are 50/100/150.",
+"Wrong - these figures do not appear in the source.",
+"Wrong - the accrual is per Rs.200, and an activation bonus does exist.",
+"Correct - 2 points per Rs.200 on PoS/e-Commerce, with activation bonus 50, 100 and 150 for the first three uses within two months at a minimum of Rs.2,000 each."
+],
+"trick": "50 -> 100 -> 150 for uses 1, 2 and 3; and 1,000 bonus points for crossing Rs.1 lakh in a month.",
+"takeaway": "SBI REWARDS (EWLP DEBIT CARD TRIGGER CONSTRUCT): 2 POINTS FOR EVERY Rs.200 SPENT on PoS/E-COMMERCE. ACTIVATION BONUS on using the card 3 TIMES WITHIN TWO MONTHS of issuance with MINIMUM TRANSACTION Rs.2,000 EACH: 1ST USE 50, 2ND USE 100, 3RD USE 150. 1,000 BONUS REWARD POINTS on PoS and E-COMM SPENDS OF Rs.1 LAKH OR MORE IN A MONTH (SPENDS ON MCC-6540 EXCLUDED).",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q129",
+"ch": 21,
+"topic": "Braille Debit Card",
+"subtopic": "Codes, limits and charges",
+"level": 4,
+"type": "direct",
+"q": "What are the product codes of the Braille Debit Card without and with photograph, and its daily ATM cash and PoS/e-Com limits?",
+"options": [
+"RBI and RBD; ATM Rs.1,00,000 per day; PoS Rs.5,00,000 per day",
+"VIP and VIM; ATM Rs.2,00,000 per day; PoS Rs.5,00,000 per day",
+"RBD (without photograph) and RBI (with photograph); ATM Rs.100 minimum and Rs.40,000 per day maximum; PoS and e-Com Rs.75,000 per day, with Nil issuance fee and AMC waived",
+"MHG and VHG; ATM Rs.40,000 per day; PoS Rs.49,900 per day"
+],
+"answer": 2,
+"explain": "The source table gives Braille Debit Card without photograph Product Code RBD (RUPAY GLOBAL BRAILLE CARD_DI) and with photograph RBI (RUPAY GLOBAL BRAILLE IMAGE CARD_DI), both with Card Validity 5 years, EMV Chip and PIN + Contactless, International, Daily Cash Limit at ATMs Rs.100 (min) and Rs.40,000 per day (max), Daily PoS limit and e-Com limit (Domestic and International) Rs.75,000 per day, Issuance fee Nil and AMC Charges Waived.",
+"why": [
+"Wrong - the codes are reversed and the limits belong to the RuPay Platinum card.",
+"Wrong - VIP and VIM are the VISA Infinite plastic and metal card codes.",
+"Correct - RBD without photograph and RBI with photograph; ATM Rs.100 min / Rs.40,000 per day max; PoS and e-Com Rs.75,000 per day; issuance Nil and AMC waived.",
+"Wrong - MHG and VHG are HUF Mastercard and Visa Pride codes."
+],
+"trick": "RBD = Braille plain, RBI = Braille Image. Nil issuance, AMC waived - no charge for accessibility.",
+"takeaway": "BRAILLE DEBIT CARD: WITHOUT PHOTOGRAPH code RBD (RUPAY GLOBAL BRAILLE CARD_DI), WITH PHOTOGRAPH code RBI (RUPAY GLOBAL BRAILLE IMAGE CARD_DI). VALIDITY 5 YEARS, EMV CHIP AND PIN + CONTACTLESS, INTERNATIONAL. DAILY ATM CASH Rs.100 MIN & Rs.40,000 PER DAY MAX. DAILY PoS & e-COM (DOMESTIC & INTERNATIONAL) Rs.75,000 PER DAY. ISSUANCE FEE NIL, AMC WAIVED.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q130",
+"ch": 21,
+"topic": "Virtual Gift Card",
+"subtopic": "Limits and issuance",
+"level": 4,
+"type": "numerical",
+"q": "For the SBI Virtual Gift Card, what are the minimum and maximum limits, the validity and the number of cards permitted?",
+"options": [
+"Minimum Rs.500 and maximum Rs.10,000; validity 3 years from issuance; 5 cards per day, 10 cards per month and 120 cards per year",
+"Minimum Rs.100 and maximum Rs.2 Lac; validity 10 years; unlimited cards",
+"Minimum Rs.500 and maximum Rs.50,000; validity 5 years; 10 cards per day",
+"Minimum Rs.1,000 and maximum Rs.10,000; validity 3 years; 3 cards per day and 36 per year"
+],
+"answer": 0,
+"explain": "The source table gives SBI Virtual Gift Card: Gift Card by VISA, issued in a Saving Bank Account having access to RINB, Domestic use for payment at e-Comm platforms, Limits Minimum Rs.500.00 and Maximum Rs.10000.00, cards are non-reloadable, Purchase limit up to the balance available in the Card, Validity 3 years from the issuance, No of Cards 5 Cards per Day / 10 Cards per Month / 120 Cards per Year, cancellation not possible once issued, and proposed issuance fee Nil.",
+"why": [
+"Correct - minimum Rs.500, maximum Rs.10,000, validity 3 years, and 5 per day / 10 per month / 120 per year.",
+"Wrong - those are the eZ-pay style prepaid figures.",
+"Wrong - maximum is Rs.10,000 and validity 3 years.",
+"Wrong - the minimum is Rs.500 and the counts are 5/10/120."
+],
+"trick": "Virtual Gift Card mirrors the physical Gift Card: Rs.500 to Rs.10,000, 3 years, non-reloadable. Counts: 5 a day, 10 a month, 120 a year.",
+"takeaway": "SBI VIRTUAL GIFT CARD: GIFT CARD BY VISA, issued in a SAVING BANK ACCOUNT HAVING ACCESS TO RINB, DOMESTIC e-COMM payments only. LIMITS MIN Rs.500, MAX Rs.10,000, NON-RELOADABLE, purchase up to available balance. VALIDITY 3 YEARS from issuance. NO OF CARDS 5 PER DAY / 10 PER MONTH / 120 PER YEAR. ONCE ISSUED THE CARD CANNOT BE CANCELLED. ISSUANCE FEE NIL. Generated instantly through RINB with a 16 DIGIT ALPHA NUMERIC TOKEN sent to the beneficiary's mobile/email, used to register on https://prepaid.sbi.bank.in.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The reference number sent to the beneficiary on generation of a Virtual Gift Card through RINB is:",
+"options": [
+"A 10 digit numeric code",
+"A 12 digit numeric PIN",
+"A 16 digit alpha numeric Token",
+"A 20 digit SYS number"
+],
+"answer": 2,
+"explain": "The source states a reference number (16 digit alpha numeric Token) is sent to the mobile/email of the beneficiary and can be used to register on https://prepaid.sbi.bank.in to access the card number, expiry date and CVV."
+}
+},
+{
+"id": "c21-q131",
+"ch": 21,
+"topic": "VISA Infinite Debit Card",
+"subtopic": "Metal variant and charges",
+"level": 4,
+"type": "numerical",
+"q": "The VISA Infinite is the first SBI Debit Card issued in Metal variant. What are the product codes and issuance fees of the plastic and metal cards?",
+"options": [
+"RBD and RBI; Nil for both",
+"Plastic VIP and Metal VIM; INR 800 + GST for plastic and INR 3,000 + GST for metal, with AMC of INR 800 + GST for both and replacement charges of INR 300 + GST (plastic) and INR 3,000 + GST (metal)",
+"VIM and VIP; INR 3,000 + GST for plastic and INR 800 + GST for metal",
+"MHP and VHP; INR 425 for both"
+],
+"answer": 1,
+"explain": "The source states this is the first Debit Card from SBI to be issued in Metal variant, available presently through branch channel only, with Product Code VIP for Plastic Cards and VIM for Metal Cards; Issuance Fee INR 800/- + GST (plastic) and INR 3,000/- + GST (metal); Annual Maintenance Charges INR 800/- + GST for both; Card Replacement charges INR 300/- + GST (plastic) and INR 3,000/- + GST (metal). These charges apply to all categories of customers including staff, pensioners and salary package customers.",
+"why": [
+"Wrong - RBD and RBI are the Braille card codes with Nil issuance and waived AMC.",
+"Correct - VIP plastic and VIM metal; issuance INR 800 + GST and INR 3,000 + GST; AMC INR 800 + GST for both; replacement INR 300 + GST and INR 3,000 + GST.",
+"Wrong - the codes and fees are reversed; VIM is the metal card at INR 3,000 + GST.",
+"Wrong - MHP and VHP are HUF Premium codes with AMC Rs.425."
+],
+"trick": "VIP = Plastic, VIM = Metal. Metal costs INR 3,000 to issue AND to replace; AMC is INR 800 for both.",
+"takeaway": "VISA INFINITE DEBIT CARD - FIRST SBI DEBIT CARD IN METAL VARIANT, issuance through BRANCH CHANNEL ONLY. CODES: PLASTIC VIP, METAL VIM. ISSUANCE FEE INR 800 + GST (plastic) / INR 3,000 + GST (metal). AMC INR 800 + GST FOR BOTH. CARD REPLACEMENT INR 300 + GST (plastic) / INR 3,000 + GST (metal). These charges apply to ALL CATEGORIES OF CUSTOMERS INCLUDING STAFF, PENSIONERS and SALARY PACKAGE customers.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q132",
+"ch": 21,
+"topic": "VISA Infinite Debit Card",
+"subtopic": "Limits and lounge",
+"level": 5,
+"type": "numerical",
+"q": "For the VISA Infinite Debit Card, what are the maximum domestic cash withdrawal limit at ATMs, the maximum domestic PoS limit and the international online (e-commerce) limits?",
+"options": [
+"INR 1,00,000 per day; INR 5,00,000 per day; INR 1,00,000 per day",
+"INR 40,000 per day; INR 75,000 per day; INR 75,000 per day",
+"INR 2,00,000 per day; INR 2,00,000 per day; INR 2,00,000 per month",
+"Domestic ATM INR 2,00,000 per day; domestic PoS INR 5,00,000 per day; international e-commerce USD equivalent to INR 1,50,000 per day and Rs.2,00,000 per month"
+],
+"answer": 3,
+"explain": "The source table gives the VISA Infinite (VISA network, VISA Infinite variant, International Debit Card): Maximum Cash withdrawal Limit at ATMs - Domestic INR 2,00,000 per day, International USD equivalent to INR 2,00,000 per day; Maximum PoS Transaction Limit - Domestic INR 5,00,000 per day, International USD equivalent to INR 5,00,000 per day; Maximum Online (e-commerce) Transaction Limit - Domestic INR 5,00,000 per day, International USD equivalent to INR 1,50,000 per day and Rs.2,00,000 per month. Complimentary Lounge Access is 2 per quarter at select airports in India.",
+"why": [
+"Wrong - the domestic ATM limit is INR 2,00,000 and the international e-com limit INR 1,50,000 per day.",
+"Wrong - those are the Braille Debit Card limits.",
+"Wrong - the domestic PoS limit is INR 5,00,000 per day.",
+"Correct - domestic ATM INR 2,00,000 per day, domestic PoS INR 5,00,000 per day, international e-commerce INR 1,50,000 per day and Rs.2,00,000 per month."
+],
+"trick": "Infinite: 2 lakh cash, 5 lakh swipe and 5 lakh online at home; abroad online only 1.5 lakh a day, 2 lakh a month.",
+"takeaway": "VISA INFINITE DEBIT CARD (INTERNATIONAL, VISA network): ATM CASH - DOMESTIC INR 2,00,000/DAY, INTERNATIONAL USD equivalent to INR 2,00,000/DAY. PoS - DOMESTIC INR 5,00,000/DAY, INTERNATIONAL USD equivalent to INR 5,00,000/DAY. ONLINE e-COMMERCE - DOMESTIC INR 5,00,000/DAY, INTERNATIONAL USD equivalent to INR 1,50,000/DAY and Rs.2,00,000/MONTH. COMPLIMENTARY LOUNGE ACCESS 2 PER QUARTER at select airports in India. Reward points governed by the EWLP DEBIT CARD TRIGGER regular construct.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q133",
+"ch": 21,
+"topic": "Foreign Travel Card",
+"subtopic": "Features",
+"level": 3,
+"type": "direct",
+"q": "Which statement about the State Bank Foreign Travel Card (SBFTC) is correct?",
+"options": [
+"It is a Chip based EMV compliant prepaid foreign currency card, issued in association with VISA international, valid worldwide except in India, Nepal and Bhutan, operable by a 4-digit PIN, with add-on cards not exceeding two in number",
+"It is a credit card valid only in India and Nepal, operable by a 6-digit PIN",
+"It is a magstripe card without PIN issued in association with MasterCard only, with no add-on cards",
+"It is a prepaid rupee card valid in India with up to five add-on cards"
+],
+"answer": 0,
+"explain": "The source states SBFTC is a prepaid Foreign Currency card, Chip based EMV compliant, storing encrypted and confidential information, valid worldwide except in India, Nepal and Bhutan, issued in association with VISA international, operable by a 4-digit PIN, with add-on cards not exceeding two in number to be used by the card holder in case of loss/misplacement/defacement of the card. The cardholder has the option to load all available currencies on a single card.",
+"why": [
+"Correct - Chip based EMV prepaid foreign currency card with VISA international, valid worldwide except India, Nepal and Bhutan, 4-digit PIN, maximum two add-on cards.",
+"Wrong - it is a PREPAID card, not a credit card, and it is specifically NOT valid in India and Nepal.",
+"Wrong - magstripe without PIN describes the Green Remit Card; SBFTC is issued with VISA (and also on the MasterCard platform as a multicurrency card).",
+"Wrong - it is a foreign currency card not valid in India, with a maximum of two add-on cards."
+],
+"trick": "Works everywhere EXCEPT home and the two neighbours (India, Nepal, Bhutan); 4-digit PIN; 2 add-ons.",
+"takeaway": "STATE BANK FOREIGN TRAVEL CARD (SBFTC): PREPAID FOREIGN CURRENCY, CHIP BASED EMV COMPLIANT, issued in association with VISA INTERNATIONAL, VALID WORLDWIDE EXCEPT INDIA, NEPAL AND BHUTAN, operable by a 4-DIGIT PIN, ADD-ON CARDS NOT EXCEEDING TWO (for loss/misplacement/defacement), with the option to LOAD ALL AVAILABLE CURRENCIES ON A SINGLE CARD.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q134",
+"ch": 21,
+"topic": "Foreign Travel Card",
+"subtopic": "Maximum amount of issue",
+"level": 4,
+"type": "numerical",
+"q": "What is the maximum amount of issue on the State Bank Foreign Travel Card, and under which framework is it prescribed?",
+"options": [
+"USD 10,000 per trip, prescribed by NPCI",
+"USD 1,00,000 per financial year, prescribed by the Banking Regulation Act",
+"Presently equivalent to USD 2,50,000 per financial year, as prescribed by RBI/LRS/FEMA Act 1999, depending on the purpose of the overseas visit",
+"USD 2,50,000 per trip, prescribed by the Income Tax Act"
+],
+"answer": 2,
+"explain": "The source states: Maximum Amount of issue - As prescribed by RBI/LRS/FEMA Act 1999 depending on the purpose of overseas visit. Presently equivalent to USD 2,50,000 per financial year for education/Employment/Medical/Business Trip/Tourism/Pilgrimage.",
+"why": [
+"Wrong - NPCI governs RuPay insurance, not foreign exchange limits.",
+"Wrong - the figure is USD 2,50,000 and the framework is RBI/LRS/FEMA Act 1999.",
+"Correct - presently USD 2,50,000 equivalent per financial year under RBI/LRS/FEMA Act 1999, depending on the purpose of the overseas visit.",
+"Wrong - the limit is per FINANCIAL YEAR under FEMA/LRS, not per trip under the Income Tax Act."
+],
+"trick": "LRS ceiling: USD 2,50,000 per FINANCIAL YEAR, under FEMA 1999 - covering education, employment, medical, business, tourism and pilgrimage.",
+"takeaway": "SBFTC MAXIMUM AMOUNT OF ISSUE: as prescribed by RBI/LRS/FEMA ACT 1999 depending on purpose of overseas visit - PRESENTLY EQUIVALENT TO USD 2,50,000 PER FINANCIAL YEAR for EDUCATION / EMPLOYMENT / MEDICAL / BUSINESS TRIP / TOURISM / PILGRIMAGE.",
+"src": "pp. 326-345",
+"retest": {
+"q": "The minimum load/re-load amount on the State Bank Foreign Travel Card in US Dollars and Japanese Yen is:",
+"options": [
+"USD 100 and YEN 10,000",
+"USD 200 and YEN 15,800",
+"USD 250 and YEN 20,000",
+"USD 500 and YEN 50,000"
+],
+"answer": 1,
+"explain": "The source gives the minimum load/re-load as USD 200 / GBP 120 / Euros 150 / CAD 200 / AUD 200 / YEN 15,800 / SAR 750 / SGD 250 / AED 750."
+}
+},
+{
+"id": "c21-q135",
+"ch": 21,
+"topic": "Foreign Travel Card",
+"subtopic": "Minimum load amounts",
+"level": 5,
+"type": "match",
+"q": "Match the minimum load/re-load amounts on the SBFTC for GBP, Euro, SAR and AED.",
+"options": [
+"GBP 200, Euros 200, SAR 250, AED 250",
+"GBP 120, Euros 150, SAR 750 and AED 750",
+"GBP 150, Euros 120, SAR 500 and AED 500",
+"GBP 100, Euros 100, SAR 1,000 and AED 1,000"
+],
+"answer": 1,
+"explain": "The source gives the minimum amount of load/re-load as: USD 200 / GBP 120 / Euros 150 / CAD 200 / AUD 200 / YEN 15,800 / SAR 750 / SGD 250 / AED 750.",
+"why": [
+"Wrong - CAD and AUD are 200; GBP is 120 and Euro 150.",
+"Correct - GBP 120, Euros 150, SAR 750 and AED 750.",
+"Wrong - the GBP and Euro figures are swapped and the Riyal/Dirham figures are 750.",
+"Wrong - none of these matches the source list."
+],
+"trick": "The two Gulf currencies share 750 (SAR and AED); SGD sits at 250; the Yen alone is in the thousands at 15,800.",
+"takeaway": "SBFTC MINIMUM LOAD/RE-LOAD: USD 200, GBP 120, EUROS 150, CAD 200, AUD 200, YEN 15,800, SAR 750, SGD 250, AED 750.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q136",
+"ch": 21,
+"topic": "Foreign Travel Card",
+"subtopic": "Variants and currencies",
+"level": 5,
+"type": "difference",
+"q": "In how many foreign currencies is the SBFTC available as a Multicurrency card on the VISA platform, as a Single Currency card, and as a Multi Currency card on the MasterCard platform?",
+"options": [
+"8, 9 and 9 respectively",
+"9, 9 and 9 respectively",
+"7, 8 and 9 respectively",
+"9 currencies as VISA Multicurrency, 8 currencies as Single Currency, and 7 currencies as MasterCard Multi Currency"
+],
+"answer": 3,
+"explain": "The source states Multi-Currency SBFTC is available in 9 foreign currencies (USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD, AED); the Single currency card is available in eight foreign currencies (USD, GBP, EUR, CAD, AUD, JPY, SAR and SGD); and on the MasterCard platform SBFTC is available as a Multi Currency card in seven foreign currencies (USD, GBP, EUR, CAD, AUD, SGD and UAE Dirham).",
+"why": [
+"Wrong - the VISA multicurrency card covers 9 and the single currency card 8.",
+"Wrong - the single currency card covers 8 and the MasterCard multicurrency card 7.",
+"Wrong - these numbers are in the wrong order.",
+"Correct - VISA Multicurrency 9, Single Currency 8, MasterCard Multi Currency 7."
+],
+"trick": "9 - 8 - 7 going down: VISA multi, VISA single, MasterCard multi. The Single Currency card drops AED; MasterCard drops JPY and SAR.",
+"takeaway": "SBFTC CURRENCIES: VISA MULTICURRENCY 9 (USD, GBP, EUR, JPY, CAD, AUD, SAR, SGD, AED); SINGLE CURRENCY CARD 8 (USD, GBP, EUR, CAD, AUD, JPY, SAR, SGD - no AED); MASTERCARD MULTI CURRENCY 7 (USD, GBP, EUR, CAD, AUD, SGD, AED - no JPY, no SAR). On the VISA platform SBFTC is available as BOTH Multicurrency and Single Currency.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q137",
+"ch": 21,
+"topic": "CDM / ADWM",
+"subtopic": "Deposit limits",
+"level": 4,
+"type": "numerical",
+"q": "At a Cash Deposit Machine (CDM) cum Automated Deposit and Withdrawal Machine (ADWM), what is the maximum number of notes at any one instance and the maximum deposit per transaction?",
+"options": [
+"Maximum 200 pieces at any one instance and a maximum deposit of Rs.1 Lakh per transaction",
+"Maximum 100 pieces and Rs.49,900 per transaction",
+"Maximum 500 pieces and Rs.2 Lakh per transaction",
+"Maximum 200 pieces and Rs.49,000 per transaction"
+],
+"answer": 0,
+"explain": "The source states: Maximum pieces at any one instance = 200; Maximum deposit per Txn = 1 Lakh; Deposit limit Per transaction limit in Cardless/Debit Card (third party account) = Rs.49,000; Deposit limit GRC linked accounts = Rs.25,000 (monthly Rs.1,00,000).",
+"why": [
+"Correct - maximum 200 pieces at one instance and maximum deposit Rs.1 Lakh per transaction.",
+"Wrong - 200 pieces, and Rs.49,900 is the limit for deposits into Loan, PPF and RD accounts.",
+"Wrong - neither figure matches the source.",
+"Wrong - Rs.49,000 is the cardless/debit card third party account limit, not the overall maximum."
+],
+"trick": "200 notes a go, Rs.1 lakh a transaction; third party by card only Rs.49,000; GRC only Rs.25,000.",
+"takeaway": "CDM cum ADWM: MAXIMUM 200 PIECES AT ANY ONE INSTANCE; MAXIMUM DEPOSIT PER TRANSACTION Rs.1 LAKH; CARDLESS/DEBIT CARD (THIRD PARTY ACCOUNT) Rs.49,000 PER TRANSACTION; GRC LINKED ACCOUNTS Rs.25,000 (MONTHLY Rs.1,00,000); LOAN, PPF and RD ACCOUNTS UP TO Rs.49,900 PER TRANSACTION.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q138",
+"ch": 21,
+"topic": "CDM / ADWM",
+"subtopic": "Eligible accounts and functions",
+"level": 3,
+"type": "direct",
+"q": "Into which accounts can cash be deposited at a CDM, up to what per transaction amount, and what other functions does the CDM offer?",
+"options": [
+"Only Savings and Current accounts, up to Rs.1 Lakh; no other functions",
+"Loan and RD accounts only, up to Rs.25,000; only balance enquiry",
+"Loan, PPF and RD accounts up to Rs.49,900 per transaction, with Balance Enquiry, Mini Statement and PIN Change also available",
+"PPF accounts only, up to Rs.1,50,000; with cheque deposit facility"
+],
+"answer": 2,
+"explain": "The source states: Cash can be deposited in Loan, PPF and RD accounts - Up to Rs.49,900 per transaction. In addition to cash deposit transactions, other functions like Balance Enquiry, Mini Statement and PIN Change are also available in CDM.",
+"why": [
+"Wrong - Loan, PPF and RD accounts are specifically covered and other functions are available.",
+"Wrong - PPF is also covered, the limit is Rs.49,900, and three other functions are available.",
+"Correct - Loan, PPF and RD accounts up to Rs.49,900 per transaction, with Balance Enquiry, Mini Statement and PIN Change also available.",
+"Wrong - Loan and RD accounts are also covered and the limit is Rs.49,900."
+],
+"trick": "LPR - Loan, PPF, RD - at Rs.49,900 (just under Rs.50,000). Plus the three extras: balance, mini statement, PIN change.",
+"takeaway": "CDM: CASH CAN BE DEPOSITED IN LOAN, PPF AND RD ACCOUNTS UP TO Rs.49,900 PER TRANSACTION. OTHER FUNCTIONS: BALANCE ENQUIRY, MINI STATEMENT and PIN CHANGE.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q139",
+"ch": 21,
+"topic": "CDM / ADWM",
+"subtopic": "Counterfeit notes",
+"level": 3,
+"type": "direct",
+"q": "At a CDM, notes belonging to the Suspect / Counterfeit category are retracted and held in a separate box called:",
+"options": [
+"Cash Retract Cassette (CRC)",
+"Upper Reject Box (URJB)",
+"Suspect Note Vault (SNV)",
+"Lower Reject Bin (LRB)"
+],
+"answer": 1,
+"explain": "The source states: The notes belonging to the Suspect / Counterfeit notes are retracted and held into a separate box maintained for the purpose called Upper Reject Box (URJB).",
+"why": [
+"Wrong - this name does not appear in the source.",
+"Correct - the Upper Reject Box (URJB) holds suspect/counterfeit notes.",
+"Wrong - no such term is given in the source.",
+"Wrong - the box is the UPPER Reject Box, abbreviated URJB."
+],
+"trick": "Suspect notes go UP and out - Upper Reject Box, URJB.",
+"takeaway": "CDM: SUSPECT / COUNTERFEIT NOTES are RETRACTED and HELD IN A SEPARATE BOX called the UPPER REJECT BOX (URJB).",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q140",
+"ch": 21,
+"topic": "ATM transactions",
+"subtopic": "On Us / Off Us / Not On Us",
+"level": 4,
+"type": "difference",
+"q": "In ATM transaction terminology, what is a 'Not On Us' transaction?",
+"options": [
+"An SBI customer using an SBI ATM",
+"An SBI customer using another bank's ATM",
+"A transaction where the issuing and acquiring bank are the same",
+"A transaction where an SBI ATM is used by a non-SBI customer"
+],
+"answer": 3,
+"explain": "The source states: On Us transactions mean both Issuing Bank and Acquiring Bank are the same - for SBI, our customer using our bank card in our ATMs. Off Us transactions are those where Issuing Bank and Acquiring Bank are different - for SBI, our customers using other Bank ATMs. NOT ON US transactions are OFF US transactions but where the SBI ATM is used by non-SBI customers. The table confirms: On Us - customer SBI, ATM SBI; Not on Us - customer other than SBI, ATM SBI; Off Us - customer SBI, ATM other than SBI.",
+"why": [
+"Wrong - that is an 'On Us' transaction.",
+"Wrong - that is an 'Off Us' transaction.",
+"Wrong - identical issuing and acquiring bank defines 'On Us'.",
+"Correct - 'Not On Us' means an SBI ATM is used by a NON-SBI customer."
+],
+"trick": "ON us = our card, our ATM. OFF us = our card, their ATM. NOT ON us = their card, our ATM.",
+"takeaway": "ATM TRANSACTIONS: ON US - both ISSUING and ACQUIRING bank SAME (SBI customer at SBI ATM). OFF US - issuing and acquiring bank DIFFERENT (SBI CUSTOMER at OTHER BANK ATM). NOT ON US - SBI ATM USED BY A NON-SBI CUSTOMER.",
+"src": "pp. 326-345",
+"retest": {
+"q": "An SBI customer withdrawing cash at another bank's ATM is which type of transaction?",
+"options": [
+"On Us",
+"Not On Us",
+"Off Us",
+"Cross Us"
+],
+"answer": 2,
+"explain": "The table shows Off Us as customer SBI and ATM other than SBI - the issuing and acquiring banks are different."
+}
+},
+{
+"id": "c21-q141",
+"ch": 21,
+"topic": "ATM cash verification",
+"subtopic": "Daily and EOD",
+"level": 4,
+"type": "direct",
+"q": "Who verifies ATM cash on a daily basis and at End of Day, and what is tallied during the EOD process?",
+"options": [
+"ATM/ADWM Joint Custodians; the EOD process tallies physical cash, Admin Balance and the 3198 BGL on a daily basis to identify short/excess cash",
+"The Branch Manager alone; only physical cash is counted",
+"An official other than the Joint Custodians; only the Admin Slip is checked",
+"The Audit Department at LHO; the cash verification certificate is tallied"
+],
+"answer": 0,
+"explain": "The source table gives: Daily / whenever cash is replenished or evacuated - to be verified by ATM/ADWM Joint Custodians, with a photocopy of the Admin Slip/Cash Balance slip pasted in the register duly signed by the joint custodians. End of Day (EOD) activities on a daily basis - ATM/ADWM Joint Custodians, with the EOD process done for balancing purposes and a tally of Physical cash, Admin Balance and 3198 BGL done daily to identify short/excess cash.",
+"why": [
+"Correct - ATM/ADWM Joint Custodians, with the daily EOD tally of physical cash, Admin Balance and 3198 BGL to identify short/excess cash.",
+"Wrong - the Branch Manager features in the quarterly and annual verifications, not the daily one.",
+"Wrong - an official other than the Joint Custodians performs the QUARTERLY verification.",
+"Wrong - the Audit Department at LHO receives the triplicate certificate; it does not do the daily verification."
+],
+"trick": "Daily and EOD belong to the JOINT CUSTODIANS; the three-way tally is physical cash + Admin Balance + 3198 BGL.",
+"takeaway": "ATM CASH VERIFICATION: DAILY / whenever cash is REPLENISHED or EVACUATED - ATM/ADWM JOINT CUSTODIANS, with a PHOTOCOPY OF THE ADMIN SLIP/CASH BALANCE SLIP PASTED IN THE REGISTER duly signed. EOD DAILY - JOINT CUSTODIANS, tally of PHYSICAL CASH, ADMIN BALANCE and 3198 BGL to identify SHORT/EXCESS CASH.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q142",
+"ch": 21,
+"topic": "ATM cash verification",
+"subtopic": "Quarterly and annual",
+"level": 5,
+"type": "direct",
+"q": "For the quarterly (last date) and annual ATM cash verification, how is the ATM cash verification Certificate distributed?",
+"options": [
+"Original to RBO, duplicate to the Branch and triplicate to the customer",
+"Original to the Audit Department, duplicate to the Branch and triplicate to RBO",
+"Original to be retained at the Branch, duplicate to be sent to RBO/Controllers and triplicate to be sent to the Audit Department at LHO",
+"Only one copy is prepared and retained at the Branch"
+],
+"answer": 2,
+"explain": "The source states for both the quarterly (on the last date) and the annual (on the last date) verification, carried out by the Branch Manager/Authorized official and the ATM/ADWM Joint Custodians: ATM cash verification Certificate - original to be retained at Branch, duplicate to be sent to RBO/Controllers and Triplicate to be sent to Audit Department at LHO. Separately, the plain quarterly verification is done by an official other than the Joint Custodians, to be nominated by RBO/Controllers.",
+"why": [
+"Wrong - the original stays at the Branch and no copy goes to a customer.",
+"Wrong - the Audit Department at LHO receives the TRIPLICATE, not the original.",
+"Correct - original retained at Branch, duplicate to RBO/Controllers and triplicate to the Audit Department at LHO.",
+"Wrong - three copies are prepared and distributed."
+],
+"trick": "O-D-T = Own branch, Dada (RBO/Controllers), Top (Audit at LHO).",
+"takeaway": "ATM CASH VERIFICATION CERTIFICATE (quarterly on the last date and annually on the last date, by BRANCH MANAGER/AUTHORIZED OFFICIAL & ATM/ADWM JOINT CUSTODIANS): ORIGINAL RETAINED AT BRANCH, DUPLICATE to RBO/CONTROLLERS, TRIPLICATE to AUDIT DEPARTMENT AT LHO. The separate QUARTERLY verification is done by AN OFFICIAL OTHER THAN THE JOINT CUSTODIANS, NOMINATED BY RBO/CONTROLLERS.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q143",
+"ch": 21,
+"topic": "ATM cash verification",
+"subtopic": "ATM Cash Audit",
+"level": 4,
+"type": "direct",
+"q": "How often is the ATM Cash Audit carried out, by whom, and through what medium?",
+"options": [
+"Annually, by the Joint Custodians, on paper",
+"Once in a quarter, by officials other than the Joint Custodians allotted by ACV-Circle Location, through the ATM Cash Audit Tool link in 'ATM iALERTS', and it is paperless",
+"Monthly, by the Branch Manager, through CRMNext",
+"Half-yearly, by the Audit Department at LHO, through the Admin Slip"
+],
+"answer": 1,
+"explain": "The source states: ATM Cash Audit - once in a quarter, by Officials other than Joint Custodian (to be allotted by ACV-Circle Location) through the ATM Cash Audit Tool link in 'ATM iALERTS' and it is paperless. This arrangement is in addition to the existing arrangement where such verifications are done on a quarterly basis at the end of each quarter.",
+"why": [
+"Wrong - it is quarterly, by officials other than the Joint Custodians, and it is paperless.",
+"Correct - once in a quarter, by officials other than the Joint Custodian allotted by ACV-Circle Location, through the ATM Cash Audit Tool link in 'ATM iALERTS', paperless.",
+"Wrong - CRMNext is the Contact Centre agent system, not the cash audit medium.",
+"Wrong - the Audit Department at LHO only receives the triplicate certificate."
+],
+"trick": "The AUDIT is quarterly, paperless and done by OUTSIDERS (non-custodians) through ATM iALERTS - and it is IN ADDITION to the existing quarterly verification.",
+"takeaway": "ATM CASH AUDIT: ONCE IN A QUARTER, by OFFICIALS OTHER THAN THE JOINT CUSTODIAN, ALLOTTED BY ACV-CIRCLE LOCATION, through the ATM CASH AUDIT TOOL LINK IN 'ATM iALERTS', and it is PAPERLESS. This is IN ADDITION TO the existing quarterly verification at the end of each quarter.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q144",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Project Dhruva",
+"level": 3,
+"type": "direct",
+"q": "Under which programme has the Bank revamped its Contact Centre, and how does it attend to customers?",
+"options": [
+"Project Vistaar; only through branch visits",
+"Project Sampoorn; only through RMN based services",
+"Project Teleperformance; through CRMNext only",
+"Project Dhruva; through Registered Mobile Number (RMN) and Non-RMN based services via its IVR and agents interaction modes, while boosting branch sales and supporting branches in recovery of loans"
+],
+"answer": 3,
+"explain": "The source states the Bank has revamped its Contact Centre under 'PROJECT DHRUVA', which attends to customers through their Registered Mobile Number (RMN) and Non-RMN based services through its IVR and agents interaction modes, and is boosting branch sales and supporting branches in recovery of loans.",
+"why": [
+"Wrong - Vistaar is a CINB product name.",
+"Wrong - no such project name appears, and both RMN and Non-RMN services are provided.",
+"Wrong - Teleperformance is the operator of the Contact Centre, not the project name.",
+"Correct - PROJECT DHRUVA, attending customers through RMN and Non-RMN based services via IVR and agent interaction modes."
+],
+"trick": "DHRUVA = the pole star guiding the new Contact Centre; it serves both RMN and Non-RMN callers.",
+"takeaway": "PROJECT DHRUVA: the programme under which SBI REVAMPED ITS CONTACT CENTRE. It attends customers through REGISTERED MOBILE NUMBER (RMN) and NON-RMN BASED SERVICES via IVR and AGENT INTERACTION MODES, BOOSTS BRANCH SALES and SUPPORTS BRANCHES IN RECOVERY OF LOANS. Technological improvements: BETTER CONNECTIVITY, REDUCED DROP-OFFS, ENHANCED CALL HANDLING CAPACITY, ENHANCED SECURITY AND ENCRYPTION LEVELS. PENETRATION PERCENTAGE BEFORE DHRUVA: 0.032%.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q145",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Toll free numbers",
+"level": 4,
+"type": "direct",
+"q": "What are the present toll free numbers of the SBI Contact Centre?",
+"options": [
+"18001234, 1800 2100, 1800 112211 and 1800 4253800",
+"1800 1111 09, 1800 1111 01, 1800 11 0009 and 1800 11 0001",
+"1800 8888, 1800 8900, 1800 11 0018 and 1800 11 2017",
+"9022690226, 9223766666, 7208933148 and 8008202020"
+],
+"answer": 0,
+"explain": "The source states the present Toll Free numbers are 18001234, 1800 2100, 1800 112211 and 1800 4253800. These four are also listed against 'SBI CONTACT CENTRE: AVAILABLE AT YOUR SERVICE - ANYTIME, ANYWHERE'.",
+"why": [
+"Correct - 18001234, 1800 2100, 1800 112211 and 1800 4253800 are the four present toll free numbers.",
+"Wrong - these are the product-specific helplines for unauthorised transaction reporting, SBI YONO, pensioners and PMJDY.",
+"Wrong - these are the helplines for senior citizens/differently abled, Wealth & Platinum, SBI FASTag and GST.",
+"Wrong - these are the WhatsApp banking handle, the SMS/misscall balance enquiry numbers and the 'UNHAPPY' complaint number."
+],
+"trick": "The four main lines: 1234, 2100, 112211 and 4253800 - all prefixed 1800.",
+"takeaway": "SBI CONTACT CENTRE PRESENT TOLL FREE NUMBERS: 18001234, 1800 2100, 1800 112211, 1800 4253800. (AGRICULTURAL SERVICES also uses 1800 112 211.)",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q146",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Product helplines",
+"level": 5,
+"type": "match",
+"q": "Match the toll free numbers: unauthorised transaction reporting, SBI YONO, pensioners and PMJDY.",
+"options": [
+"1800 1111 01, 1800 1111 09, 1800 11 0001, 1800 11 0009",
+"1800 11 0009, 1800 11 0001, 1800 1111 09, 1800 1111 01",
+"Unauthorised transaction reporting 1800 1111 09, SBI YONO 1800 1111 01, Pensioners 1800 11 0009, PMJDY 1800 11 0001",
+"1800 11 0018, 1800 11 2017, 1800 11 2018, 1800 425 9760"
+],
+"answer": 2,
+"explain": "The source table gives: Unauthorised transaction reporting 1800 1111 09; SBI YONO 1800 1111 01; Pensioners 1800 11 0009; PMJDY 1800 11 0001; SBI FASTag 1800 11 0018; GST 1800 11 2017; Home Loan 1800 11 2018; Income Tax Refund Orders (ITRO) 1800 425 9760; Wealth & Platinum customers 1800 8900; SBI Doorstep Banking Services 1800 1111 03; helpline for senior citizens and differently abled 1800 8888; SBI WhatsApp Banking 90226 90226; Agricultural Services 1800 112 211; Internet Banking 1800 11 1101; SMS/misscall balance enquiry/registration 9223766666 / 7208933148; complaint by SMS 'UNHAPPY' 8008202020.",
+"why": [
+"Wrong - the first two numbers are swapped, as are the last two.",
+"Wrong - the whole set is in reverse order.",
+"Correct - 1800 1111 09 for unauthorised transactions, 1800 1111 01 for SBI YONO, 1800 11 0009 for pensioners and 1800 11 0001 for PMJDY.",
+"Wrong - these are the SBI FASTag, GST, Home Loan and ITRO numbers."
+],
+"trick": "The 1111 family is digital/fraud (09 fraud, 01 YONO, 03 doorstep); the 11 000x family is scheme-based (0009 pensioners, 0001 PMJDY, 0018 FASTag).",
+"takeaway": "HELPLINES: UNAUTHORISED TRANSACTION REPORTING 1800 1111 09; SBI YONO 1800 1111 01; SBI DOORSTEP BANKING 1800 1111 03; PENSIONERS 1800 11 0009; PMJDY 1800 11 0001; SBI FASTAG 1800 11 0018; GST 1800 11 2017; HOME LOAN 1800 11 2018; ITRO 1800 425 9760; WEALTH & PLATINUM 1800 8900; SENIOR CITIZEN & DIFFERENTLY ABLED 1800 8888; WHATSAPP BANKING 90226 90226; AGRICULTURAL SERVICES 1800 112 211; INTERNET BANKING 1800 11 1101; SMS/MISSCALL BALANCE ENQUIRY 9223766666 / 7208933148; COMPLAINT BY SMS 'UNHAPPY' 8008202020.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q147",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Locations and operator",
+"level": 4,
+"type": "direct",
+"q": "Where are SBI's contact centres located, when was the first one established and by whom is the present day Contact Centre run?",
+"options": [
+"Mumbai, Delhi, Chennai and Kolkata; 2015; by CRMNext",
+"Vadodara, Bangalore, Agra and Kolkata; the first contact centre at Bengaluru was established in 2005; run by Teleperformance, a French conglomerate",
+"Vadodara, Bangalore, Agra and Kolkata; 2017; run by Avaya",
+"Hyderabad, Pune, Agra and Vadodara; 2005; run by Genesys"
+],
+"answer": 1,
+"explain": "The source states: Our contact centres are located at Vadodara, Bangalore, Agra and Kolkata. The first contact centre in Bangaluru was established in 2005. The present day Contact Centre is run by Teleperformance, a French conglomerate. The Contact Centre takes care of 15 Languages. (Phone Banking Services in SBI were launched in 2015, and the telephone softwares used are Avaya and Genesys.)",
+"why": [
+"Wrong - CRMNext is the agent system, and 2015 is the phone banking launch year.",
+"Correct - Vadodara, Bangalore, Agra and Kolkata; first centre at Bengaluru in 2005; run by Teleperformance, a French conglomerate.",
+"Wrong - Avaya is one of the telephone softwares, not the operator; the first centre dates from 2005.",
+"Wrong - the locations are Vadodara, Bangalore, Agra and Kolkata, and Genesys is a software, not the operator."
+],
+"trick": "V-B-A-K: Vadodara, Bangalore, Agra, Kolkata. 2005 Bengaluru first; run by Teleperformance (French); 15 languages.",
+"takeaway": "CONTACT CENTRE LOCATIONS: VADODARA, BANGALORE, AGRA and KOLKATA. FIRST CONTACT CENTRE at BENGALURU in 2005. Run by TELEPERFORMANCE, A FRENCH CONGLOMERATE. Handles 15 LANGUAGES. PHONE BANKING SERVICES in SBI LAUNCHED IN 2015. Telephone softwares: AVAYA & GENESYS. AGRA has the large number of INBOUND services.",
+"src": "pp. 326-345",
+"retest": {
+"q": "How many languages are taken care of by the SBI Contact Centre?",
+"options": [
+"10",
+"13",
+"15",
+"16"
+],
+"answer": 2,
+"explain": "The source states the Contact Centre takes care of 15 Languages (13 is the YONO LITE figure and 16 the YONO figure)."
+}
+},
+{
+"id": "c21-q148",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Self service and escalation",
+"level": 4,
+"type": "direct",
+"q": "Which delivery channels can a customer block on the Dhruva platform through self service mode, and who attends complex queries requiring enhanced access to the Bank's system?",
+"options": [
+"Only the ATM Card; such queries go to the branch",
+"ATM Card and UPI; such queries go to the Audit Department",
+"Cheque book and ATM Card; such queries go to the RBO",
+"ATM Card, Internet Banking and UPI; complex queries are attended by the Hybrid Contact Centre (HCC), with the call transferred in real-time to HCC officers instead of redirecting customers to branches"
+],
+"answer": 3,
+"explain": "The source states the delivery channels that can be blocked by the customer on the Dhruva platform through self service mode are ATM Card, Internet Banking and UPI. In case of complex customer queries or queries requiring enhanced access to the Bank's system for resolution, the Hybrid Contact Centre (HCC) attends them, with queries resolved by transfer of the call in real-time to the HCC officers instead of redirecting customers to branches. Agents assist customers through CRMNext, and after validation the agent creates a lead in CRM.",
+"why": [
+"Wrong - Internet Banking and UPI can also be blocked, and complex queries go to the HCC, not the branch.",
+"Wrong - Internet Banking is also blockable and the Audit Department is not involved.",
+"Wrong - cheque book blocking is not listed; the three channels are ATM Card, Internet Banking and UPI.",
+"Correct - ATM Card, Internet Banking and UPI can be blocked in self service mode, and complex queries are attended by the Hybrid Contact Centre (HCC) by real-time call transfer."
+],
+"trick": "Three self-service blocks: CARD, INB, UPI. Anything complex goes HYBRID (HCC) - transferred, not redirected.",
+"takeaway": "DHRUVA SELF SERVICE BLOCKING: ATM CARD, INTERNET BANKING and UPI. COMPLEX QUERIES -> HYBRID CONTACT CENTRE (HCC), resolved by REAL-TIME TRANSFER OF CALL to HCC OFFICERS INSTEAD OF REDIRECTING CUSTOMERS TO BRANCHES. AGENTS assist through CRMNext and CREATE A LEAD IN CRM post validation. SELF SERVICE = the customer resolving his/her own issue through the IVR of the contact centre.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q149",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "IVR services",
+"level": 4,
+"type": "direct",
+"q": "Which of the following is one of the 5 IVR services available through the Contact Centre, and for whom are the first four of them available?",
+"options": [
+"Green PIN Generation (RMN); services (a) to (d) are available only to customers who have a single CIF linked to the calling number",
+"PPF balance enquiry; available to all callers",
+"Cheque Book issuance; available only to non-RMN callers",
+"Loan sanction; available to Wealth and Platinum customers only"
+],
+"answer": 0,
+"explain": "The source lists the 5 IVR services as: (a) Account balance & Last 5 Txn (RMN), (b) Blocking of Debit/ATM Card (RMN), (c) Debit Card Reissuance (RMN), (d) Green PIN Generation (RMN) and (e) Deposit/Loans Interest Rates, with the note that services (a) to (d) are available only to customers who have a single CIF linked to the calling number. IVR services are available on a 24X7 basis with real-time assistance. The source separately records that a customer CANNOT enquire about his PPF account balance.",
+"why": [
+"Correct - Green PIN Generation (RMN) is one of the 5 IVR services, and services (a) to (d) require a single CIF linked to the calling number.",
+"Wrong - the source expressly answers 'No' to whether a customer can enquire about his PPF account balance, including through 1800 1234.",
+"Wrong - Cheque Book issuance (RMN) appears in the expanded 16-service list for multiple CIF customers, not in the 5 IVR services.",
+"Wrong - loan sanction is not an IVR service."
+],
+"trick": "Five IVR services: Balance+Last 5, Card Blocking, Card Reissuance, Green PIN, Interest Rates - the first four need a SINGLE CIF.",
+"takeaway": "5 IVR SERVICES: (a) ACCOUNT BALANCE & LAST 5 TXN (RMN), (b) BLOCKING OF DEBIT/ATM CARD (RMN), (c) DEBIT CARD REISSUANCE (RMN), (d) GREEN PIN GENERATION (RMN), (e) DEPOSIT/LOANS INTEREST RATES. Services (a) to (d) ONLY for customers with a SINGLE CIF LINKED TO THE CALLING NUMBER. IVR available 24X7 with real-time assistance. For MULTIPLE CIF customers there are 16 SIMPLIFIED IVR SERVICES including DEBIT CARD TRACKING, CHEQUE BOOK TRACKING, TDS & INTEREST CERTIFICATE, STATUS OF COMPLAINT, ACCOUNT STATEMENT, HOME LOAN & EDUCATION LOAN INTEREST CERTIFICATE, CHEQUE BOOK ISSUANCE, INB BLOCKING and UPI BLOCKING. PPF ACCOUNT BALANCE CANNOT be enquired. CHANNEL BLOCKING services are placed at the VERY BEGINNING OF THE IVR.",
+"src": "pp. 326-345"
+},
+{
+"id": "c21-q150",
+"ch": 21,
+"topic": "Contact Centre",
+"subtopic": "Collections and terminology",
+"level": 5,
+"type": "match",
+"q": "Which set of Contact Centre facts is correctly stated?",
+"options": [
+"DEMS means Digital Enterprise Mobile Service and QRC means Quick Resolution Centre",
+"5x5 refers to the number of agents per shift and ITFN means Indian Toll Free Network",
+"DEMS = Desktop Enterprise Middleware System; QRC = Query/Request/Complaint; 5x5 refers to the IVR Structure; approximately 1.5 crore customer calls are handled per month; PAPL lead conversion rose 1.7 times",
+"The high risk products for pre-delinquency follow-up are Gold Loans, Overdrafts and Credit Cards"
+],
+"answer": 2,
+"explain": "The source gives: DEMS full form - Desktop Enterprise Middleware System; QRC stands for Query/Request/Complaint; 5x5 refers to the IVR Structure; approximately 1.5 crores customer calls are handled per month at the contact centre; conversion of PAPL leads happened 1.7 times. It also records that the High risk products identified for pre-delinquency follow-up are Home loans, Personal Loans, Auto Loans and Education Loans, and that ITFN means International Toll Free Number.",
+"why": [
+"Wrong - DEMS is Desktop Enterprise Middleware System and QRC is Query/Request/Complaint.",
+"Wrong - 5x5 refers to the IVR Structure and ITFN is International Toll Free Number.",
+"Correct - DEMS = Desktop Enterprise Middleware System, QRC = Query/Request/Complaint, 5x5 = IVR Structure, about 1.5 crore calls per month, PAPL conversion 1.7 times.",
+"Wrong - the high risk products are Home loans, Personal Loans, Auto Loans and Education Loans."
+],
+"trick": "5x5 is the shape of the IVR, not the staffing. QRC = Query, Request, Complaint. 1.5 crore calls a month, 1.7x PAPL conversion.",
+"takeaway": "CONTACT CENTRE TERMS AND FIGURES: DEMS = DESKTOP ENTERPRISE MIDDLEWARE SYSTEM; QRC = QUERY/REQUEST/COMPLAINT; ITFN = INTERNATIONAL TOLL FREE NUMBER; IVR = INTERACTIVE VOICE RESPONSE; 5x5 = IVR STRUCTURE; about 1.5 CRORE CALLS PER MONTH; PAPL LEAD CONVERSION 1.7 TIMES. HIGH RISK PRODUCTS for PRE-DELINQUENCY FOLLOW-UP: HOME LOANS, PERSONAL LOANS, AUTO LOANS, EDUCATION LOANS. OUTBOUND SERVICES: DRIVE SALES OF DIGITAL JOURNEYS, COLLECTION OF PRE-DELINQUENCY SMA 0/1, ACCELERATE DIGITAL ADOPTION. COLLECTIONS: SMSs, VOICE BLASTS, AGENT CALLING, BRANCH LEVEL FOLLOW-UP. DIALLING STRATEGIES: TRUE CALLER WHITE LISTING (verified business, GREEN BADGE) and SKIP TRACING via CRIF and EXPERIAN. NON-RMN CALLERS must give REGD MOBILE NUMBER, DOB and LAST FOUR DIGITS OF THE ACCOUNT NUMBER. ATM CARD REISSUANCE available for CARDS BLOCKED DURING THE PREVIOUS 6 MONTHS. CC ASSISTED JOURNEY is for NON YONO CUSTOMERS.",
+"src": "pp. 326-345"
+}
 ]

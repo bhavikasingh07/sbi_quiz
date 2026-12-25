@@ -1,0 +1,1446 @@
+[
+{
+"id": "c43-q101",
+"ch": 43,
+"topic": "Locker - death of joint hirers",
+"subtopic": "Access to nominees",
+"level": 3,
+"type": "situation",
+"stem": "'A' and 'B' are having a jointly operated locker. 'A' has nominated 'X' and 'B' has nominated 'Y'. Both A and B die in an accident.",
+"q": "In such eventuality, how will the bank deal with the locker?",
+"options": [
+"Access will be refused until the legal heirs of both A and B produce a succession certificate",
+"Access of the locker will be given jointly to the nominees X and Y after exercising certain precautions",
+"Access will be given only to X, being the nominee of the first-named hirer A",
+"The locker will be broken open and the contents credited to the Government account"
+],
+"answer": 1,
+"explain": "The source states that in such eventuality, access of the locker will be given JOINTLY to the nominees X and Y. However certain precautions will be exercised before handing over the contents: genuineness of the death certificate will be ensured; due care and caution in establishing the identity of the nominees; effort will be made to find out if there is any order from a competent court restraining the branch from giving access to the locker of the deceased; and the nominees will be clearly explained that access has been given to them as trustee of the legal heirs.",
+"why": [
+"Wrong - a succession certificate is not demanded where valid nominations exist; the nominees get joint access",
+"Correct - access of the locker will be given jointly to the nominees X and Y, subject to the four prescribed precautions",
+"Wrong - there is no concept of giving access only to the nominee of the first-named hirer; both nominees get joint access",
+"Wrong - the source prescribes nothing of the kind; the contents go to the nominees as trustees of the legal heirs"
+],
+"trick": "Joint locker + two nominees = JOINT access to BOTH nominees, as TRUSTEES.",
+"takeaway": "JOINT LOCKER, both hirers die: access given JOINTLY to BOTH nominees (X and Y). FOUR precautions: (1) genuineness of DEATH CERTIFICATE ensured (2) due care in establishing IDENTITY of nominees (3) check for any COURT ORDER restraining access (4) nominees clearly told access is as TRUSTEE of the legal heirs and does not affect legal heirs' claims/rights.",
+"src": "pp. 747-767",
+"retest": {
+"q": "Before handing over the contents of a deceased hirer's locker to the nominees, the branch must also check for:",
+"options": [
+"A no-objection certificate from the Income Tax Department",
+"A probated Will from each nominee",
+"Any order from a competent court restraining the branch from giving access to the locker",
+"A police clearance about the cause of death"
+],
+"answer": 2,
+"explain": "One of the four prescribed precautions is that effort will be made to find out if there is any order from a competent court restraining the branch from giving access to the locker of the deceased."
+}
+},
+{
+"id": "c43-q102",
+"ch": 43,
+"topic": "Locker - nominee's status",
+"subtopic": "Trustee of legal heirs",
+"level": 4,
+"type": "case",
+"q": "When a bank gives a nominee access to a deceased hirer's locker, what must the nominee be clearly told?",
+"options": [
+"That the contents become his absolute property once he signs the access register",
+"That the legal heirs lose all rights over the contents once the nominee takes delivery",
+"That he must deposit the contents in a fresh locker in his own name within 30 days",
+"That access has been given to him as trustee of the legal heirs and will not affect the claim/rights of the legal heirs of the deceased"
+],
+"answer": 3,
+"explain": "The source lays down that nominees will be clearly explained that the access to the contents of the locker has been given to them AS TRUSTEE OF THE LEGAL HEIRS of the deceased and such access to them will not affect the claim/rights of the legal heirs of the deceased.",
+"why": [
+"Wrong - a nominee is only a trustee, not an absolute owner of the contents",
+"Wrong - the express position is the opposite: the legal heirs' claim/rights are NOT affected",
+"Wrong - the source prescribes no such condition",
+"Correct - the nominee is given access as TRUSTEE of the legal heirs, and access does not affect the claim/rights of the legal heirs"
+],
+"trick": "Nominee = TRUSTEE, not owner. Heirs' rights survive the nomination.",
+"takeaway": "NOMINEE of a locker/deposit gets access AS TRUSTEE OF THE LEGAL HEIRS; such access does NOT affect the claim or rights of the legal heirs of the deceased - this must be CLEARLY EXPLAINED to the nominee before handing over contents.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q103",
+"ch": 43,
+"topic": "Partnership firm - appropriation of security",
+"subtopic": "Section 43 Indian Contract Act",
+"level": 4,
+"type": "case",
+"stem": "A bank sanctioned a Cash Credit facility to a partnership firm for procuring goods, which were hypothecated to the bank. It had also given loans to the individual partners. The hypothecated goods were destroyed by fire and the bank collected the insurance proceeds, which it used to wipe out the loans of the individual partners. The firm contended that it was not obliged to allow this.",
+"q": "Was the bank entitled to apply the insurance proceeds of the firm to wipe out the loans of the individual partners?",
+"options": [
+"The firm's contention that the bank should give credit for the insurance proceeds is justified, because the firm is not liable for the borrowings of individual partners",
+"The bank's action is correct because under Section 43 of the Indian Contract Act a firm and its partners are one and the same person",
+"The bank's action is correct because insurance proceeds of hypothecated goods are free money available for any adjustment",
+"The firm must first repay the cash credit in full before raising any such objection"
+],
+"answer": 0,
+"explain": "The source holds that this kind of act does not seem to be correct. Under SECTION 43 of the Indian Contract Act the liability of joint borrowers is not only joint but SEVERAL - so individual partners may be held liable for the debts of the firm. But the firm represents partners in a particular relationship and hence THE REVERSE SHALL NOT BE TRUE, i.e. the firm shall not be held liable for the borrowings of the individual partners. It was therefore uncalled for on the part of the bank to have applied the insurance proceeds (representing the firm's security) against the debts of individual partners; the firm's contention is justified.",
+"why": [
+"Correct - the reverse is not true: the firm is not liable for individual partners' borrowings, so the firm's contention is justified",
+"Wrong - Section 43 makes joint borrowers jointly AND severally liable; it does not merge the firm with its partners in reverse",
+"Wrong - the insurance proceeds represent the firm's security and cannot be diverted to partners' personal debts",
+"Wrong - the source does not impose any such pre-condition on the firm's objection"
+],
+"trick": "Partner answers for the FIRM; the FIRM does not answer for the partner. One-way street.",
+"takeaway": "SECTION 43 Indian Contract Act: liability of JOINT BORROWERS is JOINT AND SEVERAL -> individual partners MAY be held liable for the firm's debts, but the REVERSE IS NOT TRUE. Insurance proceeds of the FIRM's hypothecated goods CANNOT be applied against the individual partners' loans; the firm's demand for credit of the proceeds is JUSTIFIED.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q104",
+"ch": 43,
+"topic": "Guarantee - material change",
+"subtopic": "Section 133 Indian Contract Act",
+"level": 3,
+"type": "direct",
+"q": "Re-phasement of term loan instalments is a material change in the contract, requiring the consent of the guarantor under which section of the Indian Contract Act?",
+"options": [
+"Section 43",
+"Section 128",
+"Section 133",
+"Section 176"
+],
+"answer": 2,
+"explain": "The source states that re-phasement of a term loan is a material change in the contract and it requires the consent of the guarantor under SECTION 133 of the Indian Contract Act. If the consent of the guarantor is not obtained, the guarantor is not liable.",
+"why": [
+"Wrong - Section 43 deals with the joint and several liability of joint borrowers",
+"Wrong - Section 128 makes the surety's liability co-extensive with that of the principal debtor",
+"Correct - Section 133 covers variance in the terms of the contract made without the surety's consent, which discharges the surety",
+"Wrong - Section 176 deals with the pawnee's right to sue or sell pledged goods on reasonable notice"
+],
+"trick": "133 = 1 change, 3 parties, 3 trouble. Vary the contract without the surety -> Section 133 discharge.",
+"takeaway": "SECTION 133 Indian Contract Act - a MATERIAL CHANGE such as RE-PHASEMENT of term loan instalments needs the GUARANTOR'S CONSENT; without it the guarantor is NOT LIABLE. Compare: SEC 43 = joint and several liability of joint borrowers; SEC 128 = surety's liability co-extensive; SEC 176 = sale of pledged goods on reasonable notice.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q105",
+"ch": 43,
+"topic": "Material alteration of cheque",
+"subtopic": "Protection to paying banker",
+"level": 4,
+"type": "application",
+"stem": "A cheque for Rs.500/- is issued by the drawer leaving space before the amount in words and figures. The payee of the cheque changed the amount to Rs.5500/-. The cheque was presented for payment and honoured by the branch.",
+"q": "On what basis can the paying banker justify the payment?",
+"options": [
+"The alteration is immaterial because the payee named in the cheque is unchanged",
+"The drawer must bear the loss in full because a cheque is a bearer document once issued",
+"The banker is absolutely protected for all alterations provided the signature of the drawer is genuine",
+"Statutory protection is available for materially altered cheques provided the alteration is not apparently clear and payment is made in due course - both conditions appear fulfilled here"
+],
+"answer": 3,
+"explain": "The source explains that changing the amount of the cheque is a MATERIAL ALTERATION requiring the drawer's authentication, and that the payee was able to make the change due to the NEGLIGENCE OF THE DRAWER in writing the cheque. Under Sec 89 of the NI Act statutory protection is available to the paying banker in case of payment of cheques which have been materially altered PROVIDED the alteration is NOT APPARENTLY CLEAR and payment is MADE IN DUE COURSE. In the present case both conditions appear fulfilled as there is no ground to believe payment was not made in due course.",
+"why": [
+"Wrong - a change in the amount is a material alteration, whatever happens to the payee's name",
+"Wrong - the source does not resolve it on that basis; it rests on statutory protection plus the drawer's negligence",
+"Wrong - the protection is conditional, not absolute: the alteration must not be apparently clear AND payment must be in due course",
+"Correct - both conditions (alteration not apparently clear, payment in due course) appear fulfilled, so the paying banker can claim statutory protection"
+],
+"trick": "Two gates for a materially altered cheque: NOT APPARENT + IN DUE COURSE.",
+"takeaway": "CHANGE OF AMOUNT (Rs.500 -> Rs.5500) = MATERIAL ALTERATION needing the DRAWER'S AUTHENTICATION. Statutory protection to the PAYING BANKER for materially altered cheques requires TWO conditions: (1) the alteration is NOT APPARENTLY CLEAR and (2) payment is MADE IN DUE COURSE. Where the alteration was possible due to the DRAWER'S OWN NEGLIGENCE in leaving space, the banker's payment stands justified.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q106",
+"ch": 43,
+"topic": "Disputed ATM withdrawals",
+"subtopic": "Insurance cover exclusions",
+"level": 4,
+"type": "numerical",
+"q": "The bank's insurance coverage for unauthorised transactions through the digital platform excludes losses that are not reported to the bank within what period of their occurrence?",
+"options": [
+"7 days",
+"15 days",
+"30 days",
+"90 days"
+],
+"answer": 1,
+"explain": "The source lists two exclusions from the insurance coverage taken by the Bank for unauthorised transactions through the digital platform: (1) where it is confirmed by the customer or established through a fool proof mechanism that credentials necessary for completion of a transaction like card no., PIN, CVV, OTP, user id, password etc. have been shared/compromised by the customer on his own, and (2) any losses suffered (disputed transaction) but NOT REPORTED TO THE BANK WITHIN A PERIOD OF 15 DAYS of occurrence.",
+"why": [
+"Wrong - 7 days is the time limit after which Rs.100 per day compensation starts for a POS/ATM complaint, not the insurance reporting limit",
+"Correct - losses not reported to the bank within 15 DAYS of occurrence are excluded from the insurance coverage",
+"Wrong - 30 days is the further period for which SB-rate interest is paid on a lost collection cheque, not this exclusion",
+"Wrong - no 90-day limit is prescribed in this context"
+],
+"trick": "Digital fraud claim: report within FIFTEEN days or the cover is gone.",
+"takeaway": "BANK'S INSURANCE for UNAUTHORISED DIGITAL TRANSACTIONS - TWO EXCLUSIONS: (1) credentials (CARD NO., PIN, CVV, OTP, USER ID, PASSWORD) shared/compromised by the CUSTOMER HIMSELF, (2) loss NOT REPORTED to the bank within 15 DAYS of occurrence. Where the customer misplaced the ATM card along with the PIN and did not inform the bank in time, the bank is NOT LIABLE for the customer's CONTRIBUTORY NEGLIGENCE and should politely decline the claim.",
+"src": "pp. 747-767",
+"retest": {
+"q": "A customer who mislaid his ATM card along with the PIN and did not inform the bank in time demands reimbursement of ATM withdrawals. The bank should:",
+"options": [
+"Reimburse the full amount and recover it from the insurer",
+"Reimburse 50 per cent as a goodwill gesture",
+"Politely decline and plead its inability to make good the amount drawn through the ATM, as the loss arises from the customer's contributory negligence",
+"Freeze the account and refer the matter to the police for investigation before deciding"
+],
+"answer": 2,
+"explain": "Since the PIN is known only to the customer and he is found negligent in safekeeping the ATM card and PIN, and has also not informed the bank within the prescribed time limit, the bank is not liable for the contributory negligence of the customer and should politely decline."
+}
+},
+{
+"id": "c43-q107",
+"ch": 43,
+"topic": "Temporary overdraft",
+"subtopic": "Unilateral termination",
+"level": 3,
+"type": "case",
+"stem": "A firm enjoyed a temporary overdraft facility up to a limit of Rs.10,000/- for a period of four years, over and above its normal sanctioned limit. No document was executed and no security was furnished. After a change in incumbency, the bank unilaterally and without notice terminated the facility, due to which a cheque drawn by the firm was dishonoured for insufficient balance. The firm claimed damages for wrongful dishonour.",
+"q": "Was the stand taken by the bank correct, and is the customer justified in claiming the loss?",
+"options": [
+"The firm was right in claiming damages, as the overdraft arrangement is a contract that cannot be terminated unilaterally without reasonable notice",
+"The bank was right, because no documents were executed and no security was furnished for the facility",
+"The bank was right, because a temporary overdraft is a concession that can be withdrawn at will",
+"The firm has no claim because the overdraft was over and above the normal sanctioned limit"
+],
+"answer": 0,
+"explain": "The source holds that the firm was RIGHT in claiming damages for wrongful dishonour. The overdraft arrangement between the bank and its customer, although called a FACILITY, is nothing but a CONTRACT and cannot be terminated by the bank UNILATERALLY even though it is a temporary one. A banker is bound to give REASONABLE NOTICE to the customer whenever he desires to execute fresh documents, provide additional security, or discontinue the temporary overdraft facility. As the banker failed to give reasonable notice, the action of returning the cheque was not correct.",
+"why": [
+"Correct - the facility is a contract; reasonable notice is mandatory, so the firm's claim for damages for wrongful dishonour is justified",
+"Wrong - absence of documents or security does not convert the arrangement into something terminable at will",
+"Wrong - even a temporary overdraft cannot be terminated unilaterally without reasonable notice",
+"Wrong - being over and above the sanctioned limit does not deprive the firm of its remedy for wrongful dishonour"
+],
+"trick": "A 'facility' is still a CONTRACT - no exit without REASONABLE NOTICE.",
+"takeaway": "TEMPORARY OVERDRAFT (here Rs.10,000/- enjoyed for FOUR YEARS without documents or security) is a CONTRACT, not a mere concession. The bank CANNOT terminate it UNILATERALLY; REASONABLE NOTICE is mandatory before asking for fresh documents or additional security, or discontinuing the facility. Dishonour of a cheque after unilateral termination = WRONGFUL DISHONOUR and the customer can claim DAMAGES.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q108",
+"ch": 43,
+"topic": "Right of set-off against guarantor",
+"subtopic": "Procedure",
+"level": 4,
+"type": "situation",
+"stem": "A loan account is irregular with a debit balance of Rs.86,320/-. Despite repeated reminders the borrower has not regularised it and the documents will get time barred within the next month. The guarantor of that loan has a current account at the branch with a credit balance of Rs.95,324/-.",
+"q": "What is the correct course of action for the bank?",
+"options": [
+"Immediately transfer Rs.86,320/- from the guarantor's current account, as the documents are about to become time barred",
+"Wait until a decree is obtained against the borrower before touching the guarantor's balance",
+"Recall the advance, make a demand on the borrower and the guarantor, send reasonable notice to the guarantor for exercising the right of set off, and then debit the guarantor's account",
+"Refuse to act, since the right of set off can never be exercised against a guarantor's account"
+],
+"answer": 2,
+"explain": "The source prescribes that the bank will RECALL the advance and make a DEMAND on the borrower and the guarantor. REASONABLE NOTICE will be sent to the guarantor for exercising the right of set off. Thereafter the bank will recover the money after debiting the guarantor's account. The liability of the guarantor arises only after the principal makes the default; once the borrower defaults and demand is made on the guarantor, both come on the same level and the bank can recover from anyone.",
+"why": [
+"Wrong - a straight debit without recall, demand and reasonable notice is not the prescribed sequence",
+"Wrong - no decree is needed; the surety's liability is co-extensive and arises on the borrower's default",
+"Correct - recall, demand on borrower AND guarantor, reasonable notice for set off, then debit the guarantor's account",
+"Wrong - set off against the guarantor IS available once default has occurred and demand has been made"
+],
+"trick": "RECALL -> DEMAND (both) -> NOTICE -> DEBIT. Never debit first.",
+"takeaway": "SET OFF AGAINST A GUARANTOR (loan debit Rs.86,320/-, guarantor's current account credit Rs.95,324/-): RECALL the advance, make DEMAND on borrower AND guarantor, send REASONABLE NOTICE for exercising set off, THEN debit. Guarantor's liability arises only AFTER the principal's default; thereafter both are on the SAME LEVEL and the bank can recover from anyone.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q109",
+"ch": 43,
+"topic": "Surety's liability",
+"subtopic": "Section 128 Contract Act 1872",
+"level": 2,
+"type": "direct",
+"q": "Under which provision is a surety's liability co-extensive with that of the principal debtor, unless otherwise provided?",
+"options": [
+"Section 108 of the Indian Evidence Act, 1872",
+"Section 128 of the Contract Act, 1872",
+"Section 25 of the Partnership Act, 1932",
+"Section 65 of the Negotiable Instruments Act"
+],
+"answer": 1,
+"explain": "The source states that the surety's liability is co-extensive with that of the principal debtor, unless provided otherwise - SECTION 128 of the Contract Act, 1872. This is why, once the borrower defaults and demand is made, both come on the same level and the bank can recover the money from either.",
+"why": [
+"Wrong - Section 108 of the Indian Evidence Act deals with presumption of death of a missing person after seven years",
+"Correct - Section 128 of the Contract Act, 1872 makes the surety's liability co-extensive with that of the principal debtor unless otherwise provided",
+"Wrong - Section 25 of the Partnership Act, 1932 makes every partner jointly and severally liable for the acts of the firm",
+"Wrong - Section 65 of the NI Act deals with presentment for payment within banking hours"
+],
+"trick": "128 = 'one-two-ate' the same plate - surety eats the SAME liability as the borrower.",
+"takeaway": "SECTION 128 CONTRACT ACT 1872 - surety's liability is CO-EXTENSIVE with that of the principal debtor unless provided otherwise. It is the authority both for recovering from a guarantor after the borrower's default and for rejecting a guarantor's plea that pledged goods were sold without his consent.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q110",
+"ch": 43,
+"topic": "Small deposit account",
+"subtopic": "Liberalised KYC - balance ceiling",
+"level": 3,
+"type": "eligibility",
+"stem": "Mr. Shyamu runs a very small business in his village and wants to open a savings bank account with a small sum. He has no ID proof, and the CRO refused to open the account.",
+"q": "Under the liberalised KYC guidelines, a small deposit account can be opened for persons who intend to hold balances not exceeding what amount in all their accounts taken together?",
+"options": [
+"Rs. 50,000/-",
+"Rs. 1,00,000/-",
+"Rs. 25,000/-",
+"Rs. 5,00,000/-"
+],
+"answer": 0,
+"explain": "The source states that the liberalised KYC guidelines provide for the opening of SMALL DEPOSIT ACCOUNTS for people who intend to hold balances NOT EXCEEDING RS. 50,000/- in all their accounts taken together, and whose total credit in all accounts does not exceed Rs. 1 lakh in a year. In such cases, if the person cannot produce KYC documents, the bank can accede to his request.",
+"why": [
+"Correct - the balance ceiling for a small deposit account is Rs. 50,000/- across all accounts taken together",
+"Wrong - Rs. 1 lakh is the ANNUAL TOTAL CREDIT ceiling, not the balance ceiling",
+"Wrong - Rs. 25,000/- is the inoperative-account balance threshold for immediate enquiry, a different rule",
+"Wrong - Rs. 5,00,000/- is the deceased-claim threshold below which no sureties are required"
+],
+"trick": "Small account: HOLD 50 thousand, CREDIT 1 lakh a year.",
+"takeaway": "SMALL DEPOSIT ACCOUNT (liberalised KYC): balances NOT EXCEEDING RS. 50,000/- in ALL accounts taken together and TOTAL CREDIT in all accounts NOT EXCEEDING RS. 1 LAKH in a year. Needs a SELF-ATTESTED PHOTOGRAPH and signature/thumb impression IN FRONT OF THE BANK OFFICIAL. ATM card / cheque book may be given depending on customer profile. 4 WITHDRAWALS (including ATM) a month. Reviewed after ONE YEAR - valid ID produced -> upgraded; else another 12 MONTHS allowed.",
+"src": "pp. 747-767",
+"retest": {
+"q": "What identification formality is prescribed for opening a small deposit account where the person cannot produce KYC documents?",
+"options": [
+"A self-attested photograph plus signature or thumb impression in front of the bank official",
+"An affidavit sworn before a magistrate",
+"A guarantee from two existing account holders of the branch",
+"A police verification certificate from the local station"
+],
+"answer": 0,
+"explain": "The source requires that the person will produce a self-attested photograph and must sign or put a thumb impression in front of the bank official."
+}
+},
+{
+"id": "c43-q111",
+"ch": 43,
+"topic": "Small deposit account",
+"subtopic": "Annual credit ceiling",
+"level": 3,
+"type": "numerical",
+"q": "For a small deposit account opened under liberalised KYC, the total credit in all accounts in a year must not exceed:",
+"options": [
+"Rs. 50,000/-",
+"Rs. 25,000/-",
+"Rs. 1 lakh",
+"Rs. 2 lakh"
+],
+"answer": 2,
+"explain": "The source states that small deposit accounts are for those who intend to hold balances not exceeding Rs. 50,000/- in all their accounts taken together AND whose TOTAL CREDIT IN ALL ACCOUNTS DOES NOT EXCEED RS. 1 LAC IN A YEAR.",
+"why": [
+"Wrong - Rs. 50,000/- is the ceiling on the BALANCE held, not the annual credit",
+"Wrong - Rs. 25,000/- does not figure in the small-account rules",
+"Correct - total credit in all accounts taken together must not exceed Rs. 1 lac in a year",
+"Wrong - no Rs. 2 lakh ceiling is prescribed for small deposit accounts"
+],
+"trick": "Two numbers, two jobs: 50,000 = what you HOLD; 1 lakh = what COMES IN per year.",
+"takeaway": "SMALL DEPOSIT ACCOUNT ceilings - BALANCE: not exceeding RS. 50,000/- in all accounts together; TOTAL ANNUAL CREDIT: not exceeding RS. 1 LAC in a year. Account reviewed after ONE YEAR; valid ID proof -> UPGRADED, else another 12 MONTHS allowed.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q112",
+"ch": 43,
+"topic": "Small deposit account",
+"subtopic": "Withdrawals and review",
+"level": 3,
+"type": "direct",
+"q": "How many withdrawals, including ATM withdrawals, is a small deposit account holder allowed in a month?",
+"options": [
+"2",
+"4",
+"6",
+"Unlimited, subject to the balance ceiling"
+],
+"answer": 1,
+"explain": "The source states that the bank can provide an ATM card / cheque book depending upon the customer profile, and the customer is allowed to have 4 WITHDRAWALS INCLUDING ATM WITHDRAWALS IN A MONTH. The account will be reviewed after one year; if the account holder produces valid ID proof the account will be upgraded, else another 12 months will be allowed.",
+"why": [
+"Wrong - the prescribed number is four, not two",
+"Correct - 4 withdrawals including ATM withdrawals are allowed in a month",
+"Wrong - six withdrawals are not prescribed for a small deposit account",
+"Wrong - withdrawals are expressly capped at four a month"
+],
+"trick": "Small account = FOUR withdrawals a month, ONE-YEAR review, ONE more year of grace.",
+"takeaway": "SMALL DEPOSIT ACCOUNT operation: 4 WITHDRAWALS A MONTH including ATM withdrawals; ATM card/cheque book depending on CUSTOMER PROFILE; REVIEW AFTER ONE YEAR - valid ID proof produced -> account UPGRADED, else ANOTHER 12 MONTHS allowed. The branch should also convene a STAFF MEETING to spread awareness of the liberalised KYC guidelines and support FINANCIAL INCLUSION.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q113",
+"ch": 43,
+"topic": "Death of a partner",
+"subtopic": "Cheque presented after notice of death",
+"level": 4,
+"type": "situation",
+"stem": "A, B and C are partners and have availed an OD of Rs.50,000/-. A died when the balance in the OD account was only Rs.21,000/-. After receiving the notice of death, a cheque for Rs.8,000/- came up for clearing.",
+"q": "What will you do with the cheque?",
+"options": [
+"Pay it, as there is sufficient drawing power available within the sanctioned limit of Rs.50,000/-",
+"Pay it, since the surviving partners B and C can continue to operate the account",
+"Return it with the remark 'A, a partner in the partnership, deceased', since the death of a partner constitutes dissolution",
+"Hold it in suspense until the legal representative of A gives consent in writing"
+],
+"answer": 2,
+"explain": "The source states that the cheque will be RETURNED with the remark 'A, A PARTNER IN THE PARTNERSHIP, DECEASED', since the DEATH OF A PARTNER CONSTITUTES DISSOLUTION. Even if there is a provision to continue the partnership after the death of a partner, the legal representative or the estate owned by the deceased will NOT be liable for the liabilities undertaken by the firm AFTER HIS DEATH.",
+"why": [
+"Wrong - available drawing power is irrelevant once notice of a partner's death is received",
+"Wrong - death of a partner constitutes dissolution; the account must be stopped irrespective of any continuation clause",
+"Correct - return with the remark 'A, a partner in the partnership, deceased', as death of a partner constitutes dissolution",
+"Wrong - the prescribed action is to return the cheque with the specified remark, not to hold it in suspense"
+],
+"trick": "Notice of a partner's death STOPS the account - the estate is not liable for anything taken on AFTER death.",
+"takeaway": "DEATH OF A PARTNER CONSTITUTES DISSOLUTION. A cheque received after NOTICE OF DEATH is RETURNED with the remark 'A, A PARTNER IN THE PARTNERSHIP, DECEASED'. Even where the deed permits the firm to CONTINUE after a partner's death, the LEGAL REPRESENTATIVE or ESTATE of the deceased is NOT LIABLE for liabilities undertaken by the firm AFTER his death.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q114",
+"ch": 43,
+"topic": "Inoperative / dormant account",
+"subtopic": "Wrong status report",
+"level": 4,
+"type": "case",
+"stem": "A wealthy customer stopped using his current account about five years ago leaving a minimum balance, and the account was later marked inoperative/dormant by the core banking system. A status report sent to another bank said 'he does not maintain an active account with this branch'. The depositor has now issued a legal notice claiming damages.",
+"q": "What is the bank's position on the opinion report?",
+"options": [
+"The bank was at fault in giving a wrong opinion report, because the customer's right on the balance does not cease and there is no law of limitation acting on deposit balances - the account was still technically open",
+"The bank was fully correct, because an account marked inoperative by the system ceases to be an account in law",
+"The bank was fully correct, because the customer's rights lapsed on the expiry of three years of non-operation",
+"The report is immaterial, because a banker owes no duty of accuracy in replying to status enquiries from other banks"
+],
+"answer": 0,
+"explain": "The source holds that even though the account was treated as inoperative and transferred to a Dormant account, the CUSTOMER'S RIGHT ON THE PROPERTY/BALANCE DOES NOT CEASE and THERE IS NO LAW OF LIMITATION ACTING ON THE DEPOSIT BALANCES. It follows that as the customer's current account was still TECHNICALLY OPEN, the bank WAS AT FAULT in giving a wrong opinion report.",
+"why": [
+"Correct - no limitation runs on deposit balances and the account was still technically open, so the opinion report was wrong",
+"Wrong - marking an account inoperative does not extinguish it; the customer's right on the balance survives",
+"Wrong - there is NO law of limitation acting on deposit balances at all",
+"Wrong - the source expressly finds the bank at fault for the wrong opinion report"
+],
+"trick": "Dormant is not DEAD - no limitation ever runs on a deposit balance.",
+"takeaway": "An INOPERATIVE/DORMANT account is still TECHNICALLY OPEN: the customer's RIGHT ON THE BALANCE DOES NOT CEASE and THERE IS NO LAW OF LIMITATION on deposit balances. Reporting that such a customer 'does not maintain an active account' is a WRONG OPINION REPORT and the bank is AT FAULT - though where the account has not been operated for 5 YEARS it is hard to show that the customer suffered REAL DAMAGE; the suggested reply puts the ONUS ON THE LAWYER to show how his client suffered loss.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q115",
+"ch": 43,
+"topic": "Set-off - firm and partners",
+"subtopic": "Section 25 Partnership Act 1932",
+"level": 4,
+"type": "case",
+"stem": "An account of a firm is overdrawn but each of the partners has a private account with a credit balance.",
+"q": "Under what circumstances can the bank set off those private balances against the firm's debt?",
+"options": [
+"Automatically, because under Section 25 of the Partnership Act, 1932 every partner's liability is unlimited and extends to his private property",
+"Only if the bank's usual letter of set-off is signed by the partners in their personal capacities, or an individual letter of authority is taken from each partner",
+"Only after the firm is dissolved and a dissolution deed is registered",
+"Never, because a firm and its partners are separate legal persons for all purposes"
+],
+"answer": 1,
+"explain": "The source states that although under SECTION 25 of the Partnership Act, 1932 every partner is liable jointly and severally for all acts of the firm done while he is a partner, with unlimited liability extending even to his private property, this DOES NOT give the banker an AUTOMATIC SET-OFF between the overdrawn account of the partnership and the credit balance(s) in the individual partners' accounts. If the banker wishes to exercise such a right, the BANK'S USUAL LETTER OF SET-OFF should be got SIGNED BY THE PARTNERS IN THEIR PERSONAL CAPACITIES, or an INDIVIDUAL LETTER OF AUTHORITY should be taken from each partner authorising transfer of funds from their individual accounts to the firm's account whenever it is overdrawn.",
+"why": [
+"Wrong - unlimited liability under Section 25 does NOT create an automatic right of set-off",
+"Correct - a letter of set-off signed in personal capacities, or individual letters of authority from each partner, is required",
+"Wrong - dissolution and registration of a deed are not pre-conditions for set-off",
+"Wrong - partners are liable for the firm's acts; the bar is only on automatic set-off without written authority"
+],
+"trick": "Liability is automatic; SET-OFF is not. Get the LETTER signed.",
+"takeaway": "SECTION 25 PARTNERSHIP ACT 1932 - every partner is liable JOINTLY AND SEVERALLY for all acts of the firm done while he is a partner; liability is UNLIMITED and extends to his PRIVATE PROPERTY. But there is NO AUTOMATIC SET-OFF between the firm's overdrawn account and partners' private credit balances: the bank must obtain its USUAL LETTER OF SET-OFF signed by the partners IN THEIR PERSONAL CAPACITIES, or an INDIVIDUAL LETTER OF AUTHORITY from each partner.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q116",
+"ch": 43,
+"topic": "Incapacitated customer",
+"subtopic": "Withdrawal through a known person",
+"level": 3,
+"type": "situation",
+"stem": "An old and incapacitated customer wants to withdraw Rs.5,000/- from his SB account but cannot come to the branch, and wishes the money to be withdrawn by a person known to him.",
+"q": "How will the bank handle the identification of the incapacitated customer?",
+"options": [
+"His thumb impression will be obtained and identified by two independent witnesses known to the bank, one of whom should be a bank officer",
+"His thumb impression will be attested by a notary public and no witness is needed",
+"A doctor's certificate of incapacity will suffice in place of any identification",
+"The branch manager will visit the customer's residence and no witnesses will be required"
+],
+"answer": 0,
+"explain": "The source prescribes that if the thumb impression of the incapacitated person is obtained, then it would be identified by TWO INDEPENDENT WITNESSES KNOWN TO THE BANK, ONE OF WHOM SHOULD BE A BANK OFFICER. If even a thumb impression cannot be obtained, then a BODY MARK can be obtained on the cheque/withdrawal form, witnessed as stated above. The person who will withdraw the money on behalf of the incapacitated customer will also have to be identified by two independent witnesses, and this person (receiving the money) should also FURNISH HIS SIGNATURE to the bank.",
+"why": [
+"Correct - two independent witnesses known to the bank, one of whom must be a bank officer, must identify the thumb impression",
+"Wrong - notarisation is not prescribed; witnessing by two independent witnesses is",
+"Wrong - no doctor's certificate is prescribed as a substitute for identification",
+"Wrong - a manager's visit does not dispense with the two-witness requirement"
+],
+"trick": "TWO witnesses, ONE of them a BANK OFFICER - for the thumb impression and for the person collecting the cash.",
+"takeaway": "INCAPACITATED CUSTOMER withdrawing Rs.5,000/- through a known person: THUMB IMPRESSION identified by TWO INDEPENDENT WITNESSES KNOWN TO THE BANK, ONE being a BANK OFFICER. If a thumb impression cannot be obtained -> BODY MARK on the cheque/withdrawal form, witnessed the same way. The PERSON COLLECTING the money must also be identified by TWO INDEPENDENT WITNESSES and must FURNISH HIS SIGNATURE to the bank.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q117",
+"ch": 43,
+"topic": "Account payee cheques",
+"subtopic": "Co-operative credit societies",
+"level": 4,
+"type": "numerical",
+"stem": "Durga Farmer Service Cooperative Society maintains a current account with your branch. It has submitted a cheque favouring Sh. Ramdas for Rs.45,000/-, crossed account payee, with the endorsement 'Received payment. Payee's account will be credited on realization', and requests credit of the proceeds to the society's account.",
+"q": "Up to what amount may banks collect account payee cheques for credit to the account of a co-operative credit society where the payees are constituents of that society?",
+"options": [
+"Rs. 25,000/-",
+"Rs. 45,000/-",
+"Rs. 50,000/-",
+"Rs. 1,00,000/-"
+],
+"answer": 2,
+"explain": "Banks are prohibited from crediting 'account payee' cheques to the account of any person other than the payee named therein. To mitigate the difficulties faced by members of co-operative credit societies, RBI extended a relaxation under which banks may consider collection of account payee cheques drawn for an amount NOT EXCEEDING RS.50,000/- to the account of their customers who are co-operative credit societies, if the payees of such cheques are the constituents of such societies. Hence the Rs.45,000/- cheque can be collected, but a cheque for Rs.55,000/- cannot.",
+"why": [
+"Wrong - the relaxation ceiling is Rs.50,000/-, not Rs.25,000/-",
+"Wrong - Rs.45,000/- is the amount of this particular cheque, not the policy ceiling",
+"Correct - the RBI relaxation permits collection of account payee cheques not exceeding Rs.50,000/- for credit to a co-operative credit society's account",
+"Wrong - no Rs.1,00,000/- limit applies to this relaxation"
+],
+"trick": "Co-op credit society relaxation stops at FIFTY THOUSAND - Rs.45,000 in, Rs.55,000 out.",
+"takeaway": "ACCOUNT PAYEE cheques may NOT be credited to anyone but the named payee. RBI RELAXATION for CO-OPERATIVE CREDIT SOCIETIES: banks may collect account payee cheques NOT EXCEEDING RS.50,000/- for credit to the society's account IF the payees are CONSTITUENTS of that society. So Rs.45,000/- CAN be credited (if otherwise in order), Rs.55,000/- CANNOT.",
+"src": "pp. 747-767",
+"retest": {
+"q": "If the same cheque in favour of Sh. Ramdas had been drawn for Rs.55,000/-, what would the position be?",
+"options": [
+"The cheque could still be collected and credited to the society's account with the branch manager's approval",
+"The cheque could not be collected and credited to the society's account, as the amount exceeds the relaxation ceiling",
+"The cheque could be collected after obtaining an indemnity from the society",
+"The cheque could be collected if Sh. Ramdas countersigns the endorsement"
+],
+"answer": 1,
+"explain": "The source states plainly: 'We cannot collect and credit the cheque to the society's account, as the amount of the cheque is Rs.55000/-' - it exceeds the Rs.50,000/- relaxation ceiling."
+}
+},
+{
+"id": "c43-q118",
+"ch": 43,
+"topic": "Locker claim on death",
+"subtopic": "Will without probate / counterclaim",
+"level": 4,
+"type": "situation",
+"stem": "Krishna had a locker in his sole name and died in an accident. His son Ramesh comes with the locker keys and a Will in Krishna's handwriting stating that the contents be delivered to him. Simultaneously Sunidhi, Krishna's daughter, gives a letter stating that she also has a claim to the property.",
+"q": "How should the bank deal with these claims?",
+"options": [
+"Deliver to neither claimant - a Will without probate cannot be accepted and there is a counterclaim, so both must be advised to obtain a probate or suitable court order",
+"Deliver the contents to Ramesh, since he holds both the keys and the Will in the deceased's own handwriting",
+"Deliver the contents jointly to Ramesh and Sunidhi, as they are the only two legal heirs",
+"Break open the locker and hold the contents until the heirs agree among themselves"
+],
+"answer": 0,
+"explain": "The source prescribes that a Will has to be PROPERLY EXECUTED AND WITNESSED and it has to be PROBATED - a WILL WITHOUT PROBATE CANNOT BE ACCEPTED - and further there should NOT BE ANY COUNTERCLAIM. The bank cannot deliver the contents to Ramesh in view of the counterclaim from his sister, and he will be advised to get a probate from the appropriate court. Sunidhi's request also cannot be accepted; as the bank knows that prima facie there are two legal heirs, a PROBATED WILL or LETTERS OF ADMINISTRATION would be needed, and she will be advised that a suitable COURT ORDER is necessary. The matter has to be REPORTED TO THE CONTROLLING AUTHORITY for instructions.",
+"why": [
+"Correct - a Will without probate cannot be accepted and a counterclaim exists, so both claimants must go to court; the matter is reported to the Controlling Authority",
+"Wrong - possession of keys and a handwritten Will is not enough; the Will must be probated and there must be no counterclaim",
+"Wrong - joint delivery is not prescribed; a probated Will or Letters of Administration is required",
+"Wrong - breaking open the locker is not the remedy for competing claims"
+],
+"trick": "No PROBATE, no delivery - and any COUNTERCLAIM freezes the locker.",
+"takeaway": "DECEASED LOCKER HIRER with a WILL: make DISCREET ENQUIRY about the death, send a LETTER OF CONDOLENCE, call for and SCRUTINISE the DEATH CERTIFICATE. A Will must be PROPERLY EXECUTED, WITNESSED and PROBATED - a WILL WITHOUT PROBATE CANNOT BE ACCEPTED - and there must be NO COUNTERCLAIM. Where there are prima facie TWO LEGAL HEIRS, a PROBATED WILL or LETTERS OF ADMINISTRATION / suitable COURT ORDER is needed, and the matter is REPORTED TO THE CONTROLLING AUTHORITY.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q119",
+"ch": 43,
+"topic": "Guarantee and pledged security",
+"subtopic": "Sale of primary security",
+"level": 4,
+"type": "case",
+"stem": "M/s Santa & Co availed a cash credit loan of Rs.10 lacs against security of stock, guaranteed by Mr. Banta. The loan became NPA, notices to both borrower and guarantor went unanswered, and the bank recalled the loan and sold the pledged goods for Rs.6.00 lacs before initiating legal action. The guarantor contends that since the goods were sold without his consent he is not liable.",
+"q": "Is the guarantor correct in contending that he is not liable because the pledged goods were sold without his consent?",
+"options": [
+"The guarantor is discharged, because sale of security without the surety's consent is a material variation in the contract",
+"The guarantor's contention is not tenable - pledged goods form part of the PRIMARY SECURITY and the guarantor's consent is not essential, so the bank can proceed legally for the shortfall",
+"The guarantor is liable only to the extent of 50 per cent of the shortfall, the rest being the bank's loss",
+"The bank must first obtain a court's permission before selling pledged goods where a guarantee exists"
+],
+"answer": 1,
+"explain": "The source holds that the guarantor's liability is CO-EXTENSIVE with that of the principal borrower as per SECTION 128 of the Contract Act. It was in order for the bank to sell the pledged goods and effect recovery of Rs.6.00 lacs. As goods pledged to the bank form part of the PRIMARY SECURITY, obtaining the GUARANTOR'S CONSENT IS NOT ESSENTIAL. Hence the guarantor's liability does not get extinguished, his contention is not tenable, and the bank is well within its rights to initiate legal action to recover the shortfall.",
+"why": [
+"Wrong - selling primary security is not a variation requiring the surety's consent",
+"Correct - pledged goods are primary security, consent of the guarantor is not essential, and the bank may sue for the shortfall",
+"Wrong - no such apportionment is prescribed; the liability is co-extensive and the full shortfall is recoverable",
+"Wrong - no prior court permission is required to sell pledged goods"
+],
+"trick": "PRIMARY security needs NO guarantor consent - Section 128 keeps the surety on the hook for the shortfall.",
+"takeaway": "CC Rs.10 LACS against PLEDGED STOCK with a guarantor; goods sold for RS.6.00 LACS after recall: pledged goods are PRIMARY SECURITY, so the GUARANTOR'S CONSENT IS NOT ESSENTIAL for the sale. Under SECTION 128 CONTRACT ACT the surety's liability is CO-EXTENSIVE and is NOT EXTINGUISHED; the bank may initiate LEGAL ACTION to recover the SHORTFALL.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q120",
+"ch": 43,
+"topic": "Counterfeit notes",
+"subtopic": "Reporting to police",
+"level": 4,
+"type": "numerical",
+"q": "For detection of counterfeit notes in a single transaction, at what number of pieces must the notes be forwarded to the police for investigation by filing an FIR, rather than by a monthly consolidated report?",
+"options": [
+"5 or more pieces",
+"2 or more pieces",
+"10 or more pieces",
+"20 or more pieces"
+],
+"answer": 0,
+"explain": "The source prescribes that for cases of detection of counterfeit notes UP TO 4 PIECES in a single transaction, a CONSOLIDATED REPORT should be sent by the Nodal Bank Officer to the local police authorities or the Nodal Police Station along with the suspected counterfeit notes AT THE END OF THE MONTH. For cases of detection of counterfeit notes of 5 OR MORE PIECES in a single transaction, the counterfeit notes should be forwarded by the Nodal Bank Officer to the local police authorities or the Nodal Police Station FOR INVESTIGATION BY FILING AN FIR.",
+"why": [
+"Correct - 5 or more pieces in a single transaction requires the notes to be forwarded to the police for investigation by filing an FIR",
+"Wrong - up to 4 pieces are covered by the monthly consolidated report, not an FIR",
+"Wrong - the FIR threshold is 5 pieces, not 10",
+"Wrong - the FIR threshold is 5 pieces, not 20"
+],
+"trick": "Up to FOUR - one monthly letter. FIVE and above - an FIR.",
+"takeaway": "COUNTERFEIT NOTES in a SINGLE TRANSACTION: UP TO 4 PIECES -> CONSOLIDATED REPORT by the NODAL BANK OFFICER to local police / Nodal Police Station with the notes AT THE END OF THE MONTH. 5 OR MORE PIECES -> notes FORWARDED to police for INVESTIGATION BY FILING AN FIR. A copy of the monthly consolidated report / FIR goes to the FORGED NOTE VIGILANCE CELL, and the POLICE ACKNOWLEDGEMENT must be obtained in both cases.",
+"src": "pp. 747-767",
+"retest": {
+"q": "What stamp is affixed on an impounded counterfeit note, and where is it recorded?",
+"options": [
+"'COUNTERFEIT BANK NOTE IMPOUNDED' - recorded in the Forged Note Detection/Impounding Register under authentication and on the CCR portal",
+"'FORGED - NOT PAYABLE' - recorded only in the branch day book",
+"'SUSPECTED FORGERY' - recorded in the locker access register",
+"'CANCELLED BY BANK' - recorded in the cash balance book"
+],
+"answer": 0,
+"explain": "Counterfeit notes are branded with the stamp reading 'COUNTERFEIT BANK NOTE IMPOUNDED' and each such impounded note is recorded in the Forged Note Detection/Impounding Register under authentication, and recorded in the CCR (counterfeit currency reporting) portal, authorised by the controllers."
+}
+},
+{
+"id": "c43-q121",
+"ch": 43,
+"topic": "Counterfeit notes",
+"subtopic": "Monthly reporting deadline",
+"level": 4,
+"type": "sequence",
+"q": "By what date of the following month must a report on counterfeit notes detected be submitted to the concerned Issue Office of the Reserve Bank and to the Director, FIU-IND?",
+"options": [
+"By the last day of the next month",
+"By the 15th of the next month",
+"By the 7th of the next month",
+"Within 30 days of each detection"
+],
+"answer": 2,
+"explain": "The source states that BY THE 7TH OF THE NEXT MONTH a report on counterfeit notes detected will be submitted to the concerned Issue Office of the Reserve Bank and, UNDER SECTION 3 OF PMLA, to the Director, FIU-IND (Financial Intelligence Unit, India).",
+"why": [
+"Wrong - the deadline is the 7th of the next month, not the month end",
+"Wrong - the deadline is the 7th, not the 15th",
+"Correct - the report goes to the RBI Issue Office and to the Director, FIU-IND by the 7th of the next month, under Section 3 of PMLA",
+"Wrong - it is a monthly report with a fixed 7th-of-the-month deadline, not a 30-day rolling one"
+],
+"trick": "SEVENTH of the next month - RBI Issue Office and FIU-IND, under PMLA Section 3.",
+"takeaway": "COUNTERFEIT NOTE REPORTING: BY THE 7TH OF THE NEXT MONTH a report on counterfeit notes detected goes to the CONCERNED ISSUE OFFICE OF THE RESERVE BANK and, UNDER SECTION 3 OF PMLA, to the DIRECTOR, FIU-IND (Financial Intelligence Unit, India). Separately, a copy of the monthly consolidated report / FIR goes to the bank's FORGED NOTE VIGILANCE CELL.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q122",
+"ch": 43,
+"topic": "Right to Information",
+"subtopic": "CAPIO and forwarding",
+"level": 4,
+"type": "situation",
+"stem": "Mr. Aarambh Swami, son of a deceased guarantor, files an application with the Branch Manager under the Right to Information Act seeking full details of the loan and an explanation as to why he has been made a party for a loan he did not avail.",
+"q": "What is the Branch Manager's role and obligation?",
+"options": [
+"He is the Public Information Officer and must reply himself within 48 hours",
+"He is the designated Central Assistant Public Information Officer (CAPIO), bound to receive and acknowledge the application, accept fees and forward them to the Regional Manager within 5 days of receipt under Section 6(3) of the RTI Act",
+"He may refuse to receive the application because the matter is sub-judice",
+"He must forward the application directly to the Central Information Commission"
+],
+"answer": 1,
+"explain": "The source states that the Branch Manager is the designated CENTRAL ASSISTANT PUBLIC INFORMATION OFFICER (CAPIO) as per the provisions of the RTI Act. He is therefore BOUND TO RECEIVE the application and ACKNOWLEDGE the same. It is also his duty to ACCEPT FEES and FORWARD the same to the REGIONAL MANAGER of his Region, who is the designated PUBLIC INFORMATION OFFICER, WITHIN 5 DAYS of receipt of the application (SECTION 6(3) RTI ACT).",
+"why": [
+"Wrong - the Regional Manager, not the Branch Manager, is the designated Public Information Officer",
+"Correct - the BM is the CAPIO; he must receive, acknowledge, accept fees and forward to the RM within 5 days under Section 6(3)",
+"Wrong - he is bound to receive and acknowledge the application; a sub-judice plea does not permit refusal to receive it",
+"Wrong - the application is forwarded to the Regional Manager as PIO, not to the Central Information Commission"
+],
+"trick": "Branch Manager = CAPIO -> forward in FIVE days; Regional Manager = PIO -> reply in THIRTY days.",
+"takeaway": "RTI AT A BRANCH: the BRANCH MANAGER is the designated CENTRAL ASSISTANT PUBLIC INFORMATION OFFICER (CAPIO) - bound to RECEIVE and ACKNOWLEDGE the application, ACCEPT FEES and FORWARD them to the REGIONAL MANAGER (the designated PUBLIC INFORMATION OFFICER) WITHIN 5 DAYS under SECTION 6(3) RTI ACT. The RM must then furnish a reply WITHIN 30 DAYS, and may use the services of other officers to do so. ALL DETAILS OF THE ORIGINAL LOAN and the REASONS FOR INCLUDING the applicant as a debtor are furnished.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q123",
+"ch": 43,
+"topic": "Right to Information",
+"subtopic": "Reply time limit",
+"level": 3,
+"type": "numerical",
+"q": "Within what period must the Regional Manager, as the designated Public Information Officer, furnish a reply to an RTI application received through the branch?",
+"options": [
+"5 days",
+"15 days",
+"45 days",
+"30 days"
+],
+"answer": 3,
+"explain": "The source states that the Regional Manager in turn will have to furnish a reply to the applicant WITHIN 30 DAYS, and that the Regional Manager may also utilise the services of such other officer as required to enable him to furnish his reply within the allotted time frame of 30 days.",
+"why": [
+"Wrong - 5 days is the time for the CAPIO (Branch Manager) to forward the application to the RM under Section 6(3)",
+"Wrong - 15 days is not prescribed here; it is the digital-fraud reporting exclusion period",
+"Wrong - no 45-day limit is prescribed",
+"Correct - the Regional Manager as PIO must furnish the reply within 30 days"
+],
+"trick": "5 to FORWARD, 30 to ANSWER.",
+"takeaway": "RTI TIMELINES: CAPIO (BRANCH MANAGER) forwards the application and fees to the PIO (REGIONAL MANAGER) within 5 DAYS - SECTION 6(3) RTI ACT. The REGIONAL MANAGER must furnish the REPLY within 30 DAYS and may utilise the services of other officers to do so within that time frame.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q124",
+"ch": 43,
+"topic": "Pledge of gold ornaments",
+"subtopic": "Section 176 Contract Act 1872",
+"level": 4,
+"type": "case",
+"stem": "Mr. X raised a loan of Rs.20,000/- against the pledge of gold ornaments. On his failure to pay despite repeated reminders the ornaments were auctioned, the dues were adjusted and the balance was remitted to him by a banker's cheque. Mr. X now pleads in court that the ornaments were only collateral security, the primary security being the demand promissory note, and that the bank had no authority to dispose of them.",
+"q": "What is the legal position?",
+"options": [
+"If the ornaments were auctioned after giving reasonable notice to Mr. X - such notice being mandatory - his plea cannot be sustained, as Section 176 of the Contract Act, 1872 permits the pawnee to sell the pledged goods",
+"The bank had no right to sell at all, because the pledge was only collateral to the demand promissory note",
+"The bank could sell only after obtaining a decree from a competent court",
+"The bank's sale is valid only if the auction fetched at least the full amount of the dues"
+],
+"answer": 0,
+"explain": "The source states that if the gold ornaments were auctioned AFTER GIVING A REASONABLE NOTICE to Mr. X - as SUCH NOTICE IS MANDATORY - then X's plea cannot be sustained. Section 176 of the Contract Act, 1872 provides that if the pawnor makes default in payment of the debt or performance at the stipulated time of the promise in respect of which the goods were pledged, the PAWNEE MAY BRING A SUIT against the pawnor upon the debt or promise AND RETAIN the goods pledged as a collateral security, OR HE MAY SELL the things pledged ON GIVING THE PAWNOR REASONABLE NOTICE OF THE SALE. Therefore the action of the bank is in order and the claim of Mr. X is not tenable.",
+"why": [
+"Correct - Section 176 permits sale on reasonable notice, which is mandatory; with that notice given, X's plea fails",
+"Wrong - Section 176 expressly allows the pawnee either to sue and retain the goods as collateral, or to sell on reasonable notice",
+"Wrong - no decree is needed; the pawnee's power of sale is statutory, subject to reasonable notice",
+"Wrong - the validity of the sale does not depend on the sale proceeds covering the dues"
+],
+"trick": "176 = pawnee's CHOICE: SUE and keep, or SELL on REASONABLE NOTICE (notice is mandatory).",
+"takeaway": "SECTION 176 CONTRACT ACT 1872 - on the PAWNOR'S DEFAULT the PAWNEE may (a) bring a SUIT upon the debt or promise and RETAIN the goods as collateral security, OR (b) SELL the things pledged ON GIVING THE PAWNOR REASONABLE NOTICE OF THE SALE. REASONABLE NOTICE IS MANDATORY; given that, a plea that the pledged gold was 'only collateral' to the demand promissory note is NOT TENABLE.",
+"src": "pp. 747-767",
+"retest": {
+"q": "On a pledge of gold ornaments, which step is MANDATORY before the bank sells them?",
+"options": [
+"Obtaining the written consent of the pawnor to the auction",
+"Giving the pawnor reasonable notice of the sale",
+"Obtaining a valuation certificate from two independent jewellers",
+"Obtaining an order of a competent court"
+],
+"answer": 1,
+"explain": "Section 176 of the Contract Act, 1872 permits sale of the pledged goods only on giving the pawnor reasonable notice of the sale, and the source stresses that such notice is mandatory."
+}
+},
+{
+"id": "c43-q125",
+"ch": 43,
+"topic": "Locker - loss of key",
+"subtopic": "Breaking open charges",
+"level": 4,
+"type": "situation",
+"stem": "Mr. & Mrs. S C Gupta report that a robbery took place at their residence last night in which the key of their locker at your branch was also taken away. They fear the key may be misused.",
+"q": "What service charge is payable by the hirers for breaking open the locker and changing the lock?",
+"options": [
+"No charge at all, since the loss arose from a robbery",
+"Rs. 500/- plus GST only",
+"Rs. 1000/- plus GST, in addition to the actual expenditure incurred for breaking open the locker and changing the lock by the manufacturers",
+"Rs. 250/- plus GST, with the actual expenditure borne by the bank"
+],
+"answer": 2,
+"explain": "The source prescribes that a SERVICE CHARGE OF RS.1000/- PLUS GST, IN ADDITION TO THE ACTUAL EXPENDITURE incurred for breaking open the locker and changing the lock by the manufacturers of lockers, shall be payable by the hirers. The hirers are also advised to report the loss of key in writing signed jointly by them; a remark regarding loss of key is put in place in the locker as a caution; the date for breaking open is fixed with the manufacturer at the hirers' convenience; the exercise is performed in their presence and a suitable undertaking is obtained and kept on record.",
+"why": [
+"Wrong - the charge is payable by the hirers irrespective of how the key was lost",
+"Wrong - the prescribed service charge is Rs.1000/- plus GST, not Rs.500/-",
+"Correct - Rs.1000/- plus GST plus the actual expenditure of breaking open and changing the lock is payable by the hirers",
+"Wrong - Rs.250/- is the maximum reimbursement of duplicate-instrument charges in a lost cheque case, a different rule"
+],
+"trick": "Lost locker key = RS.1000 + GST + ACTUAL expenses, all on the hirer.",
+"takeaway": "LOSS OF LOCKER KEY: hirers must REPORT THE LOSS IN WRITING SIGNED JOINTLY; a REMARK regarding the loss is placed in the locker as a CAUTION; the BREAKING-OPEN DATE is fixed with the LOCKER MANUFACTURER at the hirers' convenience; the exercise is done IN THEIR PRESENCE with an UNDERTAKING kept on record. CHARGES: RS.1000/- + GST PLUS the ACTUAL EXPENDITURE for breaking open and changing the lock. Routine safeguard: hirer's signature verified on the SD LOCKER ACCESS REGISTER and the MANDATE verified before any access.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q126",
+"ch": 43,
+"topic": "Locker - revocation of mandate",
+"subtopic": "Either or Survivor locker",
+"level": 4,
+"type": "situation",
+"stem": "Mr. & Mrs. Sharma have a locker to be operated by either of them or the survivor. Mr. Sharma requests you in writing that Mrs. Sharma should not be permitted to operate the locker.",
+"q": "How should the bank act?",
+"options": [
+"Ignore the request, as a mandate once recorded cannot be revoked by one hirer alone",
+"Permit only joint operation of the locker thereafter, since the mandate can be revoked by any one of the joint hirers",
+"Permit Mr. Sharma alone to operate the locker, as he has given the written notice",
+"Seal the locker and refer the matter to the court for directions"
+],
+"answer": 1,
+"explain": "The source states that where a locker is in joint names, access is allowed only after verification of the mandate for operation recorded with the bank. Here a mandate exists for operation by either of them; however, the MANDATE CAN BE REVOKED BY ANY ONE OF THE JOINT HIRERS. As Mr. Sharma (one of the hirers) has given notice to revoke the earlier 'E or S' mandate, ONLY JOINT OPERATION OF THE LOCKER CAN BE PERMITTED. The bank should also make efforts to PERSUADE THEM TO SURRENDER this locker and get SEPARATE LOCKERS allotted in their sole names to prevent further complication or litigation.",
+"why": [
+"Wrong - any one of the joint hirers can revoke the mandate",
+"Correct - the mandate stands revoked by one hirer's notice, so only joint operation is permitted thereafter",
+"Wrong - revocation does not convert a joint locker into a sole-operated one for the person giving notice",
+"Wrong - sealing and a court reference are not prescribed; joint operation continues"
+],
+"trick": "ANY ONE hirer can CANCEL an 'E or S' mandate - after that, only JOINT operation.",
+"takeaway": "JOINT LOCKER - access only after VERIFICATION OF THE MANDATE recorded with the bank. An 'EITHER OR SURVIVOR' MANDATE CAN BE REVOKED BY ANY ONE OF THE JOINT HIRERS; thereafter ONLY JOINT OPERATION is permitted. The bank should also PERSUADE the hirers to SURRENDER the joint locker and take SEPARATE LOCKERS IN THEIR SOLE NAMES to avoid further complication or litigation.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q127",
+"ch": 43,
+"topic": "Locker not operated",
+"subtopic": "Risk category time limits",
+"level": 4,
+"type": "difference",
+"q": "A locker remains un-operated even though rent is paid regularly. After what period of non-operation must the branch initiate action for a HIGH-RISK hirer and for a MEDIUM-RISK hirer respectively?",
+"options": [
+"6 months and 1 year",
+"1 year and 2 years",
+"2 years and 5 years",
+"1 year and 3 years"
+],
+"answer": 3,
+"explain": "The source prescribes that where a locker has remained un-operated for MORE THAN 1 YEAR for a HIGHER RISK CATEGORY hirer, the branch will immediately contact the hirer and advise him to operate or surrender the locker, ask for written reasons for the long non-operation, allow continuation where the reasons are genuine (as for NRIs or persons out of town on a transferable job), and consider OPENING THE LOCKER after giving DUE NOTICE if the hirer neither responds nor operates it. In the case of a MEDIUM RISK CATEGORY customer, the above actions will be initiated if the locker has remained un-operated for MORE THAN 3 YEARS.",
+"why": [
+"Wrong - the thresholds are 1 year (high risk) and 3 years (medium risk), not 6 months and 1 year",
+"Wrong - the medium risk threshold is 3 years, not 2",
+"Wrong - the high risk threshold is 1 year, not 2 years",
+"Correct - more than 1 YEAR for high risk and more than 3 YEARS for medium risk"
+],
+"trick": "HIGH risk = ONE year; MEDIUM risk = THREE years.",
+"takeaway": "UN-OPERATED LOCKER (rent paid regularly): HIGH RISK category - act after MORE THAN 1 YEAR; MEDIUM RISK category - act after MORE THAN 3 YEARS. ACTIONS: contact the hirer IMMEDIATELY, advise him to OPERATE OR SURRENDER, obtain WRITTEN REASONS for non-operation, allow continuation for GENUINE REASONS (NRIs, transferable job), and if the hirer neither responds nor operates, CONSIDER OPENING THE LOCKER AFTER DUE NOTICE.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q128",
+"ch": 43,
+"topic": "Minor as payee",
+"subtopic": "Section 26 NI Act",
+"level": 3,
+"type": "situation",
+"stem": "Mr. Happy Makhija, an SB account holder, draws a cheque for Rs.2,000/- in favour of Roshni, his daughter aged 15 years. When Roshni presents the cheque across the counter, the Single Window Operator refuses payment on the view that a minor cannot receive payment of a cheque.",
+"q": "How will you handle the situation?",
+"options": [
+"Explain that under Section 26 of the NI Act a minor can draw, endorse, deliver and negotiate a negotiable instrument so as to bind all parties except himself, so a minor can be a payee; after satisfying identity, instruct the SWO to process the cheque",
+"Support the SWO, since a minor's receipt of payment is legally invalid",
+"Pay the amount only to the father, who is the natural guardian of the minor",
+"Pay the cheque only after obtaining an indemnity from the drawer"
+],
+"answer": 0,
+"explain": "The source states that in terms of SECTION 26 OF THE NI ACT a minor can DRAW, ENDORSE, DELIVER and NEGOTIATE any negotiable instrument so as to BIND ALL PARTIES TO THE INSTRUMENT EXCEPT HIMSELF/HERSELF. As such a minor can become a PAYEE of a cheque WITHOUT ANY LEGAL IMPEDIMENT. The SWO will be explained the legal position, and after making enquiries and satisfying himself on the IDENTITY OF THE PAYEE the SWO will be instructed to process the cheque for payment.",
+"why": [
+"Correct - Section 26 NI Act lets a minor bind all parties except herself, so she can validly be a payee and receive payment after identity is established",
+"Wrong - the SWO's view is legally incorrect; there is no impediment to a minor being a payee",
+"Wrong - the payee is Roshni, and payment to her is permissible; diverting it to the father is not prescribed",
+"Wrong - no indemnity is required for payment to a minor payee"
+],
+"trick": "Section 26: a minor binds EVERYONE BUT HERSELF - so she can be a PAYEE.",
+"takeaway": "SECTION 26 NI ACT - a MINOR may DRAW, ENDORSE, DELIVER and NEGOTIATE any negotiable instrument so as to BIND ALL PARTIES EXCEPT HIMSELF/HERSELF. A MINOR CAN BE A PAYEE of a cheque with NO LEGAL IMPEDIMENT; the cheque (here Rs.2,000/- to a 15-year-old payee) is processed for payment after ENQUIRIES and SATISFACTION AS TO THE PAYEE'S IDENTITY.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q129",
+"ch": 43,
+"topic": "Inoperative accounts",
+"subtopic": "Undelivered letters",
+"level": 4,
+"type": "application",
+"stem": "A Manager (Branch Operation) finds a large number of accounts with no transaction for more than a year, with balances above Rs.5,000/- and in many cases above Rs.25,000/-.",
+"q": "What is prescribed where an inoperative account has a balance of more than Rs.25,000/- and the letter sent to the account holder is returned undelivered?",
+"options": [
+"The balance should be transferred to the Depositor Education and Awareness Fund immediately",
+"The account should be closed and a banker's cheque issued in the holder's name",
+"The holder should immediately be put on enquiry to find out his whereabouts, or his legal heirs in the case of a deceased account",
+"No further action is required until the holder approaches the branch"
+],
+"answer": 2,
+"explain": "The source states that in the case of inoperative accounts having a balance of MORE THAN RS.25,000/- where the letter sent to them is RETURNED UNDELIVERED, the holders MAY IMMEDIATELY BE PUT ON ENQUIRY to find out their whereabouts or their LEGAL HEIRS in case of a deceased account. If they are not traceable, the person(s) who introduced the account holder should be contacted; contacting the employer or any other person whose details are available with the bank may also be considered; the holder may be contacted TELEPHONICALLY if a telephone/cell number is available; and for NON-RESIDENT accounts, holders may be contacted through E-MAIL and confirmations obtained.",
+"why": [
+"Wrong - no such transfer is prescribed in the source",
+"Wrong - closure and issue of a banker's cheque is not prescribed",
+"Correct - the holder must immediately be put on enquiry to trace his whereabouts, or his legal heirs if deceased",
+"Wrong - the prescribed approach is proactive enquiry, not passive waiting"
+],
+"trick": "Above Rs.25,000 and the letter bounces back - start the HUNT at once.",
+"takeaway": "INOPERATIVE ACCOUNTS: send a LETTER IN THE PRESCRIBED FORMAT to ascertain why the account is not operated; if the holder has SHIFTED LOCALITY ask for new account details for TRANSFER OF BALANCE. Where the balance is MORE THAN RS.25,000/- and the letter is RETURNED UNDELIVERED -> put the holder IMMEDIATELY ON ENQUIRY to trace him or his LEGAL HEIRS; then contact the INTRODUCER, the EMPLOYER or any other person whose details are on record, contact him TELEPHONICALLY, and for NRI accounts use E-MAIL and obtain confirmations.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q130",
+"ch": 43,
+"topic": "Court attachment order",
+"subtopic": "Debts owing and accruing due",
+"level": 5,
+"type": "case",
+"stem": "A court attachment order for Rs.25,000/- is received on Mr. Sinha's account. On the same day Mr. Sinha tenders Rs.15,000/- in cash for the purchase of a draft.",
+"q": "Is the Rs.15,000/- cash attachable?",
+"options": [
+"Yes, because any cash tendered by the judgment debtor at the counter belongs to him",
+"No - only debts 'owing and accruing due' to the judgment debtor at the hand of the bank are attached, and this cash is not such a debt",
+"Yes, because the draft has not yet been issued and the money is still with the bank",
+"Only to the extent of Rs.10,000/-, being the balance of the attachment amount"
+],
+"answer": 1,
+"explain": "The source answers 'NOT ATTACHED' for this item, with the reason that ONLY DEBTS 'OWING AND ACCRUING DUE' TO THE JUDGMENT DEBTOR AT THE HAND OF THE BANK ARE ATTACHED. Cash tendered across the counter for the purchase of a draft is not a debt owing by the bank to Mr. Sinha, so it is not caught by the attachment order.",
+"why": [
+"Wrong - the test is not ownership of the cash but whether a debt is owing and accruing due from the bank to the judgment debtor",
+"Correct - only debts 'owing and accruing due' to the judgment debtor at the hand of the bank are attached, so this cash is not attached",
+"Wrong - the money tendered for a draft is not a deposit debt owed by the bank to the customer",
+"Wrong - no part of it is attachable; the item is not attached at all"
+],
+"trick": "Attachment bites only on what the BANK OWES the customer - cash for a draft is not owed to him.",
+"takeaway": "COURT ATTACHMENT ORDER - the test is DEBTS 'OWING AND ACCRUING DUE' to the judgment debtor at the hand of the bank. NOT ATTACHED: cash tendered for the PURCHASE OF A DRAFT; a JOINT ACCOUNT with his wife (not the same capacity and same right); a CLEARING CHEQUE yet to be presented (FUTURE CREDIT); an OVERDRAWN current account (nothing is owed to him). ATTACHED: proceeds of a COLLECTION CHEQUE already REALISED at the time of receipt of the order, and a DRAFT presented in clearing and PAID for credit of the account. The court and the customer are advised accordingly.",
+"src": "pp. 747-767",
+"retest": {
+"q": "Under the same attachment order, Mr. Sinha's current account is overdrawn by Rs.5,000/-. The position is:",
+"options": [
+"Attached, because the court order overrides the overdraft",
+"Not attached, as no amount is owed by the bank to Mr. Sinha",
+"Attached to the extent of the sanctioned overdraft limit",
+"Attached only after the overdraft is regularised"
+],
+"answer": 1,
+"explain": "The source answers 'Not attached: As no amount is owed to Mr. Sinha' - an overdrawn account means the customer owes the bank, not the reverse, so there is no debt to attach."
+}
+},
+{
+"id": "c43-q131",
+"ch": 43,
+"topic": "Court attachment order",
+"subtopic": "Realised collection proceeds",
+"level": 4,
+"type": "application",
+"q": "Under a court attachment order on Mr. Sinha's account, a credit voucher for Rs.7,000/- being a collection bill realised has been released, and a draft for Rs.7,500/- presented in clearing for credit of his current account has been paid. What is the position of these two items?",
+"options": [
+"Both are not attached, being credits arising from instruments of third parties",
+"Only the draft is attached; collection proceeds are never attached",
+"Only the collection proceeds are attached; a paid draft is treated as a future credit",
+"Both are attached, as the proceeds had been realised at the time of receipt of the attachment order"
+],
+"answer": 3,
+"explain": "The source answers 'ATTACHED' for the credit voucher of Rs.7,000/- being SC realised - 'if at the time of receipt of attachment, the PROCEEDS OF THE COLLECTION CHEQUE HAVE BEEN REALISED' - and 'ATTACHED: Same as above' for the draft of Rs.7,500/- presented in clearing and paid for credit of the current account. By contrast a clearing cheque merely tendered and yet to be presented is NOT attached, being a future credit.",
+"why": [
+"Wrong - once realised and credited, these amounts are debts owing to the customer and are attached",
+"Wrong - realised collection proceeds ARE attached",
+"Wrong - a paid draft credited to the account is attached, not treated as a future credit",
+"Correct - both are attached because the proceeds had already been realised at the time of receipt of the attachment order"
+],
+"trick": "REALISED = attached. Still in the pipeline = FUTURE CREDIT = not attached.",
+"takeaway": "COURT ATTACHMENT - timing test: proceeds of a COLLECTION CHEQUE ALREADY REALISED at the time of receipt of the attachment (Rs.7,000/- SC realised) and a DRAFT PRESENTED IN CLEARING AND PAID for credit of the account (Rs.7,500/-) are BOTH ATTACHED. A CLEARING CHEQUE merely tendered and to be presented the same day is NOT ATTACHED - FUTURE CREDIT IS NOT ATTACHED.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q132",
+"ch": 43,
+"topic": "Gold loan - missing borrower",
+"subtopic": "Delivery of ornaments to spouse",
+"level": 4,
+"type": "situation",
+"stem": "Mr. Sunny has a gold loan of Rs.5,00,000/- at Downtown branch with a present outstanding of only Rs.10,000/-. His wife says Mr. Sunny has been missing for the past five years and wants to close the loan account on condition that the jewels are delivered to her. The accountant acceded to her request and delivered the ornaments to her.",
+"q": "How should the branch have dealt with the wife's request for delivery of the ornaments?",
+"options": [
+"The delivery was perfectly in order, since the wife has repaid the outstanding of Rs.10,000/-",
+"The delivery was in order because the borrower has been missing for five years and is presumed dead",
+"The bank will be liable to Sunny if he turns up; she may be permitted to close the account only subject to an undertaking that she will not claim the gold ornaments or the amount remitted towards closure in future",
+"The ornaments should have been sold in auction and the surplus held in a sundry account"
+],
+"answer": 2,
+"explain": "The source states that THE BANK WILL BE LIABLE TO SUNNY IF HE TURNS UP after the ornaments are delivered to his wife. She may be permitted to close the gold loan account SUBJECT TO OBTAINING AN UNDERTAKING FROM HER to the effect that she will NOT CLAIM THE GOLD ORNAMENTS and also the AMOUNT REMITTED TOWARDS CLOSURE of the gold loan account IN FUTURE.",
+"why": [
+"Wrong - mere repayment of the outstanding does not protect the bank against the borrower's own claim",
+"Wrong - presumption of death needs seven years and a court's finding; five years of absence does not authorise delivery",
+"Correct - the bank remains liable if Sunny returns; closure is permissible only against her written undertaking not to claim the ornaments or the closure amount in future",
+"Wrong - auction is not the prescribed course where the account is being closed by repayment"
+],
+"trick": "Hand over the gold only against an UNDERTAKING - the borrower can still walk back in.",
+"takeaway": "GOLD LOAN of a MISSING BORROWER (loan Rs.5,00,000/-, outstanding Rs.10,000/-, missing 5 YEARS): the BANK REMAINS LIABLE TO THE BORROWER IF HE TURNS UP. The wife may be permitted to CLOSE the gold loan account only SUBJECT TO AN UNDERTAKING that she will NOT CLAIM the GOLD ORNAMENTS or the AMOUNT REMITTED towards closure in future.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q133",
+"ch": 43,
+"topic": "Cheque lost in drop box",
+"subtopic": "Reimbursement of charges",
+"level": 4,
+"type": "numerical",
+"stem": "Mrs. Yasha Trivedi deposited an LIC cheque for Rs.2.50 lakh in the drop box at your branch. After a week the cheque could not be traced.",
+"q": "Actual charges levied by the drawer/bank for issuing a duplicate cheque/instrument will be reimbursed subject to a maximum of:",
+"options": [
+"Rs. 100/-",
+"Rs. 250/-",
+"Rs. 500/-",
+"Rs. 1000/-"
+],
+"answer": 1,
+"explain": "The source prescribes that the ACTUAL CHARGES of recording STOP PAYMENT instructions levied by the drawee bank will be BORNE BY THE BANK, and that actual charges levied by the drawer/bank in issuing a DUPLICATE cheque/instrument will also be REIMBURSED, SUBJECT TO A MAXIMUM OF RS.250/-. In addition, interest on the amount of the cheque for a further period of 30 days at Savings Bank rate will be provided for possible further delay in obtaining the duplicate cheque.",
+"why": [
+"Wrong - Rs.100/- per day is the POS/ATM complaint compensation, not the duplicate-instrument cap",
+"Correct - duplicate instrument charges are reimbursed subject to a maximum of Rs.250/-",
+"Wrong - no Rs.500/- cap is prescribed",
+"Wrong - Rs.1000/- plus GST is the locker breaking-open service charge, a different rule"
+],
+"trick": "Lost cheque: STOP PAYMENT charges fully borne; DUPLICATE charges capped at RS.250.",
+"takeaway": "CHEQUE LOST IN THE DROP BOX (Rs.2.50 lakh LIC cheque): (1) advise the DRAWEE BANK the particulars of the lost cheque for CAUTION AGAINST PAYMENT, (2) assure the customer of ALL ASSISTANCE in obtaining a DUPLICATE INSTRUMENT from the drawer (LIC of India), (3) the ACTUAL CHARGES of recording STOP PAYMENT instructions levied by the drawee bank are BORNE BY THE BANK, (4) actual charges for ISSUING THE DUPLICATE are REIMBURSED up to a MAXIMUM OF RS.250/-, and (5) INTEREST for a FURTHER 30 DAYS at SAVINGS BANK RATE is provided for possible further delay.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q134",
+"ch": 43,
+"topic": "Cheque lost in drop box",
+"subtopic": "Interest compensation",
+"level": 4,
+"type": "numerical",
+"q": "Where a cheque deposited in the drop box is lost, interest on the amount of the cheque is provided for a further period of how long, and at what rate, for possible further delay in obtaining the duplicate cheque?",
+"options": [
+"15 days at the term deposit rate",
+"60 days at the Savings Bank rate",
+"7 days at the base rate",
+"30 days at the Savings Bank rate"
+],
+"answer": 3,
+"explain": "The source states that INTEREST ON THE AMOUNT OF THE CHEQUE FOR A FURTHER PERIOD OF 30 DAYS AT SAVINGS BANK RATE will also be provided for possible further delay in obtaining the duplicate cheque.",
+"why": [
+"Wrong - the period is 30 days and the rate is the Savings Bank rate, not the term deposit rate",
+"Wrong - the further period is 30 days, not 60",
+"Wrong - 7 days relates to the POS/ATM complaint compensation trigger, not this rule",
+"Correct - interest for a further period of 30 days at Savings Bank rate is provided"
+],
+"trick": "Lost cheque compensation: THIRTY extra days of SB-RATE interest.",
+"takeaway": "LOST COLLECTION CHEQUE compensation: duplicate-instrument charges reimbursed UP TO RS.250/-, stop-payment charges BORNE BY THE BANK, and INTEREST on the cheque amount for a FURTHER PERIOD OF 30 DAYS AT SAVINGS BANK RATE for possible further delay in getting the duplicate.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q135",
+"ch": 43,
+"topic": "Missing person claims",
+"subtopic": "Section 108 Indian Evidence Act",
+"level": 3,
+"type": "direct",
+"q": "Under Section 108 of the Indian Evidence Act, 1872, presumption of death of a missing person can be raised only after a lapse of how long from the date of his or her being reported missing?",
+"options": [
+"Seven years",
+"Three years",
+"One year",
+"Twelve years"
+],
+"answer": 0,
+"explain": "The source states that the settlement of claims in respect of missing persons is governed by SECTION 108 of the Indian Evidence Act, 1872, and that as per its provisions PRESUMPTION OF DEATH CAN BE RAISED ONLY AFTER A LAPSE OF SEVEN YEARS from the date of his/her being reported missing. The nominee/legal heirs have to raise an express presumption of death before a COMPETENT COURT; if the court presumes death, a certificate to that effect is issued and the claim can be settled as for any other deceased account.",
+"why": [
+"Correct - presumption of death under Section 108 arises only after a lapse of seven years from the date of being reported missing",
+"Wrong - three years is not the statutory period under Section 108",
+"Wrong - one year is the minimum missing period for the relaxed small-value claim procedure, not for presumption of death",
+"Wrong - twelve years is not the period under Section 108"
+],
+"trick": "SEVEN years to presume death - but ONE year is enough for a small claim up to Rs.1 lakh.",
+"takeaway": "SECTION 108 INDIAN EVIDENCE ACT 1872 - PRESUMPTION OF DEATH only after SEVEN YEARS from the date of being reported missing; the nominee/legal heirs must raise an EXPRESS PRESUMPTION before a COMPETENT COURT, which issues a CERTIFICATE, after which the claim is settled like any other deceased account.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q136",
+"ch": 43,
+"topic": "Missing person claims",
+"subtopic": "Relaxed small-value settlement",
+"level": 4,
+"type": "eligibility",
+"stem": "Ms. PQR reports that her husband has not been traceable for the last 2 years and that she is facing hardship. There is a fixed deposit of Rs.1 lac in her husband's name in which she is the nominee, and she wants payment of the deposit.",
+"q": "Under the relaxed procedure, what are the conditions for settling such a claim without a valid death certificate?",
+"options": [
+"The person must have been missing for at least 7 years and the claim must not exceed Rs.50,000/-",
+"A court's presumption of death is required in every case, whatever the amount",
+"The claim must be up to a threshold of Rs.1,00,000/-, the person must have been reported missing for a minimum period of one year, and the FIR, a non-traceable report from the police and an indemnity from the claimant must be produced",
+"Only an affidavit from two legal heirs is required, with no limit on the amount"
+],
+"answer": 2,
+"explain": "The source states that to alleviate hardship, claims UP TO A THRESHOLD LIMIT OF RS 1,00,000/- (Rs one lac only) will be entertained WITHOUT INSISTING FOR A VALID DEATH CERTIFICATE, in line with RBI instructions. All such claims in respect of missing persons REPORTED MISSING FOR A MINIMUM PERIOD OF ONE YEAR shall be settled on production of: (1) FIR, (2) NON-TRACEABLE REPORT issued by the police authorities, and (3) INDEMNITY from the claimant. The AGM/RM of the respective region is the authorised authority to settle such claims. Claims ABOVE Rs 1,00,000/- are settled as per existing instructions, i.e. after getting a COURT ORDER from the competent court.",
+"why": [
+"Wrong - the relaxed route needs only ONE year missing and covers claims up to Rs 1,00,000/-, not Rs.50,000/-",
+"Wrong - a court order is required only for claims ABOVE Rs 1,00,000/-",
+"Correct - up to Rs 1,00,000/-, missing for a minimum of one year, with FIR, police non-traceable report and indemnity from the claimant",
+"Wrong - an affidavit of legal heirs is not the prescribed set of documents and there is a clear monetary threshold"
+],
+"trick": "Small missing-person claim: 1 LAKH, 1 YEAR, 3 PAPERS (FIR, non-traceable report, indemnity).",
+"takeaway": "MISSING PERSON CLAIMS: SECTION 108 INDIAN EVIDENCE ACT needs SEVEN YEARS for presumption of death via a competent court. RELAXED ROUTE (RBI instructions): claims UP TO RS 1,00,000/- settled WITHOUT a valid DEATH CERTIFICATE where the person has been REPORTED MISSING FOR A MINIMUM OF ONE YEAR, on production of (1) FIR (2) NON-TRACEABLE REPORT from police (3) INDEMNITY from the claimant. The AGM/RM OF THE REGION is the AUTHORISED AUTHORITY. Claims ABOVE RS 1,00,000/- need a COURT ORDER from the competent court.",
+"src": "pp. 747-767",
+"retest": {
+"q": "Who is the authorised authority to settle a missing-person claim up to Rs 1,00,000/- under the relaxed procedure?",
+"options": [
+"The Branch Manager of the branch holding the deposit",
+"The AGM/RM of the respective region",
+"The Chief General Manager of the Circle",
+"A competent civil court only"
+],
+"answer": 1,
+"explain": "The source states that the AGM/RM of the respective region will be the authorised authority to settle such claims; above Rs 1,00,000/- a court order from the competent court is required."
+}
+},
+{
+"id": "c43-q137",
+"ch": 43,
+"topic": "POS double debit",
+"subtopic": "Complaint handling and compensation",
+"level": 4,
+"type": "situation",
+"stem": "Shri Ramesh Kumar's account was debited twice for a jewellery purchase made with his ATM card on a POS machine belonging to another bank; the vendor confirms his account was credited only once. The customer wants a refund.",
+"q": "How will the bank deal with the complaint?",
+"options": [
+"Advise the customer to take up the matter directly with the acquiring bank that owns the POS machine",
+"Credit the amount only after written confirmation from the jewellery shop and the acquiring bank",
+"Lodge the complaint with the Banking Ombudsman, as the POS machine belongs to another bank",
+"Lodge it in the centralized Complaint Management System (CMS), generate a ticket number and send acknowledgement by e-mail/SMS; the ATM Switch Centre will handle it and the account will be credited directly, with compensation of Rs.100/- per day from the 7th day if settlement is delayed beyond 7 days"
+],
+"answer": 3,
+"explain": "The source prescribes that Shri Ramesh Kumar will be asked to provide his ATM Card No or A/c No; his complaint will be lodged in the CENTRALIZED COMPLAINT MANAGEMENT SYSTEM (CMS) application; a TICKET NUMBER will be generated and acknowledgement of the complaint sent to the customer by E-MAIL/SMS. Since the complaint relates to erroneous debit at POS, it will be handled by the ATM SWITCH CENTRE and the customer's account will be CREDITED DIRECTLY. In case of DELAY IN SETTLEMENT BEYOND 7 DAYS, he will be COMPENSATED WITH RS.100/- PER DAY FROM THE 7TH DAY.",
+"why": [
+"Wrong - the home branch lodges the complaint in CMS; the customer is not sent to the acquiring bank",
+"Wrong - the account is credited directly by the ATM Switch Centre process, not held pending third-party confirmations",
+"Wrong - the internal CMS and ATM Switch Centre route is prescribed, not an Ombudsman complaint",
+"Correct - CMS ticket, e-mail/SMS acknowledgement, handling by the ATM Switch Centre, direct credit, and Rs.100/- per day from the 7th day if delayed beyond 7 days"
+],
+"trick": "CMS ticket -> ATM Switch Centre -> direct credit; beyond 7 DAYS, Rs.100 A DAY from day 7.",
+"takeaway": "ERRONEOUS POS DEBIT: obtain the ATM CARD NO. or A/C NO., lodge the complaint in the CENTRALIZED COMPLAINT MANAGEMENT SYSTEM (CMS), generate a TICKET NUMBER and send acknowledgement by E-MAIL/SMS. The ATM SWITCH CENTRE handles POS-related erroneous debits and the customer's account is CREDITED DIRECTLY. DELAY BEYOND 7 DAYS -> COMPENSATION OF RS.100/- PER DAY FROM THE 7TH DAY.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q138",
+"ch": 43,
+"topic": "Income Tax attachment order",
+"subtopic": "Order received after settlement",
+"level": 5,
+"type": "case",
+"stem": "Smt. Padmini, who held Rs.2 lacs in her Savings Bank account, died recently. Today you settled the account by transferring the balance with accrued interest to Shri Suresh, her son and the nominee. Thereafter you received an Income Tax Attachment Order against Smt. Padmini for Rs.50,000/-.",
+"q": "How will you deal with the situation?",
+"options": [
+"The bank is absolved as it has already parted with the fund and been duly discharged; the Income Tax Authority will be informed with details about Smt. Padmini and the nominee so that they can proceed accordingly",
+"The bank must recover Rs.50,000/- from Shri Suresh and remit it to the Income Tax Department",
+"The bank must pay Rs.50,000/- out of its own funds, as the order is binding on it",
+"The order lapses automatically on the death of the assessee and needs no reply"
+],
+"answer": 0,
+"explain": "The source explains that an Income Tax Attachment Order is for DUES FROM SMT. PADMINI TO THE GOVERNMENT and is therefore ATTACHABLE IRRESPECTIVE OF THE EXISTENCE OF THE PERSON. However, since the BANK HAS ALREADY PARTED WITH THE FUND AND DULY DISCHARGED its obligation, it is ABSOLVED. The INCOME TAX AUTHORITY WILL BE INFORMED of the same, giving the details about Smt. Padmini and the NOMINEE, so that they can PROCEED ACCORDINGLY.",
+"why": [
+"Correct - the bank is absolved having already paid and been discharged, and must inform the IT authority with details of the deceased and the nominee",
+"Wrong - recovering from the nominee is not the bank's task; the IT authority proceeds against him",
+"Wrong - the bank does not pay out of its own funds once it has been duly discharged",
+"Wrong - an IT attachment order is attachable irrespective of the existence of the person; it does not simply lapse"
+],
+"trick": "Already PAID and DISCHARGED = bank ABSOLVED - but point the taxman at the NOMINEE.",
+"takeaway": "INCOME TAX ATTACHMENT ORDER (Rs.50,000/-) received AFTER the SB balance of Rs.2 LACS has been settled to the NOMINEE: an IT attachment order is for DUES TO THE GOVERNMENT and is ATTACHABLE IRRESPECTIVE OF THE EXISTENCE OF THE PERSON, but as the bank has ALREADY PARTED WITH THE FUND and been DULY DISCHARGED it stands ABSOLVED. The bank INFORMS THE INCOME TAX AUTHORITY with DETAILS OF THE DECEASED AND THE NOMINEE so that they can proceed.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q139",
+"ch": 43,
+"topic": "Unauthorised debit",
+"subtopic": "Remedial action",
+"level": 4,
+"type": "case",
+"stem": "Sri Kishan, a valued customer with deposits of Rs.25 lacs, had a cheque for Rs.10,000/- returned for 'insufficient funds'. The shortfall arose from a wrong debit of Rs.300/- towards charges; the payee was also charged Rs.300/- by his bank. The customer says his reputation has been affected.",
+"q": "What action must the bank initiate?",
+"options": [
+"Only reverse the Rs.300/- wrongly debited; the payee's charge is not the bank's concern",
+"Ask the customer to pursue the payee's bank separately for the Rs.300/- charged to the payee",
+"Verify the erroneous debit, reverse the wrong entry and credit all ineligible recovery without delay, reverse any loss or charge incurred by the customer, pay compensation as per the bank's compensation policy, meet the customer preferably at his place and regret the incident, and counsel the employee involved",
+"Treat the matter as closed once the cheque is re-presented and paid"
+],
+"answer": 2,
+"explain": "The source holds that the bank WOULD BE LIABLE for the unauthorised debit and losses sustained by the customer, since THE BANK HAS NO AUTHORITY TO RAISE A DEBIT in the customer's account. It must immediately VERIFY whether the debit is erroneous; ARRANGE FOR THE REVERSAL of the wrong entry and AFFORD CREDIT OF ALL INELIGIBLE RECOVERY made earlier WITHOUT FURTHER DELAY; REVERSE ANY LOSS OR CHARGE incurred by the customer due to the unauthorised debit; pay any COMPENSATION the customer is eligible for AS PER THE BANK'S COMPENSATION POLICY; the bank official should MEET THE CUSTOMER PREFERABLY AT HIS PLACE and REGRET the incident with an ASSURANCE AGAINST RECURRENCE; and the EMPLOYEE INVOLVED MUST BE COUNSELLED and CAUTIONED and advised to enhance job knowledge PREFERABLY THROUGH E-LEARNING.",
+"why": [
+"Wrong - the bank must also reverse any loss or charge the customer incurred because of the unauthorised debit",
+"Wrong - the bank, not the customer, bears the consequences of its own unauthorised debit",
+"Correct - verification, reversal, credit of ineligible recovery, reversal of losses/charges, compensation per policy, a personal visit with regret, and counselling of the employee",
+"Wrong - re-presentation does not cure the unauthorised debit or the damage to the customer"
+],
+"trick": "No authority to DEBIT -> REVERSE, RESTORE, COMPENSATE, APOLOGISE in person, COUNSEL the staff.",
+"takeaway": "UNAUTHORISED DEBIT (Rs.300/- charges causing return of a Rs.10,000/- cheque for insufficient funds): the BANK HAS NO AUTHORITY TO RAISE A DEBIT and is LIABLE for the debit and the customer's losses. Steps: VERIFY the debit, REVERSE the wrong entry and credit ALL INELIGIBLE RECOVERY without delay, REVERSE ANY LOSS OR CHARGE incurred by the customer (including the payee-side charge consequence), pay COMPENSATION as per the BANK'S COMPENSATION POLICY, have an official MEET THE CUSTOMER PREFERABLY AT HIS PLACE to REGRET and ASSURE against recurrence, and COUNSEL/CAUTION the employee involved with E-LEARNING to enhance job knowledge.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q140",
+"ch": 43,
+"topic": "Visually impaired customer",
+"subtopic": "Self-operated cheque facility account",
+"level": 4,
+"type": "situation",
+"stem": "Sri Vallabh Sinha is a visually impaired person who can sign consistently. He wants to open a self-operated cheque facility Savings Bank account.",
+"q": "What is the correct position under the revised RBI/IBA guidelines?",
+"options": [
+"He can open only a joint account with a sighted person, who must counter-sign every cheque",
+"He will be permitted to open a self-operated cheque facility SB account; he must be informed/explained his rights and liabilities, third party cash payment of self-drawn cheques by visually impaired persons is now permitted, he need not submit any undertaking, and as he signs consistently no thumb impression is required at the time of issuing cheques",
+"He may open the account but withdrawals must be restricted to self-drawn cheques presented personally, with a thumb impression on every cheque",
+"He must furnish an indemnity bond with two sureties before a cheque book can be issued"
+],
+"answer": 1,
+"explain": "The source states that in terms of revised RBI/IBA guidelines Sri Sinha WILL BE PERMITTED to open a SELF-OPERATED CHEQUE FACILITY SB A/c. He needs to be INFORMED/EXPLAINED about his 'RIGHTS & LIABILITIES' as an account holder. THIRD PARTY CASH PAYMENT of self-drawn cheques by visually impaired persons is NOW PERMITTED. He is also NOT REQUIRED TO SUBMIT ANY UNDERTAKING. Since he is able to sign the cheques consistently, AFFIXING HIS THUMB IMPRESSION at the time of issuing a cheque IS NOT REQUIRED.",
+"why": [
+"Wrong - no joint account or counter-signature requirement is imposed",
+"Correct - a self-operated cheque facility account is permitted, with rights and liabilities explained, third party cash payment allowed, no undertaking and no thumb impression where he signs consistently",
+"Wrong - third party cash payment of self-drawn cheques is expressly permitted, and no thumb impression is needed where the signature is consistent",
+"Wrong - no indemnity bond with sureties is prescribed"
+],
+"trick": "Consistent signature = ordinary cheque account. NO undertaking, NO thumb impression, THIRD-PARTY payment allowed.",
+"takeaway": "VISUALLY IMPAIRED CUSTOMER WHO CAN SIGN CONSISTENTLY (revised RBI/IBA guidelines): permitted a SELF-OPERATED CHEQUE FACILITY SB A/C; must be EXPLAINED his RIGHTS & LIABILITIES; THIRD PARTY CASH PAYMENT of self-drawn cheques is NOW PERMITTED; NO UNDERTAKING required; NO THUMB IMPRESSION needed at the time of issuing cheques.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q141",
+"ch": 43,
+"topic": "Visually impaired customer",
+"subtopic": "Inconsistent signature procedure",
+"level": 4,
+"type": "application",
+"q": "Where a visually impaired account holder feels his signature may not be consistent and does not mind branding of his cheques, what procedure does the source prescribe?",
+"options": [
+"The account must be converted into a joint account with a literate relative",
+"Cheques must be restricted to a maximum of Rs.5,000/- each and countersigned by the Branch Manager",
+"A written request for branding is obtained, cheques are branded 'CARE - Depositor Visually Impaired', and a thumb impression is also obtained and witnessed by the bank official under his signature and specimen signature number along with the bank stamp",
+"An indemnity for all cheques is obtained and the signature is dispensed with entirely"
+],
+"answer": 2,
+"explain": "The source prescribes that where the visually impaired customer feels his signature may not exhibit consistency and does not mind branding the stamp 'CARE - DEPOSITOR VISUALLY IMPAIRED' in order to avoid the cheque being RETURNED UNPAID on account of DIFFERENCE IN THE SIGNATURE, in such cases a WRITTEN REQUEST FOR BRANDING the cheques may be obtained, the cheques shall be BRANDED, and a THUMB IMPRESSION SHALL ALSO BE OBTAINED AND WITNESSED BY THE BANK OFFICIAL UNDER HIS SIGNATURE AND SPECIMEN SIGNATURE NUMBER, ALONG WITH THE BANK STAMP.",
+"why": [
+"Wrong - no conversion into a joint account is prescribed",
+"Wrong - no per-cheque limit or countersignature by the Branch Manager is prescribed",
+"Correct - written request for branding, the 'CARE - Depositor Visually Impaired' stamp, plus a thumb impression witnessed by the bank official with his signature and specimen signature number and the bank stamp",
+"Wrong - the signature is not dispensed with; the thumb impression supplements it"
+],
+"trick": "Shaky signature -> 'CARE - Depositor Visually Impaired' brand + witnessed THUMB IMPRESSION.",
+"takeaway": "VISUALLY IMPAIRED CUSTOMER WHOSE SIGNATURE MAY NOT BE CONSISTENT: obtain a WRITTEN REQUEST for branding; cheques BRANDED 'CARE - DEPOSITOR VISUALLY IMPAIRED' to avoid return unpaid for DIFFERENCE IN SIGNATURE; THUMB IMPRESSION also obtained and WITNESSED BY THE BANK OFFICIAL under his SIGNATURE and SPECIMEN SIGNATURE NUMBER along with the BANK STAMP.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q142",
+"ch": 43,
+"topic": "Payment in due course",
+"subtopic": "Section 65 NI Act - banking hours",
+"level": 5,
+"type": "situation",
+"stem": "A joint current account stands in the names of Ramu and Shyamu on E or S basis. A cheque for Rs.3 lacs was presented by Mr. Ramu at 2:30 pm; the bank's working hours are up to 4:00 pm, and the bank paid the cheque at 4:45 pm. On the same day, at 5:00 pm, Mr. Shyamu came with a letter to stop payment of that cheque and said the bank paid after business hours so he will sue for damages.",
+"q": "What is the bank's position?",
+"options": [
+"The cheque was presented within banking hours and was paid in due course, so the bank cannot accede to the stop instruction given by Mr. Shyamu",
+"The payment is not in due course because it was actually made at 4:45 pm, after banking hours, and the bank must restore the amount",
+"The stop payment instruction at 5:00 pm is valid for the whole day's transactions and must be honoured",
+"The bank must reverse the payment because a cheque on an E or S account cannot be paid without the consent of both holders"
+],
+"answer": 0,
+"explain": "The source states that as per SECTION 65 OF THE NI ACT, payment of a cheque PRESENTED FOR PAYMENT AFTER THE BANKING HOURS is NOT a payment in due course. However, in this case MR. RAMU PRESENTED IT WITHIN THE BANKING HOURS and the cheque was PAID IN DUE COURSE. Hence it is a payment in due course and the BANK CANNOT ACCEDE TO THE STOP INSTRUCTION given by Mr. Shyamu.",
+"why": [
+"Correct - presentment at 2:30 pm was within banking hours, so the payment is in due course and the later stop instruction cannot be accepted",
+"Wrong - Section 65 looks at the time of PRESENTMENT, not the clock time of the actual debit",
+"Wrong - a stop instruction given after the cheque has been paid in due course cannot undo the payment",
+"Wrong - on an E or S account either holder can validly draw; joint consent is not required"
+],
+"trick": "Section 65 tests the TIME OF PRESENTMENT, not the time of payment.",
+"takeaway": "SECTION 65 NI ACT - payment of a cheque PRESENTED FOR PAYMENT AFTER BANKING HOURS is NOT a payment in due course. Where the cheque (Rs.3 LACS) was PRESENTED AT 2:30 PM, within the bank's working hours up to 4:00 PM, the payment made at 4:45 PM IS a PAYMENT IN DUE COURSE, and a STOP INSTRUCTION given by the other joint holder at 5:00 PM CANNOT BE ACCEDED TO.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q143",
+"ch": 43,
+"topic": "Deceased claim - invalid nomination",
+"subtopic": "Documents and sureties",
+"level": 4,
+"type": "case",
+"stem": "Y reports the death of her husband X, who maintained an SB account with Rs.43,000/-, and claims the money as nominee, producing a bank-issued acknowledgement naming her as nominee. On scrutiny the nomination form is found not to have been signed by X. Smt. Y is the mother of a 15-year-old daughter only.",
+"q": "How will the bank settle the claim?",
+"options": [
+"Pay Y as nominee, since the bank itself issued the acknowledgement of nomination",
+"Refuse the claim outright and direct her to obtain a succession certificate for Rs.43,000/-",
+"Treat the nomination as invalid, apologise for the mistake and facilitate settlement on a death certificate, a claim format with a declaration from one independent person regarding legal heirs, a stamped Letter of Disclaimer signed by Y on behalf of her minor daughter and a stamped Letter of Indemnity - no sureties being required as the claim is below Rs.5,00,000/-",
+"Pay half the amount to Y and keep half in trust for the minor daughter until she attains majority"
+],
+"answer": 2,
+"explain": "The source states that the nomination in favour of Y cannot be considered VALID as the nomination form has NOT BEEN SIGNED BY THE DEPOSITOR. The bank should APOLOGISE FOR THE MISTAKE and FACILITATE THE SETTLEMENT, assuring Smt. Y of all cooperation in the smooth settlement of Rs.43,000/-. She will be advised to submit: (1) DEATH CERTIFICATE of Mr. X, (2) CLAIM FORMAT signed together with a DECLARATION FROM ONE INDEPENDENT PERSON in respect of the legal heirs, known to the family of the deceased and acceptable to the bank, (3) a STAMPED LETTER OF DISCLAIMER to be signed by Smt. Y ON BEHALF OF HER MINOR DAUGHTER, and (4) a STAMPED LETTER OF INDEMNITY signed by the claimant. In this case NO SURETIES ARE REQUIRED as the claim amount is BELOW RS 500,000/-. Such cases should be dealt with EMPATHETICALLY.",
+"why": [
+"Wrong - an unsigned nomination form is invalid notwithstanding the bank's acknowledgement",
+"Wrong - the claim is settled through the prescribed claim documents, not by demanding a succession certificate",
+"Correct - nomination invalid; apologise and facilitate settlement on death certificate, claim format with independent declaration, stamped Letter of Disclaimer for the minor and stamped Letter of Indemnity, with no sureties below Rs.5,00,000/-",
+"Wrong - no such apportionment is prescribed; a Letter of Disclaimer is taken on the minor's behalf"
+],
+"trick": "Nomination unsigned by the DEPOSITOR = no nomination. Below RS.5 LAKH = NO SURETIES.",
+"takeaway": "NOMINATION NOT SIGNED BY THE DEPOSITOR IS INVALID even if the bank issued an acknowledgement; APOLOGISE and FACILITATE settlement (here Rs.43,000/-). DOCUMENTS: (1) DEATH CERTIFICATE (2) CLAIM FORMAT with a DECLARATION FROM ONE INDEPENDENT PERSON regarding legal heirs, known to the family and acceptable to the bank (3) STAMPED LETTER OF DISCLAIMER signed on behalf of the MINOR heir (4) STAMPED LETTER OF INDEMNITY. NO SURETIES are required as the claim is BELOW RS 5,00,000/-. Deal with such cases EMPATHETICALLY.",
+"src": "pp. 747-767",
+"retest": {
+"q": "In a deceased-account claim settlement, sureties to the letter of indemnity are not required where the claim amount is:",
+"options": [
+"Below Rs.1,00,000/-",
+"Below Rs.5,00,000/-",
+"Below Rs.50,000/-",
+"Below Rs.10,00,000/-"
+],
+"answer": 1,
+"explain": "The source states that in this case no sureties are required as the claim amount is below Rs 500,000/-."
+}
+},
+{
+"id": "c43-q144",
+"ch": 43,
+"topic": "Cloned cheque fraud",
+"subtopic": "Mandatory call to drawer",
+"level": 4,
+"type": "situation",
+"stem": "Mr. Ravish complains that his passbook shows cheque no. 123456 debited for Rs.5,20,000/-, while the cheque is still with him and he disowns its issuance. CBS enquiry shows the cheque was paid at Jamnagar Branch, and the signature on the paid cheque resembles his to some extent.",
+"q": "Which precaution was mandatory at the paying branch because of the amount involved?",
+"options": [
+"A written confirmation from the payee's bank before payment",
+"Making a call to the drawer of the cheque, as the amount is more than Rs.5 lakh",
+"Obtaining the Regional Manager's prior approval for payment",
+"Obtaining an indemnity from the presenter of the cheque"
+],
+"answer": 1,
+"explain": "The source states that as the amount of the cheque is MORE THAN RS 5 LAKH, it is MANDATORY TO MAKE A CALL TO THE DRAWER OF THE CHEQUE. In case the drawer does not attend the call, the HOME BRANCH could have been CONTACTED or an E-MAIL could have been SENT to the home branch asking for CONFIRMATION. Jamnagar Branch also failed to verify the multicity cheque features and the CTS-2010 standard features (fugitive ink/water droplet test, ultra-violet lamp test, void pantograph test).",
+"why": [
+"Wrong - confirmation from the payee's bank is not the prescribed precaution",
+"Correct - for a cheque above Rs 5 lakh it is mandatory to make a call to the drawer; if unanswered, contact the home branch or e-mail it for confirmation",
+"Wrong - no prior approval of the Regional Manager is prescribed for payment",
+"Wrong - an indemnity from the presenter is not the prescribed safeguard"
+],
+"trick": "Above RS.5 LAKH - RING THE DRAWER. No answer? Ring or e-mail the HOME BRANCH.",
+"takeaway": "CLONED CHEQUE of RS.5,20,000/-: for cheques of MORE THAN RS 5 LAKH it is MANDATORY TO MAKE A CALL TO THE DRAWER; if the drawer does not attend, CONTACT THE HOME BRANCH or E-MAIL it for CONFIRMATION. The paying branch must also verify MULTICITY CHEQUE FEATURES and CTS-2010 STANDARDS using the FUGITIVE INK/WATER DROPLET TEST, ULTRA-VIOLET LAMP TEST and VOID PANTOGRAPH TEST, and verify the SIGNATURE carefully - any iota of doubt should be referred to the BRANCH MANAGER.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q145",
+"ch": 43,
+"topic": "Forged cheque",
+"subtopic": "Section 10 NI Act and restoration",
+"level": 5,
+"type": "case",
+"q": "Where a cheque bearing a forged signature has been paid, what is the legal effect and the bank's obligation?",
+"options": [
+"The payment is valid if the branch acted in good faith, and the customer must bear the loss",
+"The customer can recover only 50 per cent of the amount as the bank acted without negligence",
+"The matter must be left to the police, and no credit can be given until the fraud case is decided",
+"The cheque is null and void in the eye of law and treated as if there is no mandate from the drawer; the payment is not a payment in due course under Section 10 of the NI Act, the bank is liable for wrongful conversion and should make good the amount, taking the controller's permission to restore it"
+],
+"answer": 3,
+"explain": "The source states that a CHEQUE WITH A FORGED SIGNATURE IS NULL AND VOID IN THE EYE OF LAW and will be treated AS IF THERE IS NO MANDATE FROM THE DRAWER. Therefore the bank is NEGLIGENT IN ITS DUTY and the payment is NOT A PAYMENT IN DUE COURSE (as per SECTION 10 of the Negotiable Instruments Act). In this perspective the bank will be HELD LIABLE FOR WRONGFUL CONVERSION and should MAKE GOOD THE AMOUNT to the customer. The branch should take the PERMISSION OF THE CONTROLLER for restoring the amount into the customer's account, and the incident should be REPORTED TO THE CONTROLLERS.",
+"why": [
+"Wrong - a forged cheque carries no mandate at all, so good faith does not validate the payment",
+"Wrong - there is no 50 per cent rule; the bank must make good the whole amount",
+"Wrong - the customer's account must be restored, with the controller's permission, and need not await the criminal case",
+"Correct - the forged cheque is null and void with no mandate, the payment is not in due course under Section 10 NI Act, and the bank must make good the amount with the controller's permission"
+],
+"trick": "FORGED signature = NO MANDATE = not payment in due course (Sec 10) = bank pays.",
+"takeaway": "FORGED-SIGNATURE CHEQUE is NULL AND VOID in the eye of law and treated as if there is NO MANDATE FROM THE DRAWER. The payment is NOT A PAYMENT IN DUE COURSE under SECTION 10 NI ACT; the bank is NEGLIGENT, LIABLE FOR WRONGFUL CONVERSION and must MAKE GOOD THE AMOUNT. The branch must take the CONTROLLER'S PERMISSION for RESTORING the amount to the customer's account and REPORT the incident to the CONTROLLERS.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q146",
+"ch": 43,
+"topic": "SARFAESI Act 2002",
+"subtopic": "Notice and public notice",
+"level": 4,
+"type": "sequence",
+"stem": "Your bank, as a secured creditor of a manufacturing unit, has issued a 60 days' notice under the SARFAESI Act 2002 to a borrower who has defaulted. The borrower has failed to discharge his liability within the period specified.",
+"q": "What is the correct sequence of measures available to the secured creditor?",
+"options": [
+"After expiry of the 60 days' notice period take possession of the securities charged to the bank, and after giving a 30 days' public notice move to sell the securities through auction",
+"Apply to the Debt Recovery Tribunal for permission to take possession, and auction only after a decree",
+"Take possession immediately on default and auction within 7 days without any public notice",
+"Issue a fresh 60 days' notice before taking possession of the securities"
+],
+"answer": 0,
+"explain": "The source prescribes that after EXPIRY OF THE 60 DAYS' NOTICE PERIOD the bank will TAKE POSSESSION of the securities charged with the bank, and AFTER GIVING THE 30 DAYS PUBLIC NOTICE, move to SELL THE SECURITIES THROUGH AUCTION. In the case of MOVABLE SECURITY the bank, after taking possession, will make the INVENTORY AND PANCHNAMA and thereafter sell the goods; in the case of IMMOVABLE PROPERTY the bank will conduct the auction after expiry of the public notice period and CONFIRM THE SALE in favour of the HIGHEST BIDDER. Alternatively, the bank can do SECURITIZATION of the loan and sell it to a SECURITIZATION COMPANY.",
+"why": [
+"Correct - possession after the 60 days' notice expires, then a 30 days' public notice, then sale by auction",
+"Wrong - no DRT permission or decree is needed for the secured creditor's SARFAESI measures described here",
+"Wrong - possession follows expiry of the 60 days' notice and sale requires a 30 days' public notice",
+"Wrong - a fresh notice is not required; the measures follow on expiry of the original 60 days' notice"
+],
+"trick": "SARFAESI clock: 60 days' NOTICE -> POSSESSION -> 30 days' PUBLIC NOTICE -> AUCTION.",
+"takeaway": "SARFAESI ACT 2002 sequence: 60 DAYS' NOTICE -> on expiry, TAKE POSSESSION of the charged securities -> 30 DAYS' PUBLIC NOTICE -> SELL BY AUCTION. MOVABLE security: take possession, prepare INVENTORY AND PANCHNAMA, then sell. IMMOVABLE property: auction after expiry of the public notice period and CONFIRM THE SALE in favour of the HIGHEST BIDDER. ALTERNATIVE: SECURITIZATION of the loan and sale to a SECURITIZATION COMPANY.",
+"src": "pp. 747-767",
+"retest": {
+"q": "Under SARFAESI, what must the bank do after taking possession of MOVABLE security, before selling the goods?",
+"options": [
+"Obtain a valuation report from the Debt Recovery Tribunal",
+"Make the inventory and panchnama",
+"Publish a 60 days' public notice",
+"Deposit the goods with the local police station"
+],
+"answer": 1,
+"explain": "The source states that in case of movable security the bank, after taking possession, will make the inventory and panchnama and thereafter will sell the goods."
+}
+},
+{
+"id": "c43-q147",
+"ch": 43,
+"topic": "SARFAESI auction",
+"subtopic": "Bid deposit and payment",
+"level": 4,
+"type": "numerical",
+"q": "In a SARFAESI auction of immovable property, what must a bidder deposit, and within what time must the remaining amount be paid?",
+"options": [
+"10% deposit, balance within 30 days of confirmation of sale",
+"50% deposit, balance within 7 days of confirmation of sale",
+"25% deposit, balance within 15 days after confirmation of the sale by the secured creditor",
+"100% of the bid amount on the spot, with no further time allowed"
+],
+"answer": 2,
+"explain": "The source states that for participating in the bid, the party will have to DEPOSIT 25% and the REMAINING AMOUNT will have to be PAID WITHIN 15 DAYS AFTER CONFIRMATION OF THE SALE BY THE SECURED CREDITOR (BANK). The bank conducts the auction after expiry of the public notice period and confirms the sale in favour of the highest bidder.",
+"why": [
+"Wrong - the deposit is 25% and the balance period is 15 days, not 10% and 30 days",
+"Wrong - the deposit is 25%, not 50%, and the balance period is 15 days",
+"Correct - 25% deposit for participating in the bid, with the balance payable within 15 days after confirmation of the sale by the secured creditor",
+"Wrong - a 25% deposit is taken and the balance follows within 15 days of confirmation"
+],
+"trick": "SARFAESI bid: TWENTY-FIVE per cent down, FIFTEEN days for the rest.",
+"takeaway": "SARFAESI AUCTION of IMMOVABLE PROPERTY: auction held after expiry of the 30 DAYS' PUBLIC NOTICE; sale CONFIRMED in favour of the HIGHEST BIDDER. The bidder DEPOSITS 25% to participate and must pay the REMAINING AMOUNT WITHIN 15 DAYS AFTER CONFIRMATION OF THE SALE by the secured creditor (bank).",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q148",
+"ch": 43,
+"topic": "Import Letter of Credit",
+"subtopic": "UCPDC 600 Article 5",
+"level": 4,
+"type": "case",
+"stem": "Your forex branch opened an import LC for a valued company importing machinery from China. The machinery reached the Indian port, bills under the LC reached the branch and after lodgement an intimation for payment within the due date was sent. No discrepancy was observed in the documents. The next day the customer wrote that he has concrete information that the machinery is of substandard quality and asked the branch to return the documents as he does not want to retire the bill.",
+"q": "What should the stand of the bank be?",
+"options": [
+"Return the documents to the negotiating bank, since the customer alleges substandard quality",
+"The bank is under obligation to retire/pay the bill as no discrepancy was there, because under Article 5 of UCPDC 600 banks deal with documents and not with goods, services or performance",
+"Hold the documents and pay only after an independent inspection of the machinery confirms the quality",
+"Pay only 50 per cent of the bill value and keep the balance pending resolution of the quality dispute"
+],
+"answer": 1,
+"explain": "The source states that transactions relating to Letters of Credit are governed by the provisions of UCPDC (Uniform Customs and Practices for Documentary Credit) 600, and as per ARTICLE 5 OF UCPDC, BANKS DEAL WITH DOCUMENTS AND NOT WITH GOODS, SERVICES OR PERFORMANCE to which the documents may relate. So the bank is UNDER OBLIGATION TO RETIRE/PAY THE BILL as no discrepancy was there in the bill presented, failing which there will be a SEVERE LOSS OF REPUTATION for the bank. The customer will be advised the stand of the bank, and the bank may retire the bill by DEBIT TO THE CUSTOMER'S ACCOUNT. For future LCs of such nature the customer may be advised to prescribe for an INSPECTION CERTIFICATE by a firm of repute or by a delegate from the company.",
+"why": [
+"Wrong - the documents cannot be returned where they are free of discrepancy; the bank's undertaking is independent of the goods",
+"Correct - Article 5 UCPDC 600: banks deal with documents and not with goods, services or performance, so the bank must retire/pay the clean bill",
+"Wrong - inspection of the goods is irrelevant to the bank's documentary obligation; an inspection certificate should be stipulated in FUTURE LCs",
+"Wrong - part payment is not an option under a clean documentary presentation"
+],
+"trick": "UCPDC 600, ARTICLE 5: banks deal in DOCUMENTS, not in GOODS.",
+"takeaway": "IMPORT LC - UCPDC 600 (Uniform Customs and Practices for Documentary Credit), ARTICLE 5: BANKS DEAL WITH DOCUMENTS AND NOT WITH GOODS, SERVICES OR PERFORMANCE. With NO DISCREPANCY in the bill, the bank is UNDER OBLIGATION TO RETIRE/PAY, failing which there is SEVERE LOSS OF REPUTATION; the bank may retire the bill by DEBIT TO THE CUSTOMER'S ACCOUNT. REMEDY FOR THE FUTURE: advise the customer to stipulate an INSPECTION CERTIFICATE by a FIRM OF REPUTE or a DELEGATE FROM THE COMPANY in such LCs.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q149",
+"ch": 43,
+"topic": "Branch crowd management",
+"subtopic": "Migration to alternate channels",
+"level": 3,
+"type": "situation",
+"stem": "In the first week of every month your branch is crowded with customers withdrawing salary and pension, even though most of them hold ATM cards, and the crowds deter your VIP customers from visiting the branch.",
+"q": "Which measures does the source prescribe for the branch head?",
+"options": [
+"Restrict cash withdrawals at the counter during the first week and force customers to use ATMs",
+"Open the branch only for VIP customers on the first three days of the month",
+"Increase the cash counters and take no other action, since customer preference cannot be changed",
+"Give crowd management topmost priority with seating arrangements and a clear entrance, educate customers on ATM use, speed up withdrawal-related ATM complaints, persuade customers to use the GCC facility and pursue installation of GCC at all Single Window counters, seed accounts with Aadhaar and divert crowds to CSP, give HNI customers separate seating and a counter, and use the foot fall reduction model of the Analytics Department"
+],
+"answer": 3,
+"explain": "The source prescribes: crowd management in the first week given TOPMOST PRIORITY with attention to SEATING and other arrangements and ensuring the crowd does not BLOCK THE ENTRANCE and movement in the banking hall; as a long-term measure ascertaining why ATM card holders do not use ATMs, EDUCATING customers on the convenience factor and DEMONSTRATING ATM use; CONFIDENCE BUILDING by SPEEDING UP withdrawal-related ATM complaints; front-line staff persuading customers to use the GCC FACILITY and taking up with the controller / ALTERNATE CHANNEL DEPARTMENT the INSTALLATION OF GCC IN ALL SINGLE WINDOW COUNTERS; a STAFF MEETING on the benefit of lesser crowds; motivating customers to SEED THEIR ACCOUNTS WITH AADHAAR and DIVERTING CROWDS TO CSP, with guidance to CSPs for effective activation and income; SEPARATE SEATING SPACE AND COUNTER for HNI customers for exclusivity and privacy; and use of the FOOT FALL REDUCTION MODEL available on the site of the ANALYTICS DEPARTMENT to know transaction trends and migrate customers to a suitable alternate channel.",
+"why": [
+"Wrong - the approach is to educate and build confidence, not to restrict counter withdrawals by force",
+"Wrong - no such discriminatory restriction of banking hours is prescribed",
+"Wrong - the source prescribes an active migration strategy, not resignation to counter crowds",
+"Correct - crowd management plus customer education, faster ATM complaint redressal, GCC at Single Window counters, Aadhaar seeding and CSP diversion, HNI seating and the Analytics Department's foot fall reduction model"
+],
+"trick": "Crowd fix = SEATING now, GCC + CSP + AADHAAR + FOOT FALL REDUCTION MODEL later.",
+"takeaway": "FIRST-WEEK BRANCH CROWD: give CROWD MANAGEMENT TOPMOST PRIORITY - SEATING arrangements, ENTRANCE kept clear. LONG TERM: find out why ATM card holders avoid ATMs, EDUCATE and DEMONSTRATE, build confidence by SPEEDING UP WITHDRAWAL-RELATED ATM COMPLAINTS, push the GCC FACILITY and take up INSTALLATION OF GCC IN ALL SINGLE WINDOW COUNTERS with the controller / ALTERNATE CHANNEL DEPARTMENT, hold a STAFF MEETING, seed accounts with AADHAAR and divert crowds to CSP (guiding CSPs to activate and earn income), give HNI CUSTOMERS SEPARATE SEATING AND A COUNTER, and use the FOOT FALL REDUCTION MODEL on the ANALYTICS DEPARTMENT site to migrate customers to alternate channels.",
+"src": "pp. 747-767"
+},
+{
+"id": "c43-q150",
+"ch": 43,
+"topic": "Pressure for loans",
+"subtopic": "Dharna by villagers",
+"level": 3,
+"type": "situation",
+"stem": "Bhungra village in your service area has a bad recovery record and you have decided to stop granting new loans there until recoveries improve. A large group of villagers, led by a local politician, gathers in front of your branch threatening a dharna unless you assure them that you will sanction loans to people of their choice.",
+"q": "How should the Branch Manager react?",
+"options": [
+"Call the village heads and panchayat members in, explain that the branch cannot accede to such a demand since sanctioning is the banker's decision on the merit of each case, show recovery statistics and the better position of other villages, seek the villagers' help in recovery and assure reconsideration if recovery improves, making clear that wilful defaulters cannot be entertained",
+"Agree to sanction a few loans immediately to avoid adverse publicity, and tighten appraisal later",
+"Close the branch for the day and refer the matter to the police and the controller",
+"Announce that all pending applications from the village stand rejected permanently"
+],
+"answer": 0,
+"explain": "The source prescribes calling the VILLAGE HEADS AND PANCHAYAT MEMBERS to the cabin and telling them that the branch CANNOT ACCEDE TO SUCH A DEMAND, as SANCTIONING OF LOANS IS THE DECISION OF THE BANKER BASED ON THE MERIT OF EACH CASE. Make them understand that if there is NO RECOVERY from the village the REPUTATION OF THE VILLAGE IS TARNISHED; since banks deal in PUBLIC MONEY they are ACCOUNTABLE TO THE PUBLIC, RBI AND THE GOVT. SHOW STATISTICS to prove the point and the BETTER RECOVERY POSITION IN OTHER VILLAGES compared to Bhungra; SEEK THE HELP OF THE VILLAGERS IN RECOVERY and then ASSURE THEM THAT IF RECOVERY IMPROVES THE DECISION WILL BE RECONSIDERED; and drive home the point that WILFUL DEFAULTERS CANNOT BE ENTERTAINED.",
+"why": [
+"Correct - engage the village heads and panchayat, refuse the demand on merit-based sanctioning, show statistics, seek help in recovery and promise reconsideration if recovery improves",
+"Wrong - yielding to the demand abandons merit-based sanctioning of public money",
+"Wrong - closing the branch and calling the police is not the prescribed response; dialogue with the panchayat is",
+"Wrong - a blanket permanent rejection is not prescribed; reconsideration is promised if recovery improves"
+],
+"trick": "Talk to the PANCHAYAT, show the STATISTICS, trade RECOVERY for RECONSIDERATION.",
+"takeaway": "DHARNA FOR LOANS: call the VILLAGE HEADS AND PANCHAYAT MEMBERS, state that the branch CANNOT ACCEDE - SANCTION IS THE BANKER'S DECISION ON THE MERIT OF EACH CASE. Explain that NO RECOVERY TARNISHES THE VILLAGE'S REPUTATION and that banks deal in PUBLIC MONEY and are ACCOUNTABLE TO THE PUBLIC, RBI AND THE GOVT. SHOW STATISTICS and the BETTER RECOVERY POSITION OF OTHER VILLAGES, SEEK THE VILLAGERS' HELP IN RECOVERY, ASSURE RECONSIDERATION IF RECOVERY IMPROVES, and make clear that WILFUL DEFAULTERS CANNOT BE ENTERTAINED.",
+"src": "pp. 747-767"
+}
+]

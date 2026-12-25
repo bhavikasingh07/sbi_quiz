@@ -1,0 +1,1423 @@
+[
+{
+"id": "c39-q101",
+"ch": 39,
+"topic": "Officers Service Rules",
+"subtopic": "SBIOSR 1992 commencement",
+"level": 1,
+"type": "direct",
+"q": "The State Bank of India Officers Service Rules (SBIOSR), 1992 came into force with effect from which date?",
+"options": [
+"01.04.1992",
+"01.01.1991",
+"01.01.1992",
+"01.04.1991"
+],
+"answer": 2,
+"explain": "The source states that SBIOSR 1992 came into force w.e.f. 01.01.1992, and that the whole OSR has been divided into 12 chapters.",
+"why": [
+"Wrong - the OSR is not linked to the start of the financial year 1992-93.",
+"Wrong - the year is 1992, not 1991.",
+"Correct - SBIOSR 1992 came into force w.e.f. 01.01.1992.",
+"Wrong - both the day and the year are incorrect."
+],
+"trick": "OSR 1992 starts on the FIRST day of 1992 - 1-1-92.",
+"takeaway": "SBIOSR 1992 w.e.f. 01.01.1992; divided into 12 CHAPTERS; separate Conduct Rules for Award Staff and Sastry Award apply to Award Staff matters.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q102",
+"ch": 39,
+"topic": "Officers Service Rules",
+"subtopic": "Structure of rules",
+"level": 3,
+"type": "conceptual",
+"q": "Under SBIOSR, which block of rules deals with Conduct, Discipline and Appeal related matters?",
+"options": [
+"The first 49 rules",
+"Rule 50 to Rule 70",
+"Rule 71 to Rule 78",
+"Rule 15 to Rule 19"
+],
+"answer": 1,
+"explain": "The source divides the OSR as: first 49 rules - appointment, grades, pay scales, extension and termination of service and various benefits; Rule 50 to Rule 70 - Conduct, Discipline and Appeal; Rule 71 to Rule 78 - miscellaneous matters.",
+"why": [
+"Wrong - the first 49 rules cover appointment, grades, pay scales, extension/termination of service and benefits.",
+"Correct - Rule 50 to Rule 70 deals with Conduct, Discipline and Appeal related matters.",
+"Wrong - Rule 71 to 78 deals with miscellaneous matters.",
+"Wrong - Rules 15-19 are the specific rules on probation, confirmation, promotion, seniority and retirement."
+],
+"trick": "1-49 JOIN, 50-70 BEHAVE, 71-78 the REST.",
+"takeaway": "SBIOSR: Rules 1-49 appointment/grades/pay/extension/termination/benefits; Rules 50-70 conduct, discipline & appeal; Rules 71-78 miscellaneous; Rules 50-65 conduct/ethics compliance; Rules 67-69 penalties & disciplinary action; Rule 70 Central Vigilance Commission.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q103",
+"ch": 39,
+"topic": "Officers Service Rules",
+"subtopic": "Rule to subject mapping",
+"level": 4,
+"type": "match",
+"q": "Which SBIOSR rule deals with Preferential Interest Rates on deposits?",
+"options": [
+"Rule 24",
+"Rule 25",
+"Rule 28",
+"Rule 30"
+],
+"answer": 3,
+"explain": "The rule-subject table in the source maps Rule 30 to Preferential Interest Rates on deposits, Rule 24 to Medical Aid, Rule 25 to Residential Accommodation and Rule 28 to Loans for purchase/construction of house.",
+"why": [
+"Wrong - Rule 24 is Medical Aid.",
+"Wrong - Rule 25 is Residential Accommodation.",
+"Wrong - Rule 28 is Loans for purchase / construction of house.",
+"Correct - Rule 30 deals with Preferential Interest Rates on deposits."
+],
+"trick": "24 doctor, 25 house to live in, 28 loan for the house, 30 extra interest.",
+"takeaway": "SBIOSR mapping: R15 Probation, R16 Confirmation, R17 Promotion, R18 Seniority, R19 Retirement, R24 Medical Aid, R25 Residential Accommodation, R28 House loans, R30 Preferential deposit interest, R31 Kinds of Leave, R44 Leave travel & encashment, R45 PF & Pension, R46 Gratuity, R70 CVC.",
+"src": "pp. 674-685",
+"retest": {
+"q": "Gratuity is covered under which SBIOSR rule?",
+"options": [
+"Rule 44",
+"Rule 45",
+"Rule 46",
+"Rule 31"
+],
+"answer": 2,
+"explain": "Rule 46 deals with Gratuity; Rule 45 is Provident Fund & Pension and Rule 44 is Leave travel & encashment."
+}
+},
+{
+"id": "c39-q104",
+"ch": 39,
+"topic": "Discipline",
+"subtopic": "Suspension",
+"level": 4,
+"type": "direct",
+"q": "An officer is placed under suspension under which rule of SBIOSR when a disciplinary proceeding is contemplated or pending against him?",
+"options": [
+"Rule 68",
+"Rule 50",
+"Rule 70",
+"Rule 46"
+],
+"answer": 0,
+"explain": "The source states that an officer is placed under Suspension under SBIOSR Rule (68) if disciplinary proceeding against him is contemplated or is pending, or where a case against him in respect of any criminal offence is under investigation, inquiry or trial.",
+"why": [
+"Correct - Rule 68 of SBIOSR governs suspension of an officer.",
+"Wrong - Rule 50 onwards begins the conduct/ethics provisions.",
+"Wrong - Rule 70 relates to the Central Vigilance Commission.",
+"Wrong - Rule 46 is Gratuity."
+],
+"trick": "Suspension sits inside the penalty block 67-69 - the middle rule, 68.",
+"takeaway": "SBIOSR Rule 68 = SUSPENSION (disciplinary proceeding contemplated/pending, or criminal offence under investigation, inquiry or trial); Rules 67-69 cover penalties and disciplinary action; Rule 70 covers the CVC.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q105",
+"ch": 39,
+"topic": "Award Staff service conditions",
+"subtopic": "Awards and settlements",
+"level": 2,
+"type": "direct",
+"q": "Service conditions of Award Staff (clerical and subordinate) are governed by the Banking Regulations Act 1949, the Shastri Award and the Desai Award. The Desai Award is of which year?",
+"options": [
+"1952-53",
+"1962",
+"1949",
+"2002"
+],
+"answer": 1,
+"explain": "The source lists the Shastri Award as 1952-53 and the Desai Award as 1962 among the sources of Award Staff service conditions, along with the Banking Regulations Act 1949 and the settlement dated 10.04.2002 on disciplinary proceedings.",
+"why": [
+"Wrong - 1952-53 is the Shastri Award.",
+"Correct - the Desai Award is of 1962.",
+"Wrong - 1949 is the year of the Banking Regulations Act.",
+"Wrong - 10.04.2002 is the date of the Award Staff settlement on disciplinary proceedings."
+],
+"trick": "Shastri first (1952-53), Desai a decade later (1962).",
+"takeaway": "Award Staff service conditions: Banking Regulations Act 1949 + Shastri Award (1952-53) + Desai Award (1962) + Award Staff disciplinary proceedings SETTLEMENT DATED 10.04.2002.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q106",
+"ch": 39,
+"topic": "Vacation Policy",
+"subtopic": "Mandatory leave",
+"level": 3,
+"type": "numerical",
+"q": "Under the Bank's Vacation Policy, staff members in sensitive positions must take mandatory leave of how many working days in one spell in every financial year?",
+"options": [
+"Five working days",
+"Seven working days",
+"Ten working days",
+"Fifteen working days"
+],
+"answer": 2,
+"explain": "The Vacation Policy stipulates mandatory leave for ten working days in one spell by officers and award staff members in every financial year, without prior intimation to the employee, so as to maintain the element of surprise.",
+"why": [
+"Wrong - five days is not the stipulated spell.",
+"Wrong - seven days is not the stipulated spell.",
+"Correct - ten working days in one spell in every financial year, without prior intimation, to maintain the element of surprise.",
+"Wrong - fifteen days is not the stipulated spell."
+],
+"trick": "TEN days, ONE spell, NO notice - surprise is the point.",
+"takeaway": "Vacation Policy (in line with RBI guidelines): TEN WORKING DAYS mandatory leave in ONE SPELL every FINANCIAL YEAR, WITHOUT PRIOR INTIMATION to the employee to keep the element of surprise; applies to all staff in Sensitive / Highly Sensitive positions from the vigilance point of view.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q107",
+"ch": 39,
+"topic": "Vacation Policy",
+"subtopic": "Coverage and circular",
+"level": 3,
+"type": "direct",
+"q": "Which applications/software are specifically named in the Vacation Policy as sensitive, bringing their users under the policy?",
+"options": [
+"C-Sig (SWIFT), Murex and Mfx",
+"CBS, YONO and INB",
+"SARAL, Vyapaar and Vistaar",
+"HRMS, Sanjeevani and CDS"
+],
+"answer": 0,
+"explain": "The Vacation Policy covers all staff members having access to applications/software relating to Forex Transactions, Treasury Operations, Trade & Finance having financial implications or sensitive in nature, such as C-Sig (SWIFT), Murex and Mfx. The list of sensitive positions is at Annexure-A of circular CDO/P&HRD-PM/23/2025-26 dated 21/08/2025.",
+"why": [
+"Correct - C-Sig (SWIFT), Murex and Mfx are the applications named in the policy.",
+"Wrong - these are not the named sensitive applications in this policy.",
+"Wrong - these are not named in the Vacation Policy.",
+"Wrong - these are HR applications, not the forex/treasury software named."
+],
+"trick": "Forex/Treasury tools - SWIFT talks, Murex trades, Mfx matches.",
+"takeaway": "Vacation Policy covers staff with access to FOREX, TREASURY, TRADE & FINANCE software - C-SIG (SWIFT), MUREX, MFX; sensitive/highly sensitive post list at ANNEXURE-A of circular CDO/P&HRD-PM/23/2025-26 dated 21/08/2025.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q108",
+"ch": 39,
+"topic": "Retirement",
+"subtopic": "Age and service limits",
+"level": 2,
+"type": "direct",
+"q": "As per SBIOSR, an officer shall retire from the service of the Bank on attaining the age of sixty years, or upon completion of how many years of service / pensionable service, whichever occurs first?",
+"options": [
+"Twenty-five years",
+"Thirty years",
+"Thirty-three years",
+"Thirty-five years"
+],
+"answer": 1,
+"explain": "An officer retires on attaining the age of sixty years or upon the completion of thirty years' service, or thirty years' pensionable service if he is a member of the Pension Fund, whichever occurs first.",
+"why": [
+"Wrong - twenty-five years is not the limit prescribed.",
+"Correct - thirty years' service or thirty years' pensionable service, whichever occurs first along with age 60.",
+"Wrong - thirty-three years is not prescribed.",
+"Wrong - thirty-five years is not prescribed."
+],
+"trick": "60 years of AGE or 30 years of SERVICE - whichever comes first.",
+"takeaway": "Retirement: age 60 OR 30 YEARS service / 30 YEARS pensionable service (if a Pension Fund member), WHICHEVER OCCURS FIRST; Competent Authority may extend service beyond 30 years for reasons recorded in writing, but NO further extension once age 60 is attained.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q109",
+"ch": 39,
+"topic": "Retirement",
+"subtopic": "Date of retirement",
+"level": 4,
+"type": "tricky",
+"q": "An officer whose date of birth is the 1st day of a month shall retire on attaining the age of sixty years:",
+"options": [
+"On the afternoon of the last day of that same month",
+"On the forenoon of his birthday",
+"On the last day of the following month",
+"On the afternoon of the last day of the preceding month"
+],
+"answer": 3,
+"explain": "The general rule is retirement on the afternoon of the last day of the month in which the officer attains sixty; but the source provides that an officer whose date of birth is the first day of a month shall retire on the afternoon of the last day of the PRECEDING month on attaining the age of sixty years.",
+"why": [
+"Wrong - that is the general rule for all other officers, not for a 1st-of-month date of birth.",
+"Wrong - retirement is on the afternoon of the last day of a month, not on the birthday.",
+"Wrong - retirement is never deferred to the following month.",
+"Correct - a 1st-of-the-month date of birth means retirement on the afternoon of the last day of the PRECEDING month."
+],
+"trick": "Born on the 1st - you leave a month EARLY (last day of the previous month).",
+"takeaway": "Retirement date: afternoon of the LAST DAY OF THE MONTH in which age 60 is attained; EXCEPTION - date of birth on the 1ST DAY of a month means retirement on the afternoon of the LAST DAY OF THE PRECEDING MONTH.",
+"src": "pp. 674-685",
+"retest": {
+"q": "Can an officer who has attained the age of 60 years be granted a further extension of service by the Competent Authority?",
+"options": [
+"Yes, up to two years",
+"Yes, up to one year with RBI approval",
+"No - no further extension is granted after attaining 60 years",
+"Yes, if he is not a member of the Pension Fund"
+],
+"answer": 2,
+"explain": "The Competent Authority may, for reasons recorded in writing, extend the service of an officer who has completed 30 years' service or 30 years' pensionable service, but an officer who has attained the age of 60 years shall not be granted any further extension in service."
+}
+},
+{
+"id": "c39-q110",
+"ch": 39,
+"topic": "Sanjeevani Portal",
+"subtopic": "Grievance channels",
+"level": 3,
+"type": "direct",
+"q": "Which IVRS helpline number is provided for lodging grievances under the Sanjeevani Portal?",
+"options": [
+"022-22858130",
+"022-22740000",
+"1800-11-2211",
+"022-27567676"
+],
+"answer": 0,
+"explain": "Sanjeevani grievance redressal provides three channels: lodging through the HRMS portal, a voice call helpline on IVRS number 022-22858130, and an SMS of HELPHR (space) PF ID to 567676.",
+"why": [
+"Correct - the Sanjeevani IVRS helpline number is 022-22858130.",
+"Wrong - this is not the number given in the source.",
+"Wrong - this is not the Sanjeevani helpline.",
+"Wrong - 567676 is the SMS short code, not part of a landline number."
+],
+"trick": "Call 022-22858130, or SMS HELPHR + PF ID to 567676.",
+"takeaway": "SANJEEVANI PORTAL: grievances via HRMS portal; VOICE CALL IVRS 022-22858130; SMS 'HELPHR (space) PF ID' to 567676.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q111",
+"ch": 39,
+"topic": "Asset & Liability Statement",
+"subtopic": "Lokpal and Lokayuktas Act 2013",
+"level": 3,
+"type": "direct",
+"q": "Under the Lokpal and Lokayuktas Act, 2013, officials must file declarations of assets and liabilities as on 31st March every year to the competent authority, on or before which date?",
+"options": [
+"30th April of that year",
+"30th June of that year",
+"31st July of that year",
+"31st December of that year"
+],
+"answer": 2,
+"explain": "The source states that as per the Lokpal and Lokayuktas Act, 2013, all officials are to file declarations of assets and liabilities as on the 31st of March every year, to the competent authority, on or before the 31st day of July of that year.",
+"why": [
+"Wrong - 30th April is not the due date.",
+"Wrong - 30th June is not the due date.",
+"Correct - the declaration as on 31st March must be filed on or before 31st July of that year.",
+"Wrong - 31st December is not the due date."
+],
+"trick": "Position as on 31 MARCH, filed by 31 JULY - four months to file.",
+"takeaway": "LOKPAL AND LOKAYUKTAS ACT, 2013: all officials file asset & liability declarations as on 31ST MARCH every year, to the competent authority, ON OR BEFORE 31ST JULY of that year.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q112",
+"ch": 39,
+"topic": "GARIMA",
+"subtopic": "Policy circulars",
+"level": 3,
+"type": "direct",
+"q": "The Bank's GARIMA policy on Sexual Harassment of Women at Workplace was first circulated vide e-Circular No. CDO/P&HRD-PM/57/2013-14 dated which date?",
+"options": [
+"7th October 2022",
+"24th December 2013",
+"21st August 2025",
+"20th September 2014"
+],
+"answer": 1,
+"explain": "With the enactment of The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013, the Bank framed its policy, first circulated vide e-Circular No. CDO/P&HRD-PM/57/2013-14 and 24th December 2013; the policy was last reviewed vide Circular No. CDO/E&BC/GARIMA/3/2022-23 dated 07.10.2022.",
+"why": [
+"Wrong - 07.10.2022 is the date of the LAST review circular, CDO/E&BC/GARIMA/3/2022-23.",
+"Correct - the GARIMA policy was first circulated on 24th December 2013.",
+"Wrong - 21/08/2025 is the Vacation Policy circular date.",
+"Wrong - 20.09.2014 is when the Transfer Tracking System was introduced."
+],
+"trick": "Act 2013 -> policy circulated DEC 2013 -> last reviewed OCT 2022.",
+"takeaway": "GARIMA = policy on Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal); Act of 2013; FIRST circulated e-Circular CDO/P&HRD-PM/57/2013-14 dated 24.12.2013; LAST REVIEWED Circular CDO/E&BC/GARIMA/3/2022-23 dated 07.10.2022.",
+"src": "pp. 674-685",
+"retest": {
+"q": "What is the stated purpose of the GARIMA policy?",
+"options": [
+"To regulate transfers of women employees",
+"To create an environment at every workplace inside the Bank that is free from sexual harassment",
+"To provide sabbatical leave to women employees",
+"To fix the composition of the Local Head Office"
+],
+"answer": 1,
+"explain": "The source states the purpose of the policy is to create an environment at every workplace inside the Bank that is free from sexual harassment."
+}
+},
+{
+"id": "c39-q113",
+"ch": 39,
+"topic": "Internal Complaint Committee",
+"subtopic": "Composition and location",
+"level": 3,
+"type": "conceptual",
+"q": "Regarding the Internal Complaint Committee (ICC) set up by the Bank, which statement is correct as per the source?",
+"options": [
+"ICCs exist only at the Corporate Centre",
+"The presiding officer may be any senior official, male or female",
+"Only one member need be drawn from the Bank's employees",
+"The presiding officer shall be a woman at senior level in the workplace"
+],
+"answer": 3,
+"explain": "ICCs are situated at the Corporate Centre, Local Head Office, Zonal Office and Regional Business Office. The presiding officer shall be a woman at senior level in the workplace; not less than 2 members should be from the employees, preferably one from the officers and one from award staff; one member should be from an NGO or association committed to the cause of women; and one member may also be included from another Circle.",
+"why": [
+"Wrong - ICCs are at Corporate Centre, LHO, Zonal Office AND Regional Business Office.",
+"Wrong - the presiding officer must be a woman at senior level.",
+"Wrong - not less than 2 members should be from the employees.",
+"Correct - the presiding officer shall be a woman at senior level in the workplace."
+],
+"trick": "Woman presides; 2 from staff (1 officer + 1 award); 1 from an NGO; 1 may come from another Circle.",
+"takeaway": "ICC located at CORPORATE CENTRE, LHO, ZONAL OFFICE and REGIONAL BUSINESS OFFICE; presiding officer = a WOMAN at senior level; NOT LESS THAN 2 members from employees (preferably 1 officer + 1 award staff); 1 member from an NGO/association for the cause of women; 1 member may be from ANOTHER CIRCLE.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q114",
+"ch": 39,
+"topic": "Internal Complaint Committee",
+"subtopic": "Status of the ICC report",
+"level": 4,
+"type": "conceptual",
+"q": "How is the report of the Internal Complaint Committee treated at present, as compared with the position prior to December 2013?",
+"options": [
+"It is now treated as an Enquiry Report and no separate enquiry proceedings are required",
+"It is still treated only as an investigation report requiring a fresh enquiry",
+"It is treated as a vigilance report to be sent to the CVC",
+"It is treated as an advisory opinion with no evidentiary value"
+],
+"answer": 0,
+"explain": "The source states that prior to December 2013 the ICC report was treated as an investigation report on which the disciplinary authority could decide whether to initiate disciplinary action; however, it is now treated as an Enquiry Report and no separate enquiry proceedings are required.",
+"why": [
+"Correct - it is now an Enquiry Report, and no separate enquiry proceedings are needed.",
+"Wrong - that was the position only PRIOR to December 2013.",
+"Wrong - the source does not say the ICC report goes to the CVC.",
+"Wrong - it has the status of an Enquiry Report, not a mere advisory opinion."
+],
+"trick": "Before Dec 2013 - investigation only; after - full ENQUIRY report, enquiry already done.",
+"takeaway": "ICC report: PRIOR TO DEC 2013 = Investigation report (disciplinary authority then decided whether to initiate action); NOW = ENQUIRY REPORT, and NO SEPARATE ENQUIRY PROCEEDINGS are required.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q115",
+"ch": 39,
+"topic": "Career Development System",
+"subtopic": "Introduction",
+"level": 2,
+"type": "direct",
+"q": "The Career Development System (CDS), the Bank's scientific performance management system, was introduced in which financial year?",
+"options": [
+"FY'14",
+"FY'16",
+"FY'18",
+"FY'20"
+],
+"answer": 1,
+"explain": "The source states that CDS is a scientific performance management system used by the bank to evaluate the performance of its employees and that CDS was introduced in FY'16.",
+"why": [
+"Wrong - FY'14 is not the year of introduction.",
+"Correct - CDS was introduced in FY'16.",
+"Wrong - FY'18 is not the year of introduction.",
+"Wrong - FY'20 is not the year of introduction."
+],
+"trick": "CDS - Sweet SIXteen (FY'16).",
+"takeaway": "CDS = scientific PERFORMANCE MANAGEMENT SYSTEM, introduced in FY'16; grade distribution applies to officers up to SMGS-V and clerical staff.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q116",
+"ch": 39,
+"topic": "Career Development System",
+"subtopic": "Grade distribution - non-measurable roles",
+"level": 4,
+"type": "numerical",
+"q": "For non-measurable roles under CDS, where grades are provided by the Reporting / Reviewing Authority directly, the revised grade distribution for grade 'A' is:",
+"options": [
+"35%",
+"40%",
+"25%",
+"21%"
+],
+"answer": 2,
+"explain": "For non-measurable roles the revised distribution is AAA-35%, AA-40%, A-25%, B-3% (optional quota) and C-1% (optional quota). The 25% for grade A is the figure that distinguishes non-measurable roles from budgetary and measurable roles, where A is 21%.",
+"why": [
+"Wrong - 35% is the AAA quota.",
+"Wrong - 40% is the AA quota.",
+"Correct - grade A is 25% for non-measurable roles.",
+"Wrong - 21% is grade A for budgetary & measurable roles."
+],
+"trick": "Non-measurable A = 25 (subjective roles get a wider A band).",
+"takeaway": "CDS NON-MEASURABLE roles (graded by RepA/RevA): AAA-35%, AA-40%, A-25%, B-3% (optional quota), C-1% (optional quota).",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q117",
+"ch": 39,
+"topic": "Career Development System",
+"subtopic": "Grade distribution - budgetary and measurable roles",
+"level": 5,
+"type": "difference",
+"q": "For Budgetary & Measurable roles under CDS, where grading is carried out directly by the system based on in-built cohorts, which grade percentage differs from that for non-measurable roles?",
+"options": [
+"AAA, which is 30% instead of 35%",
+"AA, which is 45% instead of 40%",
+"B, which is 5% instead of 3%",
+"A, which is 21% instead of 25%"
+],
+"answer": 3,
+"explain": "For budgetary & measurable roles the distribution is AAA-35%, AA-40%, A-21%, B-3% (optional quota), C-1% (optional quota). AAA (35%), AA (40%), B (3%) and C (1%) are identical to non-measurable roles; only grade A differs - 21% against 25%.",
+"why": [
+"Wrong - AAA remains 35% in both.",
+"Wrong - AA remains 40% in both.",
+"Wrong - B remains 3% optional quota in both.",
+"Correct - grade A is 21% for budgetary & measurable roles against 25% for non-measurable roles."
+],
+"trick": "Only the A band moves: 25 (non-measurable) vs 21 (budgetary/measurable).",
+"takeaway": "CDS BUDGETARY & MEASURABLE roles (system-graded on in-built cohorts): AAA-35%, AA-40%, A-21%, B-3%, C-1%. Budgetary roles = KRAs attached with financial targets; Measurable roles = have financial targets but mostly not P report parameters; Non-measurable roles = KRAs are subjective, not directly derived from IT systems.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q118",
+"ch": 39,
+"topic": "Career Development System",
+"subtopic": "Mandatory learning",
+"level": 3,
+"type": "conceptual",
+"q": "Under CDS, what is the consequence for an employee up to SMGS-V who does not score the 5 marks linked to Mandatory Learning, even if otherwise eligible for AAA on KRAs?",
+"options": [
+"AAA grade will not be awarded; such employees will be awarded AA only",
+"The employee is downgraded to grade B",
+"The employee loses PLI entirely but keeps AAA",
+"A negative score of 5 is awarded"
+],
+"answer": 0,
+"explain": "5 marks weightage in CDS is linked to completion of Role Based Certification and all mandatory e-lessons. AAA grade will not be awarded to employees who do not score the 5 marks for Mandatory Learning even if they otherwise qualify for AAA based on KRAs - such employees will be awarded AA only.",
+"why": [
+"Correct - AAA is withheld and AA is awarded instead.",
+"Wrong - the downgrade is to AA, not to B.",
+"Wrong - the grade itself drops to AA.",
+"Wrong - negative scores relate to false compliance and staff misbehaviour, not to mandatory learning."
+],
+"trick": "Skip the e-lessons and your AAA becomes AA - 5 marks is the gate.",
+"takeaway": "CDS MANDATORY LEARNING (employees up to SMGS-V): 5 MARKS weightage linked to Role Based Certification + all mandatory e-lessons; without those 5 marks AAA is NOT awarded - only AA. Feedback functionality in HRMS is available for all officers up to TEGS-VII.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q119",
+"ch": 39,
+"topic": "Career Development System",
+"subtopic": "Negative scores and minimum scores",
+"level": 4,
+"type": "numerical",
+"q": "As per Circular No. CDO/P&HRD-CDS/39/2022-23 dated 14.09.2022, what minimum CDS scores are prescribed for AAA and AA grades, and what is the maximum cap on negative score?",
+"options": [
+"60 for AAA and 40 for AA; cap of 5",
+"70 for AAA and 50 for AA; cap of 10",
+"75 for AAA and 55 for AA; cap of 10",
+"80 for AAA and 60 for AA; cap of 15"
+],
+"answer": 1,
+"explain": "The latest key changes state that the maximum cap on negative score is limited to 10, and that a minimum score of 70 and 50 are prescribed for getting AAA and AA grades respectively. DMD (HR) & CDO is the Competent Authority for approving CDS process related changes and clarifications.",
+"why": [
+"Wrong - 5(-) is the maximum negative score for false compliance, not the overall cap, and the minimum scores are 70/50.",
+"Correct - minimum 70 for AAA and 50 for AA, with the maximum cap on negative score limited to 10.",
+"Wrong - the minimum scores are 70 and 50.",
+"Wrong - neither the scores nor the cap match the circular."
+],
+"trick": "70 for the triple-A, 50 for the double-A, and negatives stop at 10.",
+"takeaway": "CDS (Circular CDO/P&HRD-CDS/39/2022-23 dt 14.09.2022): MAX CAP on negative score = 10; MINIMUM SCORE 70 for AAA and 50 for AA; DMD (HR) & CDO = Competent Authority for CDS changes/clarifications.",
+"src": "pp. 674-685",
+"retest": {
+"q": "For false compliance by an official as advised by the Internal Audit Department, what is the maximum negative score that can be provided in CDS?",
+"options": [
+"3(-)",
+"5(-)",
+"10(-)",
+"No negative score is given"
+],
+"answer": 1,
+"explain": "Based on the level of false compliance advised by the Internal Audit Department, a negative score is provided in CDS subject to a maximum of 5(-), under the new parameter 'Compliance of systems & procedures including regulatory guidelines' added to the Supervisory Discretionary parameters."
+}
+},
+{
+"id": "c39-q120",
+"ch": 39,
+"topic": "Transfer Policy",
+"subtopic": "Tenure in a position",
+"level": 2,
+"type": "direct",
+"q": "For officers, the maximum tenure of posting in a Position / Assignment should not exceed how many years in general?",
+"options": [
+"2 years",
+"5 years",
+"3 years",
+"10 years"
+],
+"answer": 2,
+"explain": "The Transfer Policy - Redeployment provides that for officers, the maximum tenure of posting in a Position/Assignment should not exceed 3 years in general.",
+"why": [
+"Wrong - 2 years is not the general ceiling.",
+"Wrong - 5 years is the ceiling for Award Staff at a branch/office.",
+"Correct - 3 years in general is the maximum tenure in a Position/Assignment for officers.",
+"Wrong - 10 years is the maximum total stay at a Centre/administrative office."
+],
+"trick": "Officers: 3 in the CHAIR, 10 in the CENTRE; Award staff: 5 in the BRANCH.",
+"takeaway": "TRANSFER POLICY: officers - max tenure in a Position/Assignment 3 YEARS in general; total stay at a Centre/administrative office not to exceed 10 YEARS in general; Award Staff - not more than 5 YEARS at a branch/office; routine transfer exercise begins before the commencement of the academic session prevalent in the respective circle.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q121",
+"ch": 39,
+"topic": "Transfer Policy",
+"subtopic": "Stay at a centre",
+"level": 3,
+"type": "numerical",
+"q": "In any case, the total stay of an officer at a Centre / administrative office should not exceed how many years in general?",
+"options": [
+"3 years",
+"5 years",
+"7 years",
+"10 years"
+],
+"answer": 3,
+"explain": "The Transfer Policy states that in any case the total stay at a Centre / administrative office should not exceed 10 years in general, even though the maximum tenure in any single Position/Assignment is 3 years.",
+"why": [
+"Wrong - 3 years is the limit for one Position/Assignment.",
+"Wrong - 5 years is the Award Staff limit at a branch/office.",
+"Wrong - 7 years is not prescribed.",
+"Correct - total stay at a Centre / administrative office should not exceed 10 years in general."
+],
+"trick": "Three jobs of 3 years plus a bit - but never beyond 10 at one centre.",
+"takeaway": "Officers: 3 YEARS maximum per Position/Assignment but TOTAL STAY at a Centre/administrative office NOT MORE THAN 10 YEARS in general.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q122",
+"ch": 39,
+"topic": "Transfer Policy",
+"subtopic": "Award Staff",
+"level": 3,
+"type": "direct",
+"q": "In the case of Award Staff, it should be ensured that no employee is posted at a branch / office for more than:",
+"options": [
+"5 years",
+"3 years",
+"8 years",
+"10 years"
+],
+"answer": 0,
+"explain": "The Transfer Policy provides that in the case of Award Staff, it should be ensured that no employee is posted at a branch/office for more than 5 years.",
+"why": [
+"Correct - Award Staff are not to be posted at a branch/office for more than 5 years.",
+"Wrong - 3 years is the officers' limit for a Position/Assignment.",
+"Wrong - 8 years is not prescribed anywhere in the policy.",
+"Wrong - 10 years is the officers' total stay limit at a Centre/administrative office."
+],
+"trick": "Award staff = 5 at a branch; officers = 3 in a post, 10 at a centre.",
+"takeaway": "AWARD STAFF: no posting at a branch/office for MORE THAN 5 YEARS. Officers: 3 YEARS per position, 10 YEARS total at a centre.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q123",
+"ch": 39,
+"topic": "Transfer Tracking System",
+"subtopic": "Introduction date",
+"level": 3,
+"type": "direct",
+"q": "The Transfer Tracking System in HRMS, an online portal to manage transfer of officials, was introduced on:",
+"options": [
+"05.04.2010",
+"20.09.2014",
+"24.12.2013",
+"17.12.2021"
+],
+"answer": 1,
+"explain": "The source states the Transfer Tracking System in HRMS was introduced on 20.09.2014 to make the entire process of issuing transfer orders, relieving/reporting and update of database online.",
+"why": [
+"Wrong - 05.04.2010 is when the Strategic Training Unit was operationalized.",
+"Correct - the Transfer Tracking System in HRMS was introduced on 20.09.2014.",
+"Wrong - 24.12.2013 is the first GARIMA policy circular.",
+"Wrong - 17.12.2021 is the passing powers circular for POs, Trainee Officers and CBOs."
+],
+"trick": "Transfer Tracking - September 2014 (20-09-2014).",
+"takeaway": "TRANSFER TRACKING SYSTEM in HRMS introduced 20.09.2014 - online portal for issuing transfer orders, relieving/reporting and database updates.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q124",
+"ch": 39,
+"topic": "Performance Linked Incentive",
+"subtopic": "Coverage and eligibility",
+"level": 3,
+"type": "eligibility",
+"q": "Who is covered under CDS linked Performance Linked Incentive (PLI), and which CDS grades make an employee eligible for PLI?",
+"options": [
+"Only officers up to SMGS-V; grades AAA, AA and A",
+"All officers including TEGSS-I and above; grades AAA and AA",
+"All Clerical Staff and Officers up to TEGSS-II; grades AAA and AA",
+"All Clerical Staff only; grade AAA alone"
+],
+"answer": 2,
+"explain": "The source states that all Clerical Staff and Officers up to TEGSS-II are covered under CDS linked PLI, and that employees posted at both operating as well as administrative offices with CDS grade of AAA and AA shall be eligible for PLI.",
+"why": [
+"Wrong - clerical staff are also covered and grade A is not eligible.",
+"Wrong - coverage stops at TEGSS-II.",
+"Correct - all Clerical Staff and Officers up to TEGSS-II are covered, and AAA and AA grades are eligible.",
+"Wrong - officers are also covered and AA also qualifies."
+],
+"trick": "PLI reaches up to TEGSS-II, and only the two top grades AAA and AA get paid.",
+"takeaway": "PLI: covers ALL CLERICAL STAFF and OFFICERS UP TO TEGSS-II under CDS linked PLI; employees at BOTH operating and administrative offices with CDS grade AAA or AA are ELIGIBLE.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q125",
+"ch": 39,
+"topic": "Staff deposits",
+"subtopic": "Additional interest",
+"level": 2,
+"type": "direct",
+"q": "Which statement about the additional rate of interest on staff deposits is correct as per extant instructions?",
+"options": [
+"Only serving staff get 1% additional interest; retired members get nothing extra",
+"Staff get 2% additional interest over the public rate",
+"The additional interest is not available on deposits held jointly with family members",
+"Staff and retired members get 1% additional interest over the public rate, including on deposits held jointly with other family members"
+],
+"answer": 3,
+"explain": "The source states that staff members / retired members are entitled to 1% additional rate of interest over and above the rate applicable to the public on their deposits placed with the Bank, and that the benefit of the additional 1% may be allowed on deposits maintained jointly with other family members.",
+"why": [
+"Wrong - retired members are expressly entitled to the same 1% benefit.",
+"Wrong - the additional rate is 1%, not 2%.",
+"Wrong - the benefit may be allowed on jointly held deposits with other family members.",
+"Correct - 1% additional interest for staff and retired members, including on deposits maintained jointly with other family members."
+],
+"trick": "Staff get ONE per cent more - serving, retired, and even on joint accounts with family.",
+"takeaway": "STAFF DEPOSITS: 1% ADDITIONAL rate of interest over the rate applicable to the public, for STAFF MEMBERS and RETIRED MEMBERS; allowed also on deposits maintained JOINTLY with other family members. (SBIOSR Rule 30 covers preferential interest rates on deposits.)",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q126",
+"ch": 39,
+"topic": "Learning and Development",
+"subtopic": "First training school",
+"level": 3,
+"type": "direct",
+"q": "The Bank's training system commenced with the setting up of its 1st non-residential training school at which place and on which date?",
+"options": [
+"Kolkata on the 26th of April 1954",
+"Hyderabad on the 2nd of December 1961",
+"Mumbai on the 5th of April 2010",
+"Kolkata on the 2nd of December 1961"
+],
+"answer": 0,
+"explain": "The source states the robust and vast training system of the Bank commenced its journey with the setting up of the 1st non-residential training school in Kolkata on the 26th of April 1954 (Imperial Bank of India).",
+"why": [
+"Correct - the 1st non-residential training school was set up in Kolkata on 26.04.1954, in the Imperial Bank of India era.",
+"Wrong - Hyderabad on 02.12.1961 is the Staff Training College (State Bank Staff College).",
+"Wrong - 05.04.2010 at Mumbai relates to the Strategic Training Unit.",
+"Wrong - the date mixes up the Kolkata school with the Hyderabad college."
+],
+"trick": "Kolkata 1954 was the START (Imperial Bank); Hyderabad 1961 was the COLLEGE.",
+"takeaway": "L&D: 1ST NON-RESIDENTIAL TRAINING SCHOOL - KOLKATA, 26 APRIL 1954 (Imperial Bank of India era); STAFF TRAINING COLLEGE (State Bank Staff College) - HYDERABAD, 2 DECEMBER 1961.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q127",
+"ch": 39,
+"topic": "Learning and Development",
+"subtopic": "State Bank Staff College",
+"level": 3,
+"type": "direct",
+"q": "The Staff Training College, named State Bank Staff College, was established at Hyderabad on:",
+"options": [
+"26th April 1954",
+"2nd December 1961",
+"5th April 2010",
+"20th September 2014"
+],
+"answer": 1,
+"explain": "The source states the Bank's training system entered into a new era with the establishment of the Staff Training College (named State Bank Staff College) at Hyderabad on the 2nd of December 1961.",
+"why": [
+"Wrong - 26.04.1954 is the first non-residential training school at Kolkata.",
+"Correct - the State Bank Staff College was established at Hyderabad on 2nd December 1961.",
+"Wrong - 05.04.2010 is the operationalisation of the Strategic Training Unit.",
+"Wrong - 20.09.2014 is the Transfer Tracking System."
+],
+"trick": "Staff College Hyderabad - 2-12-1961.",
+"takeaway": "STATE BANK STAFF COLLEGE established at HYDERABAD on 2 DECEMBER 1961, marking a new era after the first non-residential training school at Kolkata (26 April 1954).",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q128",
+"ch": 39,
+"topic": "Learning and Development",
+"subtopic": "Training infrastructure and STU",
+"level": 4,
+"type": "numerical",
+"q": "How many national level Apex Training Institutes and SBILDs does the Bank have, as stated in the source?",
+"options": [
+"5 Apex Training Institutes and 45 SBILDs",
+"6 Apex Training Institutes and 50 SBILDs",
+"7 Apex Training Institutes and 54 SBILDs",
+"4 Apex Training Institutes and 60 SBILDs"
+],
+"answer": 1,
+"explain": "The source states that with 6 national level Apex Training Institutes and 50 SBILDs spread over the country, the Bank is continuously engaged in skill enhancement of its employees.",
+"why": [
+"Wrong - the figures are 6 and 50.",
+"Correct - 6 national level Apex Training Institutes and 50 SBILDs spread over the country.",
+"Wrong - neither figure matches the source.",
+"Wrong - neither figure matches the source."
+],
+"trick": "SIX apex institutes on top, FIFTY SBILDs below.",
+"takeaway": "Training infrastructure: 6 NATIONAL LEVEL APEX TRAINING INSTITUTES + 50 SBILDs; STRATEGIC TRAINING UNIT (STU) operationalized 5 APRIL 2010, based at CORPORATE CENTRE, MUMBAI, headed by a CGM, to bring the entire training system under a unified command.",
+"src": "pp. 674-685",
+"retest": {
+"q": "The Strategic Training Unit (STU) was operationalized on which date and is headed by an official of which rank?",
+"options": [
+"5th April 2010, headed by a CGM",
+"2nd December 1961, headed by a DMD",
+"26th April 1954, headed by a GM",
+"20th September 2014, headed by a CGM"
+],
+"answer": 0,
+"explain": "STU was operationalized on the 5th of April 2010 to transform the Bank into a learning organization and bring the entire training system under a unified command; it is based at Corporate Centre, Mumbai and headed by a CGM."
+}
+},
+{
+"id": "c39-q129",
+"ch": 39,
+"topic": "Passing Powers",
+"subtopic": "Junior Associate",
+"level": 3,
+"type": "numerical",
+"q": "A Junior Associate (Customer Support & Sales) - the designation given to all new recruits at the time of joining - has passing powers of:",
+"options": [
+"Rs. 50,000 cash and Rs. 25,000 transfer",
+"Rs. 70,000 cash and Rs. 2,00,000 transfer",
+"Rs. 25,000 cash and Rs. 1,00,000 transfer",
+"Rs. 25,000 cash and Rs. 50,000 transfer"
+],
+"answer": 3,
+"explain": "The passing powers table gives the Junior Associate (Customer Support & Sales) cash passing power of Rs. 25,000 and transfer passing power of Rs. 50,000. All new recruits at the time of joining are designated as Junior Associate.",
+"why": [
+"Wrong - the cash and transfer figures are reversed; cash is the lower of the two.",
+"Wrong - Rs. 70,000/Rs. 2,00,000 are the Associate's powers.",
+"Wrong - Rs. 1,00,000 cash is the Senior Associate's power.",
+"Correct - Junior Associate: cash Rs. 25,000 and transfer Rs. 50,000."
+],
+"trick": "Junior starts at 25 thousand cash, double that (50 thousand) in transfer.",
+"takeaway": "PASSING POWERS (Cash / Transfer): JUNIOR ASSOCIATE Rs. 25,000 / Rs. 50,000 (all new recruits at joining); ASSOCIATE Rs. 70,000 / Rs. 2,00,000; SENIOR ASSOCIATE Rs. 1,00,000 / Rs. 2,50,000; SPECIAL ASSOCIATE Rs. 2,50,000 / Rs. 8,00,000; CHIEF ASSOCIATE Rs. 5,00,000 / Rs. 12,00,000.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q130",
+"ch": 39,
+"topic": "Passing Powers",
+"subtopic": "Senior Associate",
+"level": 4,
+"type": "numerical",
+"q": "A clerical cadre employee with matriculation and 8 years of service or more as on 1st June is designated Senior Associate (Customer Support & Sales). His cash and transfer passing powers are:",
+"options": [
+"Rs. 1,00,000 cash and Rs. 2,50,000 transfer",
+"Rs. 70,000 cash and Rs. 2,00,000 transfer",
+"Rs. 2,50,000 cash and Rs. 8,00,000 transfer",
+"Rs. 5,00,000 cash and Rs. 12,00,000 transfer"
+],
+"answer": 0,
+"explain": "The table gives Senior Associate (matriculation plus 8 years of service or more as on 1st June each year) cash Rs. 1,00,000 and transfer Rs. 2,50,000. Record Keepers, Record Keeper-cum-Cashiers, Godown Keepers and Bill Collectors are excluded from these designations.",
+"why": [
+"Correct - Senior Associate: Rs. 1,00,000 cash and Rs. 2,50,000 transfer, on 8 years of service.",
+"Wrong - these are the Associate's powers, at 1 year of service.",
+"Wrong - these are the Special Associate's powers, at 16 years.",
+"Wrong - these are the Chief Associate's powers, at 24 years."
+],
+"trick": "Service ladder 1 / 8 / 16 / 24 years -> Associate / Senior / Special / Chief.",
+"takeaway": "CLERICAL DESIGNATIONS by service as on 1ST JUNE each year (matriculation minimum, excluding Record Keepers / Record Keeper-cum-Cashiers / Godown Keepers / Bill Collectors): ASSOCIATE 1 year, SENIOR ASSOCIATE 8 years, SPECIAL ASSOCIATE 16 years, CHIEF ASSOCIATE 24 years.",
+"src": "pp. 674-685",
+"retest": {
+"q": "An Associate (Customer Support & Sales), requiring matriculation and minimum 1 year of service, has passing powers of:",
+"options": [
+"Rs. 25,000 cash / Rs. 50,000 transfer",
+"Rs. 70,000 cash / Rs. 2,00,000 transfer",
+"Rs. 1,00,000 cash / Rs. 2,50,000 transfer",
+"Rs. 2,50,000 cash / Rs. 8,00,000 transfer"
+],
+"answer": 1,
+"explain": "An Associate (matriculation and 1 year of service or more as on 1st June each year) has cash passing power of Rs. 70,000 and transfer passing power of Rs. 2,00,000."
+}
+},
+{
+"id": "c39-q131",
+"ch": 39,
+"topic": "Passing Powers",
+"subtopic": "Chief Associate",
+"level": 4,
+"type": "numerical",
+"q": "Chief Associate (Customer Support & Sales) requires completion of how many years of service in clerical cadre, and carries what transfer passing power?",
+"options": [
+"16 years; Rs. 8,00,000",
+"24 years; Rs. 12,00,000",
+"20 years; Rs. 10,00,000",
+"24 years; Rs. 5,00,000"
+],
+"answer": 1,
+"explain": "Chief Associate covers all employees with a minimum qualification of matriculation who have completed 24 years of service (or more) in clerical cadre as on 1st June of each year, with cash passing power Rs. 5,00,000 and transfer passing power Rs. 12,00,000.",
+"why": [
+"Wrong - 16 years and Rs. 8,00,000 transfer belong to the Special Associate.",
+"Correct - Chief Associate: 24 years of service, transfer passing power Rs. 12,00,000 (cash Rs. 5,00,000).",
+"Wrong - no such slab exists in the table.",
+"Wrong - Rs. 5,00,000 is the Chief Associate's CASH power, not transfer."
+],
+"trick": "Chief = 24 years, 5 lakh cash, 12 lakh transfer.",
+"takeaway": "SPECIAL ASSOCIATE: 16 YEARS service, Rs. 2,50,000 cash / Rs. 8,00,000 transfer. CHIEF ASSOCIATE: 24 YEARS service, Rs. 5,00,000 cash / Rs. 12,00,000 transfer. Passing powers of Probationary Officers, Trainee Officers and Circle Based Officers are in Circular CDO/P&HRD-IR/77/2021-22 dt 17.12.2021.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q132",
+"ch": 39,
+"topic": "Disciplinary Action - Award Staff",
+"subtopic": "Minor misconduct penalties",
+"level": 3,
+"type": "numerical",
+"q": "For minor misconduct by an Award Staff member, the penalties include stoppage of increment for a period not longer than six months and a cash penalty up to:",
+"options": [
+"Rs. 100",
+"Rs. 250",
+"Rs. 500",
+"Rs. 1,000"
+],
+"answer": 2,
+"explain": "The penalties for minor misconduct are: warning or censure; an adverse remark entered against him/her; increment stopped for a period not longer than six months; or cash penalty up to Rs. 500.",
+"why": [
+"Wrong - Rs. 100 is not the ceiling.",
+"Wrong - Rs. 250 is not the ceiling.",
+"Correct - cash penalty up to Rs. 500 is the prescribed minor misconduct penalty.",
+"Wrong - Rs. 1,000 is not the ceiling."
+],
+"trick": "Minor misconduct - 6 months increment stop and Rs. 500 at most.",
+"takeaway": "MINOR MISCONDUCT PENALTIES (Award Staff): warning or censure; adverse remark entered; INCREMENT STOPPED for NOT LONGER THAN SIX MONTHS; CASH PENALTY UP TO Rs. 500. Minor misconduct includes absence without leave, unpunctual attendance, neglect of work, breach of rules of business, nuisance on premises, unauthorised meetings/union canvassing on premises, discourtesy, and disregard of decency/cleanliness in person or dress.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q133",
+"ch": 39,
+"topic": "Disciplinary Action - Award Staff",
+"subtopic": "Gross misconduct",
+"level": 3,
+"type": "direct",
+"q": "Remaining unauthorised absent without intimation continuously for a period exceeding how many days amounts to gross misconduct?",
+"options": [
+"7 days",
+"15 days",
+"21 days",
+"30 days"
+],
+"answer": 3,
+"explain": "The source lists 'remaining un-authorized absent without intimation continuously for a period exceeding 30 days' among the acts of gross misconduct, alongside unauthorized disclosure of information, drunkenness, wilful insubordination, wilful slowing down of work, bribe-taking and misbehaviour towards customers.",
+"why": [
+"Wrong - 7 days is not the threshold for gross misconduct.",
+"Wrong - 15 days is not the threshold.",
+"Wrong - 21 days is not the threshold.",
+"Correct - unauthorised absence without intimation continuously exceeding 30 days is gross misconduct."
+],
+"trick": "Over 30 days absent = GROSS; 90 days absent = deemed VOLUNTARY CESSATION.",
+"takeaway": "GROSS MISCONDUCT includes: unauthorized disclosure of Bank/customer affairs; drunkenness/riotous/disorderly/indecent behaviour on premises; wilful insubordination; wilful slowing down of work; giving or taking a BRIBE or illegal gratification; UNAUTHORISED ABSENCE WITHOUT INTIMATION EXCEEDING 30 DAYS; misbehaviour towards customers arising out of bank's business.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q134",
+"ch": 39,
+"topic": "Disciplinary Action - Award Staff",
+"subtopic": "Gross misconduct penalties",
+"level": 4,
+"type": "numerical",
+"q": "Among the penalties for gross misconduct of an Award Staff member, an employee may be brought down to a lower stage in the scale of pay up to a maximum of:",
+"options": [
+"Two stages",
+"Three stages",
+"Four stages",
+"One stage"
+],
+"answer": 0,
+"explain": "The penalties for gross misconduct include being brought down to a lower stage in the scale of pay up to a maximum of two stages, apart from dismissal without notice, removal/compulsory retirement/discharge from service with superannuation benefits, stoppage of increments with or without cumulative effect, withdrawal of special pay, warning or censure with adverse remark, and imposition of fine.",
+"why": [
+"Correct - a maximum of two stages in the scale of pay.",
+"Wrong - three stages is not provided for.",
+"Wrong - four stages is not provided for.",
+"Wrong - the maximum is two stages, not one."
+],
+"trick": "Gross misconduct can push you down TWO pay stages at most.",
+"takeaway": "GROSS MISCONDUCT PENALTIES: dismissal WITHOUT NOTICE; removal from service with superannuation; compulsory retirement with superannuation; discharge from service with superannuation; brought down to a lower stage in the scale of pay UP TO A MAXIMUM OF TWO STAGES; stoppage of increments with/without cumulative effect; special pay withdrawn; warning/censure or adverse remark; imposition of FINE.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q135",
+"ch": 39,
+"topic": "Disciplinary Action - Supervisory Staff",
+"subtopic": "Minor versus major penalties",
+"level": 5,
+"type": "difference",
+"q": "For supervisory staff, which of the following is a MINOR penalty rather than a major penalty?",
+"options": [
+"Reduction to a lower grade or post",
+"Reduction to a lower stage in timescale of pay for a period not exceeding 3 years, without cumulative effect and not adversely affecting pension",
+"Compulsory retirement",
+"Removal from service"
+],
+"answer": 1,
+"explain": "Minor penalties for supervisory staff are censure, withholding of increments of pay with or without cumulative effect, withholding of promotion, recovery from pay of the whole or part of any pecuniary loss caused to the Bank by negligence or breach of orders, and reduction to a lower stage in timescale of pay for a period not exceeding 3 years without cumulative effect and not adversely affecting the officer's pension. Reduction to a lower grade or post, compulsory retirement, removal and dismissal are major penalties.",
+"why": [
+"Wrong - reduction to a lower grade or post is a MAJOR penalty.",
+"Correct - reduction to a lower stage for a period not exceeding 3 years, without cumulative effect and without adversely affecting pension, is a MINOR penalty.",
+"Wrong - compulsory retirement is a MAJOR penalty.",
+"Wrong - removal from service is a MAJOR penalty."
+],
+"trick": "Up to 3 years, no cumulative effect, pension untouched = MINOR; grade down, retire, remove, dismiss = MAJOR.",
+"takeaway": "SUPERVISORY MINOR PENALTIES: censure; withholding of increments with/without cumulative effect; withholding of promotion; recovery of pecuniary loss from pay; reduction to a lower stage in timescale of pay NOT EXCEEDING 3 YEARS without cumulative effect, not affecting pension. MAJOR PENALTIES: reduction to a lower stage for a specified period with directions on increments; reduction to a LOWER GRADE OR POST; COMPULSORY RETIREMENT; REMOVAL from service; DISMISSAL.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q136",
+"ch": 39,
+"topic": "Voluntary cessation of employment",
+"subtopic": "Notice procedure",
+"level": 4,
+"type": "situation",
+"q": "An employee absents himself from work for more than 90 days without any sanction. What is the prescribed procedure before he is deemed to have voluntarily vacated his service?",
+"options": [
+"He is sent a notice to report before 30 days; if he does not report, a second notice of 30 days is issued, and only if there is no response to the second notice is he deemed to have voluntarily vacated service",
+"He is dismissed immediately without notice",
+"A single notice of 90 days is issued by e-mail",
+"He is deemed to have vacated service automatically with no notice"
+],
+"answer": 0,
+"explain": "When an employee absents himself from work for 90 days or more without sanction from the competent authority, or there is satisfactory evidence of his having taken alternative employment, he is sent a notice to report before 30 days. If he does not report, a second notice of 30 days is issued. If no response is received to the second notice, the employee is deemed to have voluntarily vacated his service.",
+"why": [
+"Correct - a 30-day notice, then a second 30-day notice, and only then is the service deemed voluntarily vacated.",
+"Wrong - dismissal without notice is a gross misconduct penalty, not the voluntary cessation route.",
+"Wrong - two notices of 30 days each are issued, not one of 90 days.",
+"Wrong - two notices must be issued before the deeming provision applies."
+],
+"trick": "90 days absent -> notice 30 -> second notice 30 -> deemed gone.",
+"takeaway": "VOLUNTARY CESSATION OF EMPLOYMENT: absence of 90 DAYS OR MORE without sanction, or satisfactory evidence of ALTERNATIVE EMPLOYMENT -> notice to report before 30 DAYS -> if not reported, SECOND NOTICE of 30 DAYS -> no response means service DEEMED VOLUNTARILY VACATED. Notice must be in a LANGUAGE UNDERSTOOD by the employee and sent by REGISTERED POST ACKNOWLEDGEMENT DUE.",
+"src": "pp. 674-685",
+"retest": {
+"q": "How must the notice under the voluntary cessation of employment provision be sent?",
+"options": [
+"By e-mail to the employee's registered address",
+"By ordinary post in English only",
+"In a language understood by the employee and by Registered Post Acknowledgement Due",
+"By hand delivery through the union representative"
+],
+"answer": 2,
+"explain": "The source requires that the notice be sent in a language which is understood by the employee and by Regd. post acknowledgement due."
+}
+},
+{
+"id": "c39-q137",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Casual leave",
+"level": 2,
+"type": "direct",
+"q": "An employee is entitled to Casual Leave up to a maximum of how many days in each financial year, and how many days may be taken continuously?",
+"options": [
+"10 days in all; not more than 3 continuously",
+"12 days in all; not more than 4 continuously",
+"15 days in all; not more than 5 continuously",
+"12 days in all; not more than 6 continuously"
+],
+"answer": 1,
+"explain": "The leave rules provide that an employee shall be entitled to Casual Leave up to a maximum of 12 days in each financial year, provided that not more than 4 days may be taken continuously.",
+"why": [
+"Wrong - the entitlement is 12 days with a 4-day continuous cap.",
+"Correct - maximum 12 days of Casual Leave each financial year, not more than 4 days continuously.",
+"Wrong - 15 days is not the entitlement.",
+"Wrong - the continuous cap is 4 days, not 6."
+],
+"trick": "CL = 12 a year, 4 at a go.",
+"takeaway": "CASUAL LEAVE: maximum 12 DAYS in each FINANCIAL YEAR, NOT MORE THAN 4 DAYS CONTINUOUSLY; no leave other than casual leave counts for computing privilege leave.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q138",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Casual leave on sickness",
+"level": 3,
+"type": "direct",
+"q": "Casual leave may be taken on grounds of sickness without production of a medical certificate, provided the total period of sickness does not exceed:",
+"options": [
+"2 days",
+"3 days",
+"4 days",
+"7 days"
+],
+"answer": 2,
+"explain": "The source provides that casual leave may be taken on grounds of sickness without production of a medical certificate, provided the total period of sickness does not exceed 4 days.",
+"why": [
+"Wrong - the limit is 4 days.",
+"Wrong - the limit is 4 days.",
+"Correct - casual leave on grounds of sickness needs no medical certificate if the sickness does not exceed 4 days.",
+"Wrong - 7 days is not the limit."
+],
+"trick": "Sick for up to 4 days on CL - no certificate needed.",
+"takeaway": "CASUAL LEAVE on grounds of SICKNESS: NO MEDICAL CERTIFICATE required provided the total period of sickness DOES NOT EXCEED 4 DAYS (and CL itself is capped at 4 days continuously, 12 days per financial year).",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q139",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Privilege leave accrual",
+"level": 3,
+"type": "direct",
+"q": "Privilege leave is earned at the rate of one day for every how many days of completed service?",
+"options": [
+"11 days",
+"10 days",
+"15 days",
+"22 days"
+],
+"answer": 0,
+"explain": "The source refers to computing the privilege leave earned at the rate of one day for every 11 days of completed service. Privilege leave already availed, sick leave, extraordinary leave, maternity leave and unauthorised absence on loss of pay are not counted as service for this computation - no leave other than casual leave counts for computing privilege leave.",
+"why": [
+"Correct - one day of privilege leave for every 11 days of completed service.",
+"Wrong - 10 days is the advance notice period for applying for PL, not the accrual rate.",
+"Wrong - 15 days is not the accrual rate.",
+"Wrong - 22 days is not the accrual rate."
+],
+"trick": "Eleven days worked buys ONE day of PL.",
+"takeaway": "PRIVILEGE LEAVE earned at 1 DAY FOR EVERY 11 DAYS of completed service; PL already availed, SICK LEAVE, EXTRAORDINARY LEAVE, MATERNITY LEAVE and unauthorised absence on loss of pay are NOT counted as service - only CASUAL LEAVE counts for computing PL.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q140",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Privilege leave accumulation and encashment",
+"level": 4,
+"type": "numerical",
+"q": "What is the maximum privilege leave that may accrue to an employee, and the maximum that may be encashed at the time of retirement or death while in service?",
+"options": [
+"240 days accrual and 240 days encashment",
+"255 days accrual and 270 days encashment",
+"270 days accrual and 255 days encashment",
+"300 days accrual and 270 days encashment"
+],
+"answer": 2,
+"explain": "Privilege Leave accruing to an employee shall be allowed to a maximum of 270 days, and accumulated privilege leave may be encashed up to 255 days at the time of retirement or upon death of an employee while in service.",
+"why": [
+"Wrong - neither figure matches the source.",
+"Wrong - the figures are reversed; accrual is the larger number.",
+"Correct - accrual maximum 270 days, encashment maximum 255 days at retirement/death in service.",
+"Wrong - neither figure matches the source."
+],
+"trick": "Accrue 270, encash 255 - you can bank more than you can cash.",
+"takeaway": "PRIVILEGE LEAVE: maximum ACCRUAL 270 DAYS; maximum ENCASHMENT 255 DAYS at retirement or on death while in service; PL other than for Leave Fare Concession must be applied for NOT LESS THAN 10 DAYS before the proposed date of commencement.",
+"src": "pp. 674-685",
+"retest": {
+"q": "Privilege Leave other than for the purpose of availing Leave Fare Concession should be applied for how long before the proposed date of commencement?",
+"options": [
+"Not less than 10 days before",
+"Not less than 7 days before",
+"Not less than 15 days before",
+"At least one month before"
+],
+"answer": 0,
+"explain": "The source requires that Privilege Leave other than for availing the Leave Fare Concession should be applied not less than 10 days before the proposed date of commencement of such leave."
+}
+},
+{
+"id": "c39-q141",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Festival PL encashment",
+"level": 4,
+"type": "numerical",
+"q": "Officers and Workmen employees may encash privilege leave once a year at a festival of their choice. How many days may be encashed, and what is the position for an employee aged 55 years and above on the date of availing it?",
+"options": [
+"5 days normally, and 7 days per year if aged 55 years and above",
+"7 days normally, and 5 days per year if aged 55 years and above",
+"5 days for everyone, with no age-based relaxation",
+"10 days normally, and 15 days if aged 55 years and above"
+],
+"answer": 0,
+"explain": "All Officers and Workmen employees are entitled to avail encashment of 5 days' PL once in a year at the time of any festival of their choice. However, if on the date of availing the said PL encashment the Officer/Workman is of 55 years and above age, he/she may be allowed PL encashment of 7 days per year.",
+"why": [
+"Correct - 5 days normally, raised to 7 days per year once the employee is 55 years and above on the date of availing it.",
+"Wrong - the figures are reversed; the higher figure applies to the older employee.",
+"Wrong - there is an age-based relaxation at 55 years.",
+"Wrong - neither figure matches the source."
+],
+"trick": "Festival encashment 5 days; cross 55 and it becomes 7.",
+"takeaway": "FESTIVAL PL ENCASHMENT: 5 DAYS once in a year at any festival of choice for all Officers and Workmen; 7 DAYS PER YEAR if the employee is 55 YEARS AND ABOVE on the date of availing the encashment.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q142",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Sick leave",
+"level": 3,
+"type": "numerical",
+"q": "Sick leave is granted at the rate of one month for each year of service, subject to a maximum of how many days during the entire service?",
+"options": [
+"270 days",
+"540 days",
+"720 days",
+"900 days"
+],
+"answer": 2,
+"explain": "The source states that an employee shall be granted sick leave at the rate of one month for each year of service subject to a maximum of 720 days during the entire service.",
+"why": [
+"Wrong - 270 days is the maximum privilege leave accrual.",
+"Wrong - 540 days is not the prescribed maximum.",
+"Correct - sick leave is capped at 720 days during the entire service, earned at one month per year of service.",
+"Wrong - 900 days is not the prescribed maximum."
+],
+"trick": "One month a year, 720 days (two years' worth) in a career.",
+"takeaway": "SICK LEAVE: 1 MONTH for each YEAR OF SERVICE, maximum 720 DAYS during the entire service; women employees get 1 DAY SL PER MONTH without a medical certificate; special sick leave of 30 DAYS once in service for kidney/organ donation.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q143",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Sick leave relaxations",
+"level": 4,
+"type": "statement",
+"q": "Which of the following statements on sick leave relaxations is correct as per the source?",
+"options": [
+"A single male parent can avail sick leave for the sickness of his child of 12 years and below",
+"A single male parent can avail sick leave for the sickness of his child of 8 years and below, subject to production of a medical certificate, and women employees may take one day sick leave per month without a medical certificate",
+"Women employees may take two days sick leave per month without a medical certificate",
+"No sick leave can be availed for the sickness of a child"
+],
+"answer": 1,
+"explain": "The source provides that a single male parent can avail sick leave for the sickness of his child of 8 years and below subject to production of a medical certificate, and that women employees shall be allowed to take one day Sick Leave per month without production of a medical certificate.",
+"why": [
+"Wrong - the child's age limit is 8 years and below, not 12.",
+"Correct - single male parent for a child of 8 years and below with a medical certificate; women employees one day SL per month without a medical certificate.",
+"Wrong - the concession for women employees is one day per month, not two.",
+"Wrong - a single male parent may avail SL for a child of 8 years and below."
+],
+"trick": "Single male parent - child up to 8, certificate needed; women - 1 day a month, no certificate.",
+"takeaway": "SICK LEAVE RELAXATIONS: SINGLE MALE PARENT may avail SL for sickness of a child of 8 YEARS AND BELOW with a MEDICAL CERTIFICATE; WOMEN employees may take 1 DAY SL PER MONTH WITHOUT a medical certificate.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q144",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Casual leave converted into sick leave",
+"level": 4,
+"type": "numerical",
+"q": "Casual Leave converted into Sick Leave may be availed without production of a medical certificate for:",
+"options": [
+"4 days at a time, twice a year only",
+"4 days at a time once in a year, or two days at a time twice a year",
+"2 days at a time once in a year only",
+"7 days at a time once in a year"
+],
+"answer": 1,
+"explain": "The source provides that Casual Leave converted into Sick Leave may also be availed without production of medical certificate for 4 days at a time once in a year or two days at a time, twice a year.",
+"why": [
+"Wrong - 4 days at a time is permitted only once in a year.",
+"Correct - 4 days at a time once in a year, or 2 days at a time twice a year, without a medical certificate.",
+"Wrong - the 2-day option is available twice a year, and a 4-day option also exists.",
+"Wrong - 7 days at a time is not permitted."
+],
+"trick": "Either one 4-day stretch, or two 2-day stretches - total 4 days without a certificate.",
+"takeaway": "CASUAL LEAVE CONVERTED INTO SICK LEAVE: no medical certificate for 4 DAYS AT A TIME ONCE IN A YEAR, or 2 DAYS AT A TIME TWICE A YEAR.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q145",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Special sick leave for organ donation",
+"level": 3,
+"type": "direct",
+"q": "Special Sick Leave for donation of a kidney or organ may be granted up to how many days, and how often during service?",
+"options": [
+"30 days, once during the entire period of service",
+"60 days, once during the entire period of service",
+"30 days, once in every five years",
+"90 days, once during the entire period of service"
+],
+"answer": 0,
+"explain": "The source provides that Special Sick Leave up to 30 days may be granted to an employee once during his/her entire period of service for donation of kidney/organ.",
+"why": [
+"Correct - up to 30 days, once during the entire period of service, for donation of a kidney/organ.",
+"Wrong - the limit is 30 days, not 60.",
+"Wrong - it is a once-in-a-career facility, not a recurring one.",
+"Wrong - 90 days is the limit for extraordinary leave on one occasion."
+],
+"trick": "Organ donation - 30 days, ONCE in a whole career.",
+"takeaway": "SPECIAL SICK LEAVE for KIDNEY/ORGAN DONATION: UP TO 30 DAYS, granted ONCE during the entire period of service.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q146",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Extraordinary leave",
+"level": 5,
+"type": "numerical",
+"q": "Except in exceptional circumstances, the duration of extraordinary leave shall not exceed how many days on any one occasion, and what is the maximum during the entire service?",
+"options": [
+"60 days on one occasion and 12 months in service",
+"90 days on one occasion and 24 months in service",
+"120 days on one occasion and 24 months in service",
+"90 days on one occasion and 36 months in service"
+],
+"answer": 1,
+"explain": "Extraordinary leave may be granted when no ordinary leave is due. Except in exceptional circumstances, the duration shall not exceed 90 days on any one occasion and up to a maximum of 24 months during the entire period of an employee's service. In exceptional circumstances it may be sanctioned (without wages) not exceeding 3 months on any one occasion, up to 4 months in extreme medical circumstances, and up to a maximum of 24 months during the entire service.",
+"why": [
+"Wrong - neither figure matches the rule.",
+"Correct - not exceeding 90 days on any one occasion and a maximum of 24 months during the entire service.",
+"Wrong - 120 days is not provided for.",
+"Wrong - the career maximum is 24 months, not 36."
+],
+"trick": "EOL: 90 days a shot, 24 months a career; exceptional 3 months, extreme medical 4 months.",
+"takeaway": "EXTRAORDINARY LEAVE (granted only when NO ORDINARY LEAVE IS DUE): NOT EXCEEDING 90 DAYS on any one occasion, maximum 24 MONTHS in entire service; in EXCEPTIONAL circumstances, WITHOUT WAGES, not exceeding 3 MONTHS on one occasion (UP TO 4 MONTHS in EXTREME MEDICAL circumstances), maximum 24 MONTHS; NO LOSS OF SENIORITY for EOL on medical grounds.",
+"src": "pp. 674-685",
+"retest": {
+"q": "In which of the following circumstances may the competent authority sanction extraordinary leave?",
+"options": [
+"Only for the employee's own sickness",
+"Own sickness, sickness of the employee's wife or children, appearing in an examination, or pursuing higher studies",
+"Only for pursuing higher studies abroad",
+"Only for the sickness of a parent"
+],
+"answer": 1,
+"explain": "The source lists the circumstances as: an employee's own sickness; sickness of the employee's wife or children; for appearing in the examination; and for pursuing higher studies. Employees do not lose seniority for availing extraordinary leave on medical grounds."
+}
+},
+{
+"id": "c39-q147",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Maternity leave",
+"level": 4,
+"type": "numerical",
+"q": "Maternity leave on substantive pay is granted to a female employee for a period not exceeding how long on any one occasion, and what is the limit in case of delivery of twins?",
+"options": [
+"3 months on one occasion; 6 months for twins",
+"6 months on one occasion; 8 months for twins",
+"6 months on one occasion; 12 months for twins",
+"4 months on one occasion; 6 months for twins"
+],
+"answer": 1,
+"explain": "Maternity leave, which shall be on substantive pay, is granted to a female employee for a period not exceeding 6 months on any one occasion and 12 months during the entire period of her service. In case of delivery of twins, the period of Maternity Leave shall be 8 months.",
+"why": [
+"Wrong - the limit on one occasion is 6 months.",
+"Correct - not exceeding 6 months on any one occasion, and 8 months in case of delivery of twins.",
+"Wrong - 12 months is the ENTIRE SERVICE limit, not the twins limit.",
+"Wrong - neither figure matches the rule."
+],
+"trick": "Maternity 6 per occasion, 12 per career; twins stretch it to 8.",
+"takeaway": "MATERNITY LEAVE (on SUBSTANTIVE PAY): not exceeding 6 MONTHS on any one occasion and 12 MONTHS during the entire service; 8 MONTHS in case of delivery of TWINS; may be combined with any other kind of leave EXCEPT CASUAL LEAVE.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q148",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Paternity leave",
+"level": 4,
+"type": "eligibility",
+"q": "Paternity Leave is allowed to employees with up to two surviving children (and for legally adopting a child below one year of age). Within what window may the leave be availed?",
+"options": [
+"Only on the date of delivery",
+"Up to 30 days before or up to 3 months from the date of delivery",
+"Up to 15 days before or up to 6 months from the date of delivery of the child",
+"Up to 6 months before or up to 15 days from the date of delivery"
+],
+"answer": 2,
+"explain": "The source provides that Paternity Leave shall be allowed to employees with up to two surviving children, and for legally adopting a child who is below one year of age; it may be combined with any other kind of leave except Casual Leave, and may be availed up to 15 days before or up to 6 months from the date of delivery of the child.",
+"why": [
+"Wrong - a window of 15 days before to 6 months after is allowed.",
+"Wrong - the window is 15 days before and 6 months after, not 30 days and 3 months.",
+"Correct - up to 15 days before or up to 6 months from the date of delivery of the child.",
+"Wrong - the before and after periods are reversed."
+],
+"trick": "Paternity window - 15 days BEFORE, 6 months AFTER.",
+"takeaway": "PATERNITY LEAVE: for employees with UP TO TWO SURVIVING CHILDREN, also for LEGALLY ADOPTING a child BELOW ONE YEAR of age; may be availed UP TO 15 DAYS BEFORE or UP TO 6 MONTHS FROM the date of delivery; combinable with any other leave EXCEPT CASUAL LEAVE.",
+"src": "pp. 674-685"
+},
+{
+"id": "c39-q149",
+"ch": 39,
+"topic": "Leave Rules",
+"subtopic": "Bereavement leave and sabbatical leave",
+"level": 3,
+"type": "direct",
+"q": "Bereavement Leave is granted for a maximum of how many days, and within what period from the date of demise must it be completed?",
+"options": [
+"5 days, within 10 days of the demise",
+"7 days, within 30 days of the demise",
+"10 days, within 15 days of the demise",
+"7 days, at a single instance within a maximum period of fifteen days from the date of demise"
+],
+"answer": 3,
+"explain": "Employees are granted Bereavement Leave on the demise of family members, namely spouse, children, parents and parents-in-law, for a maximum of 7 days. The entire period of Bereavement Leave has to be completed at a single instance within a maximum period of fifteen days from the date of demise of the family member.",
+"why": [
+"Wrong - the entitlement is 7 days within 15 days.",
+"Wrong - the outer window is 15 days, not 30, and the leave must be taken at a single instance.",
+"Wrong - the entitlement is 7 days, not 10.",
+"Correct - maximum 7 days, to be completed at a single instance within a maximum period of fifteen days from the date of demise."
+],
+"trick": "Bereavement - 7 days, one stretch, within 15 days.",
+"takeaway": "BEREAVEMENT LEAVE: maximum 7 DAYS, at a SINGLE INSTANCE, WITHIN 15 DAYS from the date of demise; 'family' limited to SPOUSE, CHILDREN, PARENTS and PARENTS-IN-LAW, irrespective of whether dependent or not.",
+"src": "pp. 674-685",
+"retest": {
+"q": "Sabbatical leave of up to 2 years during the entire career is available to which employees?",
+"options": [
+"Women employees, and single men employees (unmarried, widower or divorced) for taking care of children and/or aged parents",
+"Only women employees",
+"All employees irrespective of gender or marital status",
+"Only officers in SMGS-IV and above"
+],
+"answer": 0,
+"explain": "Women employees are eligible for sabbatical leave up to 2 years during their entire career for reasons such as medical grounds, care of family members or children, higher studies or visit to spouse. A single man employee is also eligible for sabbatical leave up to 2 years during his entire career for taking care of children and/or aged parents - 'single men' meaning male employees who are unmarried, widower or divorced."
+}
+},
+{
+"id": "c39-q150",
+"ch": 39,
+"topic": "Gift Policy",
+"subtopic": "Reporting limits",
+"level": 5,
+"type": "numerical",
+"q": "Under the Gift Policy, a gift received from near relatives on occasions such as weddings or religious functions must be reported to the competent authority if the value of a single gift exceeds which amount, for Award Staff and for officers in TEGS VI and above respectively?",
+"options": [
+"Rs. 7,500 for Award Staff and Rs. 25,000 for officers in TEGS VI and above",
+"Rs. 5,000 for Award Staff and Rs. 15,000 for officers in TEGS VI and above",
+"Rs. 7,500 for Award Staff and Rs. 15,000 for officers in TEGS VI and above",
+"Rs. 1,500 for Award Staff and Rs. 7,500 for officers in TEGS VI and above"
+],
+"answer": 0,
+"explain": "Gifts from near relatives on occasions such as weddings, anniversaries, funerals or religious functions must be reported if the value of any single gift exceeds Rupees seven thousand five hundred for Award Staff; Rupees fifteen thousand for officers up to Scale V; and Rupees twenty-five thousand for officers in TEGS VI and above.",
+"why": [
+"Correct - Rs. 7,500 for Award Staff and Rs. 25,000 for officers in TEGS VI and above (Rs. 15,000 for officers up to Scale V).",
+"Wrong - the Award Staff limit is Rs. 7,500 and Rs. 15,000 applies to officers up to Scale V.",
+"Wrong - Rs. 15,000 is the limit for officers up to Scale V, not TEGS VI and above.",
+"Wrong - Rs. 1,500 is the limit for gifts from personal friends for officers."
+],
+"trick": "Near relatives: 7,500 award staff / 15,000 up to Scale V / 25,000 TEGS VI+. Friends: 500 award staff / 1,500 officers.",
+"takeaway": "GIFT POLICY - NEAR RELATIVES (weddings, anniversaries, funerals, religious functions): report if a single gift exceeds Rs. 7,500 (Award Staff), Rs. 15,000 (officers up to Scale V), Rs. 25,000 (TEGS VI and above). PERSONAL FRIENDS with no official dealings: report if a single gift exceeds Rs. 500 (Award Staff) / Rs. 1,500 (officers). ANY OTHER CASE: no gift without sanction if value exceeds Rs. 500 (Award Staff) / Rs. 1,500 (officers). MORE THAN ONE GIFT within 12 MONTHS: report if aggregate exceeds Rs. 7,500 / Rs. 15,000 up to Scale V / Rs. 25,000 TEGS VI and above. No gifts from persons having official dealings with the Bank; a CASUAL MEAL, LIFT or other SOCIAL HOSPITALITY is NOT deemed a gift.",
+"src": "pp. 674-685",
+"retest": {
+"q": "Under the Gift Policy, a casual meal, lift or other social hospitality is treated as:",
+"options": [
+"A gift that must always be reported",
+"Not a gift at all",
+"A gift requiring prior sanction if it exceeds Rs. 500",
+"A gift only if offered by a person having official dealings with the Bank"
+],
+"answer": 1,
+"explain": "The note to the Gift Policy states that gifts will not be accepted from a person having official dealings with the Bank; however, a casual meal, lift or other social hospitality shall not be deemed as gift."
+}
+}
+]
