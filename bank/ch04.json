@@ -1,22 +1,1899 @@
 [
-{"id":"c04-q001","ch":4,"topic":"Governance","subtopic":"CPPC","level":3,"type":"direct","q":"Which body recommends the Loan Policy to the Central Board and approves all new loan products?","options":["CRMC","CPPC","RMCB","ECCB"],"answer":1,"explain":"The Credit Policy and Procedures Committee (CPPC) recommends the Loan Policy to the Central Board and approves all new loan products. Its decisions go to the RMCB for information.","why":["CRMC handles CRA models, exposure limits and industry thresholds along with RMCB.","Correct — CPPC recommends the policy and approves new loan products.","RMCB receives CPPC decisions for INFORMATION; it does not approve new products.","ECCB is the apex sanctioning committee, not the policy-approving body for new products."],"trick":"CPPC = Credit Policy and Procedures Committee — policy and products. RMCB only gets told.","takeaway":"CPPC recommends the Loan Policy to the Central Board, approves all new loan products; decisions to RMCB for information.","src":"pp. 41-120","retest":{"q":"Decisions of the CPPC are placed before the RMCB for:","options":["Approval","Information","Ratification","Rejection"],"answer":1,"explain":"CPPC decisions go to the RMCB for INFORMATION only — the RMCB does not approve them."}},
-{"id":"c04-q002","ch":4,"topic":"Governance","subtopic":"Review frequency","level":3,"type":"numerical","q":"How often is the Loan Policy reviewed, and how often are loan products reviewed?","options":["Policy annually by the Board; products biennially","Policy biennially; products annually","Both annually","Both biennially"],"answer":0,"explain":"The Loan Policy is reviewed annually by the Board, while loan products are reviewed biennially (once in two years). The vertical Risk Management Committee monitors quarterly.","why":["Correct — policy annually by the Board, products biennially.","This reverses the two frequencies.","Products are reviewed biennially, not annually.","The policy is reviewed annually, not biennially."],"trick":"Policy every year, products every other year, vertical RMC every quarter.","takeaway":"Loan Policy: annual Board review. Loan products: biennial. Vertical RMC: quarterly monitoring.","src":"pp. 41-120"},
-{"id":"c04-q003","ch":4,"topic":"Exposure norms","subtopic":"Large Exposure Framework","level":3,"type":"numerical","q":"Under the Large Exposure Framework, the single borrower limit is 20% of Tier I capital. By how much may it be increased, and with whose approval?","options":["By 5%, with the approval of the Chairman","By 5%, with the approval of the Central Board","By 10%, with the approval of the Chairman","It cannot be increased under any circumstances"],"answer":0,"explain":"The single borrower limit is 20% of Tier I capital and may be increased by a further 5% with the approval of the Chairman. The group limit is 25%.","why":["Correct — an additional 5% with the Chairman's approval.","The approving authority is the Chairman, not the Central Board.","The additional headroom is 5%, not 10%.","It can be increased by 5% with the Chairman's approval."],"trick":"20 + 5 (Chairman) for single; 25 for group. Single-with-relaxation lands exactly on the group limit.","takeaway":"LEF: Single 20% Tier I (+5% with Chairman) · Group 25% · Single NBFC 20% · Group NBFC 25%.","src":"pp. 41-120"},
-{"id":"c04-q004","ch":4,"topic":"Exposure norms","subtopic":"Gold loan NBFC","level":4,"type":"exception","q":"For an NBFC whose gold loans form at least 50% of its financial assets, the exposure ceiling is:","options":["20% of Capital Funds","7.5% of Capital Funds, rising to 12.5% if on-lent to infrastructure","12.5% of Capital Funds in all cases","25% of Capital Funds"],"answer":1,"explain":"A gold-loan NBFC (gold loans being 50% or more of its financial assets) attracts a tighter ceiling of 7.5% of Capital Funds, which may rise to 12.5% if the additional exposure is on-lent to the infrastructure sector.","why":["20% is the general single NBFC limit, not the gold-loan NBFC limit.","Correct — 7.5% of Capital Funds, 12.5% if on-lent to infrastructure.","12.5% applies only with the infrastructure on-lending condition.","25% is the group NBFC limit."],"trick":"Gold-loan NBFCs get HALF the headroom (7.5 vs 20) unless they lend to infrastructure.","takeaway":"Gold-loan NBFC (gold ≥50% of financial assets): 7.5% of Capital Funds → 12.5% if on-lent to infrastructure.","src":"pp. 41-120"},
-{"id":"c04-q005","ch":4,"topic":"Borrower ceilings","subtopic":"Constitution-wise","level":3,"type":"numerical","q":"The exposure ceilings by constitution of borrower are:","options":["Individuals Rs. 100 crore; non-corporates Rs. 250 crore; corporates as per LEF","Individuals Rs. 250 crore; non-corporates Rs. 100 crore; corporates as per LEF","Individuals Rs. 50 crore; non-corporates Rs. 100 crore; corporates Rs. 500 crore","All constitutions as per LEF"],"answer":0,"explain":"Individuals are capped at Rs. 100 crore and non-corporates (partnerships, trusts, HUFs, associations and REITs) at Rs. 250 crore. Corporates — including InvITs and LLPs — are governed by the Large Exposure Framework.","why":["Correct — Individuals Rs. 100 cr, non-corporates Rs. 250 cr, corporates per LEF.","This reverses the individual and non-corporate ceilings.","These figures are not the prescribed ceilings.","Only corporates are governed purely by LEF."],"trick":"REITs sit with NON-corporates (Rs. 250 cr); InvITs and LLPs sit with CORPORATES (LEF). Easy to confuse.","takeaway":"Individuals Rs. 100 cr · Non-corporates incl. REITs Rs. 250 cr · Corporates incl. InvIT and LLP per LEF.","src":"pp. 41-120","retest":{"q":"REITs are classified for exposure ceiling purposes as:","options":["Corporates, governed by LEF","Non-corporates, capped at Rs. 250 crore","Individuals, capped at Rs. 100 crore","Exempt from ceilings"],"answer":1,"explain":"REITs are grouped with non-corporates at Rs. 250 crore. InvITs and LLPs, by contrast, are treated as corporates under LEF."}},
-{"id":"c04-q006","ch":4,"topic":"Portfolio caps","subtopic":"Unsecured exposure","level":3,"type":"numerical","q":"The whole-Bank cap on unsecured exposure is 40%. How is 'unsecured' defined for this purpose?","options":["Security not exceeding 10% of the outstanding","Security not exceeding 25% of the outstanding","No security at all","Security not exceeding 50% of the outstanding"],"answer":0,"explain":"An exposure is treated as unsecured where the security does not exceed 10% of the outstanding. The whole-Bank cap is 40%, with an IBG sub-limit of 60% raised to 62%.","why":["Correct — security of 10% or less of the outstanding makes it unsecured.","25% is not the threshold.","Even a partly secured facility counts as unsecured if security is 10% or less.","50% is far above the threshold."],"trick":"Ten per cent or less of security and the Bank calls it unsecured — a strict test.","takeaway":"Unsecured = security ≤10% of outstanding; whole-Bank cap 40%, IBG sub-limit 60%→62%.","src":"pp. 41-120"},
-{"id":"c04-q007","ch":4,"topic":"Tenor","subtopic":"Maximum tenor","level":3,"type":"numerical","q":"For REHBU home loans the tenor may be extended by 7 years to a maximum of 37 years, subject to which condition?","options":["The borrower must not be above 70 at last repayment","The borrower must not be above 75 at last repayment","The borrower must not be above 77 at last repayment","There is no age condition"],"answer":2,"explain":"The REHBU extension of 7 years takes the maximum tenor to 37 years, but the borrower must not be above 77 years of age at the time of the last repayment.","why":["70 is not the prescribed age limit for this extension.","75 is a common distractor but the stated limit is 77.","Correct — borrower not above 77 years at last repayment.","There is an express age condition."],"trick":"30 + 7 = 37 years, and 77 at the end. Both end in seven.","takeaway":"REHBU: +7 years to a maximum of 37 years, borrower not above 77 at last repayment.","src":"pp. 41-120"},
-{"id":"c04-q008","ch":4,"topic":"Rating","subtopic":"CRA thresholds","level":4,"type":"numerical","q":"Credit Risk Assessment (CRA) is required from which exposure level, and what is the hurdle rating?","options":["Rs. 50 lakh / US$100K and above, hurdle SB-10","Rs. 5 crore and above, hurdle SB-7","Rs. 50 lakh and above, hurdle SB-7","Rs. 1 crore and above, hurdle SB-10"],"answer":0,"explain":"CRA applies from Rs. 50 lakh or US$100,000 upward, and the hurdle rating is SB-10. Facility rating applies above Rs. 5 crore or USD 1 million. SB-16 is automatic for an NPA.","why":["Correct — CRA from Rs. 50 lakh/US$100K, hurdle SB-10.","Rs. 5 crore is the FACILITY rating threshold, and SB-7 is a takeover norm.","The hurdle is SB-10, not SB-7.","The threshold is Rs. 50 lakh, not Rs. 1 crore."],"trick":"CRA at 50 lakh, facility rating at 5 crore, hurdle SB-10, NPA automatically SB-16.","takeaway":"CRA Rs. 50 lakh/US$100K+ · facility rating >Rs. 5 cr/USD 1 mio · scale SB-1 to SB-15, SB-16 automatic for NPA · hurdle SB-10.","src":"pp. 41-120"},
-{"id":"c04-q009","ch":4,"topic":"Cooling periods","subtopic":"Post-settlement","level":4,"type":"numerical","q":"Which cooling period is correctly stated?","options":["Compromise/OTS 5 years; ARC sale 3 years","Compromise/OTS 3 years; ARC sale 5 years","Both 3 years","Both 5 years"],"answer":1,"explain":"The cooling period after a compromise or OTS is 3 years (the ECCB may waive it), while after a sale to an ARC it is 5 years, reckoned from redemption of security receipts or full 100% cash recovery. Wilful defaulters face 5 years from declassification, and fraud 5 years from full payment of the defrauded amount.","why":["This reverses the two periods.","Correct — compromise/OTS 3 years, ARC sale 5 years.","The ARC cooling period is 5 years, not 3.","The compromise/OTS cooling period is 3 years, not 5."],"trick":"OTS 3, ARC 5, wilful 5, fraud 5. Only the compromise is the short one.","takeaway":"Compromise/OTS 3 yrs (ECCB may waive) · ARC sale 5 yrs · Wilful defaulter 5 yrs from declassification · Fraud 5 yrs from full payment. TAKEOVER IS NEVER PERMITTED even after cooling.","src":"pp. 41-120"},
-{"id":"c04-q010","ch":4,"topic":"Cooling periods","subtopic":"Takeover bar","level":4,"type":"exception","q":"After the applicable cooling period has expired in a compromise case, takeover of the account is:","options":["Permitted with the sanctioning authority's approval","Permitted with ECCB approval","Never permitted, even after cooling","Permitted only for agricultural advances"],"answer":2,"explain":"Takeover is NEVER permitted, even after the cooling period has run its course. The cooling period restores eligibility for fresh exposure in the ordinary course, but a takeover of such an account remains permanently barred.","why":["No sanctioning authority can permit it.","Even the ECCB cannot permit a takeover in such a case.","Correct — takeover is never permitted, even after cooling.","Agricultural advances are exempt from certain cooling rules under ABU&GSS, but that is not this proposition."],"trick":"Cooling ends the wait, but never opens the takeover door.","takeaway":"Takeover is NEVER permitted even after the cooling period — an absolute bar.","src":"pp. 41-120"},
-{"id":"c04-q011","ch":4,"topic":"Statutory bars","subtopic":"Prohibited lending","level":3,"type":"incorrect","q":"Which of the following is NOT prohibited under the statutory bars in the Loan Policy?","options":["Advances against the Bank's own shares under Section 20(1)","Credit against other banks' fixed deposit receipts","Working capital to a manufacturer using gold as raw material","Finance for buy-back of shares"],"answer":2,"explain":"Lending against primary gold or silver is prohibited EXCEPT working capital to manufacturers who use it as raw material — that is an express carve-out. The other three are prohibited outright.","why":["Section 20(1) bars advances against the Bank's own shares.","Credit against other banks' FDRs is expressly barred.","Correct answer — this is the express exception to the primary gold/silver bar.","Buy-back finance is prohibited."],"trick":"Primary gold is barred — unless it is the factory's raw material. The jeweller gets working capital.","takeaway":"Primary gold/silver lending prohibited EXCEPT working capital to manufacturers using it as raw material.","src":"pp. 41-120"},
-{"id":"c04-q012","ch":4,"topic":"Security","subtopic":"MSE collateral","level":3,"type":"numerical","q":"For Micro and Small Enterprises, collateral security must not be obtained up to what limit?","options":["Rs. 10 lakh","Rs. 20 lakh","Rs. 25 lakh","Rs. 50 lakh"],"answer":1,"explain":"No collateral is to be taken for MSE advances up to Rs. 20 lakh. Note that the source material carries an inconsistency about the upper band of the discretionary waiver, flagged as F-008 in the coverage audit — the Rs. 20 lakh mandatory floor is the reliable figure.","why":["Rs. 10 lakh is below the prescribed no-collateral limit.","Correct — no collateral up to Rs. 20 lakh for MSEs.","Rs. 25 lakh is not the stated mandatory limit.","Rs. 50 lakh is not the stated mandatory limit."],"trick":"Rs. 20 lakh collateral-free for MSEs; PMMY up to Rs. 20 lakh goes to CGFMU — the same figure.","takeaway":"MSE: no collateral up to Rs. 20 lakh. CGTMSE covers eligible SME up to Rs. 10 crore, AGF borne by the borrower.","src":"pp. 41-120"},
-{"id":"c04-q013","ch":4,"topic":"Defaulter definitions","subtopic":"Cut-offs","level":4,"type":"numerical","q":"The cut-off amounts for Large Defaulter, Wilful Defaulter and Non-Cooperative Borrower respectively are:","options":["Rs. 1 crore, Rs. 25 lakh, Rs. 5 crore","Rs. 25 lakh, Rs. 1 crore, Rs. 5 crore","Rs. 1 crore, Rs. 5 crore, Rs. 25 lakh","Rs. 5 crore, Rs. 25 lakh, Rs. 1 crore"],"answer":0,"explain":"A Large Defaulter is Rs. 1 crore and above AND the account must be suit-filed or classified doubtful or loss. A Wilful Defaulter is Rs. 25 lakh (the CVC reporting limit). A Non-Cooperative Borrower is Rs. 5 crore of fund-based plus non-fund-based exposure from the Bank.","why":["Correct — Rs. 1 crore (with the suit-filed/doubtful condition), Rs. 25 lakh, Rs. 5 crore.","These figures are transposed.","These figures are transposed.","These figures are transposed."],"trick":"Wilful is the SMALLEST (25 lakh, CVC limit), Non-Cooperative the LARGEST (5 crore).","takeaway":"Large Defaulter Rs. 1 cr AND suit-filed/doubtful/loss · Wilful Rs. 25 lakh · Non-Cooperative Rs. 5 cr.","src":"pp. 41-120","retest":{"q":"A Look Out Circular is issued at what exposure level on fraud or wilful default?","options":["Rs. 25 lakh and above","Rs. 1 crore and above","Rs. 50 crore and above","Rs. 5 crore and above"],"answer":2,"explain":"LOC applies at Rs. 50 crore and above. Between Rs. 3 crore and Rs. 50 crore it needs the prior approval of the CGM (Vertical/Circle)."}},
-{"id":"c04-q014","ch":4,"topic":"Project finance","subtopic":"DSCR and DER","level":4,"type":"numerical","q":"In project finance, the minimum Debt Equity Ratio and the DSCR requirement are:","options":["DER 70:30 minimum, DSCR at least 1.10 in every year","DER 80:20 minimum, DSCR at least 1.25 on average","DER 70:30 minimum, DSCR at least 1.10 on average","DER 60:40 minimum, DSCR at least 1.10 in every year"],"answer":0,"explain":"The minimum DER is 70:30 (with AAA/AA and Maharatna companies excepted) and the endeavour is 2:1. DSCR must be at least 1.10 in EVERY year, not merely on average — a single weak year cannot be smoothed over.","why":["Correct — DER minimum 70:30, DSCR ≥1.10 in every year.","80:20 is not the minimum DER.","The DSCR test is year-by-year, not an average.","The minimum DER is 70:30, not 60:40."],"trick":"'Every year' is the trap. An average DSCR of 1.10 with one bad year still fails.","takeaway":"Project finance: DER min 70:30 (endeavour 2:1), DSCR ≥1.10 IN EVERY YEAR, DSRA 1 quarter mandatory before the last instalment.","src":"pp. 41-120"},
-{"id":"c04-q015","ch":4,"topic":"Validity and renewal","subtopic":"NPA on non-renewal","level":4,"type":"application","q":"A working capital limit is not renewed on its due date. After how long does the account become an NPA, and what interim extension is available?","options":["90 days; interim 60 days","180 days from the original due date; interim 120 days","120 days; interim 90 days","365 days; interim 180 days"],"answer":1,"explain":"The account becomes an NPA if it is not renewed within 180 days of the original due date. An interim extension of 120 days may be allowed by the DGM (B&O), GM (Network) or CGM (Circle or Vertical).","why":["90 days is not the NPA trigger for non-renewal.","Correct — NPA at 180 days from the original due date; interim extension of 120 days.","120 days is the INTERIM extension period, not the NPA trigger.","365 days is far beyond the prescribed period."],"trick":"180 to NPA, 120 interim relief. The interim buys time but does not reset the 180.","takeaway":"Non-renewal: NPA if not renewed within 180 days of the ORIGINAL due date; interim 120 days by DGM (B&O)/GM (NW)/CGM.","src":"pp. 41-120"},
-{"id":"c04-q016","ch":4,"topic":"Pricing","subtopic":"EBR","level":3,"type":"direct","q":"The External Benchmark Rate (EBR) applies from 01.10.2019 to new floating rate loans in which segments, and is linked to what?","options":["All segments, linked to MCLR","Personal/Retail and MSME, linked to the Repo Rate","Corporate loans only, linked to T-Bill","Agriculture only, linked to the Base Rate"],"answer":1,"explain":"EBR applies with effect from 01.10.2019 to new floating rate Personal/Retail and MSME loans and is linked to the Repo Rate. Repo linkage is NOT permitted for non-MSME loans, which may switch between MCLR and T-Bill.","why":["EBR is not linked to MCLR, which is an internal benchmark.","Correct — Personal/Retail and MSME, linked to Repo, from 01.10.2019.","Corporate loans are not on repo-linked EBR.","Agriculture is not the stated segment, and the Base Rate is a different benchmark."],"trick":"Repo is for the small borrower (Retail and MSME). The big corporate stays on MCLR or T-Bill.","takeaway":"EBR w.e.f. 01.10.2019 for new floating Personal/Retail and MSME, linked to Repo; reset at least once in 3 months; Repo NOT permitted for non-MSME.","src":"pp. 41-120"},
-{"id":"c04-q017","ch":4,"topic":"Audit","subtopic":"Audit thresholds","level":4,"type":"numerical","q":"Which audit threshold is correctly stated?","options":["Legal Audit Rs. 5 crore and above; IIRFA Rs. 3 crore and above","Legal Audit Rs. 3 crore and above; IIRFA Rs. 5 crore and above","Both at Rs. 5 crore and above","Both at Rs. 1 crore and above"],"answer":0,"explain":"Legal Audit of title deeds applies at Rs. 5 crore and above, while IIRFA applies to SME and Corporate exposures of Rs. 3 crore and above, feeding into Pre-watch Red Flag Accounts. ERS covers all loans above Rs. 1 crore.","why":["Correct — Legal Audit Rs. 5 cr+, IIRFA Rs. 3 cr+.","This reverses the two thresholds.","The two thresholds differ: 5 crore and 3 crore.","Rs. 1 crore is the ERS threshold, not these."],"trick":"Legal 5, IIRFA 3, ERS 1. Descending as the scrutiny broadens.","takeaway":"Legal Audit Rs. 5 cr+ (title deeds) · IIRFA Rs. 3 cr+ SME and Corporate → Pre-watch Red Flag Accounts · ERS all loans above Rs. 1 cr.","src":"pp. 41-120"},
-{"id":"c04-q018","ch":4,"topic":"Due diligence","subtopic":"LEI","level":3,"type":"application","q":"A non-individual borrower with exposure of Rs. 5 crore and above has not obtained a Legal Entity Identifier. What is the consequence?","options":["A penalty is levied but the facility continues","No new exposure, and no renewal or enhancement, until the LEI is obtained","Only new exposure is barred; renewal is permitted","The account is immediately classified as NPA"],"answer":1,"explain":"For non-individual borrowers at Rs. 5 crore and above, the absence of an LEI bars new exposure AND bars renewal or enhancement. It does not by itself make the account an NPA, but it freezes the relationship.","why":["No penalty mechanism is prescribed; the bar is on exposure.","Correct — no new exposure and no renewal or enhancement without the LEI.","Renewal and enhancement are both barred, not just new exposure.","Non-availability of an LEI is not an NPA trigger."],"trick":"No LEI, no new money and no renewal — the relationship freezes where it stands.","takeaway":"LEI mandatory for non-individuals at Rs. 5 crore+; without it, no new exposure, renewal or enhancement.","src":"pp. 41-120"},
-{"id":"c04-q019","ch":4,"topic":"MSME","subtopic":"Classification","level":3,"type":"numerical","q":"Under the MSME classification, a Medium enterprise has investment and turnover limits of:","options":["Rs. 25 crore and Rs. 100 crore","Rs. 125 crore and Rs. 500 crore","Rs. 2.5 crore and Rs. 10 crore","Rs. 50 crore and Rs. 250 crore"],"answer":1,"explain":"Medium enterprises are those with investment up to Rs. 125 crore and turnover up to Rs. 500 crore. Micro is Rs. 2.5 crore / Rs. 10 crore and Small is Rs. 25 crore / Rs. 100 crore. BOTH criteria must be satisfied, and the Udyam Registration Certificate governs PSL classification.","why":["These are the SMALL enterprise limits.","Correct — Medium: Rs. 125 crore investment and Rs. 500 crore turnover.","These are the MICRO enterprise limits.","These figures do not correspond to any MSME category."],"trick":"Micro 2.5/10 → Small 25/100 → Medium 125/500. Each step multiplies by roughly five.","takeaway":"Micro Rs. 2.5 cr/Rs. 10 cr · Small Rs. 25 cr/Rs. 100 cr · Medium Rs. 125 cr/Rs. 500 cr — BOTH criteria apply; Udyam Registration Certificate governs PSL.","src":"pp. 41-120"},
-{"id":"c04-q020","ch":4,"topic":"Delegation","subtopic":"Emergency powers","level":4,"type":"application","q":"An officer must act beyond delegated powers in an emergency. What is the prescribed route?","options":["Act first and report at the next review","Prior administrative approval of the controlling authority, followed by post facto sanction within 30 days","Prior approval of the Central Board in every case","Emergency action beyond delegated powers is never permitted"],"answer":1,"explain":"Emergency action requires the PRIOR administrative approval of the controlling authority — the Chairman in ECCB matters — followed by post facto sanction within 30 days. The approval comes first; only the formal sanction follows.","why":["Acting first without prior administrative approval is not permitted.","Correct — prior administrative approval, then post facto sanction within 30 days.","The Central Board is not involved in every emergency; the controlling authority is.","Emergency action is permitted, subject to this route."],"trick":"Prior APPROVAL, later SANCTION. The sequence is the point — 30 days to regularise.","takeaway":"Emergency: prior administrative approval of the controlling authority (Chairman for ECCB matters) + post facto sanction within 30 days.","src":"pp. 41-120"}
+{
+"id": "c04-q001",
+"ch": 4,
+"topic": "Governance",
+"subtopic": "CPPC",
+"level": 3,
+"type": "direct",
+"q": "Which body recommends the Loan Policy to the Central Board and approves all new loan products?",
+"options": [
+"CRMC",
+"CPPC",
+"RMCB",
+"ECCB"
+],
+"answer": 1,
+"explain": "The Credit Policy and Procedures Committee (CPPC) recommends the Loan Policy to the Central Board and approves all new loan products. Its decisions go to the RMCB for information.",
+"why": [
+"CRMC handles CRA models, exposure limits and industry thresholds along with RMCB.",
+"Correct — CPPC recommends the policy and approves new loan products.",
+"RMCB receives CPPC decisions for INFORMATION; it does not approve new products.",
+"ECCB is the apex sanctioning committee, not the policy-approving body for new products."
+],
+"trick": "CPPC = Credit Policy and Procedures Committee — policy and products. RMCB only gets told.",
+"takeaway": "CPPC recommends the Loan Policy to the Central Board, approves all new loan products; decisions to RMCB for information.",
+"src": "pp. 41-120",
+"retest": {
+"q": "Decisions of the CPPC are placed before the RMCB for:",
+"options": [
+"Approval",
+"Information",
+"Ratification",
+"Rejection"
+],
+"answer": 1,
+"explain": "CPPC decisions go to the RMCB for INFORMATION only — the RMCB does not approve them."
+}
+},
+{
+"id": "c04-q002",
+"ch": 4,
+"topic": "Governance",
+"subtopic": "Review frequency",
+"level": 3,
+"type": "numerical",
+"q": "How often is the Loan Policy reviewed, and how often are loan products reviewed?",
+"options": [
+"Policy annually by the Board; products biennially",
+"Policy biennially; products annually",
+"Both annually",
+"Both biennially"
+],
+"answer": 0,
+"explain": "The Loan Policy is reviewed annually by the Board, while loan products are reviewed biennially (once in two years). The vertical Risk Management Committee monitors quarterly.",
+"why": [
+"Correct — policy annually by the Board, products biennially.",
+"This reverses the two frequencies.",
+"Products are reviewed biennially, not annually.",
+"The policy is reviewed annually, not biennially."
+],
+"trick": "Policy every year, products every other year, vertical RMC every quarter.",
+"takeaway": "Loan Policy: annual Board review. Loan products: biennial. Vertical RMC: quarterly monitoring.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q003",
+"ch": 4,
+"topic": "Exposure norms",
+"subtopic": "Large Exposure Framework",
+"level": 3,
+"type": "numerical",
+"q": "Under the Large Exposure Framework, the single borrower limit is 20% of Tier I capital. By how much may it be increased, and with whose approval?",
+"options": [
+"By 5%, with the approval of the Chairman",
+"By 5%, with the approval of the Central Board",
+"By 10%, with the approval of the Chairman",
+"It cannot be increased under any circumstances"
+],
+"answer": 0,
+"explain": "The single borrower limit is 20% of Tier I capital and may be increased by a further 5% with the approval of the Chairman. The group limit is 25%.",
+"why": [
+"Correct — an additional 5% with the Chairman's approval.",
+"The approving authority is the Chairman, not the Central Board.",
+"The additional headroom is 5%, not 10%.",
+"It can be increased by 5% with the Chairman's approval."
+],
+"trick": "20 + 5 (Chairman) for single; 25 for group. Single-with-relaxation lands exactly on the group limit.",
+"takeaway": "LEF: Single 20% Tier I (+5% with Chairman) · Group 25% · Single NBFC 20% · Group NBFC 25%.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q004",
+"ch": 4,
+"topic": "Exposure norms",
+"subtopic": "Gold loan NBFC",
+"level": 4,
+"type": "exception",
+"q": "For an NBFC whose gold loans form at least 50% of its financial assets, the exposure ceiling is:",
+"options": [
+"20% of Capital Funds",
+"7.5% of Capital Funds, rising to 12.5% if on-lent to infrastructure",
+"12.5% of Capital Funds in all cases",
+"25% of Capital Funds"
+],
+"answer": 1,
+"explain": "A gold-loan NBFC (gold loans being 50% or more of its financial assets) attracts a tighter ceiling of 7.5% of Capital Funds, which may rise to 12.5% if the additional exposure is on-lent to the infrastructure sector.",
+"why": [
+"20% is the general single NBFC limit, not the gold-loan NBFC limit.",
+"Correct — 7.5% of Capital Funds, 12.5% if on-lent to infrastructure.",
+"12.5% applies only with the infrastructure on-lending condition.",
+"25% is the group NBFC limit."
+],
+"trick": "Gold-loan NBFCs get HALF the headroom (7.5 vs 20) unless they lend to infrastructure.",
+"takeaway": "Gold-loan NBFC (gold ≥50% of financial assets): 7.5% of Capital Funds → 12.5% if on-lent to infrastructure.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q005",
+"ch": 4,
+"topic": "Borrower ceilings",
+"subtopic": "Constitution-wise",
+"level": 3,
+"type": "numerical",
+"q": "The exposure ceilings by constitution of borrower are:",
+"options": [
+"Individuals Rs. 100 crore; non-corporates Rs. 250 crore; corporates as per LEF",
+"Individuals Rs. 250 crore; non-corporates Rs. 100 crore; corporates as per LEF",
+"Individuals Rs. 50 crore; non-corporates Rs. 100 crore; corporates Rs. 500 crore",
+"All constitutions as per LEF"
+],
+"answer": 0,
+"explain": "Individuals are capped at Rs. 100 crore and non-corporates (partnerships, trusts, HUFs, associations and REITs) at Rs. 250 crore. Corporates — including InvITs and LLPs — are governed by the Large Exposure Framework.",
+"why": [
+"Correct — Individuals Rs. 100 cr, non-corporates Rs. 250 cr, corporates per LEF.",
+"This reverses the individual and non-corporate ceilings.",
+"These figures are not the prescribed ceilings.",
+"Only corporates are governed purely by LEF."
+],
+"trick": "REITs sit with NON-corporates (Rs. 250 cr); InvITs and LLPs sit with CORPORATES (LEF). Easy to confuse.",
+"takeaway": "Individuals Rs. 100 cr · Non-corporates incl. REITs Rs. 250 cr · Corporates incl. InvIT and LLP per LEF.",
+"src": "pp. 41-120",
+"retest": {
+"q": "REITs are classified for exposure ceiling purposes as:",
+"options": [
+"Corporates, governed by LEF",
+"Non-corporates, capped at Rs. 250 crore",
+"Individuals, capped at Rs. 100 crore",
+"Exempt from ceilings"
+],
+"answer": 1,
+"explain": "REITs are grouped with non-corporates at Rs. 250 crore. InvITs and LLPs, by contrast, are treated as corporates under LEF."
+}
+},
+{
+"id": "c04-q006",
+"ch": 4,
+"topic": "Portfolio caps",
+"subtopic": "Unsecured exposure",
+"level": 3,
+"type": "numerical",
+"q": "The whole-Bank cap on unsecured exposure is 40%. How is 'unsecured' defined for this purpose?",
+"options": [
+"Security not exceeding 10% of the outstanding",
+"Security not exceeding 25% of the outstanding",
+"No security at all",
+"Security not exceeding 50% of the outstanding"
+],
+"answer": 0,
+"explain": "An exposure is treated as unsecured where the security does not exceed 10% of the outstanding. The whole-Bank cap is 40%, with an IBG sub-limit of 60% raised to 62%.",
+"why": [
+"Correct — security of 10% or less of the outstanding makes it unsecured.",
+"25% is not the threshold.",
+"Even a partly secured facility counts as unsecured if security is 10% or less.",
+"50% is far above the threshold."
+],
+"trick": "Ten per cent or less of security and the Bank calls it unsecured — a strict test.",
+"takeaway": "Unsecured = security ≤10% of outstanding; whole-Bank cap 40%, IBG sub-limit 60%→62%.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q007",
+"ch": 4,
+"topic": "Tenor",
+"subtopic": "Maximum tenor",
+"level": 3,
+"type": "numerical",
+"q": "For REHBU home loans the tenor may be extended by 7 years to a maximum of 37 years, subject to which condition?",
+"options": [
+"The borrower must not be above 70 at last repayment",
+"The borrower must not be above 75 at last repayment",
+"The borrower must not be above 77 at last repayment",
+"There is no age condition"
+],
+"answer": 2,
+"explain": "The REHBU extension of 7 years takes the maximum tenor to 37 years, but the borrower must not be above 77 years of age at the time of the last repayment.",
+"why": [
+"70 is not the prescribed age limit for this extension.",
+"75 is a common distractor but the stated limit is 77.",
+"Correct — borrower not above 77 years at last repayment.",
+"There is an express age condition."
+],
+"trick": "30 + 7 = 37 years, and 77 at the end. Both end in seven.",
+"takeaway": "REHBU: +7 years to a maximum of 37 years, borrower not above 77 at last repayment.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q008",
+"ch": 4,
+"topic": "Rating",
+"subtopic": "CRA thresholds",
+"level": 4,
+"type": "numerical",
+"q": "Credit Risk Assessment (CRA) is required from which exposure level, and what is the hurdle rating?",
+"options": [
+"Rs. 50 lakh / US$100K and above, hurdle SB-10",
+"Rs. 5 crore and above, hurdle SB-7",
+"Rs. 50 lakh and above, hurdle SB-7",
+"Rs. 1 crore and above, hurdle SB-10"
+],
+"answer": 0,
+"explain": "CRA applies from Rs. 50 lakh or US$100,000 upward, and the hurdle rating is SB-10. Facility rating applies above Rs. 5 crore or USD 1 million. SB-16 is automatic for an NPA.",
+"why": [
+"Correct — CRA from Rs. 50 lakh/US$100K, hurdle SB-10.",
+"Rs. 5 crore is the FACILITY rating threshold, and SB-7 is a takeover norm.",
+"The hurdle is SB-10, not SB-7.",
+"The threshold is Rs. 50 lakh, not Rs. 1 crore."
+],
+"trick": "CRA at 50 lakh, facility rating at 5 crore, hurdle SB-10, NPA automatically SB-16.",
+"takeaway": "CRA Rs. 50 lakh/US$100K+ · facility rating >Rs. 5 cr/USD 1 mio · scale SB-1 to SB-15, SB-16 automatic for NPA · hurdle SB-10.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q009",
+"ch": 4,
+"topic": "Cooling periods",
+"subtopic": "Post-settlement",
+"level": 4,
+"type": "numerical",
+"q": "Which cooling period is correctly stated?",
+"options": [
+"Compromise/OTS 5 years; ARC sale 3 years",
+"Compromise/OTS 3 years; ARC sale 5 years",
+"Both 3 years",
+"Both 5 years"
+],
+"answer": 1,
+"explain": "The cooling period after a compromise or OTS is 3 years (the ECCB may waive it), while after a sale to an ARC it is 5 years, reckoned from redemption of security receipts or full 100% cash recovery. Wilful defaulters face 5 years from declassification, and fraud 5 years from full payment of the defrauded amount.",
+"why": [
+"This reverses the two periods.",
+"Correct — compromise/OTS 3 years, ARC sale 5 years.",
+"The ARC cooling period is 5 years, not 3.",
+"The compromise/OTS cooling period is 3 years, not 5."
+],
+"trick": "OTS 3, ARC 5, wilful 5, fraud 5. Only the compromise is the short one.",
+"takeaway": "Compromise/OTS 3 yrs (ECCB may waive) · ARC sale 5 yrs · Wilful defaulter 5 yrs from declassification · Fraud 5 yrs from full payment. TAKEOVER IS NEVER PERMITTED even after cooling.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q010",
+"ch": 4,
+"topic": "Cooling periods",
+"subtopic": "Takeover bar",
+"level": 4,
+"type": "exception",
+"q": "After the applicable cooling period has expired in a compromise case, takeover of the account is:",
+"options": [
+"Permitted with the sanctioning authority's approval",
+"Permitted with ECCB approval",
+"Never permitted, even after cooling",
+"Permitted only for agricultural advances"
+],
+"answer": 2,
+"explain": "Takeover is NEVER permitted, even after the cooling period has run its course. The cooling period restores eligibility for fresh exposure in the ordinary course, but a takeover of such an account remains permanently barred.",
+"why": [
+"No sanctioning authority can permit it.",
+"Even the ECCB cannot permit a takeover in such a case.",
+"Correct — takeover is never permitted, even after cooling.",
+"Agricultural advances are exempt from certain cooling rules under ABU&GSS, but that is not this proposition."
+],
+"trick": "Cooling ends the wait, but never opens the takeover door.",
+"takeaway": "Takeover is NEVER permitted even after the cooling period — an absolute bar.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q011",
+"ch": 4,
+"topic": "Statutory bars",
+"subtopic": "Prohibited lending",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT prohibited under the statutory bars in the Loan Policy?",
+"options": [
+"Advances against the Bank's own shares under Section 20(1)",
+"Credit against other banks' fixed deposit receipts",
+"Working capital to a manufacturer using gold as raw material",
+"Finance for buy-back of shares"
+],
+"answer": 2,
+"explain": "Lending against primary gold or silver is prohibited EXCEPT working capital to manufacturers who use it as raw material — that is an express carve-out. The other three are prohibited outright.",
+"why": [
+"Section 20(1) bars advances against the Bank's own shares.",
+"Credit against other banks' FDRs is expressly barred.",
+"Correct answer — this is the express exception to the primary gold/silver bar.",
+"Buy-back finance is prohibited."
+],
+"trick": "Primary gold is barred — unless it is the factory's raw material. The jeweller gets working capital.",
+"takeaway": "Primary gold/silver lending prohibited EXCEPT working capital to manufacturers using it as raw material.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q012",
+"ch": 4,
+"topic": "Security",
+"subtopic": "MSE collateral",
+"level": 3,
+"type": "numerical",
+"q": "For Micro and Small Enterprises, collateral security must not be obtained up to what limit?",
+"options": [
+"Rs. 10 lakh",
+"Rs. 20 lakh",
+"Rs. 25 lakh",
+"Rs. 50 lakh"
+],
+"answer": 1,
+"explain": "No collateral is to be taken for MSE advances up to Rs. 20 lakh. Note that the source material carries an inconsistency about the upper band of the discretionary waiver, flagged as F-008 in the coverage audit — the Rs. 20 lakh mandatory floor is the reliable figure.",
+"why": [
+"Rs. 10 lakh is below the prescribed no-collateral limit.",
+"Correct — no collateral up to Rs. 20 lakh for MSEs.",
+"Rs. 25 lakh is not the stated mandatory limit.",
+"Rs. 50 lakh is not the stated mandatory limit."
+],
+"trick": "Rs. 20 lakh collateral-free for MSEs; PMMY up to Rs. 20 lakh goes to CGFMU — the same figure.",
+"takeaway": "MSE: no collateral up to Rs. 20 lakh. CGTMSE covers eligible SME up to Rs. 10 crore, AGF borne by the borrower.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q013",
+"ch": 4,
+"topic": "Defaulter definitions",
+"subtopic": "Cut-offs",
+"level": 4,
+"type": "numerical",
+"q": "The cut-off amounts for Large Defaulter, Wilful Defaulter and Non-Cooperative Borrower respectively are:",
+"options": [
+"Rs. 1 crore, Rs. 25 lakh, Rs. 5 crore",
+"Rs. 25 lakh, Rs. 1 crore, Rs. 5 crore",
+"Rs. 1 crore, Rs. 5 crore, Rs. 25 lakh",
+"Rs. 5 crore, Rs. 25 lakh, Rs. 1 crore"
+],
+"answer": 0,
+"explain": "A Large Defaulter is Rs. 1 crore and above AND the account must be suit-filed or classified doubtful or loss. A Wilful Defaulter is Rs. 25 lakh (the CVC reporting limit). A Non-Cooperative Borrower is Rs. 5 crore of fund-based plus non-fund-based exposure from the Bank.",
+"why": [
+"Correct — Rs. 1 crore (with the suit-filed/doubtful condition), Rs. 25 lakh, Rs. 5 crore.",
+"These figures are transposed.",
+"These figures are transposed.",
+"These figures are transposed."
+],
+"trick": "Wilful is the SMALLEST (25 lakh, CVC limit), Non-Cooperative the LARGEST (5 crore).",
+"takeaway": "Large Defaulter Rs. 1 cr AND suit-filed/doubtful/loss · Wilful Rs. 25 lakh · Non-Cooperative Rs. 5 cr.",
+"src": "pp. 41-120",
+"retest": {
+"q": "A Look Out Circular is issued at what exposure level on fraud or wilful default?",
+"options": [
+"Rs. 25 lakh and above",
+"Rs. 1 crore and above",
+"Rs. 50 crore and above",
+"Rs. 5 crore and above"
+],
+"answer": 2,
+"explain": "LOC applies at Rs. 50 crore and above. Between Rs. 3 crore and Rs. 50 crore it needs the prior approval of the CGM (Vertical/Circle)."
+}
+},
+{
+"id": "c04-q014",
+"ch": 4,
+"topic": "Project finance",
+"subtopic": "DSCR and DER",
+"level": 4,
+"type": "numerical",
+"q": "In project finance, the minimum Debt Equity Ratio and the DSCR requirement are:",
+"options": [
+"DER 70:30 minimum, DSCR at least 1.10 in every year",
+"DER 80:20 minimum, DSCR at least 1.25 on average",
+"DER 70:30 minimum, DSCR at least 1.10 on average",
+"DER 60:40 minimum, DSCR at least 1.10 in every year"
+],
+"answer": 0,
+"explain": "The minimum DER is 70:30 (with AAA/AA and Maharatna companies excepted) and the endeavour is 2:1. DSCR must be at least 1.10 in EVERY year, not merely on average — a single weak year cannot be smoothed over.",
+"why": [
+"Correct — DER minimum 70:30, DSCR ≥1.10 in every year.",
+"80:20 is not the minimum DER.",
+"The DSCR test is year-by-year, not an average.",
+"The minimum DER is 70:30, not 60:40."
+],
+"trick": "'Every year' is the trap. An average DSCR of 1.10 with one bad year still fails.",
+"takeaway": "Project finance: DER min 70:30 (endeavour 2:1), DSCR ≥1.10 IN EVERY YEAR, DSRA 1 quarter mandatory before the last instalment.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q015",
+"ch": 4,
+"topic": "Validity and renewal",
+"subtopic": "NPA on non-renewal",
+"level": 4,
+"type": "application",
+"q": "A working capital limit is not renewed on its due date. After how long does the account become an NPA, and what interim extension is available?",
+"options": [
+"90 days; interim 60 days",
+"180 days from the original due date; interim 120 days",
+"120 days; interim 90 days",
+"365 days; interim 180 days"
+],
+"answer": 1,
+"explain": "The account becomes an NPA if it is not renewed within 180 days of the original due date. An interim extension of 120 days may be allowed by the DGM (B&O), GM (Network) or CGM (Circle or Vertical).",
+"why": [
+"90 days is not the NPA trigger for non-renewal.",
+"Correct — NPA at 180 days from the original due date; interim extension of 120 days.",
+"120 days is the INTERIM extension period, not the NPA trigger.",
+"365 days is far beyond the prescribed period."
+],
+"trick": "180 to NPA, 120 interim relief. The interim buys time but does not reset the 180.",
+"takeaway": "Non-renewal: NPA if not renewed within 180 days of the ORIGINAL due date; interim 120 days by DGM (B&O)/GM (NW)/CGM.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q016",
+"ch": 4,
+"topic": "Pricing",
+"subtopic": "EBR",
+"level": 3,
+"type": "direct",
+"q": "The External Benchmark Rate (EBR) applies from 01.10.2019 to new floating rate loans in which segments, and is linked to what?",
+"options": [
+"All segments, linked to MCLR",
+"Personal/Retail and MSME, linked to the Repo Rate",
+"Corporate loans only, linked to T-Bill",
+"Agriculture only, linked to the Base Rate"
+],
+"answer": 1,
+"explain": "EBR applies with effect from 01.10.2019 to new floating rate Personal/Retail and MSME loans and is linked to the Repo Rate. Repo linkage is NOT permitted for non-MSME loans, which may switch between MCLR and T-Bill.",
+"why": [
+"EBR is not linked to MCLR, which is an internal benchmark.",
+"Correct — Personal/Retail and MSME, linked to Repo, from 01.10.2019.",
+"Corporate loans are not on repo-linked EBR.",
+"Agriculture is not the stated segment, and the Base Rate is a different benchmark."
+],
+"trick": "Repo is for the small borrower (Retail and MSME). The big corporate stays on MCLR or T-Bill.",
+"takeaway": "EBR w.e.f. 01.10.2019 for new floating Personal/Retail and MSME, linked to Repo; reset at least once in 3 months; Repo NOT permitted for non-MSME.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q017",
+"ch": 4,
+"topic": "Audit",
+"subtopic": "Audit thresholds",
+"level": 4,
+"type": "numerical",
+"q": "Which audit threshold is correctly stated?",
+"options": [
+"Legal Audit Rs. 5 crore and above; IIRFA Rs. 3 crore and above",
+"Legal Audit Rs. 3 crore and above; IIRFA Rs. 5 crore and above",
+"Both at Rs. 5 crore and above",
+"Both at Rs. 1 crore and above"
+],
+"answer": 0,
+"explain": "Legal Audit of title deeds applies at Rs. 5 crore and above, while IIRFA applies to SME and Corporate exposures of Rs. 3 crore and above, feeding into Pre-watch Red Flag Accounts. ERS covers all loans above Rs. 1 crore.",
+"why": [
+"Correct — Legal Audit Rs. 5 cr+, IIRFA Rs. 3 cr+.",
+"This reverses the two thresholds.",
+"The two thresholds differ: 5 crore and 3 crore.",
+"Rs. 1 crore is the ERS threshold, not these."
+],
+"trick": "Legal 5, IIRFA 3, ERS 1. Descending as the scrutiny broadens.",
+"takeaway": "Legal Audit Rs. 5 cr+ (title deeds) · IIRFA Rs. 3 cr+ SME and Corporate → Pre-watch Red Flag Accounts · ERS all loans above Rs. 1 cr.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q018",
+"ch": 4,
+"topic": "Due diligence",
+"subtopic": "LEI",
+"level": 3,
+"type": "application",
+"q": "A non-individual borrower with exposure of Rs. 5 crore and above has not obtained a Legal Entity Identifier. What is the consequence?",
+"options": [
+"A penalty is levied but the facility continues",
+"No new exposure, and no renewal or enhancement, until the LEI is obtained",
+"Only new exposure is barred; renewal is permitted",
+"The account is immediately classified as NPA"
+],
+"answer": 1,
+"explain": "For non-individual borrowers at Rs. 5 crore and above, the absence of an LEI bars new exposure AND bars renewal or enhancement. It does not by itself make the account an NPA, but it freezes the relationship.",
+"why": [
+"No penalty mechanism is prescribed; the bar is on exposure.",
+"Correct — no new exposure and no renewal or enhancement without the LEI.",
+"Renewal and enhancement are both barred, not just new exposure.",
+"Non-availability of an LEI is not an NPA trigger."
+],
+"trick": "No LEI, no new money and no renewal — the relationship freezes where it stands.",
+"takeaway": "LEI mandatory for non-individuals at Rs. 5 crore+; without it, no new exposure, renewal or enhancement.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q019",
+"ch": 4,
+"topic": "MSME",
+"subtopic": "Classification",
+"level": 3,
+"type": "numerical",
+"q": "Under the MSME classification, a Medium enterprise has investment and turnover limits of:",
+"options": [
+"Rs. 25 crore and Rs. 100 crore",
+"Rs. 125 crore and Rs. 500 crore",
+"Rs. 2.5 crore and Rs. 10 crore",
+"Rs. 50 crore and Rs. 250 crore"
+],
+"answer": 1,
+"explain": "Medium enterprises are those with investment up to Rs. 125 crore and turnover up to Rs. 500 crore. Micro is Rs. 2.5 crore / Rs. 10 crore and Small is Rs. 25 crore / Rs. 100 crore. BOTH criteria must be satisfied, and the Udyam Registration Certificate governs PSL classification.",
+"why": [
+"These are the SMALL enterprise limits.",
+"Correct — Medium: Rs. 125 crore investment and Rs. 500 crore turnover.",
+"These are the MICRO enterprise limits.",
+"These figures do not correspond to any MSME category."
+],
+"trick": "Micro 2.5/10 → Small 25/100 → Medium 125/500. Each step multiplies by roughly five.",
+"takeaway": "Micro Rs. 2.5 cr/Rs. 10 cr · Small Rs. 25 cr/Rs. 100 cr · Medium Rs. 125 cr/Rs. 500 cr — BOTH criteria apply; Udyam Registration Certificate governs PSL.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q020",
+"ch": 4,
+"topic": "Delegation",
+"subtopic": "Emergency powers",
+"level": 4,
+"type": "application",
+"q": "An officer must act beyond delegated powers in an emergency. What is the prescribed route?",
+"options": [
+"Act first and report at the next review",
+"Prior administrative approval of the controlling authority, followed by post facto sanction within 30 days",
+"Prior approval of the Central Board in every case",
+"Emergency action beyond delegated powers is never permitted"
+],
+"answer": 1,
+"explain": "Emergency action requires the PRIOR administrative approval of the controlling authority — the Chairman in ECCB matters — followed by post facto sanction within 30 days. The approval comes first; only the formal sanction follows.",
+"why": [
+"Acting first without prior administrative approval is not permitted.",
+"Correct — prior administrative approval, then post facto sanction within 30 days.",
+"The Central Board is not involved in every emergency; the controlling authority is.",
+"Emergency action is permitted, subject to this route."
+],
+"trick": "Prior APPROVAL, later SANCTION. The sequence is the point — 30 days to regularise.",
+"takeaway": "Emergency: prior administrative approval of the controlling authority (Chairman for ECCB matters) + post facto sanction within 30 days.",
+"src": "pp. 41-120"
+},
+{
+"id": "c04-q101",
+"ch": 4,
+"topic": "Policy hierarchy",
+"subtopic": "Approving bodies",
+"level": 4,
+"type": "direct",
+"q": "All new loan products are approved by which body, and all its decisions are put up to whom?",
+"options": [
+"RMCB; CPPC",
+"CPPC; all decisions put up to RMCB FOR INFORMATION",
+"CRMC; the Central Board",
+"The Central Board; CRMC"
+],
+"answer": 1,
+"explain": "ALL NEW LOAN PRODUCTS ARE APPROVED BY THE CPPC, and ALL DECISIONS OF CPPC ARE PUT UP TO RMCB FOR INFORMATION. The CPPC recommends to the CENTRAL BOARD the policies for managing credit risk.",
+"why": [
+"This reverses the two bodies.",
+"Correct — CPPC approves; RMCB is informed.",
+"CRMC approves Credit Risk Assessment models and Exposure Limits.",
+"The Central Board receives CPPC's recommendations on policy."
+],
+"trick": "CPPC decides products; RMCB is only told.",
+"takeaway": "CPPC recommends to the CENTRAL BOARD policies for managing credit risk covering loan appraisal, exposure limits, loan management and NPA management including industrial rehabilitation, compromises and AUCA. ALL NEW LOAN PRODUCTS ARE APPROVED BY CPPC. ALL DECISIONS OF CPPC ARE PUT UP TO RMCB FOR INFORMATION. Credit Risk Assessment models, Exposure Limits and industry outlook & thresholds are approved by CRMC and RMCB.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q102",
+"ch": 4,
+"topic": "Policy hierarchy",
+"subtopic": "Review frequency",
+"level": 4,
+"type": "numerical",
+"q": "The Loan Policy is reviewed by the Board how often, and loan products how often?",
+"options": [
+"Both annually",
+"LOAN POLICY ONCE IN A YEAR by the Board; ALL LOAN PRODUCTS BIENNIALLY",
+"Both biennially",
+"Policy biennially; products annually"
+],
+"answer": 1,
+"explain": "The LOAN POLICY IS REVIEWED ONCE IN A YEAR BY THE BOARD. ALL LOAN PRODUCTS ARE TO BE REVIEWED BIENNIALLY. The Risk Management Committee of each Business Vertical monitors the progress of reviewed products of its vertical AT QUARTERLY INTERVALS.",
+"why": [
+"Products are biennial, not annual.",
+"Correct — policy yearly, products biennially.",
+"The policy is reviewed yearly.",
+"This reverses the two."
+],
+"trick": "Policy every year, products every two years, vertical monitoring every quarter.",
+"takeaway": "LOAN POLICY reviewed ONCE IN A YEAR by the BOARD. ALL LOAN PRODUCTS reviewed BIENNIALLY. The RISK MANAGEMENT COMMITTEE OF EACH BUSINESS VERTICAL monitors progress of reviewed products of their vertical AT QUARTERLY INTERVALS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q103",
+"ch": 4,
+"topic": "RAROC",
+"subtopic": "Guidance rates",
+"level": 5,
+"type": "numerical",
+"q": "The guidance rate for RAROC excluding Priority Sector Loans is 20%. What is it for priority sector loans and for Foreign Offices?",
+"options": [
+"20% and 20%",
+"12% FOR PRIORITY SECTOR and a BENCHMARK OF 6% FOR FOs",
+"6% and 12%",
+"10% and 5%"
+],
+"answer": 1,
+"explain": "The policy prices risk through RAROC. The GUIDANCE RATE FOR RAROC (EXCLUDING PRIORITY SECTOR LOANS) IS 20%; FOR PRIORITY SECTOR LOANS IT IS 12%; and the BENCHMARK RAROC FOR FOs IS 6%.",
+"why": [
+"Priority sector and FOs carry lower rates.",
+"Correct — 12% priority sector, 6% for Foreign Offices.",
+"These are reversed.",
+"Neither figure matches."
+],
+"trick": "20 general, 12 priority sector, 6 foreign offices — descending.",
+"takeaway": "The policy aims at pricing risk appropriately through RAROC. GUIDANCE RATE FOR RAROC (EXCLUDING PRIORITY SECTOR LOANS) 20%. FOR PRIORITY SECTOR LOANS 12%. BENCHMARK RAROC FOR FOs 6%. FOREIGN OFFICES have their own loan policies taking into account the regulations and lending practices of the HOST COUNTRY.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q104",
+"ch": 4,
+"topic": "Business verticals",
+"subtopic": "RB&O thresholds",
+"level": 5,
+"type": "numerical",
+"q": "For business loans, RB&O branches handle aggregate exposure up to what level?",
+"options": [
+"Rs. 100 crores everywhere",
+"UP TO RS. 100 CRORES in Circles where CPCs HAVE been established, and UP TO RS. 50 CRORES where CPCs have NOT been established",
+"Rs. 50 crores everywhere",
+"Rs. 25 crores everywhere"
+],
+"answer": 1,
+"explain": "RB&O handles aggregate exposure UP TO RS. 100 CRORES in CIRCLES WHERE CPCs HAVE BEEN ESTABLISHED, and UP TO RS. 50 CRORES in CIRCLES WHERE CPCs HAVE NOT BEEN ESTABLISHED. RB&O also handles ALL PERSONAL SEGMENT loans, AGRI EXPOSURES UP TO RS. 50 CR except schematic lending where specific approval is in place, and SMEBU.",
+"why": [
+"The threshold halves where there is no CPC.",
+"Correct — Rs. 100 crores with CPCs, Rs. 50 crores without.",
+"Rs. 100 crores applies where CPCs exist.",
+"Not the prescribed figure."
+],
+"trick": "A CPC in the Circle doubles what the branch may handle.",
+"takeaway": "RB&O BRANCHES: ALL PERSONAL SEGMENT loans (Housing, Auto etc.) · AGRI exposures UP TO Rs. 50 CR except schematic lending where specific approval is in place · SMEBU. BUSINESS LOANS: Circles where CPCs HAVE been established — UP TO Rs. 100 CRORES; Circles where CPCs have NOT been established — UP TO Rs. 50 CRORES. At CCG CENTRES, MD (RB&O) can permit branches (ADMINISTRATIVE APPROVAL) to handle exposures beyond these levels. At NON-CCG CENTRES, CGM (CIRCLE) is empowered to permit branches handling exposure beyond the prescribed level.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q105",
+"ch": 4,
+"topic": "Business verticals",
+"subtopic": "Fresh administrative approval",
+"level": 5,
+"type": "numerical",
+"q": "At periodic renewal or enhancement, a fresh administrative approval is required when the proposed exposure increases by:",
+"options": [
+"Any amount",
+"25% OR MORE from the previous approval; BELOW 25% no fresh administrative approval is required",
+"10% or more",
+"50% or more"
+],
+"answer": 1,
+"explain": "At the time of periodic renewal of credit facilities, enhancement or granting of additional facilities, IF THE INCREASE IN EXPOSURE IS LESS THAN 25% FROM THE PREVIOUS APPROVAL, NO FRESH ADMINISTRATIVE APPROVAL IS REQUIRED. If, by way of enhancement/additional facilities, the PROPOSED EXPOSURE INCREASES BY 25% OR MORE from the previous approval, a FRESH ADMINISTRATIVE APPROVAL must be obtained from the competent authority.",
+"why": [
+"Increases below 25% need no fresh approval.",
+"Correct — the trigger is 25% or more.",
+"The trigger is 25%.",
+"The trigger is 25%."
+],
+"trick": "A quarter more exposure and the approval must be taken afresh.",
+"takeaway": "At periodic renewal/enhancement/additional facilities: INCREASE LESS THAN 25% from the previous approval — NO FRESH ADMINISTRATIVE APPROVAL required. INCREASE OF 25% OR MORE — FRESH ADMINISTRATIVE APPROVAL must be obtained from the competent authority.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q106",
+"ch": 4,
+"topic": "Business verticals",
+"subtopic": "CCG and CAG",
+"level": 4,
+"type": "difference",
+"q": "CCG branches normally handle loans with exposures of:",
+"options": [
+"Up to Rs. 50 crores",
+"ABOVE RS. 50 CRORES, other than accounts and groups identified for CAG relationship",
+"Above Rs. 100 crores",
+"Only NPA accounts"
+],
+"answer": 1,
+"explain": "CCG BRANCHES normally handle loans with exposures of ABOVE RS. 50 CRORES AND OTHER THAN THOSE ACCOUNTS & GROUPS IDENTIFIED FOR CAG RELATIONSHIP. CAG was created to ensure focus on the HIGHEST QUALITY RELATIONSHIPS, selected on QUALITY (external or internal rating), BUSINESS POTENTIAL and the client's REPUTATION OR STRATEGIC IMPORTANCE in addition to the SIZE of the account — credit risk is expected to be MINIMAL WITH ALMOST ZERO DEFAULT EXPECTATIONS.",
+"why": [
+"Up to Rs. 50 crores falls to RB&O.",
+"Correct — above Rs. 50 crores, excluding CAG relationships.",
+"The threshold is Rs. 50 crores.",
+"SARG handles stressed assets."
+],
+"trick": "Above Rs. 50 crore is CCG — unless the name is on the CAG list.",
+"takeaway": "CCG: loans with exposures ABOVE Rs. 50 CRORES, other than accounts & groups identified for CAG relationship. CAG: created to ensure focus on the HIGHEST QUALITY RELATIONSHIPS; criteria are QUALITY (external or internal rating), BUSINESS POTENTIAL and the client's REPUTATION OR STRATEGIC IMPORTANCE in addition to SIZE; credit risk expected to be MINIMAL WITH ALMOST ZERO DEFAULT EXPECTATIONS. The list of CAG, CCG, RB&O and SARG relationships is reviewed ANNUALLY and INDEPENDENTLY by DMD & CCO through CPM DEPARTMENT and submitted to GROUP HEADS for approval; migration is completed in the FIRST QUARTER of every Financial Year.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q107",
+"ch": 4,
+"topic": "Business verticals",
+"subtopic": "IBG portfolio",
+"level": 4,
+"type": "conceptual",
+"q": "The loan portfolio of IBG comprises:",
+"options": [
+"Only commercial banking",
+"COMMERCIAL BANKING and RETAIL BANKING",
+"Only retail banking",
+"Only trade finance"
+],
+"answer": 1,
+"explain": "The IBG loan portfolio comprises COMMERCIAL BANKING and RETAIL BANKING. COMMERCIAL BANKING comprises INDIA BASED LOANS, TRADE FINANCE and COMMERCIAL LOANS to local and other overseas entities. The RETAIL BANKING portfolio comprises HOUSING LOANS and other RETAIL LOANS to individuals in the respective HOST COUNTRY.",
+"why": [
+"Retail banking is also part of it.",
+"Correct — commercial and retail banking.",
+"Commercial banking is also part of it.",
+"Trade finance is one element of commercial banking."
+],
+"trick": "IBG lends to companies and to individuals in the host country alike.",
+"takeaway": "IBG LOAN PORTFOLIO: COMMERCIAL BANKING (INDIA BASED LOANS, TRADE FINANCE and COMMERCIAL LOANS to local and other overseas entities) and RETAIL BANKING (HOUSING LOANS and other RETAIL LOANS to individuals in the respective HOST COUNTRY).",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q108",
+"ch": 4,
+"topic": "Rural business",
+"subtopic": "ABU&GSS clearance",
+"level": 5,
+"type": "numerical",
+"q": "Operating units must obtain administrative clearance from DMD (Business Vertical) prior to sanction of agriculture credit facilities exceeding:",
+"options": [
+"Rs. 1 crore",
+"RS. 10 CRORES",
+"Rs. 50 crores",
+"Rs. 100 crores"
+],
+"answer": 1,
+"explain": "Operating units are required to obtain an ADMINISTRATIVE CLEARANCE FROM DMD (BUSINESS VERTICAL) PRIOR TO SANCTION OF CREDIT FACILITIES EXCEEDING RS. 10 CRORES in the agriculture segment. All products offered for the agriculture segment are in alignment with the rules prescribed by the REGULATOR, NABARD and the STATE LEVEL BANKERS' COMMITTEE (SLBC).",
+"why": [
+"Not the prescribed figure.",
+"Correct — exceeding Rs. 10 crores.",
+"Rs. 50 Cr is the RB&O agri handling ceiling, a different rule.",
+"Not the prescribed figure."
+],
+"trick": "Rs. 50 crore is what RB&O may handle; Rs. 10 crore is where DMD clearance kicks in.",
+"takeaway": "AGRICULTURE BUSINESS UNIT (ABU&GSS): all products for the agriculture segment are in alignment with rules prescribed by the REGULATOR, NABARD and the STATE LEVEL BANKERS' COMMITTEE (SLBC). Operating units must obtain ADMINISTRATIVE CLEARANCE FROM DMD (BUSINESS VERTICAL) prior to sanction of credit facilities EXCEEDING Rs. 10 CRORES.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q109",
+"ch": 4,
+"topic": "NBFC Alliances",
+"subtopic": "Co-Lending Model",
+"level": 5,
+"type": "conceptual",
+"q": "Under the Co-Lending Model (CLM), the NBFC is required to:",
+"options": [
+"Transfer the whole loan to the Bank",
+"RETAIN A MINIMUM SHARE of the individual loans ON THEIR BOOKS as per the guidelines, while the co-lending Bank takes its share on a BACK-TO-BACK BASIS",
+"Guarantee the Bank's share",
+"Hold no share at all"
+],
+"answer": 1,
+"explain": "The CO-LENDING MODEL (CLM) permits the Bank to CO-LEND WITH ALL REGISTERED NBFCs (INCLUDING HFCs) BASED ON A PRIOR AGREEMENT. The CO-LENDING BANK TAKES THEIR SHARE OF INDIVIDUAL LOANS ON A BACK-TO-BACK BASIS IN THEIR BOOKS, and the NBFC IS REQUIRED TO RETAIN A MINIMUM SHARE OF THE INDIVIDUAL LOANS ON THEIR BOOKS as per the guidelines.",
+"why": [
+"The NBFC must retain a share, not transfer everything.",
+"Correct — the NBFC retains a minimum share; the Bank takes its share back-to-back.",
+"A guarantee is not the mechanism.",
+"A minimum share must be retained."
+],
+"trick": "Co-lending means skin in the game on both sides.",
+"takeaway": "NBFC ALLIANCES — a separate department created, separating the MF part of FI&MF. CO-LENDING BY BANKS AND NBFCs TO PRIORITY SECTOR: the CO-LENDING MODEL (CLM) permits the Bank to co-lend with ALL REGISTERED NBFCs (INCLUDING HFCs) BASED ON A PRIOR AGREEMENT. The co-lending Bank takes their share of individual loans ON A BACK-TO-BACK BASIS in their books, and the NBFC is required to RETAIN A MINIMUM SHARE of the individual loans on their books as per the guidelines.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q110",
+"ch": 4,
+"topic": "Exposure",
+"subtopic": "Definition",
+"level": 4,
+"type": "direct",
+"q": "Exposure under the Loan Policy includes:",
+"options": [
+"Only funded credit limits",
+"CREDIT EXPOSURE and INVESTMENT EXPOSURE",
+"Only investment exposure",
+"Only non-funded limits"
+],
+"answer": 1,
+"explain": "EXPOSURE SHALL INCLUDE CREDIT EXPOSURE AND INVESTMENT EXPOSURE. CREDIT EXPOSURE covers (i) ALL TYPES OF FUNDED AND NON-FUNDED CREDIT LIMITS, (ii) credit exposure on account of DERIVATIVE PRODUCTS using the CREDIT CONVERSION FACTOR, and (iii) facilities extended by way of EQUIPMENT LEASING, HIRE PURCHASE FINANCE and FACTORING SERVICES. INVESTMENT EXPOSURE covers investments in SHARES AND DEBENTURES of companies, BONDS, and COMMERCIAL PAPERS and similar commitments.",
+"why": [
+"Non-funded limits and investments are also included.",
+"Correct — credit exposure plus investment exposure.",
+"Credit exposure is also included.",
+"Funded limits are also included."
+],
+"trick": "Everything the Bank is at risk on — lending and investing alike.",
+"takeaway": "EXPOSURE = CREDIT EXPOSURE + INVESTMENT EXPOSURE. CREDIT EXPOSURE: (i) ALL TYPES OF FUNDED AND NON-FUNDED CREDIT LIMITS · (ii) credit exposure on account of DERIVATIVE PRODUCTS using the CREDIT CONVERSION FACTOR · (iii) facilities by way of EQUIPMENT LEASING, HIRE PURCHASE FINANCE and FACTORING SERVICES. INVESTMENT EXPOSURE: (i) investments in SHARES AND DEBENTURES of companies · (ii) investments in BONDS · (iii) investments in COMMERCIAL PAPERS and similar commitments.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q111",
+"ch": 4,
+"topic": "Exposure",
+"subtopic": "Standard vs NPA",
+"level": 5,
+"type": "difference",
+"q": "For a Cash Credit/Overdraft account, the exposure is measured as:",
+"options": [
+"Always the limit",
+"LIMITS OR OUTSTANDING WHICHEVER IS HIGHER for a STANDARD ASSET; the OUTSTANDING ALONE once it is an NPA",
+"Always the outstanding",
+"The sanctioned limit plus outstanding"
+],
+"answer": 1,
+"explain": "For a STANDARD ASSET, Cash Credit/Overdraft exposure is LIMITS OR OUTSTANDING WHICHEVER IS HIGHER, and where limits have EXPIRED for CC/OD, the HIGHER OF THE LAST SANCTIONED LIMIT OR OUTSTANDING is the exposure. For an NPA, Cash Credit/Overdraft exposure is the OUTSTANDING.",
+"why": [
+"The limit alone is not the rule.",
+"Correct — higher of limit/outstanding when standard; outstanding alone when NPA.",
+"The outstanding alone applies only once the account is an NPA.",
+"They are not added together."
+],
+"trick": "While the account is alive, the undrawn limit still counts; once it is an NPA, only what is actually out counts.",
+"takeaway": "STANDARD ASSETS — TERM LOAN: for PARTIALLY DRAWN TLs, LIMITS OR OUTSTANDING WHICHEVER IS HIGHER; for FULLY DRAWN term loans, the OUTSTANDING is the exposure. CASH CREDIT/OVERDRAFT: LIMITS OR OUTSTANDING WHICHEVER IS HIGHER; where limits have EXPIRED, HIGHER OF THE LAST SANCTIONED LIMIT OR OUTSTANDING. NFB FACILITIES: LIMITS OR OUTSTANDING WHICHEVER IS HIGHER. NPA — TERM LOANS: the OUTSTANDING. CASH CREDIT/OVERDRAFT: OUTSTANDING. NFB FACILITIES: LIMITS OR OUTSTANDING WHICHEVER IS HIGHER. INVESTMENTS in EQUITY and CPs: LIMIT OR OUTSTANDING WHICHEVER IS HIGHER; NCDs and BONDS: the OUTSTANDING.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q112",
+"ch": 4,
+"topic": "Exposure",
+"subtopic": "Restructured NPA",
+"level": 5,
+"type": "match",
+"q": "For a restructured NPA account, the exposure norm for FBWC (Existing) is:",
+"options": [
+"Limit or outstanding whichever is higher",
+"OUTSTANDING",
+"The sanctioned limit",
+"Nil"
+],
+"answer": 1,
+"explain": "For RESTRUCTURED NPA accounts: FBWC (EXISTING) — OUTSTANDING · FBWC (ADDITIONAL LIMITS) — LIMIT OR OUTSTANDING WHICHEVER IS HIGHER · TERM LOAN — OUTSTANDING · NFB — LIMIT OR OUTSTANDING WHICHEVER IS HIGHER · INVESTMENTS — OUTSTANDING.",
+"why": [
+"That applies to FBWC ADDITIONAL LIMITS and to NFB.",
+"Correct — the outstanding, for existing FBWC.",
+"The limit alone is not used.",
+"There is an exposure."
+],
+"trick": "In a restructured NPA, only new money is measured on the limit; existing money is measured on what is out.",
+"takeaway": "RESTRUCTURED NPA EXPOSURE: FBWC (EXISTING) — OUTSTANDING · FBWC (ADDITIONAL LIMITS) — LIMIT OR OUTSTANDING WHICHEVER IS HIGHER · TERM LOAN — OUTSTANDING · NFB — LIMIT OR OUTSTANDING WHICHEVER IS HIGHER · INVESTMENTS — OUTSTANDING.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q113",
+"ch": 4,
+"topic": "Large Exposure Framework",
+"subtopic": "Caps",
+"level": 5,
+"type": "numerical",
+"q": "Under the Large Exposure Framework, the caps on a Single Counterparty and a Group of Connected Counterparties are:",
+"options": [
+"25% and 20% of Tier I Capital",
+"20% OF TIER I CAPITAL for a SINGLE COUNTERPARTY and 25% OF TIER I CAPITAL for a GROUP OF CONNECTED COUNTERPARTIES",
+"15% and 20%",
+"20% and 20%"
+],
+"answer": 1,
+"explain": "The regulator's caps are: SINGLE COUNTERPARTY 20% OF THE BANK'S TIER I CAPITAL; GROUP OF CONNECTED COUNTERPARTIES 25% OF TIER I CAPITAL; SINGLE NBFC 20% OF TIER I CAPITAL; GROUP OF CONNECTED NBFCs 25% OF TIER I CAPITAL; and SINGLE NBFC PREDOMINANTLY GOLD LOAN (gold loans ≥50% of financial assets) 7.5% OF CAPITAL FUNDS (TIER I + TIER II).",
+"why": [
+"These are reversed.",
+"Correct — 20% single, 25% group.",
+"Neither figure matches.",
+"The group cap is 25%."
+],
+"trick": "One name 20%, a group of names 25% — and a gold-loan NBFC only 7.5% of capital funds.",
+"takeaway": "LARGE EXPOSURE FRAMEWORK CAPS: SINGLE COUNTERPARTY 20% of Tier I Capital* · GROUP OF CONNECTED COUNTERPARTIES 25% of Tier I Capital · SINGLE NBFC 20% of Tier I Capital · GROUP OF CONNECTED NBFCs 25% of Tier I Capital · SINGLE NBFC PREDOMINANTLY GOLD LOAN (gold loans ≥50% of financial assets) 7.5% OF CAPITAL FUNDS (TIER I + TIER II)**. *In exceptional cases, exposure up to an ADDITIONAL 5% OF THE TIER I CAPITAL may be permitted to a single counterparty WITH THE APPROVAL OF THE CHAIRMAN. **May be INCREASED TO 12.5% if additional funds are ON-LENT TO INFRASTRUCTURE. Any BREACH shall be under EXCEPTIONAL CONDITIONS ONLY and shall be REPORTED TO RBI (DBS, CO) IMMEDIATELY and RAPIDLY RECTIFIED.",
+"src": "pp. 18-46",
+"retest": {
+"q": "Who may permit an additional 5% of Tier I capital to a single counterparty in exceptional cases?",
+"options": [
+"The ECCB",
+"THE CHAIRMAN",
+"The Central Board",
+"RBI"
+],
+"answer": 1,
+"explain": "In exceptional cases, exposure up to an ADDITIONAL 5% of the Tier I capital may be permitted to a single counterparty WITH THE APPROVAL OF THE CHAIRMAN."
+}
+},
+{
+"id": "c04-q114",
+"ch": 4,
+"topic": "Large borrower",
+"subtopic": "Definition and aggregate",
+"level": 5,
+"type": "numerical",
+"q": "A 'large borrower' is defined at what threshold, and the aggregate exposure to all large borrowers should not exceed:",
+"options": [
+"5% of Tier I; 500%",
+"EQUAL TO OR ABOVE 10% OF THE BANK'S TIER-I CAPITAL; aggregate should not exceed 800% OF TIER I CAPITAL",
+"10%; 400%",
+"20%; 800%"
+],
+"answer": 1,
+"explain": "A LARGE BORROWER is defined as one where the SUM OF ALL EXPOSURE VALUES of the bank to a counterparty or a group of connected counterparties is EQUAL TO OR ABOVE 10% OF THE BANK'S TIER-I CAPITAL. The AGGREGATE EXPOSURE TO ALL 'LARGE BORROWERS' SHOULD NOT EXCEED 800% OF THE BANK'S TIER I CAPITAL.",
+"why": [
+"Neither figure matches.",
+"Correct — 10% to qualify, 800% in aggregate.",
+"The aggregate cap is 800%.",
+"The qualifying threshold is 10%."
+],
+"trick": "Ten percent makes you large; eight hundred percent is all of them together.",
+"takeaway": "LARGE BORROWER: the SUM OF ALL EXPOSURE VALUES to a counterparty or group of connected counterparties EQUAL TO OR ABOVE 10% OF THE BANK'S TIER-I CAPITAL. The AGGREGATE EXPOSURE TO ALL LARGE BORROWERS SHOULD NOT EXCEED 800% OF THE BANK'S TIER I CAPITAL.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q115",
+"ch": 4,
+"topic": "Specified borrower",
+"subtopic": "ASCL threshold",
+"level": 5,
+"type": "numerical",
+"q": "A 'Specified Borrower' is one having an Aggregate Sanctioned Credit Limit (ASCL) of more than:",
+"options": [
+"Rs. 1,000 Cr",
+"RS. 10,000 CR at any time from APRIL 1, 2019 onwards",
+"Rs. 5,000 Cr",
+"Rs. 25,000 Cr"
+],
+"answer": 1,
+"explain": "A SPECIFIED BORROWER means a borrower having an AGGREGATE SANCTIONED CREDIT LIMIT (ASCL) OF MORE THAN RS. 10,000 CR AT ANY TIME FROM APRIL 1, 2019 ONWARDS. The date on which the borrower becomes a specified borrower is termed the REFERENCE DATE.",
+"why": [
+"Not the prescribed figure.",
+"Correct — more than Rs. 10,000 Cr from April 1, 2019.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "Ten thousand crore, and the clock starts 1 April 2019.",
+"takeaway": "SPECIFIED BORROWER: a borrower having an AGGREGATE SANCTIONED CREDIT LIMIT (ASCL) of MORE THAN Rs. 10,000 CR AT ANY TIME FROM APRIL 1, 2019 ONWARDS. The date on which the borrower becomes a specified borrower is termed the REFERENCE DATE.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q116",
+"ch": 4,
+"topic": "Ultra large borrowers",
+"subtopic": "Definition",
+"level": 5,
+"type": "numerical",
+"q": "Ultra large borrowers are defined by aggregate borrowing of 15% of the Bank's eligible capital base from the banking system, together with:",
+"options": [
+"TOL/Adj. TNW beyond 3",
+"TOL/ADJ. TNW BEYOND 5 for non-financial entities and TOL/NOF ABOVE 7 for NBFCs",
+"TOL/NOF above 5 for all",
+"Any leverage level"
+],
+"answer": 1,
+"explain": "ULTRA LARGE BORROWERS are borrowers with AGGREGATE BORROWING OF 15% OF THE BANK'S ELIGIBLE CAPITAL BASE from the banking system and with TOL/ADJ. TNW BEYOND 5 FOR NON-FINANCIAL ENTITIES and TOL/NOF ABOVE 7 FOR NBFCs — the qualifying metric for HIGHLY LEVERAGED BORROWERS. The MAXIMUM EXPOSURE LIMIT that can be sanctioned to such entities SHALL NOT EXCEED 15% OF THE ELIGIBLE CAPITAL BASE OF THE BANK.",
+"why": [
+"The threshold is 5 for non-financial entities.",
+"Correct — TOL/Adj. TNW beyond 5, TOL/NOF above 7 for NBFCs.",
+"The two metrics differ by entity type.",
+"Leverage metrics are specified."
+],
+"trick": "Five for ordinary companies, seven for NBFCs — NBFCs are allowed to be more leveraged.",
+"takeaway": "ULTRA LARGE BORROWERS: aggregate borrowing of 15% OF THE BANK'S ELIGIBLE CAPITAL BASE from the banking system, with TOL/ADJ. TNW BEYOND 5 for NON-FINANCIAL ENTITIES and TOL/NOF ABOVE 7 for NBFCs — the qualifying metric for HIGHLY LEVERAGED BORROWERS. AGGREGATE SANCTION LIMIT: the maximum exposure that can be sanctioned to entities identified as Ultra Large Borrower SHALL NOT EXCEED 15% OF THE ELIGIBLE CAPITAL BASE OF THE BANK.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q117",
+"ch": 4,
+"topic": "Exposure exemptions",
+"subtopic": "Exempted entities",
+"level": 5,
+"type": "incorrect",
+"q": "Which of the following is NOT exempted from the maximum cap on exposure?",
+"options": [
+"Borrowers rated AAA",
+"Food credit limits extended to State governments/UTs and FCI",
+"Entities connected with the sovereign and State PSUs",
+"BORROWERS RATED SB-10"
+],
+"answer": 3,
+"explain": "Considering the relatively low risk, the exempted entities are: (a) BORROWERS RATED AAA · (b) FOOD CREDIT LIMITS extended to STATE GOVERNMENTS/UNION TERRITORIES and the FOOD CORPORATION OF INDIA · (c) ENTITIES CONNECTED WITH THE SOVEREIGN · (d) STATE PSUs. An SB-10 internal rating is the HURDLE RATE for new connections, not an exemption. Even the exempted exposures remain SUBJECT TO THE LARGE EXPOSURE FRAMEWORK AND INTERNAL PRUDENTIAL EXPOSURE LIMIT wherever applicable.",
+"why": [
+"AAA-rated borrowers are exempted.",
+"Food credit to State governments/UTs and FCI is exempted.",
+"Sovereign-connected entities and State PSUs are exempted.",
+"Correct — SB-10 is the internal hurdle rate, not an exemption category."
+],
+"trick": "The exemptions are all about who stands behind the borrower — the sovereign, a State, or a AAA rating.",
+"takeaway": "EXEMPTED from the maximum cap on exposure, considering relatively low risk: (a) BORROWERS RATED AAA · (b) FOOD CREDIT LIMITS extended to STATE GOVERNMENTS/UNION TERRITORIES and FOOD CORPORATION OF INDIA · (c) ENTITIES CONNECTED WITH THE SOVEREIGN · (d) STATE PSUs. However, these exposures REMAIN SUBJECT TO THE LARGE EXPOSURE FRAMEWORK AND INTERNAL PRUDENTIAL EXPOSURE LIMIT wherever applicable. MONITORING is done by the BUs concerned; RM & RC DEPARTMENT (CORPORATE CREDIT) consolidates and provides the detailed report to CRMD for consolidation and submission of the review to RMCB AT QUARTERLY INTERVALS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q118",
+"ch": 4,
+"topic": "NPA/AUCA",
+"subtopic": "Fresh exposure bar",
+"level": 5,
+"type": "exception",
+"q": "The Bank shall not sanction fresh exposure to a unit or a new unit floated by the same promoters whose loan accounts are in NPA/AUCA, or even removed from AUCA — except where:",
+"options": [
+"Three years have passed",
+"FULL RECOVERY HAPPENED IN THE AUCA ACCOUNT",
+"The promoter provides collateral",
+"The borrower's CIBIL improves"
+],
+"answer": 1,
+"explain": "The Bank shall NOT sanction any fresh exposure either to the existing unit or to any new unit being floated by the SAME PROMOTERS/GUARANTORS whose loan accounts are outstanding in NPA/AUCA, OR EVEN REMOVED FROM AUCA — EXCEPT WHERE FULL RECOVERY HAPPENED IN THE AUCA ACCOUNT — in normal course of business, unless specifically permitted.",
+"why": [
+"Time alone does not lift this bar.",
+"Correct — full recovery in the AUCA account is the stated exception.",
+"Collateral is not the stated exception.",
+"A bureau score is not the stated exception."
+],
+"trick": "Removal from AUCA is not enough — the money must actually have come back in full.",
+"takeaway": "NPA/AUCA ACCOUNTS: the Bank shall NOT sanction any fresh exposure either to the existing unit or to any NEW UNIT BEING FLOATED BY THE SAME PROMOTERS/GUARANTORS whose loan accounts are outstanding in NPA/AUCA or EVEN REMOVED FROM AUCA (EXCEPT WHERE FULL RECOVERY HAPPENED IN THE AUCA ACCOUNT) in normal course of business, UNLESS SPECIFICALLY PERMITTED.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q119",
+"ch": 4,
+"topic": "Defaulters",
+"subtopic": "New connections",
+"level": 5,
+"type": "application",
+"q": "For a NEW CONNECTION whose name appears in the defaulters' list, the proposal:",
+"options": [
+"May be considered with extra collateral",
+"IS NOT TO BE CONSIDERED until the name is REMOVED from the defaulters' list OR the irregularity/default in CIC reports is PAID and a NO OVERDUES CERTIFICATE is obtained — and the reasons for default ascertained and satisfied",
+"Can be considered by RCCC",
+"Can be considered after 3 years"
+],
+"answer": 1,
+"explain": "NEW CONNECTIONS are NOT TO BE CONSIDERED till the name of the unit is REMOVED FROM THE DEFAULTERS' LIST, or the IRREGULARITY/DEFAULT, IF ANY, IN CIC REPORTS IS PAID AND A NO OVERDUES CERTIFICATE IS OBTAINED. The REASONS FOR THE DEFAULT SHOULD BE ASCERTAINED AND SATISFIED.",
+"why": [
+"Collateral does not cure the bar.",
+"Correct — removal from the list, or default paid with a No Overdues Certificate, plus satisfaction on reasons.",
+"RCCC's power applies to ENHANCEMENTS on EXISTING accounts, not new connections.",
+"The 3-year cooling period applies to COMPROMISED/SETTLED accounts."
+],
+"trick": "For existing accounts there is a route through RCCC; for a new name there is none until the record is cleared.",
+"takeaway": "DEFAULTERS — EXISTING ACCOUNTS: (a) RENEWAL/CONTINUATION at EXISTING/REDUCED levels may be considered by the sanctioning authority based on proper JUSTIFICATION/MITIGATION/CORRECTIVE ACTION PLAN. (b) Normally NO ADDITIONAL (including ad-hoc/enhancement) facilities till the name is removed or default paid with a NO OVERDUES CERTIFICATE; HOWEVER, enhancement/additional facilities may be considered by the AUTHORITY NOT BELOW RCCC for proposals below RCCC, and for RCCC AND ABOVE by the SANCTIONING AUTHORITY, examining critically the reasons for default during the PAST 12 MONTHS — approval as a TEMPLATE ITEM. NEW CONNECTIONS: NOT to be considered till the name is removed or the default paid and a No Overdues Certificate obtained; reasons for default ascertained and satisfied.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q120",
+"ch": 4,
+"topic": "Directors",
+"subtopic": "Independent directors",
+"level": 5,
+"type": "tricky",
+"q": "Where a nominee, professional, honorary or independent director of a defaulting company applies, the proposal is:",
+"options": [
+"Rejected outright",
+"Considered ON MERITS, since such Directors are on the Board in their PROFESSIONAL/HONORARY/INDEPENDENT capacities — discussed in the proposal with NO specific template approval required",
+"Referred to ECCB",
+"Subject to a 3-year cooling period"
+],
+"answer": 1,
+"explain": "A NOMINEE / PROFESSIONAL / HONORARY / INDEPENDENT DIRECTOR of a defaulting company (including associate/group/subsidiary company) — the proposal relating to the applicant company IS TO BE CONSIDERED ON MERITS, as such Directors are on the Board in their PROFESSIONAL, HONORARY OR INDEPENDENT CAPACITIES. The approach stipulated for promoters does NOT apply; it is to be DISCUSSED IN THE PROPOSAL and NO SPECIFIC TEMPLATE APPROVAL is required.",
+"why": [
+"Such directors are not tainted by the default.",
+"Correct — on merits, no template approval needed.",
+"ECCB reference is not required here.",
+"No cooling period applies to such directors."
+],
+"trick": "Someone who merely sits on a board in a professional capacity does not carry the company's default with them.",
+"takeaway": "DIRECTORS OF DEFAULTING ENTITIES: a PARTNER/PROMOTER of a defaulting entity or a DIRECTOR in a defaulting company NOT CONNECTED IN ANY WAY WITH ITS DAY-TO-DAY MANAGEMENT — considered ON MERIT; if the defaulting company is an ASSOCIATE/SUBSIDIARY or GROUP COMPANY of the applicant, the stricter approach applies. A NOMINEE/PROFESSIONAL/HONORARY/INDEPENDENT DIRECTOR — considered ON MERITS, DISCUSSED IN THE PROPOSAL, NO SPECIFIC TEMPLATE APPROVAL required. Where names are YET TO BE INCLUDED in the defaulter's list (time lag being usual), the same approach is adopted IF INFORMATION IS AVAILABLE.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q121",
+"ch": 4,
+"topic": "Compromise settlements",
+"subtopic": "Cooling period",
+"level": 5,
+"type": "numerical",
+"q": "Fresh finance to a promoter whose loans were settled by compromise may be considered after a minimum cooling period of:",
+"options": [
+"1 year",
+"3 YEARS from the date of settlement of the compromise amount IN FULL",
+"5 years",
+"No cooling period"
+],
+"answer": 1,
+"explain": "Ordinarily NO FRESH FINANCE should be considered to the existing unit or to any new unit promoted by the same promoters/guarantors whose loans were settled. In exceptional cases fresh finance may be considered by the sanctioning authority after a MINIMUM COOLING PERIOD OF 3 YEARS FROM THE DATE OF SETTLEMENT OF THE COMPROMISE AMOUNT IN FULL. ECCB may consider such proposals DURING the cooling period based on the merits of the case.",
+"why": [
+"The period is 3 years.",
+"Correct — 3 years from full settlement.",
+"5 years applies to accounts SOLD TO ARC and to WILFUL DEFAULTERS/FRAUD.",
+"There is a cooling period."
+],
+"trick": "Compromise 3 years; ARC sale and wilful default 5 years.",
+"takeaway": "COMPROMISED/SETTLED LOANS: ordinarily NO FRESH FINANCE; in exceptional cases after a MINIMUM COOLING PERIOD OF 3 YEARS from the date of settlement of the compromise amount IN FULL, for (i) the unit for the SAME ACTIVITY, (ii) a loan for a NEW VENTURE by the same promoter/guarantor, (iii) a loan for ANOTHER UNIT of the same promoter/guarantor as a new connection. The sanctioning authority must be satisfied the compromise/OTS was due to GENUINE FAILURE OF THE BUSINESS and NOT ON ACCOUNT OF INTEGRITY ISSUES, and that the promoters/guarantors/borrowers are NOT in the WILFUL DEFAULTER list or facing CRIMINAL ACTION on account of fraud/suspected fraud. ECCB may consider proposals DURING the cooling period on merits.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q122",
+"ch": 4,
+"topic": "Group approach",
+"subtopic": "Settled accounts",
+"level": 5,
+"type": "match",
+"q": "Where an entity of a group has settled its dues, facilities to NEW entities floated by the Group may be considered by an authority not below:",
+"options": [
+"RCCC",
+"ECCB",
+"DGM (B&O)",
+"CGM"
+],
+"answer": 1,
+"explain": "GROUP APPROACH where any entity belonging to a group compromised/settled dues: EXISTING FACILITIES OF OTHER ENTITIES OF THE GROUP — renewal/continuation/enhancement may be considered by the sanctioning authority NOT BELOW RCCC on merit. FACILITIES TO NEW ENTITIES FLOATED BY THE GROUP — may be considered by an AUTHORITY NOT BELOW ECCB.",
+"why": [
+"RCCC is the floor for EXISTING group facilities.",
+"Correct — not below ECCB for new entities floated by the Group.",
+"Not the prescribed authority.",
+"Not the prescribed authority."
+],
+"trick": "Existing group entities RCCC; brand-new group entities ECCB — the newer the exposure, the higher the authority.",
+"takeaway": "GROUP APPROACH on settled/compromised dues: EXISTING FACILITIES OF OTHER ENTITIES OF THE GROUP — renewal/continuation/enhancement by the sanctioning authority NOT BELOW RCCC based on merit. FACILITIES TO NEW ENTITIES FLOATED BY THE GROUP — by an authority NOT BELOW ECCB. A PRELIMINARY VIEW on the approach to other group accounts may be taken AT THE TIME OF COMPROMISE/SETTLEMENT ITSELF; the FINAL VIEW is taken by the authorities above.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q123",
+"ch": 4,
+"topic": "ARC sale",
+"subtopic": "Cooling period",
+"level": 5,
+"type": "numerical",
+"q": "Group companies of an NPA/AUCA account SOLD TO AN ARC may be considered for finance after a cooling period of:",
+"options": [
+"3 years",
+"5 YEARS from the date of REDEMPTION OF SRs (if any) or from the date of receipt of the FULL AMOUNT (100% CASH) for assets sold",
+"1 year",
+"No cooling period"
+],
+"answer": 1,
+"explain": "NPA/AUCA ACCOUNT SOLD TO ARC: group companies of such accounts may be considered for finance by the sanctioning authority after a MINIMUM COOLING PERIOD OF 5 YEARS FROM THE DATE OF REDEMPTION OF SRs (IF ANY) OR FROM THE DATE OF RECEIPT OF THE FULL AMOUNT (100% CASH) FOR ASSETS SOLD. ECCB may consider such proposals DURING the cooling period based on merits.",
+"why": [
+"3 years applies to compromise settlements.",
+"Correct — 5 years from SR redemption or full cash receipt.",
+"Not the prescribed period.",
+"There is a cooling period."
+],
+"trick": "Selling the debt away buys a longer wait than settling it — five years, not three.",
+"takeaway": "NPA/AUCA SOLD TO ARC: group companies may be considered after a MINIMUM COOLING PERIOD OF 5 YEARS from the DATE OF REDEMPTION OF SRs (if any) or from the DATE OF RECEIPT OF FULL AMOUNT (100% CASH) for assets sold; ECCB may consider during the cooling period on merits. Where NPA/AUCA accounts have been SETTLED THROUGH COMPROMISE, group company proposals may be considered after a MINIMUM COOLING PERIOD OF 3 YEARS from the date of receipt of the full compromise amount. Where settled through a RESOLUTION PLAN IMPLEMENTED UNDER IBC AND THE BANK HAS TAKEN A HAIRCUT, new exposure or enhancement in limits of group entities can be considered WITH THE APPROVAL OF THE ECCB ONLY.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q124",
+"ch": 4,
+"topic": "Wilful defaulters",
+"subtopic": "Bar and cooling",
+"level": 5,
+"type": "numerical",
+"q": "For companies and promoters removed from the Wilful Defaulters list, no additional or fresh finance for floating new ventures may be extended for:",
+"options": [
+"3 years from declassification",
+"5 YEARS FROM THE DATE OF REMOVAL (DECLASSIFICATION) from the list of Wilful Defaulters",
+"2 years",
+"Permanently"
+],
+"answer": 1,
+"explain": "NO ADDITIONAL CREDIT FACILITIES shall be granted to LISTED WILFUL DEFAULTERS. For such companies including their entrepreneurs/promoters, NO ADDITIONAL/FRESH FINANCE shall be extended FOR FLOATING NEW VENTURES FOR A PERIOD OF 5 YEARS FROM THE DATE OF REMOVAL OF THEIR NAME (DECLASSIFICATION) from the list. The penal provisions also apply to FRAUDULENT BORROWERS including promoter directors/whole time directors, who are DEBARRED for 5 YEARS FROM THE DATE OF FULL PAYMENT OF THE DEFRAUDED AMOUNT.",
+"why": [
+"The period is 5 years.",
+"Correct — 5 years from declassification.",
+"The period is 5 years.",
+"The bar lifts after the cooling period, but TAKEOVER remains barred permanently."
+],
+"trick": "Five years from the day the name comes off the list — not from the day the default happened.",
+"takeaway": "WILFUL DEFAULTER/FRAUD ACCOUNTS: (i) NO ADDITIONAL CREDIT FACILITIES to listed wilful defaulters. (ii) NO ADDITIONAL/FRESH FINANCE for FLOATING NEW VENTURES for 5 YEARS FROM THE DATE OF REMOVAL (DECLASSIFICATION) from the list. (iii) FRAUD ACCOUNTS: the penal provisions applicable to wilful defaulters also apply to FRAUDULENT BORROWERS including PROMOTER DIRECTORS/WHOLE TIME DIRECTORS, DEBARRED from availing financing from Banks/FIs for 5 YEARS FROM THE DATE OF FULL PAYMENT OF THE DEFRAUDED AMOUNT. After the cooling period, proposals may be considered by the sanctioning authority for such group concerns — HOWEVER, TAKEOVER OF SUCH ACCOUNTS IS NOT PERMITTED EVEN AFTER THE COOLING PERIOD. These guidelines DO NOT APPLY TO AGRICULTURAL ADVANCES, governed by ABU & GSS guidelines.",
+"src": "pp. 18-46",
+"retest": {
+"q": "After the cooling period expires for a wilful defaulter's group concern, what remains permanently barred?",
+"options": [
+"Fresh working capital",
+"TAKEOVER OF SUCH ACCOUNTS",
+"Term loans",
+"Non-fund based limits"
+],
+"answer": 1,
+"explain": "After the cooling period, proposals may be considered by the sanctioning authority for such group concerns; HOWEVER, TAKEOVER OF SUCH ACCOUNTS IS NOT PERMITTED EVEN AFTER THE COOLING PERIOD."
+}
+},
+{
+"id": "c04-q125",
+"ch": 4,
+"topic": "Credit card defaults",
+"subtopic": "Approval authority",
+"level": 5,
+"type": "numerical",
+"q": "For a disputed credit-card default within the powers of CLCC and below, an amount of default above Rs. 1,00,000 requires approval from:",
+"options": [
+"The sanctioning authority",
+"GM OF THE NETWORK/VERTICAL",
+"RCCC",
+"ECCB"
+],
+"answer": 1,
+"explain": "For DISPUTED DEFAULTS IN CREDIT CARD PAYMENTS, for proposals falling within the power of CLCC AND BELOW (including individual sanctioning authority): AMOUNT OF DEFAULT UP TO RS. 1,00,000 — approval by the SANCTIONING AUTHORITY; AMOUNT OF DEFAULT ABOVE RS. 1,00,000 — approval by the GM OF THE NETWORK/VERTICAL. For proposals falling within the powers of RCCC AND ABOVE, approval is by the SANCTIONING AUTHORITY. Existing dispensation for PER SEGMENT LOANS continues.",
+"why": [
+"The sanctioning authority approves only up to Rs. 1,00,000 at this level.",
+"Correct — GM of the network/vertical above Rs. 1,00,000.",
+"RCCC and above follow their own rule.",
+"ECCB is not involved at this level."
+],
+"trick": "One lakh is the line — below it the sanctioning authority, above it the GM.",
+"takeaway": "DISPUTED DEFAULTER IN CREDIT CARD PAYMENTS: (a) proposals within the power of CLCC AND BELOW (including individual sanctioning authority) — default UP TO Rs. 1,00,000 approved by the SANCTIONING AUTHORITY; default ABOVE Rs. 1,00,000 approved by the GM OF THE NETWORK/VERTICAL. (b) proposals within the powers of RCCC AND ABOVE — approval by the SANCTIONING AUTHORITY. (c) EXISTING DISPENSATION FOR PER SEGMENT LOANS WILL CONTINUE.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q126",
+"ch": 4,
+"topic": "Statutory restrictions",
+"subtopic": "Section 20(1)",
+"level": 5,
+"type": "match",
+"q": "Under which section of the Banking Regulation Act, 1949 can the Bank not grant loans on the security of its own shares?",
+"options": [
+"Section 19(2)",
+"SECTION 20(1)",
+"Section 19(3)",
+"Section 21"
+],
+"answer": 1,
+"explain": "In terms of SECTION 20(1) OF THE BANKING REGULATION ACT, 1949, the Bank CANNOT GRANT ANY LOANS AND ADVANCES ON THE SECURITY OF ITS OWN SHARES. While granting loans and advances AGAINST SHARES, the statutory provisions contained in SECTIONS 19(2) AND 19(3) of the BR Act, 1949 must be STRICTLY OBSERVED. Under SECTION 20(1)(b), the bank is PROHIBITED from any commitment for loans or advances to or on behalf of ANY OF ITS DIRECTORS, or a firm/company connected with them as specified.",
+"why": [
+"Sections 19(2) and 19(3) govern advances AGAINST shares generally.",
+"Correct — Section 20(1).",
+"Sections 19(2) and 19(3) govern advances against shares generally.",
+"Not the cited section."
+],
+"trick": "Section 19 is about shares in general; Section 20 is about the Bank's own shares and its own directors.",
+"takeaway": "SECTION 20(1) BR ACT 1949: the Bank CANNOT GRANT loans and advances ON THE SECURITY OF ITS OWN SHARES. SECTIONS 19(2) and 19(3) must be STRICTLY OBSERVED while granting loans against shares. SECTION 20(1)(b): the bank is PROHIBITED from entering into any commitment for granting loans or advances TO OR ON BEHALF OF ANY OF ITS DIRECTORS, or any FIRM in which any director is interested as PARTNER, MANAGER, EMPLOYEE OR GUARANTOR, or any COMPANY (or its subsidiary/holding company) of which any director of the bank is a DIRECTOR, MANAGING AGENT, MANAGER, EMPLOYEE OR GUARANTOR or in which he holds SUBSTANTIAL INTEREST, or any INDIVIDUAL in respect of whom any of its directors is a PARTNER OR GUARANTOR. 'SPECIFIED EMPLOYEES' means all employees positioned UP TO TWO LEVELS BELOW THE BOARD and any employee designated as such per the bank's policy. The Bank SHALL NOT PROVIDE LOANS TO COMPANIES FOR BUY-BACK OF THEIR SHARES/SECURITIES.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q127",
+"ch": 4,
+"topic": "Statutory restrictions",
+"subtopic": "Advances against shares",
+"level": 5,
+"type": "numerical",
+"q": "Loans against shares, convertible bonds, convertible debentures and units of equity-oriented mutual funds to individuals from the banking system are capped at:",
+"options": [
+"Rs. 10 lacs in all cases",
+"RS. 10 LACS per individual if held in PHYSICAL form and RS. 20 LACS per individual if held in DEMATERIALIZED form",
+"Rs. 20 lacs in all cases",
+"There is no cap"
+],
+"answer": 1,
+"explain": "Loans against security of SHARES, CONVERTIBLE BONDS, CONVERTIBLE DEBENTURES and UNITS OF EQUITY ORIENTED MUTUAL FUNDS to individuals from the banking system should NOT EXCEED RS. 10 LACS PER INDIVIDUAL IF THE SECURITIES ARE HELD IN PHYSICAL FORM, and RS. 20 LACS PER INDIVIDUAL IF HELD IN DEMATERIALIZED FORM. These ceilings DO NOT APPLY to SHARE AND STOCKBROKERS / COMMODITY BROKERS, whose advances are NEED BASED.",
+"why": [
+"The demat ceiling is double.",
+"Correct — Rs. 10 lacs physical, Rs. 20 lacs demat.",
+"The physical ceiling is Rs. 10 lacs.",
+"There are explicit ceilings."
+],
+"trick": "Dematerialised securities earn twice the limit of paper ones.",
+"takeaway": "LOANS AGAINST SHARES/CONVERTIBLE BONDS/CONVERTIBLE DEBENTURES/EQUITY-ORIENTED MF UNITS to individuals from the banking system: NOT EXCEEDING Rs. 10 LACS per individual if held in PHYSICAL FORM and Rs. 20 LACS per individual if held in DEMATERIALIZED FORM. The Rs. 10 lakh/Rs. 20 lakh ceiling DOES NOT APPLY to SHARE AND STOCKBROKERS / COMMODITY BROKERS — such advances are NEED BASED. NO CREDIT FACILITY directly or indirectly to STOCKBROKERS FOR ARBITRAGE OPERATIONS in Stock Exchanges. NO CREDIT FACILITIES shall be sanctioned AGAINST FDRs OR OTHER TERM DEPOSITS OF OTHER BANKS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q128",
+"ch": 4,
+"topic": "Statutory restrictions",
+"subtopic": "Gold and silver",
+"level": 5,
+"type": "numerical",
+"q": "The aggregate weight of gold ornaments and gold coins pledged for all loans to a borrower shall not exceed:",
+"options": [
+"500 grams and 100 grams",
+"1 KILOGRAM for GOLD ORNAMENTS and 50 GRAMS for GOLD COINS",
+"1 kilogram and 100 grams",
+"2 kilograms and 50 grams"
+],
+"answer": 1,
+"explain": "Loans against ornaments and coins are subject to: (i) the AGGREGATE WEIGHT OF ORNAMENTS pledged for all loans to a borrower SHALL NOT EXCEED 1 KILOGRAM for GOLD ORNAMENTS; (ii) the AGGREGATE WEIGHT OF COIN(S) pledged for all loans to a borrower SHALL NOT EXCEED 50 GRAMS in case of GOLD COINS. LENDING AGAINST PRIMARY GOLD OR SILVER (bullion or any form other than jewellery, ornaments and coins) and financial assets backed by them IS PROHIBITED, except for NEED-BASED WORKING CAPITAL FINANCE TO MANUFACTURERS USING GOLD/SILVER AS RAW MATERIAL.",
+"why": [
+"Neither figure matches.",
+"Correct — 1 kg ornaments, 50 g coins.",
+"The coin limit is 50 grams.",
+"The ornament limit is 1 kilogram."
+],
+"trick": "A kilo of jewellery, but only fifty grams of coins.",
+"takeaway": "LENDING AGAINST PRIMARY GOLD OR SILVER (bullion/any form other than JEWELLERY, ORNAMENTS and COINS) and financial assets backed by them IS PROHIBITED, EXCEPT for NEED-BASED WORKING CAPITAL FINANCE TO MANUFACTURERS USING GOLD/SILVER AS RAW MATERIAL. Loans against GOLD ORNAMENTS/JEWELLERY/COINS CAN be extended, subject to: AGGREGATE WEIGHT OF ORNAMENTS pledged for all loans to a borrower NOT EXCEEDING 1 KILOGRAM for gold ornaments; AGGREGATE WEIGHT OF COIN(S) NOT EXCEEDING 50 GRAMS for gold coins.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q129",
+"ch": 4,
+"topic": "Statutory restrictions",
+"subtopic": "Infrastructure bonds",
+"level": 5,
+"type": "numerical",
+"q": "Loans to individuals against long-term bonds issued by the bank for financing infrastructure sub-sectors are subject to:",
+"options": [
+"No maximum limit",
+"A MAXIMUM OF RS. 10 LAKH PER BORROWER, with the loan tenure NOT EXCEEDING THE MATURITY OF THE UNDERLYING BONDS; loans against bonds issued by OTHER BANKS are NOT PERMITTED",
+"Rs. 20 lakh per borrower",
+"Rs. 50 lakh per borrower"
+],
+"answer": 1,
+"explain": "Banks may extend loans to individuals ONLY AGAINST LONG-TERM BONDS ISSUED BY THE BANK for financing the infrastructure sub-sector, in accordance with RBI's RESOURCE RAISING NORMS (2025). Such loans are subject to a MAXIMUM LIMIT OF RS. 10 LAKH PER BORROWER, and the LOAN TENURE SHALL NOT EXCEED THE MATURITY OF THE UNDERLYING BONDS. LOANS AGAINST BONDS ISSUED BY OTHER BANKS ARE NOT PERMITTED.",
+"why": [
+"There is an explicit cap.",
+"Correct — Rs. 10 lakh, tenure within bond maturity, own bonds only.",
+"The cap is Rs. 10 lakh.",
+"The cap is Rs. 10 lakh."
+],
+"trick": "Only the Bank's own infrastructure bonds, only Rs. 10 lakh, and never past the bond's own maturity.",
+"takeaway": "Banks may extend loans to individuals ONLY AGAINST LONG-TERM BONDS ISSUED BY THE BANK for financing the INFRASTRUCTURE SUB-SECTOR, per RBI's RESOURCE RAISING NORMS (2025): MAXIMUM Rs. 10 LAKH PER BORROWER; LOAN TENURE NOT EXCEEDING THE MATURITY OF THE UNDERLYING BONDS; LOANS AGAINST BONDS ISSUED BY OTHER BANKS ARE NOT PERMITTED. The Bank shall NOT extend finance for setting up NEW UNITS CONSUMING/PRODUCING OZONE DEPLETING SUBSTANCES (ODS) or to small/medium scale units manufacturing AEROSOL UNITS USING CHLOROFLUOROCARBONS (CFC), and NO REFINANCE would be extended to any project assisted in this sector.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q130",
+"ch": 4,
+"topic": "Audited financials",
+"subtopic": "Mandatory threshold",
+"level": 5,
+"type": "exception",
+"q": "Mandatory audit of accounts by CAs may NOT be insisted upon for:",
+"options": [
+"All corporate borrowers",
+"NON-CORPORATE borrowers with exposures LESS THAN RS. 50 LACS from the Banking System; and audited financials need not be insisted for CLEAN OVERDRAFT TO DEFENCE CANTEENS",
+"All borrowers below Rs. 1 crore",
+"Nobody — it is always mandatory"
+],
+"answer": 1,
+"explain": "AUDITED FINANCIALS SHALL BE MANDATORY FOR ALL CORPORATE BORROWERS. However, MANDATORY AUDIT OF ACCOUNTS BY CAs MAY NOT BE INSISTED UPON for NON-CORPORATE BORROWERS WITH EXPOSURES LESS THAN RS. 50 LACS FROM THE BANKING SYSTEM. AUDITED FINANCIALS NEED NOT BE INSISTED FOR PROVIDING CLEAN OVERDRAFT TO DEFENCE CANTEENS.",
+"why": [
+"Audited financials are mandatory for ALL corporate borrowers.",
+"Correct — non-corporate under Rs. 50 lacs, and Defence Canteen clean overdrafts.",
+"The threshold is Rs. 50 lacs and applies only to non-corporate borrowers.",
+"There are stated exceptions."
+],
+"trick": "Corporates always; small non-corporates under Rs. 50 lacs need not; Defence Canteens exempt for clean OD.",
+"takeaway": "AUDITED FINANCIALS along with the TAX AUDIT REPORT (FORM 3CA, FORM 3CB or 3CD) and ANNUAL REPORTS covering the AUDITOR'S REPORT (COMPANIES AUDITOR REPORT ORDER, wherever applicable) are to be obtained from borrowing units EACH YEAR and analysed as part of DUE DILIGENCE AND MONITORING. MANDATORY FOR ALL CORPORATE BORROWERS. Mandatory audit by CAs may NOT be insisted for NON-CORPORATE borrowers with exposures LESS THAN Rs. 50 LACS from the Banking System. Audited financials NEED NOT be insisted for providing CLEAN OVERDRAFT TO DEFENCE CANTEENS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q131",
+"ch": 4,
+"topic": "Audited financials",
+"subtopic": "Age limits",
+"level": 5,
+"type": "numerical",
+"q": "Normally, no NEW connections are to be entertained if audited financials are older than:",
+"options": [
+"12 months for all",
+"19 MONTHS for UNLISTED units and 15 MONTHS for LISTED companies",
+"15 months for all",
+"21 months for all"
+],
+"answer": 1,
+"explain": "For NEW CONNECTIONS, the Audited Financial Statements should generally be NOT MORE THAN 12 MONTHS OLD from the date of close of the relative Financial Year, and PROVISIONALS (unaudited financials for FOs) NOT OLDER THAN 6 MONTHS should also be obtained. Normally, NO NEW CONNECTIONS are to be entertained if audited financials are MORE THAN 19 MONTHS OLD FOR UNLISTED UNITS and MORE THAN 15 MONTHS OLD FOR LISTED COMPANIES.",
+"why": [
+"12 months is the general expectation, not the outer bar.",
+"Correct — 19 months unlisted, 15 months listed.",
+"15 months applies only to listed companies.",
+"21 months is the CGM exception for existing unlisted connections."
+],
+"trick": "Listed companies report faster, so they get the shorter window — 15 months, not 19.",
+"takeaway": "NEW CONNECTIONS: Audited Financial Statements generally NOT MORE THAN 12 MONTHS OLD from the close of the relative Financial Year; PROVISIONALS (unaudited for FOs) NOT OLDER THAN 6 MONTHS also obtained, to ascertain that ACTIVITY LEVEL, PROFITABILITY, LIQUIDITY and SOLVENCY RATIOS are broadly in alignment with estimates/projections. Normally NO NEW CONNECTIONS if audited financials are MORE THAN 19 MONTHS OLD for UNLISTED units and MORE THAN 15 MONTHS OLD for LISTED companies.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q132",
+"ch": 4,
+"topic": "Audited financials",
+"subtopic": "Existing connections",
+"level": 5,
+"type": "numerical",
+"q": "For EXISTING unlisted borrowers, review/renewal is carried out on audited financials not more than 19 months old — with exceptions up to 21 months approved by:",
+"options": [
+"DGM (B&O)",
+"CGM",
+"GM (Network)",
+"ECCB"
+],
+"answer": 1,
+"explain": "For EXISTING CONNECTIONS: LISTED companies — review/renewal on AUDITED financials NOT MORE THAN 15 MONTHS OLD and UNAUDITED NOT MORE THAN 6 MONTHS OLD. UNLISTED borrowers — review/renewal on AUDITED financials NOT MORE THAN 19 MONTHS OLD (WITH EXCEPTIONS UP TO 21 MONTHS WITH APPROVAL OF CGM) and PROVISIONAL (unaudited for FOs) financials NOT MORE THAN 5/6 MONTHS OLD. NO REVIEW/RENEWAL is permitted if audited financials are MORE THAN 15 MONTHS OLD FOR LISTED companies and MORE THAN 21 MONTHS OLD FOR UNLISTED borrowers.",
+"why": [
+"Not the prescribed authority.",
+"Correct — CGM approves the extension to 21 months.",
+"Not the prescribed authority.",
+"Not the prescribed authority."
+],
+"trick": "19 months is the norm, 21 the ceiling, and only the CGM can stretch it.",
+"takeaway": "EXISTING CONNECTIONS: LISTED companies — review/renewal on AUDITED financials NOT MORE THAN 15 MONTHS OLD and UNAUDITED NOT MORE THAN 6 MONTHS OLD. UNLISTED borrowers — AUDITED NOT MORE THAN 19 MONTHS OLD (exceptions UP TO 21 MONTHS WITH APPROVAL OF CGM) and PROVISIONAL NOT MORE THAN 5/6 MONTHS OLD. NO REVIEW/RENEWAL permitted if audited financials are MORE THAN 15 MONTHS OLD for LISTED companies and MORE THAN 21 MONTHS OLD for UNLISTED borrowers.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q133",
+"ch": 4,
+"topic": "Investments in subsidiaries",
+"subtopic": "TOL/Adj.TNW",
+"level": 5,
+"type": "numerical",
+"q": "Investment in Associates/Subsidiaries is normally permitted only to the extent that TOL/Adj.TNW does not breach:",
+"options": [
+"4 for all sectors",
+"4 for the MANUFACTURING SECTOR and 5 for the TRADE AND SERVICES SECTOR",
+"5 for all sectors",
+"3 and 4 respectively"
+],
+"answer": 1,
+"explain": "Implemented w.e.f. 01.10.2019: INVESTMENT IN ASSOCIATES/SUBSIDIARIES is normally permitted only to the extent that TOL/ADJ.TNW DOES NOT BREACH THE DESIRED LEVEL OF 4 IN CASE OF MANUFACTURING SECTOR and 5 IN THE CASE OF TRADE AND SERVICES SECTOR. Any DEVIATION needs approval from the SANCTIONING AUTHORITY AS A TEMPLATE ITEM. Further, 20% OF THE CORPORATE GUARANTEE extended by the Company in favour of Associates/Subsidiaries or any other companies is to FORM PART OF TOTAL OUTSIDE LIABILITIES for calculating financial ratios.",
+"why": [
+"Trade and services is allowed 5.",
+"Correct — 4 manufacturing, 5 trade and services.",
+"Manufacturing is held to 4.",
+"Neither figure matches."
+],
+"trick": "Factories 4, traders and service firms 5.",
+"takeaway": "W.E.F. 01.10.2019: INVESTMENT IN ASSOCIATES/SUBSIDIARIES normally permitted only to the extent TOL/ADJ.TNW does not breach the desired level of 4 FOR MANUFACTURING and 5 FOR TRADE AND SERVICES; DEVIATION needs approval from the SANCTIONING AUTHORITY AS A TEMPLATE ITEM. 20% OF THE CORPORATE GUARANTEE extended by the Company in favour of Associates/Subsidiaries or any other companies for securing credit facilities or otherwise is to FORM PART OF TOTAL OUTSIDE LIABILITIES for the purpose of calculating financial ratios.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q134",
+"ch": 4,
+"topic": "CRA",
+"subtopic": "Rating scale",
+"level": 5,
+"type": "numerical",
+"q": "Under the CRA system, what rating is assigned to NPA accounts by default, and what is the hurdle rate?",
+"options": [
+"SB-15; SB-12",
+"SB-16 by default for NPA accounts; HURDLE RATE SB-10",
+"SB-10; SB-15",
+"SB-1; SB-10"
+],
+"answer": 1,
+"explain": "Based on the CRA score, a RISK RATING (SB-1 TO SB-15) is awarded to the entity. THE SB-16 RATING IS ASSIGNED TO NPA ACCOUNTS BY DEFAULT. A HURDLE RATE OF SB-10 has been prescribed under the internal risk rating model for considering a NEW CONNECTION OR ENHANCEMENT IN CREDIT LIMITS.",
+"why": [
+"Neither figure matches.",
+"Correct — SB-16 for NPAs, hurdle rate SB-10.",
+"SB-10 is the hurdle rate, not the NPA rating.",
+"SB-1 is the best rating on the scale."
+],
+"trick": "The scale runs SB-1 to SB-15; SB-16 exists only for NPAs. SB-10 is the gate.",
+"takeaway": "CRA SYSTEM: a UNIFIED CRA System assesses the credit risk of BORROWERS and FACILITIES (facility rating applicable for exposures BEYOND Rs. 5 CRORES / USD 1 MIO from the Banking System) for WORKING CAPITAL, TERM LOAN and NON-FUND BASED exposures to C&I, SME and AGL segments for TOTAL EXPOSURE OF Rs. 50 LACS / US$ 100 K AND ABOVE; SCORING MODELS apply for products with exposure LESS THAN Rs. 50 LACS / US$ 100 K. RISK RATING SB-1 TO SB-15; SB-16 ASSIGNED TO NPA ACCOUNTS BY DEFAULT. For exposure of Rs. 50 LACS/US$ 100 K AND ABOVE AND UP TO Rs. 5 CRORES/USD 1 MIO, CRA SHALL NOT BE REQUIRED WHERE CUE RATING IS APPLICABLE. HURDLE RATE SB-10 for new connection or enhancement in credit limits.",
+"src": "pp. 18-46",
+"retest": {
+"q": "CRA of units rated up to SB-10 is reviewed how often, and units rated SB-11 and worse?",
+"options": [
+"Both annually",
+"ANNUALLY for units up to SB-10; DYNAMIC RATING AT HALF-YEARLY INTERVALS for SB-11 and worse",
+"Both half-yearly",
+"Quarterly and annually"
+],
+"answer": 1,
+"explain": "For units assigned a CRA rating UP TO SB-10, CRA is to be reviewed ANNUALLY. For units having CRA SB-11 AND WORSE, DYNAMIC RATING will be carried out AT HALF-YEARLY INTERVALS."
+}
+},
+{
+"id": "c04-q135",
+"ch": 4,
+"topic": "Dynamic Review",
+"subtopic": "Exposure bands",
+"level": 5,
+"type": "match",
+"q": "The Integrated Dynamic Review of Internal Ratings with EWS applies to exposures of:",
+"options": [
+"Rs. 10 cr to less than Rs. 50 crs",
+"RS. 50 CR AND ABOVE, excluding IBG, NBFC and Mutual funds",
+"Rs. 500 cr and above",
+"All exposures"
+],
+"answer": 1,
+"explain": "DYNAMIC REVIEW is carried out for borrowers with exposure of RS. 10 CR AND ABOVE, to capture deterioration in credit quality in a timely manner. TRIGGER BASED DYNAMIC REVIEW applies to RS. 10 CR TO LESS THAN RS. 50 CRS, with NIL exclusions. INTEGRATED DYNAMIC REVIEW OF INTERNAL RATINGS WITH EWS applies to RS. 50 CR AND ABOVE, excluding IBG, NBFC AND MUTUAL FUNDS. NON-TRIGGER BASED DYNAMIC REVIEW applies to RS. 500 CR AND ABOVE, excluding borrowers with MAHARATNA/NAVRATNA STATUS.",
+"why": [
+"That band is Trigger Based Dynamic Review.",
+"Correct — Rs. 50 cr and above, excluding IBG, NBFC and Mutual funds.",
+"Rs. 500 cr and above is the Non-Trigger based review.",
+"Dynamic review starts at Rs. 10 cr."
+],
+"trick": "10 trigger-based, 50 integrated-with-EWS, 500 non-trigger — and only the Rs. 500 cr band excuses Maharatna/Navratna.",
+"takeaway": "DYNAMIC REVIEW for borrowers with exposure of Rs. 10 CR AND ABOVE: TRIGGER BASED DYNAMIC REVIEW — Rs. 10 cr to less than Rs. 50 crs, EXCLUSIONS NIL · INTEGRATED DYNAMIC REVIEW OF INTERNAL RATINGS WITH EWS — Rs. 50 cr and above, EXCLUDING IBG, NBFC and MUTUAL FUNDS · NON-TRIGGER BASED DYNAMIC REVIEW — Rs. 500 cr and above, EXCLUDING borrowers with MAHARATNA/NAVRATNA STATUS. Where BOTH Non-Trigger based and Integrated Dynamic Review are applicable IN THE SAME MONTH, the INTEGRATED DYNAMIC REVIEW must be carried out. These limits may be reviewed from time to time by CRMD.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q136",
+"ch": 4,
+"topic": "External Credit Rating",
+"subtopic": "Threshold and agencies",
+"level": 5,
+"type": "numerical",
+"q": "External Credit Rating is mandatory for all exposures above what level, and how many ECR agencies are accredited by RBI?",
+"options": [
+"Rs. 10 crores; five",
+"ABOVE RS. 50 CRORES from the Banking System; SEVEN (7) accredited ECR Agencies",
+"Above Rs. 100 crores; seven",
+"Above Rs. 5 crores; three"
+],
+"answer": 1,
+"explain": "Besides the internal risk rating (CRA), it is MANDATORY TO OBTAIN EXTERNAL CREDIT RATING (ECR) for ALL EXPOSURES ABOVE RS. 50 CRORES from the Banking System from any one of the accredited ECRAs. At present there are SEVEN (7) ECR AGENCIES accredited by RBI: CARE, CRISIL, INDIA RATINGS AND RESEARCH PRIVATE LIMITED, ICRA, ACUITE, BRICKWORK RATINGS INDIA PRIVATE LIMITED (UP TO RS. 250 CRS) and INFOMERICS.",
+"why": [
+"Neither figure matches.",
+"Correct — above Rs. 50 crores, seven agencies.",
+"The threshold is Rs. 50 crores.",
+"Neither figure matches."
+],
+"trick": "Fifty crore triggers ECR; seven agencies, but Brickwork only up to Rs. 250 crore.",
+"takeaway": "EXTERNAL CREDIT RATING (ECR) MANDATORY for ALL EXPOSURES ABOVE Rs. 50 CRORES from the Banking System from an accredited ECRA. All eligible exposures above Rs. 50 Cr or USD equivalent should IDEALLY be rated by one of the approved INTERNATIONAL CREDIT RATING AGENCIES (IRAs): MOODY'S, STANDARD & POOR and FITCH. SEVEN (7) ECR AGENCIES accredited by RBI for risk weighting the Bank's claim for computing CAPITAL ADEQUACY: CARE · CRISIL · INDIA RATINGS AND RESEARCH PRIVATE LIMITED · ICRA · ACUITE · BRICKWORK RATINGS INDIA PRIVATE LIMITED (UP TO Rs. 250 CRS) · INFOMERICS. Any WAIVER/DEFERMENT for obtention of ECR is to be approved by the sanctioning authority NOT BELOW RCCC; in case of ECCB sanction, such waiver is sought from CCCC. DEFERMENT normally NOT MORE THAN 6 MONTHS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q137",
+"ch": 4,
+"topic": "ESG rating",
+"subtopic": "Thresholds",
+"level": 5,
+"type": "numerical",
+"q": "ESG rating for corporates was introduced w.e.f. September 2021 for total exposure of:",
+"options": [
+"Rs. 50 crs for all entities",
+"RS. 100 CRS FOR LISTED and RS. 500 CRS FOR UNLISTED entities",
+"Rs. 500 crs for listed and Rs. 100 crs for unlisted",
+"Rs. 1,000 crs for all"
+],
+"answer": 1,
+"explain": "The Bank has introduced ESG RATING FOR CORPORATES for TOTAL EXPOSURE OF RS. 100 CRS FOR LISTED and RS. 500 CRS FOR UNLISTED ENTITIES, W.E.F. SEPTEMBER 2021.",
+"why": [
+"The thresholds differ by listing status.",
+"Correct — Rs. 100 crs listed, Rs. 500 crs unlisted.",
+"These are reversed.",
+"Neither figure matches."
+],
+"trick": "Listed companies, already under public scrutiny, are caught at a fifth of the unlisted threshold.",
+"takeaway": "ESG RATING FOR CORPORATES introduced W.E.F. SEPTEMBER 2021 for TOTAL EXPOSURE of Rs. 100 CRS FOR LISTED and Rs. 500 CRS FOR UNLISTED entities.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q138",
+"ch": 4,
+"topic": "Credit Review Department",
+"subtopic": "Role",
+"level": 4,
+"type": "conceptual",
+"q": "The Credit Review Department (CRD) was set up to:",
+"options": [
+"Sanction loans directly",
+"Look at MICRO-LEVEL RISKS at an individual proposal level and strengthen the role of credit risk by MOVING FROM ADVISORY TO RISK CLEARANCE ('GO/NO-GO') based on pre-defined metrics on risk appetite",
+"Recover NPAs",
+"Rate borrowers externally"
+],
+"answer": 1,
+"explain": "CREDIT REVIEW DEPARTMENT (CRD) has been set up AT CIRCLE LEVEL AND CORPORATE CENTRE LEVEL to look at MICRO-LEVEL RISKS AT AN INDIVIDUAL PROPOSAL LEVEL and STRENGTHEN THE ROLE OF CREDIT RISK BY MOVING FROM ADVISORY TO RISK CLEARANCE (i.e. 'GO/NO-GO') BASED ON PRE-DEFINED METRICS ON RISK APPETITE.",
+"why": [
+"CRD clears risk; it does not sanction.",
+"Correct — micro-level risk, advisory to Go/No-Go risk clearance.",
+"SARG handles stressed asset resolution.",
+"ECRAs provide external ratings."
+],
+"trick": "CRD moved from giving advice to giving a verdict — Go or No-Go.",
+"takeaway": "CREDIT REVIEW DEPARTMENT (CRD) set up AT CIRCLE LEVEL AND CORPORATE CENTRE LEVEL to look at MICRO-LEVEL RISKS at an individual proposal level and strengthen the role of credit risk by MOVING FROM ADVISORY TO RISK CLEARANCE ('GO/NO-GO') based on PRE-DEFINED METRICS ON RISK APPETITE.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q139",
+"ch": 4,
+"topic": "Working capital assessment",
+"subtopic": "Turnover method",
+"level": 5,
+"type": "numerical",
+"q": "Under the Turnover Method, working capital is computed at a minimum of 25% of turnover, of which the Bank provides:",
+"options": [
+"The whole 25%",
+"AT LEAST FOUR-FIFTHS, the balance ONE-FIFTH being the borrower's CONTRIBUTION TOWARDS MARGIN",
+"One-half",
+"One-fifth"
+],
+"answer": 1,
+"explain": "Under the TURNOVER METHOD, working capital requirement is computed at a MINIMUM OF 25% OF TURNOVER, of which AT LEAST FOUR-FIFTHS IS PROVIDED BY THE BANK and the BALANCE ONE-FIFTH REPRESENTS THE BORROWER'S CONTRIBUTION TOWARDS MARGIN FOR WORKING CAPITAL. This method applies for sanction of FUND BASED WORKING CAPITAL LIMIT OF UP TO RS. 5 CRORES or equivalent, per the recommendations of the NAYAK COMMITTEE, which had looked into issues relating to financing of MEDIUM & SMALL ENTERPRISES.",
+"why": [
+"The borrower must contribute one-fifth.",
+"Correct — four-fifths Bank, one-fifth borrower's margin.",
+"The split is four-fifths/one-fifth.",
+"One-fifth is the borrower's share, not the Bank's."
+],
+"trick": "25% of turnover; the Bank funds 20% and the borrower 5%.",
+"takeaway": "ASSESSMENT METHODS: (a) TURNOVER METHOD · (b) PROJECTED BALANCE SHEET METHOD (PBS) · (c) CASH BUDGET METHOD. TURNOVER METHOD — working capital at a MINIMUM OF 25% OF TURNOVER, of which AT LEAST FOUR-FIFTHS provided by the Bank and ONE-FIFTH the borrower's margin; applicable for FUND BASED WC LIMIT UP TO Rs. 5 CRORES, per the NAYAK COMMITTEE recommendations on financing MEDIUM & SMALL ENTERPRISES. PBS METHOD — fund requirement computed on the borrower's PROJECTED BALANCE SHEET, funds flow planned for the current/following year and examination of profitability and financial parameters; the projected Bank borrowing thus arrived at is termed ASSESSED BANK FINANCE (ABF); applicable for MANUFACTURING, SERVICES and TRADING borrowers requiring WC finance ABOVE Rs. 5 CRORES. CASH BUDGET METHOD — for SEASONAL INDUSTRIES like SUGAR, TEA and CONSTRUCTION activity, and for AD-HOC WC LIMITS; finance is quantified from PROJECTED CASH FLOWS, NOT from projected values of current assets and current liabilities.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q140",
+"ch": 4,
+"topic": "Working capital assessment",
+"subtopic": "Cash budget method",
+"level": 4,
+"type": "application",
+"q": "The Cash Budget Method is used for assessing working capital for:",
+"options": [
+"All manufacturing borrowers",
+"SEASONAL INDUSTRIES like SUGAR, TEA and CONSTRUCTION activity, and also for sanction of AD-HOC WC LIMITS",
+"Only trading units",
+"Only exposures above Rs. 5 crores"
+],
+"answer": 1,
+"explain": "The CASH BUDGET METHOD is used for assessing working capital finance for SEASONAL INDUSTRIES LIKE SUGAR, TEA AND CONSTRUCTION ACTIVITY, and is ALSO USED FOR SANCTION OF AD-HOC WC LIMITS. In these cases the required finance is quantified FROM THE PROJECTED CASH FLOWS, AND NOT FROM THE PROJECTED VALUES OF CURRENT ASSETS AND CURRENT LIABILITIES.",
+"why": [
+"Manufacturing borrowers above Rs. 5 crores use the PBS method.",
+"Correct — seasonal industries and ad-hoc WC limits.",
+"Trading units above Rs. 5 crores use PBS.",
+"Size is not the test for the cash budget method."
+],
+"trick": "Where the business has a season, assess the cash, not the balance sheet.",
+"takeaway": "CASH BUDGET METHOD: for SEASONAL INDUSTRIES like SUGAR, TEA and CONSTRUCTION ACTIVITY, and for sanction of AD-HOC WC LIMITS. Finance is quantified from the PROJECTED CASH FLOWS, NOT from the projected values of CURRENT ASSETS AND CURRENT LIABILITIES. Other aspects of assessment — examination of FUNDS FLOW, PROFITABILITY, FINANCIAL PARAMETERS — are also carried out.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q141",
+"ch": 4,
+"topic": "Project Vivek",
+"subtopic": "Applicability",
+"level": 4,
+"type": "numerical",
+"q": "Project Vivek is applicable for all eligible SME proposals in RB&OG up to:",
+"options": [
+"Rs. 5 Cr",
+"RS. 50 CR, processed in LLMS",
+"Rs. 10 Cr",
+"Rs. 500 Cr"
+],
+"answer": 1,
+"explain": "PROJECT VIVEK is applicable for ALL ELIGIBLE SME PROPOSALS UP TO RS. 50 CR IN RB&OG, and such SME loan proposals SHALL BE PROCESSED IN LLMS.",
+"why": [
+"Not the prescribed figure.",
+"Correct — up to Rs. 50 Cr, processed in LLMS.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "Vivek covers SME proposals up to fifty crore, and they run through LLMS.",
+"takeaway": "PROJECT VIVEK: applicable for ALL ELIGIBLE SME PROPOSALS UP TO Rs. 50 CR IN RB&OG; such proposals SHALL BE PROCESSED IN LLMS. CUE is a NEW RISK RATING MODEL for computing BORROWER RATING on the basis of PD (PROBABILITY OF DEFAULT); ALL CREDIT DECISIONS, LIMIT ASSESSMENT AND PRICING are to be based on the CUE RATING wherever applicable. The CUE RATING SCALE (CUE1 TO CUE15) has been mapped to the existing CRA rating scale (SB1 TO SB15) ONE-TO-ONE. For SME proposals ABOVE Rs. 10.00 LAKHS AND UP TO Rs. 500.00 LAKHS, and for MUDRA LOANS UP TO Rs. 20.00 LAKHS, the Bank has introduced BRE (BUSINESS RULE ENGINE).",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q142",
+"ch": 4,
+"topic": "CUE rating",
+"subtopic": "Scale mapping",
+"level": 4,
+"type": "conceptual",
+"q": "The CUE rating model computes borrower rating on the basis of:",
+"options": [
+"Turnover",
+"PD (PROBABILITY OF DEFAULT), with the CUE1–CUE15 scale mapped ONE-TO-ONE to the CRA SB1–SB15 scale",
+"Loss Given Default",
+"External credit rating"
+],
+"answer": 1,
+"explain": "CUE is a NEW RISK RATING MODEL FOR COMPUTING BORROWER RATING ON THE BASIS OF PD (PROBABILITY OF DEFAULT). All credit decisions, limit assessment and pricing are to be based on the CUE rating wherever applicable. The CUE RATING SCALE (CUE1 TO CUE15) HAS BEEN MAPPED TO THE EXISTING CRA RATING SCALE (SB1 TO SB15) ONE-TO-ONE.",
+"why": [
+"Turnover is used in the Turnover Method of WC assessment, not for rating.",
+"Correct — Probability of Default, mapped one-to-one to SB1–SB15.",
+"LGD is not the stated basis.",
+"ECR is the external rating, separate from CUE."
+],
+"trick": "CUE runs on probability of default and lines up exactly with the old SB scale.",
+"takeaway": "CUE: a new RISK RATING MODEL computing BORROWER RATING on the basis of PD (PROBABILITY OF DEFAULT). ALL CREDIT DECISIONS, LIMIT ASSESSMENT AND PRICING are to be based on CUE rating wherever applicable. The CUE RATING SCALE (CUE1 TO CUE15) is mapped to the CRA rating scale (SB1 TO SB15) ONE-TO-ONE.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q143",
+"ch": 4,
+"topic": "Validity",
+"subtopic": "Working capital and term loans",
+"level": 5,
+"type": "numerical",
+"q": "Working capital facilities and term loans sanctioned but not availed lapse after:",
+"options": [
+"Three months",
+"SIX MONTHS from the date of sanction, and require REVALIDATION — but for PROJECT LOANS under PF&S SBU the validity runs up to 6 MONTHS FROM THE SCHEDULED DATE OF FIRST DISBURSEMENT",
+"Twelve months",
+"They never lapse"
+],
+"answer": 1,
+"explain": "WORKING CAPITAL FACILITIES sanctioned but NOT AVAILED WITHIN SIX MONTHS from the date of sanction WOULD LAPSE AND REQUIRE REVALIDATION. TERM LOANS sanctioned and not availed within SIX MONTHS from the date of sanction NEED REVALIDATION. However, for PROJECT LOANS SANCTIONED UNDER PF&S SBU, the VALIDITY OF SANCTION WOULD BE UP TO 6 MONTHS FROM THE SCHEDULED DATE OF FIRST DISBURSEMENT.",
+"why": [
+"The period is six months.",
+"Correct — six months, with the PF&S SBU project-loan variation.",
+"The period is six months.",
+"They do lapse."
+],
+"trick": "Six months everywhere — but for project loans the clock starts at the scheduled first disbursement, not at sanction.",
+"takeaway": "VALIDITY: WORKING CAPITAL facilities sanctioned but NOT AVAILED WITHIN 6 MONTHS from the date of sanction LAPSE and require REVALIDATION. TERM LOANS not availed within 6 MONTHS from sanction need REVALIDATION. For PROJECT LOANS sanctioned under PF&S SBU, the validity of sanction is UP TO 6 MONTHS FROM THE SCHEDULED DATE OF FIRST DISBURSEMENT.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q144",
+"ch": 4,
+"topic": "Renewal",
+"subtopic": "NPA on non-renewal",
+"level": 5,
+"type": "numerical",
+"q": "If renewal of a working capital limit is not done within what period from the ORIGINAL due date of renewal, the account shall be classified as NPA?",
+"options": [
+"90 days",
+"180 DAYS from the ORIGINAL DUE DATE OF RENEWAL — not from the validity of continuation of limits",
+"120 days",
+"365 days"
+],
+"answer": 1,
+"explain": "Within the validity of continuation of limit, a FULL-SCALE RENEWAL EXERCISE has to be completed. IF RENEWAL IS NOT DONE WITHIN 180 DAYS FROM THE ORIGINAL DUE DATE OF RENEWAL — NOT FROM THE VALIDITY OF CONTINUATION OF LIMITS — THE ACCOUNT SHALL BE CLASSIFIED AS NPA. In exceptional circumstances, where continuation of limit could not be obtained before the due date, operating units may seek approval for continuation (for the limited purpose of permitting transactions) for a MAXIMUM PERIOD OF 120 DAYS FROM THE RENEWAL DUE DATE, within the maximum 180 days permitted for renewal.",
+"why": [
+"The period is 180 days.",
+"Correct — 180 days from the ORIGINAL due date.",
+"120 days is the maximum continuation period in exceptional circumstances.",
+"The period is 180 days."
+],
+"trick": "The 180 days run from the original due date — extensions do not restart the clock.",
+"takeaway": "RENEWAL of working capital limits is carried out EVERY YEAR on the basis of AUDITED AND/OR PROVISIONAL FINANCIALS. If limits are not renewed for valid reasons within the due date, APPROVAL FROM THE SANCTIONING AUTHORITY is needed for continuation; in respect of limits sanctioned by ECCB, such approval is sought from CCCC. A FULL-SCALE RENEWAL EXERCISE must be completed within the validity of continuation. IF RENEWAL IS NOT DONE WITHIN 180 DAYS FROM THE ORIGINAL DUE DATE OF RENEWAL (NOT FROM THE VALIDITY OF CONTINUATION OF LIMITS), THE ACCOUNT SHALL BE CLASSIFIED AS NPA. In exceptional circumstances, operating units may seek approval for continuation (for the limited purpose of permitting transactions) for a MAXIMUM OF 120 DAYS FROM THE RENEWAL DUE DATE, within the 180 days permitted: SANCTIONING AUTHORITY UP TO RCC — DGM (B&O) · ZCC & CLCC — GM (NW) · RCCC & ABOVE — CGM (Circle/Vertical concerned).",
+"src": "pp. 18-46",
+"retest": {
+"q": "Where the sanctioning authority is ZCC or CLCC, who may permit continuation of limits?",
+"options": [
+"DGM (B&O)",
+"GM (NW)",
+"CGM (Circle/Vertical concerned)",
+"CCCC"
+],
+"answer": 1,
+"explain": "The authorities to permit continuation are: SANCTIONING AUTHORITY UP TO RCC — DGM (B&O) · ZCC & CLCC — GM (NW) · RCCC & ABOVE — CGM (Circle/Vertical concerned)."
+}
+},
+{
+"id": "c04-q145",
+"ch": 4,
+"topic": "Term loan review",
+"subtopic": "Reviewing authority",
+"level": 5,
+"type": "match",
+"q": "For a standalone Term Loan sanctioned by ECCB, the review is put up to:",
+"options": [
+"CGM (Circle concerned)",
+"MD OF THE VERTICAL CONCERNED",
+"DMD (Vertical)",
+"GM (NW)"
+],
+"answer": 1,
+"explain": "Where a standalone TL account review is in compliance with sanction terms, the review is put up to: RCC — REGIONAL MANAGER · ZCC & CLCC — DGM (B&O) · RCCC — GM (NW)/GM BRANCH HEAD/GM (CCGRO) · CCSC RB&O — CGM (CIRCLE CONCERNED) · CCG — CGM (CONCERNED)-CCG · CAG — CGM (CAG) · PF&S SBU — CGM (PF&S SBU) · CCCC — DMD (VERTICAL) · ECCB — MD OF VERTICAL CONCERNED.",
+"why": [
+"CGM (Circle concerned) reviews CCSC RB&O sanctions.",
+"Correct — MD of the vertical concerned, for ECCB sanctions.",
+"DMD (Vertical) reviews CCCC sanctions.",
+"GM (NW) reviews RCCC sanctions."
+],
+"trick": "The reviewer always sits one rung above the sanctioner — ECCB's reviewer is the MD.",
+"takeaway": "STANDALONE TL REVIEW AUTHORITIES: RCC — REGIONAL MANAGER · ZCC & CLCC — DGM (B&O) · RCCC — GM (NW)/GM BRANCH HEAD/GM (CCGRO) · CCSC RB&O — CGM (CIRCLE CONCERNED) · CCG — CGM (CONCERNED)-CCG · CAG — CGM (CAG) · PF&S SBU — CGM (PF&S SBU) · CCCC — DMD (VERTICAL) · ECCB — MD OF VERTICAL CONCERNED.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q146",
+"ch": 4,
+"topic": "Term loans",
+"subtopic": "Tenor",
+"level": 5,
+"type": "numerical",
+"q": "For term loans other than scheme-specific ones, the tenor is:",
+"options": [
+"Maximum 30 years",
+"20 YEARS OR THE LIFE OF THE PROJECT WHICHEVER IS LOWER, with a MINIMUM TAIL PERIOD OF 15%, counted from the DAY OF FIRST DRAWDOWN",
+"Maximum 15 years",
+"Maximum 37 years"
+],
+"answer": 1,
+"explain": "The tenor for SCHEME SPECIFIC term loans (Home Loan, Home related loans, Education loans etc.) is as per the APPROVED SCHEMES, which can be a MAXIMUM OF 30 YEARS. IN OTHER CASES IT WILL BE 20 YEARS OR THE LIFE OF THE PROJECT WHICHEVER IS LOWER, WITH A MINIMUM TAIL PERIOD OF 15%. THE TENOR IS TO BE CONSIDERED FROM THE DAY OF FIRST DRAWDOWN.",
+"why": [
+"30 years is the maximum for SCHEME SPECIFIC term loans.",
+"Correct — 20 years or project life, whichever is lower, minimum 15% tail.",
+"Not the prescribed figure.",
+"37 years is the extended REHBU ceiling."
+],
+"trick": "Scheme loans 30 years; everything else 20 years or the project's own life, whichever is shorter.",
+"takeaway": "TERM LOAN TENOR: SCHEME SPECIFIC term loans (Home Loan, Home related, Education etc.) as per APPROVED SCHEMES, MAXIMUM 30 YEARS. OTHER CASES: 20 YEARS OR LIFE OF THE PROJECT WHICHEVER IS LOWER, with a MINIMUM TAIL PERIOD OF 15%. THE TENOR IS CONSIDERED FROM THE DAY OF FIRST DRAWDOWN.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q147",
+"ch": 4,
+"topic": "REHBU",
+"subtopic": "Tenor extension",
+"level": 5,
+"type": "numerical",
+"q": "Under REHBU, the Bank may extend the home loan tenor by up to 7 years beyond the original tenure — to a maximum of 37 years — provided the borrower has not turned:",
+"options": [
+"70 years at the last repayment",
+"77 YEARS at the time of last repayment of the Home Loan / Home related loan",
+"75 years",
+"65 years"
+],
+"answer": 1,
+"explain": "Under REHBU, on the occurrence of specified incidents — INCREASE IN INTEREST RATE, or as PART OF RELIEF — the Bank may EXTEND THE LOAN TENOR UP TO 7 YEARS BEYOND THE ORIGINAL LOAN TENURE (i.e. MAXIMUM UP TO 37 YEARS) WHILE KEEPING THE EMI UNCHANGED. THE BORROWER SHOULD NOT HAVE TURNED 77 YEARS AT THE TIME OF LAST REPAYMENT of the Home Loan/Home related loan.",
+"why": [
+"70 is the ordinary home loan liquidation age, not the extended ceiling.",
+"Correct — 77 years at the time of last repayment.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "30 + 7 = 37 years, and 70 + 7 = 77 years — both ceilings move by the same seven.",
+"takeaway": "REHBU: on INCREASE IN INTEREST RATE, or AS PART OF RELIEF, the Bank may EXTEND THE LOAN TENOR UP TO 7 YEARS BEYOND THE ORIGINAL LOAN TENURE (MAXIMUM UP TO 37 YEARS) WHILE KEEPING THE EMI UNCHANGED. The borrower SHOULD NOT HAVE TURNED 77 YEARS at the time of last repayment of the Home Loan/Home related loan.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q148",
+"ch": 4,
+"topic": "SARG",
+"subtopic": "Purpose",
+"level": 3,
+"type": "direct",
+"q": "SARG was set up with a view to:",
+"options": [
+"Sanctioning large corporate loans",
+"Bringing about BETTER FOCUS ON MANAGEMENT AND RESOLUTION OF NON-PERFORMING ASSETS",
+"Managing foreign offices",
+"Rating borrowers"
+],
+"answer": 1,
+"explain": "STRESSED ASSETS RESOLUTION GROUP (SARG) has been set up with a view to BRINGING ABOUT BETTER FOCUS ON MANAGEMENT AND RESOLUTION OF NON-PERFORMING ASSETS. In order to have a focus on MONITORING, MANAGEMENT AND RESOLUTION OF STRESSED ASSETS, SARG is created.",
+"why": [
+"CAG and CCG handle large corporate relationships.",
+"Correct — focus on management and resolution of NPAs.",
+"IBG handles international business.",
+"CRMD and the rating agencies handle ratings."
+],
+"trick": "SARG exists for assets that have already gone wrong.",
+"takeaway": "SARG (STRESSED ASSETS RESOLUTION GROUP) set up to bring BETTER FOCUS ON MANAGEMENT AND RESOLUTION OF NON-PERFORMING ASSETS. The Bank's Business Verticals are IBG, CAG, CCG and RB&O; under RB&O are SMALL & MEDIUM ENTERPRISES BUSINESS, PERSONAL BANKING BUSINESS, REAL ESTATE AND HOUSING BUSINESS, AGRI BUSINESS UNIT & GSS, and FINANCIAL INCLUSION. Other units: PROJECT FINANCE & STRUCTURING SBU (PF&S SBU) · RETAIL LOANS IN PERSONAL SEGMENT (PBBU/REHBU) · RURAL BUSINESS · NBFC ALLIANCES · DIGITAL LOANS.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q149",
+"ch": 4,
+"topic": "Loan policy",
+"subtopic": "Nature and purpose",
+"level": 3,
+"type": "conceptual",
+"q": "The Loan Policy is best described as:",
+"options": [
+"A list of interest rates",
+"An EMBODIMENT OF THE BANK'S APPROACH to sanctioning loans, managing and monitoring CREDIT RISK, aimed at making SYSTEMS AND CONTROLS EFFECTIVE",
+"A statutory requirement of SEBI",
+"A list of approved borrowers"
+],
+"answer": 1,
+"explain": "The Loan Policy is an EMBODIMENT OF THE BANK'S APPROACH TO SANCTIONING OF LOANS, MANAGING AND MONITORING CREDIT RISK, and AIMS AT MAKING THE SYSTEMS AND CONTROLS EFFECTIVE. As per the Bank's policy, FOREIGN OFFICES (FOs) HAVE THEIR OWN LOAN POLICIES taking into account the REGULATIONS AND LENDING PRACTICES OF THE HOST COUNTRY.",
+"why": [
+"Pricing is only one part of the policy.",
+"Correct — the Bank's approach to sanctioning, managing and monitoring credit risk.",
+"It is a Board-approved internal policy, not a SEBI requirement.",
+"It is not a borrower list."
+],
+"trick": "Policy first, prices later — the document is about approach, systems and controls.",
+"takeaway": "The LOAN POLICY is an EMBODIMENT OF THE BANK'S APPROACH TO SANCTIONING OF LOANS, MANAGING AND MONITORING CREDIT RISK, aiming at MAKING THE SYSTEMS AND CONTROLS EFFECTIVE. FOREIGN OFFICES (FOs) HAVE THEIR OWN LOAN POLICIES taking into account the REGULATIONS AND LENDING PRACTICES OF THE HOST COUNTRY.",
+"src": "pp. 18-46"
+},
+{
+"id": "c04-q150",
+"ch": 4,
+"topic": "Facility rating",
+"subtopic": "Threshold",
+"level": 5,
+"type": "numerical",
+"q": "Facility rating under the CRA system is applicable for exposures beyond:",
+"options": [
+"Rs. 50 lacs / US$ 100 K",
+"RS. 5 CRORES / USD 1 MIO or its equivalent from the Banking System",
+"Rs. 50 crores",
+"Rs. 10 crores"
+],
+"answer": 1,
+"explain": "The unified CRA System assesses the credit risk of BORROWERS AS WELL AS FACILITIES — FACILITY RATING IS APPLICABLE FOR EXPOSURES BEYOND RS. 5 CRORES / USD 1 MIO OR ITS EQUIVALENT FROM THE BANKING SYSTEM — for working capital, term loan and non-fund based exposures to C&I, SME and AGL segments for TOTAL EXPOSURE OF RS. 50 LACS / US$ 100 K AND ABOVE.",
+"why": [
+"Rs. 50 lacs / US$ 100 K is the threshold for CRA borrower rating itself.",
+"Correct — facility rating beyond Rs. 5 crores / USD 1 Mio.",
+"Rs. 50 crores is the ECR threshold.",
+"Rs. 10 crores is the Dynamic Review threshold."
+],
+"trick": "Rs. 50 lacs rates the borrower; Rs. 5 crores rates the facility; Rs. 50 crores brings in the external agency.",
+"takeaway": "CRA: borrower rating applies for TOTAL EXPOSURE OF Rs. 50 LACS / US$ 100 K AND ABOVE from the Banking System, with SCORING MODELS for products below that. FACILITY RATING applies for exposures BEYOND Rs. 5 CRORES / USD 1 MIO or equivalent from the Banking System, covering WORKING CAPITAL, TERM LOAN and NON-FUND BASED exposures to C&I, SME and AGL segments. For exposure of Rs. 50 LACS/US$ 100 K AND ABOVE AND UP TO Rs. 5 CRORES/USD 1 MIO, CRA SHALL NOT BE REQUIRED WHERE CUE RATING IS APPLICABLE.",
+"src": "pp. 18-46"
+}
 ]

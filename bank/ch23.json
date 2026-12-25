@@ -1,51 +1,2064 @@
 [
-{"id":"c23-q001","ch":23,"topic":"IRAC norms","subtopic":"NPA definition","level":1,"type":"direct","q":"A term loan becomes a Non-Performing Asset when interest and/or instalment of principal remains overdue for a period of more than how long?","options":["30 days","60 days","90 days","180 days"],"answer":2,"explain":"Under the Income Recognition and Asset Classification (IRAC) norms, a term loan is treated as an NPA when interest and/or instalment of principal remains overdue for more than 90 days.","why":["30 days overdue makes the account SMA-1 territory, not an NPA.","60 days overdue is SMA-2 territory for term loans, not an NPA.","Correct — more than 90 days overdue.","180 days was the older norm, replaced long ago by the 90-day standard."],"trick":"90 days is the master number. SMA-0/1/2 are the 30-60-90 warning lights before it.","takeaway":"Term loan NPA = interest/principal overdue MORE THAN 90 DAYS.","src":"pp. 357–358","retest":{"q":"An account is overdue for exactly 90 days. Is it an NPA?","options":["Yes","No — it must be MORE than 90 days","Only if it is a cash credit","Only after Board approval"],"answer":1,"explain":"The norm is 'more than 90 days'. At exactly 90 days the account is SMA-2; it turns NPA on crossing 90."}},
-
-{"id":"c23-q002","ch":23,"topic":"SMA classification","subtopic":"SMA sub-categories","level":2,"type":"match","q":"Match the SMA sub-category for term loans with the corresponding period of overdue.","stem":"A. SMA-0    1. Overdue 31 to 60 days\nB. SMA-1    2. Overdue 61 to 90 days\nC. SMA-2    3. Overdue 1 to 30 days","options":["A-3, B-1, C-2","A-1, B-2, C-3","A-2, B-1, C-3","A-3, B-2, C-1"],"answer":0,"explain":"For term loans: SMA-0 is principal or interest overdue between 1 and 30 days; SMA-1 is 31 to 60 days; SMA-2 is 61 to 90 days. Beyond 90 days the account becomes an NPA.","why":["Correct — SMA-0 is 1–30, SMA-1 is 31–60, SMA-2 is 61–90 days.","The sequence is reversed.","SMA-0 is the earliest bucket, 1–30 days.","SMA-1 is 31–60, not 61–90."],"trick":"Zero-One-Two maps to 30-60-90. Count in thirties.","takeaway":"SMA-0: 1–30 days · SMA-1: 31–60 days · SMA-2: 61–90 days · NPA: beyond 90.","src":"p. 361"},
-
-{"id":"c23-q003","ch":23,"topic":"IRAC norms","subtopic":"Out of order","level":3,"type":"conceptual","q":"A cash credit or overdraft account is treated as 'out of order' if which condition applies?","options":["The outstanding balance exceeds the sanctioned limit or drawing power continuously for 90 days","The account shows a debit balance at any time","Interest is not serviced within 30 days","The borrower has not submitted stock statements"],"answer":0,"explain":"A CC/OD account is 'out of order' if the outstanding balance remains continuously in excess of the sanctioned limit or drawing power for 90 days, or where credits are insufficient to cover the interest debited during the period, or there are no credits continuously for 90 days.","why":["Correct — continuous excess over limit or drawing power for 90 days is the core test.","A debit balance is the normal state of a CC/OD account.","The interest test is also measured over the 90-day period, not 30 days.","Non-submission of stock statements affects drawing power but is not itself the 'out of order' test."],"trick":"Ninety days again — excess over limit, or no credits, or credits that cannot even cover the interest.","takeaway":"CC/OD 'out of order': continuous excess over limit/DP for 90 days, OR no credits for 90 days, OR credits insufficient to cover interest debited.","src":"p. 358"},
-
-{"id":"c23-q004","ch":23,"topic":"Asset classification","subtopic":"Sub-standard and doubtful","level":2,"type":"numerical","q":"For how long does an NPA remain classified as a sub-standard asset before it is classified as doubtful?","options":["6 months","12 months","18 months","24 months"],"answer":1,"explain":"An asset remains sub-standard for a period of 12 months from the date it became an NPA. Thereafter it is classified as doubtful. A loss asset is one where loss has been identified but the amount has not been written off.","why":["6 months is not the stated period.","Correct — 12 months as sub-standard, then doubtful.","18 months is not the stated period.","24 months is not the stated period."],"trick":"One year sub-standard, then doubt sets in.","takeaway":"Sub-standard for 12 MONTHS from the date of becoming NPA → then DOUBTFUL.","src":"pp. 358–359"},
-
-{"id":"c23-q005","ch":23,"topic":"SARFAESI","subtopic":"Notice periods","level":3,"type":"numerical","q":"Under the SARFAESI Act, what notice period must be given under Section 13(2), and what further notice is required under Section 13(4) before taking possession?","options":["30 days, then 15 days","60 days, then 30 days","90 days, then 30 days","60 days, then 15 days"],"answer":1,"explain":"SARFAESI requires a 60-day demand notice under Section 13(2), followed by a 30-day sale notice. By contrast, the Loan Agreement route for vehicle seizure uses 7 days plus 7 days.","why":["These are not the SARFAESI periods.","Correct — 60 days under 13(2), then 30 days.","The demand notice is 60 days, not 90.","The second notice is 30 days, not 15."],"trick":"SARFAESI 60 + 30; Loan Agreement 7 + 7. The statute is slower but stronger.","takeaway":"SARFAESI: 60-day notice under Sec 13(2) + 30-day sale notice. Loan Agreement route: 7 + 7 days.","src":"pp. 372–373"},
-
-{"id":"c23-q006","ch":23,"topic":"SARFAESI","subtopic":"Applicability","level":4,"type":"exception","q":"SARFAESI action can be initiated only where the secured debt is classified as an NPA and the outstanding exceeds what amount?","options":["₹1 lakh","₹10 lakh","₹20 lakh","₹1 crore"],"answer":0,"explain":"SARFAESI applies where the borrower's secured debt is classified as an NPA and the amount due is ₹1 lakh or more; the Act does not apply where the amount due is less than 20% of the principal and interest.","why":["Correct — the threshold is ₹1 lakh.","₹10 lakh is not the SARFAESI threshold.","₹20 lakh is not the SARFAESI threshold.","₹1 crore is not the SARFAESI threshold."],"trick":"One lakh in, and at least 20% of the dues still outstanding.","takeaway":"SARFAESI: NPA + dues ₹1 lakh or more; not applicable if dues are below 20% of principal and interest.","src":"pp. 367–368"},
-
-{"id":"c23-q007","ch":23,"topic":"DRT","subtopic":"Jurisdiction","level":2,"type":"numerical","q":"What is the minimum amount of debt for which a bank may approach a Debts Recovery Tribunal (DRT)?","options":["₹1 lakh","₹10 lakh","₹20 lakh","₹50 lakh"],"answer":2,"explain":"A DRT has jurisdiction where the debt due to a bank or financial institution is ₹20 lakh or more. Below that, the bank must go to the ordinary civil court.","why":["₹1 lakh is the SARFAESI threshold, not the DRT threshold.","₹10 lakh is not the DRT threshold.","Correct — ₹20 lakh and above goes to DRT.","₹50 lakh is not the DRT threshold."],"trick":"SARFAESI starts at 1 lakh; DRT starts at 20 lakh. Below 20 lakh it is the civil court.","takeaway":"DRT jurisdiction: debt of ₹20 LAKH or more. Below that — civil court.","src":"p. 368"},
-
-{"id":"c23-q008","ch":23,"topic":"Wilful defaulter","subtopic":"Definition","level":3,"type":"conceptual","q":"Which of the following does NOT by itself make a borrower a wilful defaulter?","options":["Default despite having the capacity to honour the obligation","Diversion of the funds borrowed for other purposes","Siphoning off of funds","A genuine business failure caused by a market downturn"],"answer":3,"explain":"Wilful default requires an element of deliberateness — default despite capacity to pay, diversion of funds, siphoning off funds, or disposal of securities given for the credit facility without the bank's knowledge. A genuine business failure, without any of these elements, is not wilful default.","why":["This is the first limb of the definition.","This is the second limb of the definition.","This is the third limb of the definition.","Correct — genuine business failure lacks the deliberate element and is not wilful default."],"trick":"Wilful default is about WILL, not misfortune. Capacity, diversion, siphoning, disposal of security.","takeaway":"Wilful default = deliberate non-payment, diversion, siphoning, or unauthorised disposal of securities — not genuine business failure.","src":"pp. 369–370"},
-
-{"id":"c23-q009","ch":23,"topic":"Lok Adalat","subtopic":"Features","level":2,"type":"direct","q":"Which of the following is a defining feature of a settlement reached through a Lok Adalat?","options":["It can be appealed to the DRT within 30 days","The award is final and binding, and no appeal lies against it","It applies only to secured loans","It requires prior RBI approval"],"answer":1,"explain":"An award passed by a Lok Adalat is final and binding on the parties, and no appeal lies against it. Lok Adalats offer a quick, low-cost forum for compromise settlement of smaller accounts.","why":["No appeal lies against a Lok Adalat award.","Correct — the award is final and binding, with no appeal.","Lok Adalats are not restricted to secured loans.","No RBI approval is required for a Lok Adalat settlement."],"trick":"Lok Adalat = the people's court. Consent-based, final, no appeal.","takeaway":"Lok Adalat award: FINAL and BINDING, no appeal.","src":"p. 369"},
-
-{"id":"c23-q010","ch":23,"topic":"AUCA","subtopic":"Advance Under Collection Account","level":3,"type":"conceptual","q":"What happens to a loan account that is transferred to AUCA (Advance Under Collection Account)?","options":["It is written off from the books but recovery efforts continue","It is permanently closed and the borrower is discharged","It is upgraded to standard","It is transferred to a different branch"],"answer":0,"explain":"Transfer to AUCA is a technical or prudential write-off from the books. The bank's right to recover is NOT extinguished — recovery efforts continue, and the borrower remains liable for the full dues.","why":["Correct — written off from the books, but the debt and recovery rights survive.","Write-off does not discharge the borrower.","AUCA is the opposite of an upgrade.","It is an accounting transfer, not a branch transfer."],"trick":"Written off the books, not off the hook.","takeaway":"AUCA = technical write-off. Borrower remains fully liable and recovery continues.","src":"p. 370"},
-
-{"id":"c23-q011","ch":23,"topic":"IBC","subtopic":"Timelines","level":4,"type":"numerical","q":"Under the Insolvency and Bankruptcy Code, what is the normal period for completing the Corporate Insolvency Resolution Process, and the maximum period including extension?","options":["180 days, extendable to 270 days; outer limit 330 days","90 days, extendable to 180 days","270 days, extendable to 330 days","180 days, with no extension permitted"],"answer":0,"explain":"The CIRP must normally be completed within 180 days, extendable by up to 90 days to 270 days, with an overall outer limit of 330 days including any time spent in legal proceedings.","why":["Correct — 180 + 90 = 270, with an outer limit of 330 days.","These are not the CIRP periods.","270 days is the extended period, not the starting period.","An extension of up to 90 days is permitted."],"trick":"180 + 90 = 270, hard stop at 330.","takeaway":"CIRP: 180 days normal · +90 days extension = 270 · outer limit 330 days.","src":"p. 371"},
-
-{"id":"c23-q012","ch":23,"topic":"Vehicle seizure","subtopic":"Notice comparison","level":5,"type":"difference","q":"Compare the notice periods for vehicle seizure under the Loan Agreement route and under SARFAESI.","options":["Loan Agreement 7 + 7 days; SARFAESI 60 + 30 days","Loan Agreement 15 + 15 days; SARFAESI 60 + 30 days","Loan Agreement 7 + 7 days; SARFAESI 30 + 15 days","Both require 60 + 30 days"],"answer":0,"explain":"The seizure comparison chart gives, under the Loan Agreement route, a 7-day notice followed by a further 7-day notice; under SARFAESI, a 60-day notice under Section 13(2) followed by a 30-day sale notice.","why":["Correct — 7 + 7 under the agreement, 60 + 30 under the statute.","The Loan Agreement route is 7 + 7 days.","SARFAESI is 60 + 30 days.","The two routes have materially different periods."],"trick":"Contract is quick (7+7); statute is slow but gives title (60+30).","takeaway":"Vehicle seizure notice: Loan Agreement 7 + 7 days · SARFAESI 60 + 30 days.","src":"pp. 372–373"},
-
-{"id":"c23-q013","ch":23,"topic":"Provisioning","subtopic":"Standard assets","level":3,"type":"numerical","q":"What is the general provisioning requirement on standard assets in most categories?","options":["0.25%","0.40%","1.00%","2.00%"],"answer":1,"explain":"The general provision on standard assets is 0.40% for most categories, with lower rates for certain priority-sector segments and higher rates for identified stressed sectors such as commercial real estate.","why":["0.25% applies to certain specified priority-sector categories.","Correct — 0.40% is the general standard-asset provision.","1.00% applies to commercial real estate in the stressed-sector schedule.","2.00% is not the general standard-asset rate."],"trick":"Standard assets still cost something — 0.40% as the general rule.","takeaway":"Standard asset general provision: 0.40%. Lower for some PSL, higher for stressed sectors like CRE.","src":"p. 361"},
-
-{"id":"c23-q014","ch":23,"topic":"Compromise settlement","subtopic":"Principles","level":4,"type":"application","q":"In arriving at a compromise settlement amount, what is the primary benchmark the bank should compare the offer against?","options":["The original sanctioned limit","The realisable value of the security plus the net worth of the borrower and guarantors","The total interest accrued since the account became NPA","The book outstanding only"],"answer":1,"explain":"A compromise settlement is evaluated against the realistic recovery prospect — principally the realisable value of the available security plus the net worth and paying capacity of the borrower and guarantors, discounted for the time and cost of legal recovery.","why":["The original sanctioned limit is historical and not a recovery benchmark.","Correct — realisable security value plus borrower/guarantor net worth drives the decision.","Accrued interest is part of the dues, not the benchmark for what can realistically be recovered.","Book outstanding is what is owed, not what is recoverable."],"trick":"Ask what you would actually get if you fought — then see if the offer beats it, sooner.","takeaway":"Compromise benchmark: realisable security value + net worth of borrower and guarantors, net of time and legal cost.","src":"p. 371"},
-
-{"id":"c23-q015","ch":23,"topic":"SARG","subtopic":"Migration of accounts","level":4,"type":"numerical","q":"Under the SARG migration framework, what is the target timeline and the outer limit for migration of eligible REHBU accounts?","options":["30-day target, 60-day outer limit","90-day target, 120-day outer limit","3-month earliest, 180-day latest","60-day target, 90-day outer limit"],"answer":1,"explain":"For REHBU the source gives a 90-day target with a 120-day outer limit. The SME migration timeline is stated differently — 3 months at the earliest and 180 days at the latest. The two timelines appear on facing pages and genuinely differ.","why":["These are not the stated REHBU periods.","Correct — 90-day target, 120-day outer limit for REHBU.","This is the SME migration timeline, not REHBU.","These are not the stated periods."],"trick":"REHBU 90/120; SME 3 months/180 days. The source really does state them differently.","takeaway":"REHBU migration: 90-day target, 120-day outer limit. SME: 3 months earliest, 180 days latest.","src":"pp. 382–383"},
-
-{"id":"c23-q016","ch":23,"topic":"DCCO","subtopic":"Project loans","level":5,"type":"conceptual","q":"In project finance, what does DCCO stand for, and why does it matter for asset classification?","options":["Date of Commencement of Commercial Operations — deferment beyond permitted limits triggers downgrade to sub-standard","Date of Credit Committee Order — it fixes the sanction date","Debt Coverage and Cash Outflow — it measures repayment capacity","Date of Closure of Current Operations — it marks account closure"],"answer":0,"explain":"DCCO is the Date of Commencement of Commercial Operations. A project loan may retain standard classification if the DCCO is deferred within permitted limits; deferment beyond those limits requires the account to be downgraded to sub-standard even if repayments are current.","why":["Correct — DCCO deferment beyond permitted limits forces a downgrade.","There is no such term in the IRAC framework.","This is not what DCCO means.","This is not what DCCO means."],"trick":"The project must start earning by its DCCO. Slip too far and the asset is downgraded even if nothing is overdue.","takeaway":"DCCO = Date of Commencement of Commercial Operations. Deferment beyond permitted limits → downgrade to sub-standard.","src":"p. 377"},
-
-{"id":"c23-q017","ch":23,"topic":"Prudential Framework","subtopic":"Review period","level":4,"type":"numerical","q":"Under the RBI Prudential Framework for Resolution of Stressed Assets, lenders must undertake a prima facie review within what period of a default, and implement a resolution plan within what further period?","options":["7 days review; 90 days implementation","30 days review; 180 days implementation","30 days review; 90 days implementation","15 days review; 180 days implementation"],"answer":1,"explain":"The Prudential Framework requires lenders to undertake a prima facie review of the borrower account within 30 days of default (the review period), and to implement a resolution plan within 180 days from the end of the review period, failing which additional provisioning applies.","why":["The review period is 30 days, not 7.","Correct — 30-day review, then 180 days to implement.","The implementation window is 180 days, not 90.","The review period is 30 days, not 15."],"trick":"30 to look, 180 to fix — or pay more provision.","takeaway":"Prudential Framework: 30-day review period from default, 180 days to implement the resolution plan.","src":"p. 378"},
-
-{"id":"c23-q018","ch":23,"topic":"IRAC norms","subtopic":"Agricultural advances","level":3,"type":"exception","q":"For a short-duration crop loan, when does the account become an NPA?","options":["When instalment is overdue for 90 days","When principal or interest remains overdue for two crop seasons","When principal or interest remains overdue for one crop season","When overdue for 12 months"],"answer":1,"explain":"Agricultural advances follow crop cycles, not the 90-day rule. A short-duration crop loan becomes an NPA if principal or interest remains overdue for two crop seasons; a long-duration crop loan becomes an NPA if overdue for one crop season.","why":["The 90-day rule does not apply to crop loans.","Correct — short-duration crops: two crop seasons.","One crop season is the rule for LONG-duration crops.","12 months is not the agricultural test."],"trick":"Short crop, two seasons. Long crop, one season. The shorter the crop, the more seasons of grace.","takeaway":"Short-duration crop loan: NPA after TWO crop seasons. Long-duration: after ONE crop season.","src":"p. 360","retest":{"q":"When does a LONG-duration crop loan become an NPA?","options":["After one crop season overdue","After two crop seasons overdue","After 90 days overdue","After 12 months overdue"],"answer":0,"explain":"A long-duration crop loan becomes an NPA if principal or interest remains overdue for one crop season."}},
-
-{"id":"c23-q019","ch":23,"topic":"Upgradation","subtopic":"NPA to standard","level":4,"type":"application","q":"A borrower whose account is classified NPA pays the entire overdue interest and instalments. What is the correct classification treatment?","options":["The account remains NPA for a further 12 months","The account may be upgraded to standard once ALL arrears of interest and principal are paid","The account becomes sub-standard only","The account can be upgraded only with RBI approval"],"answer":1,"explain":"An NPA may be upgraded to standard when the entire arrears of interest and principal are paid by the borrower. Partial payment does not justify upgradation — the whole overdue amount must be cleared.","why":["No further cooling period applies once all arrears are cleared.","Correct — full payment of all arrears of interest and principal permits upgradation.","Clearing all arrears restores standard status, not sub-standard.","No RBI approval is needed for upgradation under IRAC norms."],"trick":"All the arrears, not some of them. Part payment keeps the NPA tag.","takeaway":"Upgrade NPA → standard only on payment of the ENTIRE arrears of interest AND principal.","src":"p. 359"},
-
-{"id":"c23-q020","ch":23,"topic":"Stress triggers","subtopic":"Early warning signals","level":2,"type":"statement","q":"Which of the following are recognised early-warning signals of stress in a borrowal account?","stem":"1. Delay in submission of stock statements and financial statements.\n2. Frequent devolvement of letters of credit and invocation of guarantees.\n3. Return of cheques for want of funds.\n4. Decline in the borrower's capacity utilisation.","options":["1 and 3 only","2 and 4 only","1, 2 and 3 only","1, 2, 3 and 4"],"answer":3,"explain":"All four are recognised stress triggers. The unit lists thirteen such signals, which together form the early-warning framework that should prompt action well before the 90-day NPA threshold is crossed.","why":["Statements 2 and 4 are also recognised signals.","Statements 1 and 3 are also recognised signals.","Statement 4 is also a recognised signal.","Correct — all four are stress triggers."],"trick":"Paper stops coming, instruments bounce, LCs devolve, plant runs slower — stress shows up long before the 90th day.","takeaway":"Early-warning signals exist precisely so that action starts before the account turns NPA.","src":"p. 360"},
-
-{"id":"c23-q021","ch":23,"topic":"Reporting","subtopic":"CRILC","level":3,"type":"numerical","q":"SMA status of accounts with aggregate exposure of ₹5 crore and above must be reported to CRILC at what frequency?","options":["Daily","Weekly","Monthly","Quarterly"],"answer":2,"explain":"Lenders report credit information on borrowers with aggregate exposure of ₹5 crore and above to the Central Repository of Information on Large Credits (CRILC) on a monthly basis, with a weekly SMA-status report for defaulting borrowers.","why":["Daily reporting is not the stated frequency for the main CRILC return.","Weekly reporting applies to the SMA status of defaulting borrowers, not the main return.","Correct — the main CRILC return is monthly for exposures of ₹5 crore and above.","Quarterly is not the stated frequency."],"trick":"₹5 crore is the CRILC gate. Monthly return, weekly for defaulters.","takeaway":"CRILC: aggregate exposure ₹5 crore and above, reported MONTHLY.","src":"p. 363"},
-
-{"id":"c23-q022","ch":23,"topic":"Provisioning","subtopic":"Doubtful assets","level":4,"type":"numerical","q":"What provision is required on the SECURED portion of a doubtful asset where the account has remained doubtful for up to one year?","options":["15%","25%","40%","100%"],"answer":1,"explain":"For doubtful assets the provision on the secured portion is graded by the period for which the asset has been doubtful: 25% up to one year, 40% for one to three years, and 100% beyond three years. The unsecured portion attracts 100% provision throughout.","why":["15% is the provision on a sub-standard secured asset.","Correct — 25% on the secured portion for doubtful up to one year.","40% applies where the asset has been doubtful for one to three years.","100% applies beyond three years, and to the unsecured portion at all times."],"trick":"Doubtful secured: 25 → 40 → 100 as the years pass. Unsecured is always 100.","takeaway":"Doubtful secured provision: 25% (≤1 yr) · 40% (1–3 yrs) · 100% (>3 yrs). Unsecured: 100% always.","src":"p. 362"},
-
-{"id":"c23-q023","ch":23,"topic":"Provisioning","subtopic":"Sub-standard assets","level":3,"type":"numerical","q":"What is the provisioning requirement on a secured sub-standard asset, and on an unsecured exposure that is sub-standard?","options":["15% secured; 25% unsecured","15% secured; 100% unsecured","25% secured; 40% unsecured","10% secured; 20% unsecured"],"answer":0,"explain":"A sub-standard asset attracts a 15% provision on the secured portion. Unsecured exposures classified as sub-standard attract a higher provision of 25%.","why":["Correct — 15% secured, 25% for unsecured sub-standard exposures.","100% applies to the unsecured portion of a DOUBTFUL asset, not a sub-standard one.","25% and 40% are doubtful-asset rates.","Neither figure is correct."],"trick":"Sub-standard: 15 secured, 25 unsecured. Doubtful is where the big numbers start.","takeaway":"Sub-standard: 15% secured · 25% unsecured.","src":"p. 362"},
-
-{"id":"c23-q024","ch":23,"topic":"DRAT","subtopic":"Appeal","level":5,"type":"numerical","q":"An appeal against a DRT order lies to the DRAT within what period, and what deposit is normally required?","options":["30 days, with deposit of 50% of the debt determined","45 days, with deposit of 75% of the debt determined","30 days, with deposit of 75% of the debt determined","60 days, with no deposit"],"answer":2,"explain":"An appeal to the Debts Recovery Appellate Tribunal must be filed within 30 days, and the borrower must deposit 75% of the amount of debt determined by the DRT, though the DRAT has power to waive or reduce that deposit.","why":["The deposit is 75%, not 50%.","The limitation period stated is 30 days.","Correct — 30 days to appeal, 75% deposit, waivable by the DRAT.","A deposit is required, and the period is 30 days."],"trick":"Thirty days to appeal, three-quarters to deposit — unless the DRAT relents.","takeaway":"DRAT appeal: within 30 DAYS, deposit 75% of the determined debt (DRAT may waive or reduce).","src":"pp. 368–369"},
-
-{"id":"c23-q025","ch":23,"topic":"Asset classification","subtopic":"Borrower-wise classification","level":4,"type":"conceptual","q":"A borrower has three facilities with the bank. One is overdue beyond 90 days; the other two are fully regular. How should the accounts be classified?","options":["Only the overdue facility becomes NPA","All three facilities become NPA, as classification is borrower-wise","The two regular accounts become SMA-2","Classification depends on the security held"],"answer":1,"explain":"Asset classification is borrower-wise, not facility-wise. If any one facility of a borrower becomes NPA, all facilities of that borrower are classified as NPA. The limited exception relates to certain specified cases such as some agricultural advances.","why":["Facility-wise classification is precisely what the norms do NOT permit.","Correct — classification is borrower-wise, so all facilities go NPA.","They do not become SMA-2; they become NPA along with the stressed facility.","Security affects provisioning, not the borrower-wise classification principle."],"trick":"One bad facility infects the borrower, not just the account.","takeaway":"Classification is BORROWER-WISE: one facility NPA → all facilities of that borrower are NPA.","src":"p. 359","retest":{"q":"Asset classification under IRAC norms is done on what basis?","options":["Facility-wise","Borrower-wise","Branch-wise","Security-wise"],"answer":1,"explain":"Classification is borrower-wise — if one facility is NPA, all facilities of that borrower are classified NPA."}}
+{
+"id": "c23-q001",
+"ch": 23,
+"topic": "IRAC norms",
+"subtopic": "NPA definition",
+"level": 1,
+"type": "direct",
+"q": "A term loan becomes a Non-Performing Asset when interest and/or instalment of principal remains overdue for a period of more than how long?",
+"options": [
+"30 days",
+"60 days",
+"90 days",
+"180 days"
+],
+"answer": 2,
+"explain": "Under the Income Recognition and Asset Classification (IRAC) norms, a term loan is treated as an NPA when interest and/or instalment of principal remains overdue for more than 90 days.",
+"why": [
+"30 days overdue makes the account SMA-1 territory, not an NPA.",
+"60 days overdue is SMA-2 territory for term loans, not an NPA.",
+"Correct — more than 90 days overdue.",
+"180 days was the older norm, replaced long ago by the 90-day standard."
+],
+"trick": "90 days is the master number. SMA-0/1/2 are the 30-60-90 warning lights before it.",
+"takeaway": "Term loan NPA = interest/principal overdue MORE THAN 90 DAYS.",
+"src": "pp. 357–358",
+"retest": {
+"q": "An account is overdue for exactly 90 days. Is it an NPA?",
+"options": [
+"Yes",
+"No — it must be MORE than 90 days",
+"Only if it is a cash credit",
+"Only after Board approval"
+],
+"answer": 1,
+"explain": "The norm is 'more than 90 days'. At exactly 90 days the account is SMA-2; it turns NPA on crossing 90."
+}
+},
+{
+"id": "c23-q002",
+"ch": 23,
+"topic": "SMA classification",
+"subtopic": "SMA sub-categories",
+"level": 2,
+"type": "match",
+"q": "Match the SMA sub-category for term loans with the corresponding period of overdue.",
+"stem": "A. SMA-0    1. Overdue 31 to 60 days\nB. SMA-1    2. Overdue 61 to 90 days\nC. SMA-2    3. Overdue 1 to 30 days",
+"options": [
+"A-3, B-1, C-2",
+"A-1, B-2, C-3",
+"A-2, B-1, C-3",
+"A-3, B-2, C-1"
+],
+"answer": 0,
+"explain": "For term loans: SMA-0 is principal or interest overdue between 1 and 30 days; SMA-1 is 31 to 60 days; SMA-2 is 61 to 90 days. Beyond 90 days the account becomes an NPA.",
+"why": [
+"Correct — SMA-0 is 1–30, SMA-1 is 31–60, SMA-2 is 61–90 days.",
+"The sequence is reversed.",
+"SMA-0 is the earliest bucket, 1–30 days.",
+"SMA-1 is 31–60, not 61–90."
+],
+"trick": "Zero-One-Two maps to 30-60-90. Count in thirties.",
+"takeaway": "SMA-0: 1–30 days · SMA-1: 31–60 days · SMA-2: 61–90 days · NPA: beyond 90.",
+"src": "p. 361"
+},
+{
+"id": "c23-q003",
+"ch": 23,
+"topic": "IRAC norms",
+"subtopic": "Out of order",
+"level": 3,
+"type": "conceptual",
+"q": "A cash credit or overdraft account is treated as 'out of order' if which condition applies?",
+"options": [
+"The outstanding balance exceeds the sanctioned limit or drawing power continuously for 90 days",
+"The account shows a debit balance at any time",
+"Interest is not serviced within 30 days",
+"The borrower has not submitted stock statements"
+],
+"answer": 0,
+"explain": "A CC/OD account is 'out of order' if the outstanding balance remains continuously in excess of the sanctioned limit or drawing power for 90 days, or where credits are insufficient to cover the interest debited during the period, or there are no credits continuously for 90 days.",
+"why": [
+"Correct — continuous excess over limit or drawing power for 90 days is the core test.",
+"A debit balance is the normal state of a CC/OD account.",
+"The interest test is also measured over the 90-day period, not 30 days.",
+"Non-submission of stock statements affects drawing power but is not itself the 'out of order' test."
+],
+"trick": "Ninety days again — excess over limit, or no credits, or credits that cannot even cover the interest.",
+"takeaway": "CC/OD 'out of order': continuous excess over limit/DP for 90 days, OR no credits for 90 days, OR credits insufficient to cover interest debited.",
+"src": "p. 358"
+},
+{
+"id": "c23-q004",
+"ch": 23,
+"topic": "Asset classification",
+"subtopic": "Sub-standard and doubtful",
+"level": 2,
+"type": "numerical",
+"q": "For how long does an NPA remain classified as a sub-standard asset before it is classified as doubtful?",
+"options": [
+"6 months",
+"12 months",
+"18 months",
+"24 months"
+],
+"answer": 1,
+"explain": "An asset remains sub-standard for a period of 12 months from the date it became an NPA. Thereafter it is classified as doubtful. A loss asset is one where loss has been identified but the amount has not been written off.",
+"why": [
+"6 months is not the stated period.",
+"Correct — 12 months as sub-standard, then doubtful.",
+"18 months is not the stated period.",
+"24 months is not the stated period."
+],
+"trick": "One year sub-standard, then doubt sets in.",
+"takeaway": "Sub-standard for 12 MONTHS from the date of becoming NPA → then DOUBTFUL.",
+"src": "pp. 358–359"
+},
+{
+"id": "c23-q005",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Notice periods",
+"level": 3,
+"type": "numerical",
+"q": "Under the SARFAESI Act, what notice period must be given under Section 13(2), and what further notice is required under Section 13(4) before taking possession?",
+"options": [
+"30 days, then 15 days",
+"60 days, then 30 days",
+"90 days, then 30 days",
+"60 days, then 15 days"
+],
+"answer": 1,
+"explain": "SARFAESI requires a 60-day demand notice under Section 13(2), followed by a 30-day sale notice. By contrast, the Loan Agreement route for vehicle seizure uses 7 days plus 7 days.",
+"why": [
+"These are not the SARFAESI periods.",
+"Correct — 60 days under 13(2), then 30 days.",
+"The demand notice is 60 days, not 90.",
+"The second notice is 30 days, not 15."
+],
+"trick": "SARFAESI 60 + 30; Loan Agreement 7 + 7. The statute is slower but stronger.",
+"takeaway": "SARFAESI: 60-day notice under Sec 13(2) + 30-day sale notice. Loan Agreement route: 7 + 7 days.",
+"src": "pp. 372–373"
+},
+{
+"id": "c23-q006",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Applicability",
+"level": 4,
+"type": "exception",
+"q": "SARFAESI action can be initiated only where the secured debt is classified as an NPA and the outstanding exceeds what amount?",
+"options": [
+"₹1 lakh",
+"₹10 lakh",
+"₹20 lakh",
+"₹1 crore"
+],
+"answer": 0,
+"explain": "SARFAESI applies where the borrower's secured debt is classified as an NPA and the amount due is ₹1 lakh or more; the Act does not apply where the amount due is less than 20% of the principal and interest.",
+"why": [
+"Correct — the threshold is ₹1 lakh.",
+"₹10 lakh is not the SARFAESI threshold.",
+"₹20 lakh is not the SARFAESI threshold.",
+"₹1 crore is not the SARFAESI threshold."
+],
+"trick": "One lakh in, and at least 20% of the dues still outstanding.",
+"takeaway": "SARFAESI: NPA + dues ₹1 lakh or more; not applicable if dues are below 20% of principal and interest.",
+"src": "pp. 367–368"
+},
+{
+"id": "c23-q007",
+"ch": 23,
+"topic": "DRT",
+"subtopic": "Jurisdiction",
+"level": 2,
+"type": "numerical",
+"q": "What is the minimum amount of debt for which a bank may approach a Debts Recovery Tribunal (DRT)?",
+"options": [
+"₹1 lakh",
+"₹10 lakh",
+"₹20 lakh",
+"₹50 lakh"
+],
+"answer": 2,
+"explain": "A DRT has jurisdiction where the debt due to a bank or financial institution is ₹20 lakh or more. Below that, the bank must go to the ordinary civil court.",
+"why": [
+"₹1 lakh is the SARFAESI threshold, not the DRT threshold.",
+"₹10 lakh is not the DRT threshold.",
+"Correct — ₹20 lakh and above goes to DRT.",
+"₹50 lakh is not the DRT threshold."
+],
+"trick": "SARFAESI starts at 1 lakh; DRT starts at 20 lakh. Below 20 lakh it is the civil court.",
+"takeaway": "DRT jurisdiction: debt of ₹20 LAKH or more. Below that — civil court.",
+"src": "p. 368"
+},
+{
+"id": "c23-q008",
+"ch": 23,
+"topic": "Wilful defaulter",
+"subtopic": "Definition",
+"level": 3,
+"type": "conceptual",
+"q": "Which of the following does NOT by itself make a borrower a wilful defaulter?",
+"options": [
+"Default despite having the capacity to honour the obligation",
+"Diversion of the funds borrowed for other purposes",
+"Siphoning off of funds",
+"A genuine business failure caused by a market downturn"
+],
+"answer": 3,
+"explain": "Wilful default requires an element of deliberateness — default despite capacity to pay, diversion of funds, siphoning off funds, or disposal of securities given for the credit facility without the bank's knowledge. A genuine business failure, without any of these elements, is not wilful default.",
+"why": [
+"This is the first limb of the definition.",
+"This is the second limb of the definition.",
+"This is the third limb of the definition.",
+"Correct — genuine business failure lacks the deliberate element and is not wilful default."
+],
+"trick": "Wilful default is about WILL, not misfortune. Capacity, diversion, siphoning, disposal of security.",
+"takeaway": "Wilful default = deliberate non-payment, diversion, siphoning, or unauthorised disposal of securities — not genuine business failure.",
+"src": "pp. 369–370"
+},
+{
+"id": "c23-q009",
+"ch": 23,
+"topic": "Lok Adalat",
+"subtopic": "Features",
+"level": 2,
+"type": "direct",
+"q": "Which of the following is a defining feature of a settlement reached through a Lok Adalat?",
+"options": [
+"It can be appealed to the DRT within 30 days",
+"The award is final and binding, and no appeal lies against it",
+"It applies only to secured loans",
+"It requires prior RBI approval"
+],
+"answer": 1,
+"explain": "An award passed by a Lok Adalat is final and binding on the parties, and no appeal lies against it. Lok Adalats offer a quick, low-cost forum for compromise settlement of smaller accounts.",
+"why": [
+"No appeal lies against a Lok Adalat award.",
+"Correct — the award is final and binding, with no appeal.",
+"Lok Adalats are not restricted to secured loans.",
+"No RBI approval is required for a Lok Adalat settlement."
+],
+"trick": "Lok Adalat = the people's court. Consent-based, final, no appeal.",
+"takeaway": "Lok Adalat award: FINAL and BINDING, no appeal.",
+"src": "p. 369"
+},
+{
+"id": "c23-q010",
+"ch": 23,
+"topic": "AUCA",
+"subtopic": "Advance Under Collection Account",
+"level": 3,
+"type": "conceptual",
+"q": "What happens to a loan account that is transferred to AUCA (Advance Under Collection Account)?",
+"options": [
+"It is written off from the books but recovery efforts continue",
+"It is permanently closed and the borrower is discharged",
+"It is upgraded to standard",
+"It is transferred to a different branch"
+],
+"answer": 0,
+"explain": "Transfer to AUCA is a technical or prudential write-off from the books. The bank's right to recover is NOT extinguished — recovery efforts continue, and the borrower remains liable for the full dues.",
+"why": [
+"Correct — written off from the books, but the debt and recovery rights survive.",
+"Write-off does not discharge the borrower.",
+"AUCA is the opposite of an upgrade.",
+"It is an accounting transfer, not a branch transfer."
+],
+"trick": "Written off the books, not off the hook.",
+"takeaway": "AUCA = technical write-off. Borrower remains fully liable and recovery continues.",
+"src": "p. 370"
+},
+{
+"id": "c23-q011",
+"ch": 23,
+"topic": "IBC",
+"subtopic": "Timelines",
+"level": 4,
+"type": "numerical",
+"q": "Under the Insolvency and Bankruptcy Code, what is the normal period for completing the Corporate Insolvency Resolution Process, and the maximum period including extension?",
+"options": [
+"180 days, extendable to 270 days; outer limit 330 days",
+"90 days, extendable to 180 days",
+"270 days, extendable to 330 days",
+"180 days, with no extension permitted"
+],
+"answer": 0,
+"explain": "The CIRP must normally be completed within 180 days, extendable by up to 90 days to 270 days, with an overall outer limit of 330 days including any time spent in legal proceedings.",
+"why": [
+"Correct — 180 + 90 = 270, with an outer limit of 330 days.",
+"These are not the CIRP periods.",
+"270 days is the extended period, not the starting period.",
+"An extension of up to 90 days is permitted."
+],
+"trick": "180 + 90 = 270, hard stop at 330.",
+"takeaway": "CIRP: 180 days normal · +90 days extension = 270 · outer limit 330 days.",
+"src": "p. 371"
+},
+{
+"id": "c23-q012",
+"ch": 23,
+"topic": "Vehicle seizure",
+"subtopic": "Notice comparison",
+"level": 5,
+"type": "difference",
+"q": "Compare the notice periods for vehicle seizure under the Loan Agreement route and under SARFAESI.",
+"options": [
+"Loan Agreement 7 + 7 days; SARFAESI 60 + 30 days",
+"Loan Agreement 15 + 15 days; SARFAESI 60 + 30 days",
+"Loan Agreement 7 + 7 days; SARFAESI 30 + 15 days",
+"Both require 60 + 30 days"
+],
+"answer": 0,
+"explain": "The seizure comparison chart gives, under the Loan Agreement route, a 7-day notice followed by a further 7-day notice; under SARFAESI, a 60-day notice under Section 13(2) followed by a 30-day sale notice.",
+"why": [
+"Correct — 7 + 7 under the agreement, 60 + 30 under the statute.",
+"The Loan Agreement route is 7 + 7 days.",
+"SARFAESI is 60 + 30 days.",
+"The two routes have materially different periods."
+],
+"trick": "Contract is quick (7+7); statute is slow but gives title (60+30).",
+"takeaway": "Vehicle seizure notice: Loan Agreement 7 + 7 days · SARFAESI 60 + 30 days.",
+"src": "pp. 372–373"
+},
+{
+"id": "c23-q013",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Standard assets",
+"level": 3,
+"type": "numerical",
+"q": "What is the general provisioning requirement on standard assets in most categories?",
+"options": [
+"0.25%",
+"0.40%",
+"1.00%",
+"2.00%"
+],
+"answer": 1,
+"explain": "The general provision on standard assets is 0.40% for most categories, with lower rates for certain priority-sector segments and higher rates for identified stressed sectors such as commercial real estate.",
+"why": [
+"0.25% applies to certain specified priority-sector categories.",
+"Correct — 0.40% is the general standard-asset provision.",
+"1.00% applies to commercial real estate in the stressed-sector schedule.",
+"2.00% is not the general standard-asset rate."
+],
+"trick": "Standard assets still cost something — 0.40% as the general rule.",
+"takeaway": "Standard asset general provision: 0.40%. Lower for some PSL, higher for stressed sectors like CRE.",
+"src": "p. 361"
+},
+{
+"id": "c23-q014",
+"ch": 23,
+"topic": "Compromise settlement",
+"subtopic": "Principles",
+"level": 4,
+"type": "application",
+"q": "In arriving at a compromise settlement amount, what is the primary benchmark the bank should compare the offer against?",
+"options": [
+"The original sanctioned limit",
+"The realisable value of the security plus the net worth of the borrower and guarantors",
+"The total interest accrued since the account became NPA",
+"The book outstanding only"
+],
+"answer": 1,
+"explain": "A compromise settlement is evaluated against the realistic recovery prospect — principally the realisable value of the available security plus the net worth and paying capacity of the borrower and guarantors, discounted for the time and cost of legal recovery.",
+"why": [
+"The original sanctioned limit is historical and not a recovery benchmark.",
+"Correct — realisable security value plus borrower/guarantor net worth drives the decision.",
+"Accrued interest is part of the dues, not the benchmark for what can realistically be recovered.",
+"Book outstanding is what is owed, not what is recoverable."
+],
+"trick": "Ask what you would actually get if you fought — then see if the offer beats it, sooner.",
+"takeaway": "Compromise benchmark: realisable security value + net worth of borrower and guarantors, net of time and legal cost.",
+"src": "p. 371"
+},
+{
+"id": "c23-q015",
+"ch": 23,
+"topic": "SARG",
+"subtopic": "Migration of accounts",
+"level": 4,
+"type": "numerical",
+"q": "Under the SARG migration framework, what is the target timeline and the outer limit for migration of eligible REHBU accounts?",
+"options": [
+"30-day target, 60-day outer limit",
+"90-day target, 120-day outer limit",
+"3-month earliest, 180-day latest",
+"60-day target, 90-day outer limit"
+],
+"answer": 1,
+"explain": "For REHBU the source gives a 90-day target with a 120-day outer limit. The SME migration timeline is stated differently — 3 months at the earliest and 180 days at the latest. The two timelines appear on facing pages and genuinely differ.",
+"why": [
+"These are not the stated REHBU periods.",
+"Correct — 90-day target, 120-day outer limit for REHBU.",
+"This is the SME migration timeline, not REHBU.",
+"These are not the stated periods."
+],
+"trick": "REHBU 90/120; SME 3 months/180 days. The source really does state them differently.",
+"takeaway": "REHBU migration: 90-day target, 120-day outer limit. SME: 3 months earliest, 180 days latest.",
+"src": "pp. 382–383"
+},
+{
+"id": "c23-q016",
+"ch": 23,
+"topic": "DCCO",
+"subtopic": "Project loans",
+"level": 5,
+"type": "conceptual",
+"q": "In project finance, what does DCCO stand for, and why does it matter for asset classification?",
+"options": [
+"Date of Commencement of Commercial Operations — deferment beyond permitted limits triggers downgrade to sub-standard",
+"Date of Credit Committee Order — it fixes the sanction date",
+"Debt Coverage and Cash Outflow — it measures repayment capacity",
+"Date of Closure of Current Operations — it marks account closure"
+],
+"answer": 0,
+"explain": "DCCO is the Date of Commencement of Commercial Operations. A project loan may retain standard classification if the DCCO is deferred within permitted limits; deferment beyond those limits requires the account to be downgraded to sub-standard even if repayments are current.",
+"why": [
+"Correct — DCCO deferment beyond permitted limits forces a downgrade.",
+"There is no such term in the IRAC framework.",
+"This is not what DCCO means.",
+"This is not what DCCO means."
+],
+"trick": "The project must start earning by its DCCO. Slip too far and the asset is downgraded even if nothing is overdue.",
+"takeaway": "DCCO = Date of Commencement of Commercial Operations. Deferment beyond permitted limits → downgrade to sub-standard.",
+"src": "p. 377"
+},
+{
+"id": "c23-q017",
+"ch": 23,
+"topic": "Prudential Framework",
+"subtopic": "Review period",
+"level": 4,
+"type": "numerical",
+"q": "Under the RBI Prudential Framework for Resolution of Stressed Assets, lenders must undertake a prima facie review within what period of a default, and implement a resolution plan within what further period?",
+"options": [
+"7 days review; 90 days implementation",
+"30 days review; 180 days implementation",
+"30 days review; 90 days implementation",
+"15 days review; 180 days implementation"
+],
+"answer": 1,
+"explain": "The Prudential Framework requires lenders to undertake a prima facie review of the borrower account within 30 days of default (the review period), and to implement a resolution plan within 180 days from the end of the review period, failing which additional provisioning applies.",
+"why": [
+"The review period is 30 days, not 7.",
+"Correct — 30-day review, then 180 days to implement.",
+"The implementation window is 180 days, not 90.",
+"The review period is 30 days, not 15."
+],
+"trick": "30 to look, 180 to fix — or pay more provision.",
+"takeaway": "Prudential Framework: 30-day review period from default, 180 days to implement the resolution plan.",
+"src": "p. 378"
+},
+{
+"id": "c23-q018",
+"ch": 23,
+"topic": "IRAC norms",
+"subtopic": "Agricultural advances",
+"level": 3,
+"type": "exception",
+"q": "For a short-duration crop loan, when does the account become an NPA?",
+"options": [
+"When instalment is overdue for 90 days",
+"When principal or interest remains overdue for two crop seasons",
+"When principal or interest remains overdue for one crop season",
+"When overdue for 12 months"
+],
+"answer": 1,
+"explain": "Agricultural advances follow crop cycles, not the 90-day rule. A short-duration crop loan becomes an NPA if principal or interest remains overdue for two crop seasons; a long-duration crop loan becomes an NPA if overdue for one crop season.",
+"why": [
+"The 90-day rule does not apply to crop loans.",
+"Correct — short-duration crops: two crop seasons.",
+"One crop season is the rule for LONG-duration crops.",
+"12 months is not the agricultural test."
+],
+"trick": "Short crop, two seasons. Long crop, one season. The shorter the crop, the more seasons of grace.",
+"takeaway": "Short-duration crop loan: NPA after TWO crop seasons. Long-duration: after ONE crop season.",
+"src": "p. 360",
+"retest": {
+"q": "When does a LONG-duration crop loan become an NPA?",
+"options": [
+"After one crop season overdue",
+"After two crop seasons overdue",
+"After 90 days overdue",
+"After 12 months overdue"
+],
+"answer": 0,
+"explain": "A long-duration crop loan becomes an NPA if principal or interest remains overdue for one crop season."
+}
+},
+{
+"id": "c23-q019",
+"ch": 23,
+"topic": "Upgradation",
+"subtopic": "NPA to standard",
+"level": 4,
+"type": "application",
+"q": "A borrower whose account is classified NPA pays the entire overdue interest and instalments. What is the correct classification treatment?",
+"options": [
+"The account remains NPA for a further 12 months",
+"The account may be upgraded to standard once ALL arrears of interest and principal are paid",
+"The account becomes sub-standard only",
+"The account can be upgraded only with RBI approval"
+],
+"answer": 1,
+"explain": "An NPA may be upgraded to standard when the entire arrears of interest and principal are paid by the borrower. Partial payment does not justify upgradation — the whole overdue amount must be cleared.",
+"why": [
+"No further cooling period applies once all arrears are cleared.",
+"Correct — full payment of all arrears of interest and principal permits upgradation.",
+"Clearing all arrears restores standard status, not sub-standard.",
+"No RBI approval is needed for upgradation under IRAC norms."
+],
+"trick": "All the arrears, not some of them. Part payment keeps the NPA tag.",
+"takeaway": "Upgrade NPA → standard only on payment of the ENTIRE arrears of interest AND principal.",
+"src": "p. 359"
+},
+{
+"id": "c23-q020",
+"ch": 23,
+"topic": "Stress triggers",
+"subtopic": "Early warning signals",
+"level": 2,
+"type": "statement",
+"q": "Which of the following are recognised early-warning signals of stress in a borrowal account?",
+"stem": "1. Delay in submission of stock statements and financial statements.\n2. Frequent devolvement of letters of credit and invocation of guarantees.\n3. Return of cheques for want of funds.\n4. Decline in the borrower's capacity utilisation.",
+"options": [
+"1 and 3 only",
+"2 and 4 only",
+"1, 2 and 3 only",
+"1, 2, 3 and 4"
+],
+"answer": 3,
+"explain": "All four are recognised stress triggers. The unit lists thirteen such signals, which together form the early-warning framework that should prompt action well before the 90-day NPA threshold is crossed.",
+"why": [
+"Statements 2 and 4 are also recognised signals.",
+"Statements 1 and 3 are also recognised signals.",
+"Statement 4 is also a recognised signal.",
+"Correct — all four are stress triggers."
+],
+"trick": "Paper stops coming, instruments bounce, LCs devolve, plant runs slower — stress shows up long before the 90th day.",
+"takeaway": "Early-warning signals exist precisely so that action starts before the account turns NPA.",
+"src": "p. 360"
+},
+{
+"id": "c23-q021",
+"ch": 23,
+"topic": "Reporting",
+"subtopic": "CRILC",
+"level": 3,
+"type": "numerical",
+"q": "SMA status of accounts with aggregate exposure of ₹5 crore and above must be reported to CRILC at what frequency?",
+"options": [
+"Daily",
+"Weekly",
+"Monthly",
+"Quarterly"
+],
+"answer": 2,
+"explain": "Lenders report credit information on borrowers with aggregate exposure of ₹5 crore and above to the Central Repository of Information on Large Credits (CRILC) on a monthly basis, with a weekly SMA-status report for defaulting borrowers.",
+"why": [
+"Daily reporting is not the stated frequency for the main CRILC return.",
+"Weekly reporting applies to the SMA status of defaulting borrowers, not the main return.",
+"Correct — the main CRILC return is monthly for exposures of ₹5 crore and above.",
+"Quarterly is not the stated frequency."
+],
+"trick": "₹5 crore is the CRILC gate. Monthly return, weekly for defaulters.",
+"takeaway": "CRILC: aggregate exposure ₹5 crore and above, reported MONTHLY.",
+"src": "p. 363"
+},
+{
+"id": "c23-q022",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Doubtful assets",
+"level": 4,
+"type": "numerical",
+"q": "What provision is required on the SECURED portion of a doubtful asset where the account has remained doubtful for up to one year?",
+"options": [
+"15%",
+"25%",
+"40%",
+"100%"
+],
+"answer": 1,
+"explain": "For doubtful assets the provision on the secured portion is graded by the period for which the asset has been doubtful: 25% up to one year, 40% for one to three years, and 100% beyond three years. The unsecured portion attracts 100% provision throughout.",
+"why": [
+"15% is the provision on a sub-standard secured asset.",
+"Correct — 25% on the secured portion for doubtful up to one year.",
+"40% applies where the asset has been doubtful for one to three years.",
+"100% applies beyond three years, and to the unsecured portion at all times."
+],
+"trick": "Doubtful secured: 25 → 40 → 100 as the years pass. Unsecured is always 100.",
+"takeaway": "Doubtful secured provision: 25% (≤1 yr) · 40% (1–3 yrs) · 100% (>3 yrs). Unsecured: 100% always.",
+"src": "p. 362"
+},
+{
+"id": "c23-q023",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Sub-standard assets",
+"level": 3,
+"type": "numerical",
+"q": "What is the provisioning requirement on a secured sub-standard asset, and on an unsecured exposure that is sub-standard?",
+"options": [
+"15% secured; 25% unsecured",
+"15% secured; 100% unsecured",
+"25% secured; 40% unsecured",
+"10% secured; 20% unsecured"
+],
+"answer": 0,
+"explain": "A sub-standard asset attracts a 15% provision on the secured portion. Unsecured exposures classified as sub-standard attract a higher provision of 25%.",
+"why": [
+"Correct — 15% secured, 25% for unsecured sub-standard exposures.",
+"100% applies to the unsecured portion of a DOUBTFUL asset, not a sub-standard one.",
+"25% and 40% are doubtful-asset rates.",
+"Neither figure is correct."
+],
+"trick": "Sub-standard: 15 secured, 25 unsecured. Doubtful is where the big numbers start.",
+"takeaway": "Sub-standard: 15% secured · 25% unsecured.",
+"src": "p. 362"
+},
+{
+"id": "c23-q024",
+"ch": 23,
+"topic": "DRAT",
+"subtopic": "Appeal",
+"level": 5,
+"type": "numerical",
+"q": "An appeal against a DRT order lies to the DRAT within what period, and what deposit is normally required?",
+"options": [
+"30 days, with deposit of 50% of the debt determined",
+"45 days, with deposit of 75% of the debt determined",
+"30 days, with deposit of 75% of the debt determined",
+"60 days, with no deposit"
+],
+"answer": 2,
+"explain": "An appeal to the Debts Recovery Appellate Tribunal must be filed within 30 days, and the borrower must deposit 75% of the amount of debt determined by the DRT, though the DRAT has power to waive or reduce that deposit.",
+"why": [
+"The deposit is 75%, not 50%.",
+"The limitation period stated is 30 days.",
+"Correct — 30 days to appeal, 75% deposit, waivable by the DRAT.",
+"A deposit is required, and the period is 30 days."
+],
+"trick": "Thirty days to appeal, three-quarters to deposit — unless the DRAT relents.",
+"takeaway": "DRAT appeal: within 30 DAYS, deposit 75% of the determined debt (DRAT may waive or reduce).",
+"src": "pp. 368–369"
+},
+{
+"id": "c23-q025",
+"ch": 23,
+"topic": "Asset classification",
+"subtopic": "Borrower-wise classification",
+"level": 4,
+"type": "conceptual",
+"q": "A borrower has three facilities with the bank. One is overdue beyond 90 days; the other two are fully regular. How should the accounts be classified?",
+"options": [
+"Only the overdue facility becomes NPA",
+"All three facilities become NPA, as classification is borrower-wise",
+"The two regular accounts become SMA-2",
+"Classification depends on the security held"
+],
+"answer": 1,
+"explain": "Asset classification is borrower-wise, not facility-wise. If any one facility of a borrower becomes NPA, all facilities of that borrower are classified as NPA. The limited exception relates to certain specified cases such as some agricultural advances.",
+"why": [
+"Facility-wise classification is precisely what the norms do NOT permit.",
+"Correct — classification is borrower-wise, so all facilities go NPA.",
+"They do not become SMA-2; they become NPA along with the stressed facility.",
+"Security affects provisioning, not the borrower-wise classification principle."
+],
+"trick": "One bad facility infects the borrower, not just the account.",
+"takeaway": "Classification is BORROWER-WISE: one facility NPA → all facilities of that borrower are NPA.",
+"src": "p. 359",
+"retest": {
+"q": "Asset classification under IRAC norms is done on what basis?",
+"options": [
+"Facility-wise",
+"Borrower-wise",
+"Branch-wise",
+"Security-wise"
+],
+"answer": 1,
+"explain": "Classification is borrower-wise — if one facility is NPA, all facilities of that borrower are classified NPA."
+}
+},
+{
+"id": "c23-q101",
+"ch": 23,
+"topic": "IRAC",
+"subtopic": "Narasimham Committee",
+"level": 3,
+"type": "direct",
+"q": "Prudential norms for income recognition, asset classification and provisioning were introduced by RBI on the recommendations of which committee?",
+"options": [
+"The Ghosh Committee",
+"THE COMMITTEE ON THE FINANCIAL SYSTEM, chaired by Shri M. NARASIMHAM",
+"The Tandon Committee",
+"The Nayak Committee"
+],
+"answer": 1,
+"explain": "In line with international practices and as per the recommendations made by the COMMITTEE ON THE FINANCIAL SYSTEM (CHAIRMAN SHRI M. NARASIMHAM), the RESERVE BANK OF INDIA has introduced, IN A PHASED MANNER, prudential norms for INCOME RECOGNITION, ASSET CLASSIFICATION AND PROVISIONING for the advances portfolio of banks.",
+"why": [
+"The Ghosh Committee dealt with frauds and malpractices.",
+"Correct — the Committee on the Financial System under Shri M. Narasimham.",
+"The Tandon Committee dealt with working capital assessment.",
+"The Nayak Committee dealt with working capital for SSI."
+],
+"trick": "Narasimham reformed the financial system; IRAC norms came out of it.",
+"takeaway": "IRAC norms were introduced by RBI IN A PHASED MANNER in line with INTERNATIONAL PRACTICES and on the recommendations of the COMMITTEE ON THE FINANCIAL SYSTEM (CHAIRMAN SHRI M. NARASIMHAM). The INCOME RECOGNITION POLICY IS OBJECTIVE and is based on the RECORD OF INTEREST RECOVERY rather than on any SUBJECTIVE CONSIDERATION. PROVISIONING is made based on the CLASSIFICATION OF ASSETS, AVAILABILITY OF SECURITY and REALIZABLE VALUE thereof.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q102",
+"ch": 23,
+"topic": "Income recognition",
+"subtopic": "NPA income",
+"level": 4,
+"type": "conceptual",
+"q": "Income from NPAs is:",
+"options": [
+"Recognised on accrual basis",
+"NOT RECOGNISED ON ACCRUAL BASIS but BOOKED ONLY WHEN ACTUALLY RECEIVED",
+"Recognised at 50% on accrual",
+"Recognised only at year end"
+],
+"answer": 1,
+"explain": "INCOME FROM NPAs IS NOT RECOGNIZED ON ACCRUAL BASIS BUT IS BOOKED ONLY WHEN ACTUALLY RECEIVED. Therefore, the Bank SHALL NOT CHARGE AND TAKE TO INCOME ACCOUNT INTEREST ON ANY NPA. If any advance, INCLUDING BILLS PURCHASED AND DISCOUNTED, becomes NPA, THE ENTIRE INTEREST ACCRUED AND CREDITED TO INCOME ACCOUNT IN THE PAST PERIODS SHOULD BE REVERSED IF THE SAME IS NOT REALIZED.",
+"why": [
+"Accrual is precisely what is not allowed for NPA income.",
+"Correct — booked only when actually received.",
+"There is no partial accrual.",
+"Timing is receipt-based, not year-end-based."
+],
+"trick": "On an NPA, only cash counts as income.",
+"takeaway": "INCOME FROM NPAs is NOT RECOGNIZED ON ACCRUAL BASIS but BOOKED ONLY WHEN ACTUALLY RECEIVED; the Bank SHALL NOT CHARGE AND TAKE TO INCOME ACCOUNT INTEREST ON ANY NPA. If any advance, including BILLS PURCHASED AND DISCOUNTED, becomes NPA, the ENTIRE INTEREST ACCRUED AND CREDITED TO INCOME ACCOUNT IN PAST PERIODS SHOULD BE REVERSED if not realized. In respect of NPAs, FEES, COMMISSION AND SIMILAR INCOME that have accrued SHOULD CEASE TO ACCRUE in the current period and SHOULD BE REVERSED with respect to past periods, IF UNCOLLECTED.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q103",
+"ch": 23,
+"topic": "Income recognition",
+"subtopic": "Exceptions",
+"level": 5,
+"type": "exception",
+"q": "Interest on advances against which securities may be taken to income account on the due date, provided adequate margin is available?",
+"options": [
+"Shares and debentures",
+"TERM DEPOSITS, NSCs, IVPs, KVPs and LIFE INSURANCE POLICIES",
+"Gold ornaments",
+"Immovable property"
+],
+"answer": 1,
+"explain": "INTEREST ON ADVANCES AGAINST TERM DEPOSITS, NSCs, IVPs, KVPs AND LIFE INSURANCE POLICIES MAY BE TAKEN TO INCOME ACCOUNT ON THE DUE DATE, PROVIDED ADEQUATE MARGIN IS AVAILABLE IN THE ACCOUNTS. Further, FEES AND COMMISSIONS EARNED BY THE BANK AS A RESULT OF RENEGOTIATIONS OR RESCHEDULING OF OUTSTANDING DEBTS SHOULD BE RECOGNIZED ON AN ACCRUAL BASIS.",
+"why": [
+"Shares and debentures are not in the list.",
+"Correct — Term Deposits, NSCs, IVPs, KVPs and Life Insurance policies.",
+"Gold is not in the list.",
+"Immovable property is not in the list."
+],
+"trick": "Paper-based securities the Bank itself can realise — interest on them may still accrue.",
+"takeaway": "INTEREST ON ADVANCES AGAINST TERM DEPOSITS, NSCs, IVPs, KVPs AND LIFE INSURANCE POLICIES may be taken to income account ON THE DUE DATE, PROVIDED ADEQUATE MARGIN IS AVAILABLE in the accounts. FEES AND COMMISSIONS earned as a result of RENEGOTIATIONS OR RESCHEDULING of outstanding debts should be RECOGNIZED ON AN ACCRUAL BASIS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q104",
+"ch": 23,
+"topic": "NPA recovery",
+"subtopic": "Appropriation priority",
+"level": 5,
+"type": "sequence",
+"q": "Recoveries in NPA accounts are appropriated in which order of priority?",
+"options": [
+"Principal → Interest → Unrealized Interest → Charges",
+"CHARGES → UNREALIZED INTEREST → INTEREST → PRINCIPAL",
+"Interest → Charges → Principal → Unrealized Interest",
+"Unrealized Interest → Principal → Charges → Interest"
+],
+"answer": 1,
+"explain": "APPROPRIATION OF RECOVERIES IN NPAs (i.e. towards principal or interest due) is done in accordance with the following priority: 1. CHARGES · 2. UNREALIZED INTEREST · 3. INTEREST · 4. PRINCIPAL. On an account turning NPA, the Bank shall REVERSE THE INTEREST ALREADY CHARGED AND NOT COLLECTED BY DEBITING TO PROFIT AND LOSS ACCOUNT and STOP FURTHER APPLICATION OF INTEREST.",
+"why": [
+"This is the reverse of the prescribed order.",
+"Correct — Charges, Unrealized Interest, Interest, Principal.",
+"Charges come first.",
+"Charges come first."
+],
+"trick": "C-U-I-P: Charges, Unrealized interest, Interest, Principal — principal is always last.",
+"takeaway": "APPROPRIATION OF RECOVERY IN NPA ACCOUNTS: 1. CHARGES 2. UNREALIZED INTEREST 3. INTEREST 4. PRINCIPAL. INTEREST APPLICATION: on an account turning NPA, the Bank shall REVERSE THE INTEREST ALREADY CHARGED AND NOT COLLECTED by DEBITING TO PROFIT AND LOSS ACCOUNT and STOP FURTHER APPLICATION OF INTEREST.",
+"src": "pp. 357-384",
+"retest": {
+"q": "On an account turning NPA, interest already charged and not collected is reversed by debiting which account?",
+"options": [
+"Suspense Account",
+"PROFIT AND LOSS ACCOUNT",
+"Sundry Deposit Account",
+"Charges Account"
+],
+"answer": 1,
+"explain": "On an account turning NPA, the Bank shall reverse the interest already charged and not collected by DEBITING TO PROFIT AND LOSS ACCOUNT, and stop further application of interest."
+}
+},
+{
+"id": "c23-q105",
+"ch": 23,
+"topic": "NPA definition",
+"subtopic": "CC/OD out of order",
+"level": 5,
+"type": "statement",
+"q": "A CC/OD account is treated as 'out of order' if the outstanding balance is LESS THAN the sanctioned limit/drawing power but:",
+"options": [
+"Only if the account shows a debit balance",
+"THERE ARE NO CREDITS CONTINUOUSLY FOR 90 DAYS, or credits are NOT ENOUGH TO COVER THE INTEREST DEBITED DURING THE PREVIOUS 90 DAYS PERIOD",
+"Only if the stock statement is overdue",
+"Only if the borrower is untraceable"
+],
+"answer": 1,
+"explain": "A CC/OD account shall be treated as 'OUT OF ORDER' if: (iii) the OUTSTANDING BALANCE REMAINS CONTINUOUSLY IN EXCESS OF THE SANCTIONED LIMIT/DRAWING POWER FOR 90 DAYS; (iv) the outstanding balance IS LESS THAN the sanctioned limit/drawing power BUT THERE ARE NO CREDITS CONTINUOUSLY FOR 90 DAYS; (v) the outstanding balance IS LESS THAN the sanctioned limit/drawing power BUT CREDITS ARE NOT ENOUGH TO COVER THE INTEREST DEBITED DURING THE PREVIOUS 90 DAYS PERIOD. 'PREVIOUS 90 DAYS PERIOD' SHALL BE INCLUSIVE OF THE DAY FOR WHICH THE DAY-END PROCESS IS BEING RUN.",
+"why": [
+"A debit balance alone is not the test.",
+"Correct — no credits for 90 days, or credits insufficient to cover interest debited in the previous 90 days.",
+"Stock statement age is a separate arrear condition.",
+"Not the prescribed test."
+],
+"trick": "Even inside the limit, an account can be out of order — if nothing comes in, or what comes in cannot pay the interest.",
+"takeaway": "CC/OD 'OUT OF ORDER' if: OUTSTANDING BALANCE REMAINS CONTINUOUSLY IN EXCESS OF THE SANCTIONED LIMIT/DRAWING POWER FOR 90 DAYS · outstanding LESS THAN limit/DP but NO CREDITS CONTINUOUSLY FOR 90 DAYS · outstanding LESS THAN limit/DP but CREDITS NOT ENOUGH TO COVER INTEREST DEBITED DURING THE PREVIOUS 90 DAYS PERIOD. 'PREVIOUS 90 DAYS PERIOD' IS INCLUSIVE OF THE DAY FOR WHICH THE DAY-END PROCESS IS BEING RUN.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q106",
+"ch": 23,
+"topic": "NPA definition",
+"subtopic": "Agriculture",
+"level": 5,
+"type": "difference",
+"q": "In the agriculture segment, an account becomes NPA when the instalment of principal or interest remains overdue for:",
+"options": [
+"90 days in all cases",
+"TWO CROP SEASONS for SHORT DURATION CROPS and ONE CROP SEASON for LONG DURATION CROPS",
+"One crop season for short duration and two for long duration",
+"Three crop seasons"
+],
+"answer": 1,
+"explain": "AGRICULTURE SEGMENT: the instalment of principal or interest thereon remains overdue for TWO CROP SEASONS FOR SHORT DURATION CROPS; the instalment of principal or interest thereon remains overdue for ONE CROP SEASON FOR LONG DURATION CROPS.",
+"why": [
+"The 90-day rule does not apply to crop-season-governed agricultural advances.",
+"Correct — two crop seasons short duration, one crop season long duration.",
+"These are reversed.",
+"Not the prescribed norm."
+],
+"trick": "Short crops get two seasons of grace; long crops only one — because one long season is already long.",
+"takeaway": "AGRICULTURE SEGMENT NPA: instalment of principal or interest overdue for TWO CROP SEASONS for SHORT DURATION CROPS; ONE CROP SEASON for LONG DURATION CROPS. SMA classification instructions apply to ALL LOANS (including retail loans) OTHER THAN AGRICULTURAL ADVANCES GOVERNED BY CROP SEASON ASSET CLASSIFICATION NORMS, IRRESPECTIVE OF THE SIZE OF EXPOSURE of the bank.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q107",
+"ch": 23,
+"topic": "NPA definition",
+"subtopic": "Credit card",
+"level": 4,
+"type": "direct",
+"q": "A credit card account becomes an NPA if:",
+"options": [
+"Any amount is overdue for 90 days",
+"THE MINIMUM AMOUNT DUE, as mentioned in the statement, IS NOT PAID FULLY WITHIN 90 DAYS FROM THE PAYMENT DUE DATE mentioned in the statement",
+"The total outstanding is not paid within 30 days",
+"The card limit is exceeded for 90 days"
+],
+"answer": 1,
+"explain": "A CREDIT CARD ACCOUNT WILL BE TREATED AS NON-PERFORMING ASSET IF THE MINIMUM AMOUNT DUE, AS MENTIONED IN THE STATEMENT, IS NOT PAID FULLY WITHIN 90 DAYS FROM THE PAYMENT DUE DATE MENTIONED IN THE STATEMENT.",
+"why": [
+"The test is specifically the MINIMUM AMOUNT DUE, not any amount.",
+"Correct — minimum amount due unpaid for 90 days from the statement's payment due date.",
+"The test is the minimum amount due, and the period is 90 days.",
+"Exceeding the limit is not the credit card test."
+],
+"trick": "Pay at least the minimum within 90 days of the due date, or the card turns NPA.",
+"takeaway": "A CREDIT CARD ACCOUNT is treated as NPA if the MINIMUM AMOUNT DUE, as mentioned in the statement, IS NOT PAID FULLY WITHIN 90 DAYS FROM THE PAYMENT DUE DATE mentioned in the statement. In case of INTEREST PAYMENTS, an account should be classified as NPA ONLY IF THE INTEREST DUE AND CHARGED DURING ANY QUARTER IS NOT SERVICED FULLY WITHIN 90 DAYS FROM THE END OF THE QUARTER.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q108",
+"ch": 23,
+"topic": "Asset classification",
+"subtopic": "Doubtful bands",
+"level": 5,
+"type": "numerical",
+"q": "The Doubtful 2 category covers which period from the date of NPA?",
+"options": [
+"13th month to 24th month",
+"25TH MONTH TO 48TH MONTH",
+"Greater than 48 months",
+"Up to 12 months"
+],
+"answer": 1,
+"explain": "SUBSTANDARD ASSETS: asset being NPA for a period LESS THAN OR EQUAL TO 12 MONTHS. DOUBTFUL 1: period from 13TH MONTH TO 24TH MONTH from the date of NPA. DOUBTFUL 2: period from 25TH MONTH TO 48TH MONTH from the date of NPA. DOUBTFUL 3: GREATER THAN 48 MONTHS. LOSS ASSETS: one where LOSS HAS BEEN IDENTIFIED by the bank or internal or external auditors or the RBI inspection BUT THE AMOUNT HAS NOT BEEN WRITTEN OFF WHOLLY.",
+"why": [
+"That is Doubtful 1.",
+"Correct — 25th to 48th month.",
+"That is Doubtful 3.",
+"That is Substandard."
+],
+"trick": "12, 24, 48 — the doors of Substandard, D1 and D2.",
+"takeaway": "ASSET CLASSIFICATION: SUBSTANDARD — NPA for a period LESS THAN OR EQUAL TO 12 MONTHS · DOUBTFUL 1 — 13TH TO 24TH MONTH from date of NPA · DOUBTFUL 2 — 25TH TO 48TH MONTH from date of NPA · DOUBTFUL 3 — GREATER THAN 48 MONTHS · LOSS ASSETS — loss identified by the bank or internal/external auditors or RBI inspection BUT THE AMOUNT HAS NOT BEEN WRITTEN OFF WHOLLY.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q109",
+"ch": 23,
+"topic": "Security erosion",
+"subtopic": "Doubtful vs Loss",
+"level": 5,
+"type": "difference",
+"q": "If the realizable value of security is less than 50% of the value assessed by the Bank at the last inspection, and if it is less than 10% of the outstanding, the asset is classified respectively as:",
+"options": [
+"Substandard and Doubtful",
+"DOUBTFUL and LOSS ASSET",
+"Loss and Doubtful",
+"Both Loss"
+],
+"answer": 1,
+"explain": "In cases of SERIOUS CREDIT IMPAIRMENT — EROSION IN THE VALUE OF SECURITY or FRAUDS COMMITTED BY BORROWERS — the asset should be STRAIGHTAWAY CLASSIFIED AS DOUBTFUL OR LOSS ASSET as appropriate. EROSION IN THE VALUE OF THE SECURITY: if the REALIZABLE VALUE OF SECURITY IS LESS THAN 50% of the value assessed by the Bank or accepted by RBI at the time of last inspection, it may be CLASSIFIED UNDER DOUBTFUL CATEGORY. If the REALIZABLE VALUE of the security as assessed by the Bank/approved valuers/RBI IS LESS THAN 10% OF THE OUTSTANDING in the borrowed accounts, the asset shall be STRAIGHTAWAY CLASSIFIED AS LOSS ASSET.",
+"why": [
+"These are too lenient.",
+"Correct — under 50% of assessed value is Doubtful; under 10% of outstanding is Loss.",
+"These are reversed.",
+"Under 50% gives Doubtful, not Loss."
+],
+"trick": "Half the assessed value = Doubtful. A tenth of the outstanding = Loss.",
+"takeaway": "EROSION IN SECURITY VALUE: REALIZABLE VALUE LESS THAN 50% of the value assessed by the Bank or accepted by RBI at the last inspection → DOUBTFUL CATEGORY. REALIZABLE VALUE as assessed by Bank/approved valuers/RBI LESS THAN 10% OF THE OUTSTANDING → STRAIGHTAWAY LOSS ASSET. In cases of EROSION IN SECURITY VALUE or FRAUDS COMMITTED BY BORROWERS, the asset should be STRAIGHTAWAY CLASSIFIED AS DOUBTFUL OR LOSS as appropriate. ARREAR CONDITION 711 (Security Erosion >50%) moves IRAC 4 → 5; ARREAR CONDITION 712 (Security Erosion >90% of outstanding) moves IRAC 0/1/2/3/4/5/6/7 → 8.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q110",
+"ch": 23,
+"topic": "Drawing power",
+"subtopic": "Stock statement age",
+"level": 5,
+"type": "numerical",
+"q": "Drawing Power computed on a stock statement older than how long is deemed irregular?",
+"options": [
+"One month",
+"THREE MONTHS",
+"Six months",
+"Twelve months"
+],
+"answer": 1,
+"explain": "DRAWINGS IN THE WORKING CAPITAL ACCOUNTS are to be COVERED BY ADEQUATE VALUE OF CURRENT ASSETS. DP IS TO BE ARRIVED AT BASED ON THE CURRENT STOCK STATEMENT, NOT TO BE OLDER THAN THREE MONTHS. DP COMPUTED BASED ON THE STOCK STATEMENTS OLDER THAN THREE MONTHS WOULD BE DEEMED IRREGULAR.",
+"why": [
+"Not the prescribed limit.",
+"Correct — older than three months is irregular.",
+"Six months is the general renewal discipline limit.",
+"Not the prescribed limit."
+],
+"trick": "A stock statement goes stale at three months.",
+"takeaway": "DRAWINGS in working capital accounts must be COVERED BY ADEQUATE VALUE OF CURRENT ASSETS. DP is to be arrived at based on the CURRENT STOCK STATEMENT, NOT TO BE OLDER THAN THREE MONTHS. DP COMPUTED ON STOCK STATEMENTS OLDER THAN THREE MONTHS WOULD BE DEEMED IRREGULAR. A WORKING CAPITAL ACCOUNT WILL BECOME NPA in case of IRREGULAR DRAWINGS FOR A CONTINUOUS PERIOD OF 90 DAYS even though the borrowing unit is working or the borrower's financial position is satisfactory.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q111",
+"ch": 23,
+"topic": "Renewal pending",
+"subtopic": "180 days",
+"level": 5,
+"type": "numerical",
+"q": "An account where regular/ad hoc credit limits have not been reviewed or renewed within how many days from the due date/date of ad hoc sanction will be treated as NPA?",
+"options": [
+"90 days",
+"180 DAYS",
+"120 days",
+"365 days"
+],
+"answer": 1,
+"explain": "REGULAR AND AD HOC CREDIT LIMITS NEED TO BE REVIEWED/REGULARIZED NOT LATER THAN THREE MONTHS FROM THE DUE DATE/DATE OF AD HOC SANCTION. DELAY BEYOND SIX MONTHS IS NOT CONSIDERED DESIRABLE AS A GENERAL DISCIPLINE. Hence, an account where the REGULAR/AD HOC CREDIT LIMITS HAVE NOT BEEN REVIEWED/RENEWED WITHIN 180 DAYS FROM THE DUE DATE/DATE OF AD HOC SANCTION WILL BE TREATED AS NPA.",
+"why": [
+"Three months is the review target, not the NPA trigger.",
+"Correct — 180 days.",
+"Not the NPA trigger for renewal.",
+"Not the prescribed period."
+],
+"trick": "Review by three months, but you turn NPA only at six.",
+"takeaway": "RENEWAL PENDING: regular and ad hoc credit limits need to be REVIEWED/REGULARIZED NOT LATER THAN THREE MONTHS from the due date/date of ad hoc sanction. Where financial statements and data are unavailable, the branch should FURNISH EVIDENCE TO SHOW THAT RENEWAL/REVIEW IS ALREADY ON AND WOULD BE COMPLETED SOON. DELAY BEYOND SIX MONTHS IS NOT CONSIDERED DESIRABLE AS A GENERAL DISCIPLINE. An account where regular/ad hoc credit limits have NOT BEEN REVIEWED/RENEWED WITHIN 180 DAYS from the due date/date of ad hoc sanction WILL BE TREATED AS NPA.",
+"src": "pp. 357-384",
+"retest": {
+"q": "Ad hoc limits can be sanctioned generally for how long, with what maximum?",
+"options": [
+"30 days generally, 90 days maximum",
+"GENERALLY 90 DAYS, MAXIMUM 180 DAYS, with liquidation on the 180th day from the date of sanction as the outer limit",
+"60 days generally, 120 days maximum",
+"Always 180 days"
+],
+"answer": 1,
+"explain": "Ad hoc limits can be sanctioned GENERALLY FOR A PERIOD OF 90 DAYS, but for a MAXIMUM PERIOD OF 180 DAYS, with LIQUIDATION ON THE 180TH DAY from the date of sanction of the ad hoc facility as the outer limit. Otherwise it will render the account NPA."
+}
+},
+{
+"id": "c23-q112",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Substandard secured",
+"level": 5,
+"type": "numerical",
+"q": "For a SECURED Substandard asset, the normal provisioning and the accelerated provisioning for the 6 months to 1 year band are:",
+"options": [
+"15% and 15%",
+"15% NORMAL and 25% ACCELERATED",
+"25% and 40%",
+"15% and 40%"
+],
+"answer": 1,
+"explain": "SUB-STANDARD (SECURED): UP TO 6 MONTHS — 15 normal, 15 accelerated. 6 MONTHS TO 1 YEAR — 15 NORMAL, 25 ACCELERATED. SUB-STANDARD (UNSECURED AB-INITIO): UP TO 6 MONTHS — 25 (other than infrastructure loans) / 20 (infrastructure loans) normal, 25 accelerated. 6 MONTHS TO 1 YEAR — 25 (other than infrastructure loans) / 20 (infrastructure loans) normal, 40 ACCELERATED.",
+"why": [
+"15 and 15 is the UP TO 6 MONTHS band.",
+"Correct — 15 normal, 25 accelerated.",
+"Those are unsecured ab-initio figures.",
+"40 is the unsecured ab-initio accelerated figure for that band."
+],
+"trick": "Secured substandard stays at 15 normal; acceleration bites after six months, at 25.",
+"takeaway": "PROVISIONING — SUB-STANDARD (SECURED): UP TO 6 MONTHS 15 normal / 15 accelerated; 6 MONTHS TO 1 YEAR 15 normal / 25 accelerated. SUB-STANDARD (UNSECURED AB-INITIO): UP TO 6 MONTHS 25 (other than infrastructure) or 20 (infrastructure) normal / 25 accelerated; 6 MONTHS TO 1 YEAR 25 (other than infrastructure) or 20 (infrastructure) normal / 40 accelerated. Where a bank FAILS TO REPORT SMA STATUS TO CRILC, resorts to methods INTENDED TO CONCEAL THE ACTUAL STATUS, or EVERGREENS the account, it is subjected to ACCELERATED PROVISIONING.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q113",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Doubtful bands",
+"level": 5,
+"type": "numerical",
+"q": "For Doubtful II (3rd & 4th year), the NORMAL provisioning on the secured portion and the ACCELERATED provisioning are:",
+"options": [
+"25% secured; 40% secured",
+"40% SECURED PORTION normal (100% unsecured portion); 100 FOR BOTH SECURED AND UNSECURED PORTIONS accelerated",
+"100% both; 100% both",
+"15% secured; 25% secured"
+],
+"answer": 1,
+"explain": "DOUBTFUL I (2ND YEAR): normal 25 (secured portion), 100 (unsecured portion); accelerated 40 (secured portion), 100 (unsecured portion). DOUBTFUL II (3RD & 4TH YEAR): normal 40 (SECURED PORTION), 100 (UNSECURED PORTION); accelerated 100 FOR BOTH SECURED AND UNSECURED PORTIONS. DOUBTFUL III (5TH YEAR ONWARDS): 100 normal and 100 accelerated.",
+"why": [
+"25 secured normal / 40 secured accelerated is Doubtful I.",
+"Correct — 40 secured normal, 100 for both portions accelerated.",
+"That is Doubtful III.",
+"Those are substandard figures."
+],
+"trick": "Doubtful I 25/40 on secured; Doubtful II 40 normal but 100 accelerated; Doubtful III 100 either way.",
+"takeaway": "PROVISIONING — DOUBTFUL I (2ND YEAR): normal 25 (secured) + 100 (unsecured); accelerated 40 (secured) + 100 (unsecured). DOUBTFUL II (3RD & 4TH YEAR): normal 40 (secured) + 100 (unsecured); accelerated 100 FOR BOTH SECURED AND UNSECURED PORTIONS. DOUBTFUL III (5TH YEAR ONWARDS): 100 normal, 100 accelerated.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q114",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Wilful defaulters",
+"level": 5,
+"type": "numerical",
+"q": "Provisioning in respect of existing loans/exposures to companies having director(s) whose name appears MORE THAN ONCE in the list of wilful defaulters is:",
+"options": [
+"2% for standard accounts",
+"5% IN CASES OF STANDARD ACCOUNTS and ACCELERATED PROVISION in case of NPA accounts",
+"10% for standard accounts",
+"100% in all cases"
+],
+"answer": 1,
+"explain": "PROVISIONING FOR WILLFUL DEFAULTERS: the provisioning in respect of existing loans/exposures of the Bank to companies having DIRECTOR/S (OTHER THAN NOMINEE DIRECTORS OF GOVERNMENT/FINANCIAL INSTITUTIONS BROUGHT ON BOARD AT THE TIME OF DISTRESS), WHOSE NAME/S APPEAR MORE THAN ONCE IN THE LIST OF WILLFUL DEFAULTERS, will be (a) 5% IN CASES OF STANDARD ACCOUNTS and (b) ACCELERATED PROVISION IN CASE OF NPA ACCOUNT.",
+"why": [
+"Not the prescribed figure.",
+"Correct — 5% standard, accelerated provision for NPA.",
+"Not the prescribed figure.",
+"Only NPA accounts attract accelerated provision."
+],
+"trick": "A name twice on the wilful defaulter list costs 5% even when the account is standard.",
+"takeaway": "PROVISIONING FOR WILLFUL DEFAULTERS: for existing loans/exposures to companies having DIRECTOR/S (OTHER THAN NOMINEE DIRECTORS OF GOVERNMENT/FINANCIAL INSTITUTIONS BROUGHT ON BOARD AT THE TIME OF DISTRESS) WHOSE NAME/S APPEAR MORE THAN ONCE in the list of willful defaulters — (a) 5% IN CASES OF STANDARD ACCOUNTS and (b) ACCELERATED PROVISION IN CASE OF NPA ACCOUNT.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q115",
+"ch": 23,
+"topic": "Provisioning",
+"subtopic": "Security valuation",
+"level": 5,
+"type": "numerical",
+"q": "For NPAs with a balance of Rs. 5 crores and above, stock and receivable audit is to be done at what interval, and collaterals such as immovable properties valued how often?",
+"options": [
+"Half-yearly; yearly",
+"ANNUAL INTERVALS by empanelled Stock and Receivable Auditors; immovable properties ONCE IN THREE YEARS by the Bank's empanelled valuers",
+"Quarterly; half-yearly",
+"Yearly; yearly"
+],
+"answer": 1,
+"explain": "VALUATION OF SECURITY FOR PROVISIONING PURPOSES: in cases of NPAs WITH BALANCE OF RS. 5 CRORES AND ABOVE, STOCK AND RECEIVABLE AUDIT AT ANNUAL INTERVALS BY EMPANELLED STOCK AND RECEIVABLE AUDITORS is to be got done in order to ENHANCE THE RELIABILITY ON STOCK VALUATION. COLLATERALS SUCH AS IMMOVABLE PROPERTIES CHARGED IN FAVOUR OF THE BANK SHOULD BE GOT VALUED ONCE IN THREE YEARS BY BANK'S EMPANELLED VALUERS.",
+"why": [
+"Stock audit is annual, property valuation every three years.",
+"Correct — annual stock and receivable audit; immovable property valued once in three years.",
+"Neither interval matches.",
+"Property valuation is once in three years."
+],
+"trick": "Stock moves every year; buildings only every three.",
+"takeaway": "VALUATION OF SECURITY FOR PROVISIONING: for NPAs with BALANCE OF Rs. 5 CRORES AND ABOVE, STOCK AND RECEIVABLE AUDIT AT ANNUAL INTERVALS by EMPANELLED STOCK AND RECEIVABLE AUDITORS, to enhance the reliability on stock valuation. COLLATERALS SUCH AS IMMOVABLE PROPERTIES charged in favour of the Bank should be GOT VALUED ONCE IN THREE YEARS by the BANK'S EMPANELLED VALUERS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q116",
+"ch": 23,
+"topic": "Restructuring",
+"subtopic": "Additional provision",
+"level": 5,
+"type": "numerical",
+"q": "Restructured accounts classified as STANDARD advances attract an additional provision of:",
+"options": [
+"2% for one year",
+"5% FOR TWO YEARS from the date of restructuring or end of moratorium period, whichever is later",
+"10% for two years",
+"No additional provision"
+],
+"answer": 1,
+"explain": "Provision against restructured advances is held as per extant provisioning norms. However, RESTRUCTURED ACCOUNTS CLASSIFIED AS STANDARD ADVANCES WILL ATTRACT ADDITIONAL PROVISION OF 5% FOR TWO YEARS FROM THE DATE OF RESTRUCTURING OR END OF MORATORIUM PERIOD (given at the time of restructuring, for an account where moratorium ends at last), WHICHEVER IS LATER. RESTRUCTURED ACCOUNTS CLASSIFIED AS NPA, WHEN UPGRADED TO STANDARD CATEGORY, WILL ATTRACT A HIGHER PROVISION OF 5% IN THE FIRST YEAR FROM THE DATE OF UPGRADATION.",
+"why": [
+"Not the prescribed figure or period.",
+"Correct — 5% for two years from restructuring or end of moratorium, whichever is later.",
+"Not the prescribed figure.",
+"An additional provision does apply."
+],
+"trick": "Five per cent, two years, counted from whichever comes later.",
+"takeaway": "RESTRUCTURED ACCOUNTS classified as STANDARD ADVANCES attract an ADDITIONAL PROVISION OF 5% FOR TWO YEARS from the DATE OF RESTRUCTURING or END OF MORATORIUM PERIOD (given at the time of restructuring for the account where moratorium ends at last), WHICHEVER IS LATER. RESTRUCTURED ACCOUNTS CLASSIFIED AS NPA, WHEN UPGRADED TO STANDARD, attract a HIGHER PROVISION OF 5% IN THE FIRST YEAR FROM THE DATE OF UPGRADATION.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q117",
+"ch": 23,
+"topic": "Loss assets",
+"subtopic": "AUCA",
+"level": 4,
+"type": "conceptual",
+"q": "Generally, loss assets are to be taken off the Balance Sheet and parked in:",
+"options": [
+"Suspense Account",
+"ADVANCES UNDER COLLECTION ACCOUNT (AUCA)",
+"Recalled Assets Account",
+"Sundry Deposit Account"
+],
+"explain": "Generally, LOSS ASSETS ARE TO BE TAKEN OFF BALANCE SHEET AND TO BE PARKED IN ADVANCES UNDER COLLECTION ACCOUNT (AUCA). IN CASE LOSS ASSETS ARE PERMITTED TO REMAIN IN THE BANK'S BOOKS FOR ANY REASON, A PROVISION EQUIVALENT TO THE OUTSTANDING (100 PERCENT OF OUTSTANDING) IN THE ACCOUNT SHALL BE MADE.",
+"answer": 1,
+"why": [
+"Suspense holds unclassifiable debits in the BGL.",
+"Correct — Advances Under Collection Account (AUCA).",
+"Recalled Assets is a prior stage; AUCA is the off-balance-sheet parking.",
+"Sundry Deposit holds unappropriated credits."
+],
+"trick": "Off the balance sheet, into AUCA — but recovery efforts do not stop.",
+"takeaway": "Generally LOSS ASSETS are TAKEN OFF BALANCE SHEET and PARKED IN ADVANCES UNDER COLLECTION ACCOUNT (AUCA). IF LOSS ASSETS ARE PERMITTED TO REMAIN IN THE BANK'S BOOKS for any reason, a PROVISION EQUIVALENT TO THE OUTSTANDING (100 PERCENT OF OUTSTANDING) shall be made. Transfer of NPAs to AUCA DOES NOT IN ANY WAY DILUTE THE RECOVERY EFFORTS to be made by the operating units — LEGAL ACTION including action under SARFAESI ACT and other resolution strategies are CONTINUED WITH THE SAME SERIOUSNESS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q118",
+"ch": 23,
+"topic": "Standard asset provisioning",
+"subtopic": "Rates",
+"level": 5,
+"type": "match",
+"q": "The standard asset provisioning rate for Advances to the Commercial Real Estate (CRE) Sector and for Residential Housing Projects (CRE-RH) respectively is:",
+"options": [
+"0.40% and 0.25%",
+"1.00% and 0.75%",
+"0.75% and 1.00%",
+"2.00% and 1.00%"
+],
+"answer": 1,
+"explain": "STANDARD ASSET PROVISIONING: FARM CREDIT TO AGRICULTURAL ACTIVITIES AND SMALL AND MICRO ENTERPRISES (SMEs), INDIVIDUAL HOUSING LOANS — 0.25%. ADVANCES TO COMMERCIAL REAL ESTATE (CRE) SECTOR — 1.00%. ALL OTHER LOANS AND ADVANCES not included above — 0.40%. RESIDENTIAL HOUSING PROJECTS (CRE-RH) — 0.75%. HOUSING LOANS EXTENDED AT TEASER RATES — 2.00%.",
+"why": [
+"0.40% is 'all other loans'; 0.25% is farm credit, SMEs and individual housing loans.",
+"Correct — CRE 1.00%, CRE-RH 0.75%.",
+"These are reversed.",
+"2.00% applies to housing loans extended at teaser rates."
+],
+"trick": "Commercial real estate 1.00; its residential version gets a discount at 0.75.",
+"takeaway": "STANDARD ASSET PROVISIONING: FARM CREDIT TO AGRICULTURAL ACTIVITIES AND SMALL AND MICRO ENTERPRISES (SMEs), INDIVIDUAL HOUSING LOANS — 0.25% · ADVANCES TO COMMERCIAL REAL ESTATE (CRE) SECTOR — 1.00% · ALL OTHER LOANS AND ADVANCES — 0.40% · RESIDENTIAL HOUSING PROJECTS (CRE-RH) — 0.75% · HOUSING LOANS EXTENDED AT TEASER RATES — 2.00%.",
+"src": "pp. 357-384",
+"retest": {
+"q": "What standard asset provisioning applies to housing loans extended at teaser rates?",
+"options": [
+"0.25%",
+"2.00%",
+"0.75%",
+"1.00%"
+],
+"answer": 1,
+"explain": "HOUSING LOANS EXTENDED AT TEASER RATES attract standard asset provisioning of 2.00% — the highest of all the standard asset categories."
+}
+},
+{
+"id": "c23-q119",
+"ch": 23,
+"topic": "SMA",
+"subtopic": "Sub-categories",
+"level": 5,
+"type": "numerical",
+"q": "For a TERM LOAN, SMA-0, SMA-1 and SMA-2 correspond to amounts wholly or partially overdue for:",
+"options": [
+"Up to 60 days; 60–90 days; over 90 days",
+"UP TO 30 DAYS; MORE THAN 30 AND UP TO 60 DAYS; MORE THAN 60 AND UP TO 90 DAYS",
+"Up to 15 days; 15–45 days; 45–90 days",
+"30 days; 90 days; 180 days"
+],
+"answer": 1,
+"explain": "RBI has introduced SPECIAL MENTION ACCOUNTS (SMAs), a category BETWEEN 'STANDARD' AND 'SUBSTANDARD', for accounts showing TENDENCIES FOR POSSIBLE DEFAULT OR DELINQUENCY. TERM LOAN: SMA-0 — principal or interest payment or any other amount wholly or partially OVERDUE UP TO 30 DAYS; SMA-1 — MORE THAN 30 DAYS AND UP TO 60 DAYS; SMA-2 — MORE THAN 60 DAYS AND UP TO 90 DAYS. For CC/OD there is NO SMA-0; SMA-1 is MORE THAN 30 AND UP TO 60 DAYS and SMA-2 MORE THAN 60 AND UP TO 90 DAYS of the outstanding balance remaining continuously in excess of the sanctioned limit or drawing power, whichever is lower.",
+"why": [
+"Not the prescribed bands.",
+"Correct — up to 30, 30–60, 60–90 days.",
+"Not the prescribed bands.",
+"Not the prescribed bands."
+],
+"trick": "30-60-90 — three doors before substandard.",
+"takeaway": "SMA SUB-CATEGORIES — TERM LOAN: SMA-0 UP TO 30 DAYS · SMA-1 MORE THAN 30 AND UP TO 60 DAYS · SMA-2 MORE THAN 60 AND UP TO 90 DAYS (principal or interest payment or any other amount wholly or partially overdue). CC/OD: NO SMA-0 · SMA-1 MORE THAN 30 AND UP TO 60 DAYS · SMA-2 MORE THAN 60 AND UP TO 90 DAYS (outstanding balance remaining continuously IN EXCESS OF THE SANCTIONED LIMIT OR DRAWING POWER, WHICHEVER IS LOWER). These instructions apply to ALL LOANS (INCLUDING RETAIL LOANS), OTHER THAN AGRICULTURAL ADVANCES GOVERNED BY CROP SEASON ASSET CLASSIFICATION NORMS, IRRESPECTIVE OF THE SIZE OF EXPOSURE.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q120",
+"ch": 23,
+"topic": "Risk grades",
+"subtopic": "IRAC mapping",
+"level": 5,
+"type": "match",
+"q": "In the IRAC risk grade table, Risk Grade 04 corresponds to:",
+"options": [
+"SMA-2 / RG-3",
+"IRREGULAR FOR MORE THAN 90 DAYS — SUB-STANDARD",
+"Doubtful-1",
+"Standard"
+],
+"answer": 1,
+"explain": "RISK GRADE TABLE: 00 — STANDARD · 01 — IRREGULAR ASSET FOR 1 DAY TO 30 DAYS (IN CASE OF DL/TLs ONLY) = SMA-0/RG-1 · 02 — IRREGULAR ASSET FOR MORE THAN 30 DAYS = SMA-1/RG-2 · 03 — IRREGULAR ASSET FOR MORE THAN 60 DAYS = SMA-2/RG-3 · 04 — IRREGULAR FOR MORE THAN 90 DAYS = SUB-STANDARD · 05 — SUB-STANDARD GREATER THAN OR EQUAL TO 1 YEAR = DOUBTFUL-1 · 06 — DOUBTFUL ASSET GREATER THAN OR EQUAL TO 1 YEAR BUT LESS THAN 3 YEARS = DOUBTFUL-2 · 07 — DOUBTFUL ASSET GREATER THAN OR EQUAL TO 3 YEARS = DOUBTFUL-3 · 08 — LOSS ASSETS = LOSS.",
+"why": [
+"SMA-2/RG-3 is Risk Grade 03.",
+"Correct — Risk Grade 04 is irregular for more than 90 days, i.e. Sub-standard.",
+"Doubtful-1 is Risk Grade 05.",
+"Standard is Risk Grade 00."
+],
+"trick": "Grade 04 is the NPA door — 90 days irregular.",
+"takeaway": "IRAC RISK GRADES: 00 STANDARD · 01 IRREGULAR 1–30 DAYS (DL/TLs only) = SMA-0/RG-1 · 02 IRREGULAR >30 DAYS = SMA-1/RG-2 · 03 IRREGULAR >60 DAYS = SMA-2/RG-3 · 04 IRREGULAR >90 DAYS = SUB-STANDARD · 05 SUB-STANDARD ≥1 YEAR = DOUBTFUL-1 · 06 DOUBTFUL ≥1 YEAR BUT <3 YEARS = DOUBTFUL-2 · 07 DOUBTFUL ≥3 YEARS = DOUBTFUL-3 · 08 LOSS ASSETS = LOSS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q121",
+"ch": 23,
+"topic": "Stress recognition",
+"subtopic": "Projection shortfall",
+"level": 5,
+"type": "numerical",
+"q": "Actual sales or operating profits falling short of projections accepted for loan sanction by how much is a stress signal?",
+"options": [
+"20% or more",
+"40% OR MORE",
+"10% or more",
+"50% or more"
+],
+"answer": 1,
+"explain": "STRESS ASSET RECOGNITION signals include: ACTUAL SALES/OPERATING PROFITS FALLING SHORT OF PROJECTIONS ACCEPTED FOR LOAN SANCTION BY 40% OR MORE; REDUCTION OF DRAWING POWER (DP) BY 20% OR MORE AFTER A STOCK AUDIT; SLIPPAGE IN CRA BY 2 OR MORE NOTCHES IN A SINGLE REVIEW; and a DELAY OF 90 DAYS OR MORE in submission of stock statement/other stipulated operating control statements, credit monitoring or financial statements, or renewal of facilities based on audited financials.",
+"why": [
+"20% or more is the DP reduction trigger after a stock audit.",
+"Correct — 40% or more.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "Sales missing projections by 40%; DP cut by 20%; CRA slipping by 2 notches.",
+"takeaway": "STRESS ASSET RECOGNITION: DELAY OF 90 DAYS OR MORE in submission of STOCK STATEMENT/other stipulated operating control statements, CREDIT MONITORING OR FINANCIAL STATEMENTS, or RENEWAL OF FACILITIES based on audited financials · ACTUAL SALES/OPERATING PROFITS FALLING SHORT OF PROJECTIONS accepted for loan sanction BY 40% OR MORE · A SINGLE EVENT OF NON-COOPERATION/PREVENTION FROM CONDUCT OF STOCK AUDITS · REDUCTION OF DRAWING POWER BY 20% OR MORE AFTER A STOCK AUDIT · EVIDENCE OF DIVERSION OF FUNDS for unapproved purpose · SLIPPAGE IN CRA BY 2 OR MORE NOTCHES IN A SINGLE REVIEW.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q122",
+"ch": 23,
+"topic": "Stress recognition",
+"subtopic": "Cheque returns",
+"level": 5,
+"type": "numerical",
+"q": "Return of how many cheques or electronic debit instructions issued by a borrower in 30 days on grounds of non-availability of balance/DP is a stress signal?",
+"options": [
+"2 or more",
+"3 OR MORE",
+"5 or more",
+"1"
+],
+"answer": 1,
+"explain": "STRESS SIGNAL: RETURN OF 3 OR MORE CHEQUES (OR ELECTRONIC DEBIT INSTRUCTIONS) ISSUED BY BORROWERS IN 30 DAYS ON GROUNDS OF NON-AVAILABILITY OF BALANCE/DP IN THE ACCOUNT, or RETURN OF 3 OR MORE BILLS/CHEQUES DISCOUNTED OR SENT UNDER COLLECTION BY THE BORROWER. Also a signal: DEVOLVEMENT OF DEFERRED PAYMENT GUARANTEE (DPG) INSTALMENTS OR LETTERS OF CREDIT (LCs) OR INVOCATION OF BANK GUARANTEES (BGs) AND ITS NON-PAYMENT WITHIN 30 DAYS ON A FREQUENT BASIS.",
+"why": [
+"The threshold is three.",
+"Correct — 3 or more in 30 days.",
+"Not the prescribed number.",
+"A single return is not the trigger."
+],
+"trick": "Three bounced cheques in a month is the alarm.",
+"takeaway": "STRESS SIGNALS: RETURN OF 3 OR MORE CHEQUES (or electronic debit instructions) issued by borrowers IN 30 DAYS on grounds of NON-AVAILABILITY OF BALANCE/DP, or RETURN OF 3 OR MORE BILLS/CHEQUES DISCOUNTED OR SENT UNDER COLLECTION by the borrower · DEVOLVEMENT OF DPG INSTALMENTS OR LCs OR INVOCATION OF BGs AND NON-PAYMENT WITHIN 30 DAYS ON A FREQUENT BASIS · THIRD TIME REQUEST FOR EXTENSION OF TIME for creation or perfection of securities or compliance with other sanction terms · INCREASE IN FREQUENCY OF OVERDRAFTS IN CURRENT ACCOUNTS · THE BORROWER REPORTING STRESS in the business and financials · PROMOTER(S) PLEDGING/SELLING THEIR SHARES in the borrower company due to financial stress.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q123",
+"ch": 23,
+"topic": "NPA reporting",
+"subtopic": "Periodicity",
+"level": 4,
+"type": "direct",
+"q": "Immediate reporting of irregularity on a loan account being classified as NPA is to be submitted to the Sanctioning Authority:",
+"options": [
+"Within 7 days",
+"WITHIN THE 10TH DAY OF THE SUBSEQUENT MONTH",
+"Within 30 days",
+"At the end of the quarter"
+],
+"answer": 1,
+"explain": "REPORTING OF IRREGULARITY IN NON-PERFORMING ACCOUNTS: IMMEDIATE REPORTING (i.e. on the loan account being classified as NPA) is TO BE SUBMITTED TO THE SANCTIONING AUTHORITY WITHIN THE 10TH DAY OF THE SUBSEQUENT MONTH. SUBSEQUENT REPORTING, including variation in irregularity/outstanding on account of ACCRUED BUT UNAPPLIED INTEREST (QUANTUM OF UNAPPLIED INTEREST TO BE SHOWN SEPARATELY) or otherwise, is YEARLY REPORTING TO THE SANCTIONING AUTHORITY FOR INFORMATION.",
+"why": [
+"Not the prescribed timeline.",
+"Correct — within the 10th day of the subsequent month.",
+"Not the prescribed timeline.",
+"Subsequent reporting is yearly, not quarterly."
+],
+"trick": "Report the slippage by the 10th of next month; after that, only once a year.",
+"takeaway": "REPORTING OF IRREGULARITY IN NPAs: IMMEDIATE REPORTING on classification as NPA — TO BE SUBMITTED TO SANCTIONING AUTHORITY WITHIN 10TH DAY OF SUBSEQUENT MONTH. SUBSEQUENT REPORTING including variation in irregularity/outstanding on account of ACCRUED BUT UNAPPLIED INTEREST (quantum of unapplied interest TO BE SHOWN SEPARATELY) — YEARLY REPORTING TO SANCTIONING AUTHORITY FOR INFORMATION.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q124",
+"ch": 23,
+"topic": "Forensic audit",
+"subtopic": "Purpose",
+"level": 4,
+"type": "conceptual",
+"q": "A forensic audit is conducted when an account is classified as NPA/insolvent in order to:",
+"options": [
+"Value the security",
+"ASCERTAIN WHETHER OR NOT A FRAUD HAS TAKEN PLACE",
+"Fix the reserve price",
+"Compute drawing power"
+],
+"answer": 1,
+"explain": "FORENSIC AUDIT is an INVESTIGATIVE EXAMINATION OF FINANCIAL STATEMENTS/ACCOUNTING TRANSACTIONS AND OTHER INFORMATION OF A BORROWAL UNIT FOR USE AS EVIDENCE IN THE COURT. WHEN AN ACCOUNT IS CLASSIFIED AS NPA/INSOLVENT, A FORENSIC AUDIT IS CONDUCTED IN ORDER TO ASCERTAIN WHETHER OR NOT A FRAUD HAS TAKEN PLACE. The forensic audit COVERS THE WHOLE GAMUT OF FUNCTIONING OF BORROWAL UNITS.",
+"why": [
+"Valuation is done by empanelled valuers.",
+"Correct — to ascertain whether or not a fraud has taken place.",
+"Reserve price fixing is a SARFAESI sale step.",
+"DP is a working capital computation."
+],
+"trick": "Forensic means for the court — evidence of fraud.",
+"takeaway": "FORENSIC AUDIT is an INVESTIGATIVE EXAMINATION of FINANCIAL STATEMENTS/ACCOUNTING TRANSACTIONS and other information of a borrowal unit FOR USE AS EVIDENCE IN THE COURT. When an account is CLASSIFIED AS NPA/INSOLVENT, a forensic audit is conducted TO ASCERTAIN WHETHER OR NOT A FRAUD HAS TAKEN PLACE. It COVERS THE WHOLE GAMUT OF FUNCTIONING OF BORROWAL UNITS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q125",
+"ch": 23,
+"topic": "Look Out Circular",
+"subtopic": "Threshold",
+"level": 5,
+"type": "numerical",
+"q": "A Look Out Circular should be issued only against borrowers whose indebtedness in FB & NFB is:",
+"options": [
+"Rs. 10.00 Cr and above",
+"RS. 50.00 CR AND ABOVE",
+"Rs. 25.00 lac and above",
+"Rs. 100.00 Cr and above"
+],
+"answer": 1,
+"explain": "To take TIME BOUND ACTION TO PREVENT A FRAUDULENT BORROWER FROM LEAVING THE COUNTRY, the IMMIGRATION AUTHORITIES OF GOI ISSUE A LOOK OUT CIRCULAR. IT SHOULD BE ISSUED AGAINST ONLY THOSE BORROWERS WHOSE INDEBTEDNESS IN FB & NFB IS RS. 50.00 CR & ABOVE.",
+"why": [
+"Not the prescribed threshold.",
+"Correct — Rs. 50.00 Cr and above in fund-based and non-fund-based indebtedness.",
+"Rs. 25 lac is the wilful defaulter declaration threshold.",
+"Not the prescribed threshold."
+],
+"trick": "Fifty crore of exposure before the airport gate closes.",
+"takeaway": "LOOK OUT CIRCULAR: to take TIME BOUND ACTION TO PREVENT A FRAUDULENT BORROWER FROM LEAVING THE COUNTRY, the IMMIGRATION AUTHORITIES OF GOI issue a Look Out Circular. It should be issued against ONLY THOSE BORROWERS WHOSE INDEBTEDNESS IN FB & NFB IS Rs. 50.00 CR & ABOVE. A FUGITIVE ECONOMIC OFFENDER means ANY INDIVIDUAL AGAINST WHOM A WARRANT FOR ARREST IN RELATION TO A SCHEDULE OFFENCE HAS BEEN ISSUED BY ANY COURT IN INDIA, who HAS LEFT INDIA so as to AVOID CRIMINAL PROSECUTION, or BEING ABROAD REFUSES TO RETURN TO INDIA to face criminal prosecution.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q126",
+"ch": 23,
+"topic": "SARG migration",
+"subtopic": "Ceilings",
+"level": 5,
+"type": "numerical",
+"q": "NPAs with outstanding of what amount are migrated to SAMBs and to SARBs respectively?",
+"options": [
+"Rs. 20 lacs and above to SAMBs; below that to SARBs",
+"RS. 10 CRS AND ABOVE to SAMBs; RS. 20 LACS AND LESS THAN RS. 10 CRS to SARBs",
+"Rs. 5 crs and above to SAMBs; below to SARBs",
+"Rs. 1 cr and above to SAMBs; below to SARBs"
+],
+"answer": 1,
+"explain": "CEILINGS FOR MIGRATION OF NPAs TO SARG (SAMBs & SARBs): NPAs WITH OUTSTANDING OF RS. 10 CRS. AND ABOVE SHALL BE MIGRATED TO SAMBs. NPAs WITH OUTSTANDING OF RS. 20 LACS AND LESS THAN RS. 10 CRS. SHALL BE MIGRATED TO SARBs. SARG is the STRESSED ASSETS MANAGEMENT GROUP; SAMB the STRESSED ASSETS MANAGEMENT BRANCH; SARB the STRESSED ASSETS RESOLUTION BRANCHES.",
+"why": [
+"Rs. 20 lacs is the floor for SARBs, not SAMBs.",
+"Correct — Rs. 10 crs and above to SAMBs; Rs. 20 lacs to under Rs. 10 crs to SARBs.",
+"Not the prescribed ceiling.",
+"Not the prescribed ceiling."
+],
+"trick": "Ten crore and above goes to Management branches; the smaller ones to Resolution branches.",
+"takeaway": "MIGRATION OF NPAs TO SARG: SARG — STRESSED ASSETS MANAGEMENT GROUP; SAMB — STRESSED ASSETS MANAGEMENT BRANCH; SARB — STRESSED ASSETS RESOLUTION BRANCHES. NPAs are migrated by CAG/CCG/R&DB BRANCHES to SAM/SAR BRANCHES FOR FASTER RESOLUTION. CEILINGS: NPAs with outstanding of Rs. 10 CRS AND ABOVE → SAMBs; NPAs with outstanding of Rs. 20 LACS AND LESS THAN Rs. 10 CRS → SARBs.",
+"src": "pp. 357-384",
+"retest": {
+"q": "Approval for migration of an account to the SAMB/SARB is to be accorded by whom?",
+"options": [
+"Any Controlling Authority",
+"THE CONTROLLER OF THE MIGRATING BRANCH/CPC, who should NOT BE BELOW THE RANK OF DGM",
+"The Branch Manager",
+"The CGM in all cases"
+],
+"answer": 1,
+"explain": "Approval for migration of an account to the SAMB/SARB concerned is to be accorded by the CONTROLLER OF THE MIGRATING BRANCH/CPCs, and the controller SHOULD NOT BE BELOW THE RANK OF DGM."
+}
+},
+{
+"id": "c23-q127",
+"ch": 23,
+"topic": "SARG migration",
+"subtopic": "Not migrating",
+"level": 5,
+"type": "application",
+"q": "Branches in R&DBG must obtain approval from a Controlling Authority of what rank for NOT migrating NPAs to SARG within 180 days from the date of NPA, and CCG/CAG from whom?",
+"options": [
+"DGM; GM",
+"NOT BELOW THE RANK OF GM for R&DBG; from the CGM in case of CCG/CAG",
+"CGM; GM",
+"AGM; DGM"
+],
+"answer": 1,
+"explain": "BRANCHES IN R&DBG SHOULD OBTAIN APPROVAL FROM THEIR CONTROLLING AUTHORITY NOT BELOW THE RANK OF GM FOR NOT MIGRATING NPAs TO SARG WITHIN 180 DAYS FROM THE DATE OF NPA. IN CASE OF CCG/CAG, THIS APPROVAL WOULD BE REQUIRED FROM THE CGM. (Approval FOR migration itself is accorded by the Controller of the migrating branch/CPCs, not below the rank of DGM.)",
+"why": [
+"DGM is the rank for approving migration, not for declining it.",
+"Correct — GM for R&DBG; CGM for CCG/CAG.",
+"These are reversed.",
+"Not the prescribed ranks."
+],
+"trick": "Migrating needs a DGM; refusing to migrate needs a GM — or a CGM in CCG/CAG.",
+"takeaway": "APPROVAL FOR MIGRATION to the SAMB/SARB is accorded by the CONTROLLER OF THE MIGRATING BRANCH/CPCs, NOT BELOW THE RANK OF DGM. BRANCHES IN R&DBG should obtain approval from their CONTROLLING AUTHORITY NOT BELOW THE RANK OF GM FOR NOT MIGRATING NPAs TO SARG WITHIN 180 DAYS FROM THE DATE OF NPA; IN CASE OF CCG/CAG, this approval is required FROM THE CGM. ELIGIBLE FOR MIGRATION: NPAs UNDER ALL SEGMENTS (including AGL and fraud cases) · NPAs both at BPR AS WELL AS NON-BPR CENTRES · COMPLETION OF PRELIMINARY INVESTIGATION WORK for examination of lapses at various stages of sanction and conduct of advances for FIXING STAFF ACCOUNTABILITY · REGISTRATION OF FIR WITH STATE POLICE/CBI IN FRAUD CASES.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q128",
+"ch": 23,
+"topic": "Arrear conditions",
+"subtopic": "Stock statement age",
+"level": 5,
+"type": "match",
+"q": "Arrear Condition 614 for Cash Credit and Overdrafts describes:",
+"options": [
+"Renewal due more than 180 days",
+"AGE OF STOCK STATEMENT MORE THAN 180 DAYS, moving IRAC status from 3 to 4",
+"Interest not serviced more than 90 days",
+"Security erosion more than 50%"
+],
+"answer": 1,
+"explain": "ARREAR CONDITIONS FOR CC & OD (STOCK STATEMENT): 611 — AGE OF STOCK STATEMENT >90 DAYS (0→1) · 612 — >120 DAYS (1→2) · 613 — >150 DAYS (2→3) · 614 — >180 DAYS (3→4) · 631 — STOCK STATEMENT >=365 DAYS (0/1/2/3→4). RENEWAL: 621 — RENEWAL DUE >90 DAYS (0→1) · 622 — >120 DAYS (1→2) · 623 — >150 DAYS (2→3) · 624 — >180 DAYS (3→4). INTEREST: 601 — INTEREST NOT SERVICED FOR 1 TO 30 DAYS (0→1) · 602 — >30 DAYS (1→2) · 603 — >60 DAYS (2→3) · 604 — >90 DAYS (3→4).",
+"why": [
+"Renewal due >180 days is condition 624.",
+"Correct — 614 is stock statement age over 180 days, 3→4.",
+"Interest not serviced >90 days is condition 604.",
+"Security erosion >50% is condition 711."
+],
+"trick": "600s are interest, 610s stock statements, 620s renewal, 640s death/sale, 700s irregularity, 710s erosion.",
+"takeaway": "ARREAR CONDITIONS (CC & OD): 601/602/603/604 INTEREST NOT SERVICED 1–30 / >30 / >60 / >90 DAYS · 611/612/613/614 AGE OF STOCK STATEMENT >90 / >120 / >150 / >180 DAYS · 631 STOCK STATEMENT >=365 DAYS (0/1/2/3→4) · 621/622/623/624 RENEWAL DUE >90 / >120 / >150 / >180 DAYS · 641/642/643/644 DATE OF DEATH or DATE OF CUSTOMER SELLING/MOVING OUT 1–30 / >30 / >60 / >90 DAYS · 701/702/703/704 IRREGULARITY 1–30 / >30 / >60 / >90 DAYS · 711 SECURITY EROSION >50% (4→5) · 712 SECURITY EROSION >90% OF OUTSTANDING (→8) · 901 CREDITS NOT SUFFICIENT TO COVER INTEREST DEBITED during the calendar quarter (0/1/2/3→4).",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q129",
+"ch": 23,
+"topic": "Arrear conditions",
+"subtopic": "Advance against deposits",
+"level": 5,
+"type": "application",
+"q": "Arrear Condition 902 provides that an OD/DL against bank deposit is directly classified as NPA (IRAC-4) when:",
+"options": [
+"The deposit matures",
+"THE OUTSTANDING PLUS ACCRUED INTEREST ON THE LOAN AMOUNT EXCEEDS PRINCIPAL PLUS INTEREST ACCRUED ON DEPOSITS",
+"Interest is unserviced for 90 days",
+"The stock statement is over 180 days old"
+],
+"answer": 1,
+"explain": "ARREAR CONDITION 902: OD/DL AGAINST BANK DEPOSIT IS TO BE DIRECTLY CLASSIFIED AS NPA (IRAC-4) AS AND WHEN THE OUTSTANDING PLUS ACCRUED INTEREST ON LOAN AMOUNT EXCEEDS PRINCIPAL PLUS INTEREST ACCRUED ON DEPOSITS (0→4). ARREAR CONDITION 903: OD/DL AGAINST OTHER PAPER BASED SECURITIES (NSC, KVP, LIC etc.) is to be DIRECTLY CLASSIFIED AS NPA (IRAC-4) AS AND WHEN THE OUTSTANDING PLUS ACCRUED INTEREST ON LOAN AMOUNT EXCEEDS THE SECURITY AMOUNT OF THE PAPER BASED SECURITY (0→4).",
+"why": [
+"Maturity alone is not the trigger.",
+"Correct — when loan outstanding plus accrued interest exceeds deposit principal plus accrued interest.",
+"The 90-day interest rule is conditions 601–604.",
+"Stock statement age is conditions 611–614."
+],
+"trick": "The moment the loan outgrows its own deposit, it jumps straight to IRAC-4.",
+"takeaway": "ARREAR CONDITION 902: OD/DL AGAINST BANK DEPOSIT is DIRECTLY CLASSIFIED AS NPA (IRAC-4) AS AND WHEN THE OUTSTANDING PLUS ACCRUED INTEREST ON THE LOAN AMOUNT EXCEEDS PRINCIPAL PLUS INTEREST ACCRUED ON DEPOSITS (0→4). ARREAR CONDITION 903: OD/DL AGAINST OTHER PAPER BASED SECURITIES (NSC, KVP, LIC etc.) is DIRECTLY CLASSIFIED AS NPA (IRAC-4) AS AND WHEN THE OUTSTANDING PLUS ACCRUED INTEREST ON THE LOAN AMOUNT EXCEEDS THE SECURITY AMOUNT of the paper based security (0→4).",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q130",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Conditions",
+"level": 5,
+"type": "eligibility",
+"q": "Action under the SARFAESI Act 2002 can be initiated when the claim amount (including accrued interest) is not less than, and the amount due is more than:",
+"options": [
+"Rs. 10,000 and 10% of principal plus interest",
+"RS. 1.00 LAC, and MORE THAN 20% OF THE PRINCIPAL AMOUNT AND INTEREST THEREON",
+"Rs. 20 lakh and 25% of principal",
+"Rs. 5 lakh and 20% of principal"
+],
+"answer": 1,
+"explain": "Action under SARFAESI ACT, 2002 can be initiated where: (i) THE ACCOUNT SHOULD BE AN NPA AS PER RBI GUIDELINES; (ii) THE CLAIM AMOUNT (INCLUDING ACCRUED INTEREST) SHOULD BE FOR AN AMOUNT NOT LESS THAN RS. 1.00 LAC; (iii) THE AMOUNT DUE (INCLUDING INTEREST) SHOULD BE MORE THAN 20% OF THE PRINCIPAL AMOUNT AND INTEREST THEREON; (iv) DEBT IS NOT TIME BARRED UNDER THE LIMITATION ACT. The Act EMPOWERS BANKS TO ENFORCE SECURITY INTEREST WITHOUT THE INTERVENTION OF A COURT/TRIBUNAL in accordance with the provisions of the Act.",
+"why": [
+"Not the prescribed thresholds.",
+"Correct — Rs. 1.00 lac claim amount, and more than 20% of principal and interest.",
+"Rs. 20 lakh is the DRT pecuniary jurisdiction threshold.",
+"The claim threshold is Rs. 1.00 lac."
+],
+"trick": "One lakh and twenty per cent — the two numbers that open SARFAESI.",
+"takeaway": "SARFAESI ACT 2002 (SECURITISATION AND RECONSTRUCTION OF FINANCIAL ASSETS AND ENFORCEMENT OF SECURITY INTEREST ACT, 2002) EMPOWERS BANKS TO ENFORCE SECURITY INTEREST WITHOUT THE INTERVENTION OF A COURT/TRIBUNAL. Action can be initiated where: (i) THE ACCOUNT SHOULD BE AN NPA AS PER RBI GUIDELINES (ii) THE CLAIM AMOUNT (INCLUDING ACCRUED INTEREST) NOT LESS THAN Rs. 1.00 LAC (iii) THE AMOUNT DUE (INCLUDING INTEREST) MORE THAN 20% OF THE PRINCIPAL AMOUNT AND INTEREST THEREON (iv) DEBT IS NOT TIME BARRED UNDER THE LIMITATION ACT.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q131",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Exclusions",
+"level": 5,
+"type": "exception",
+"q": "How many specific cases are exempt and excluded from the SARFAESI Act, and which of these is among them?",
+"options": [
+"Five; equitable mortgage of land",
+"SEVEN; ANY SECURITY INTEREST CREATED IN AGRICULTURAL LAND",
+"Three; hypothecation of stock",
+"Ten; shares of listed companies"
+],
+"answer": 1,
+"explain": "SEVEN SPECIFIC CASES ARE EXEMPT AND EXCLUDED FROM THE SARFAESI ACT: 1. LIEN ON ANY GOODS, MONEY OR SECURITY given by or under the INDIAN CONTRACT ACT, 1872 or the SALE OF GOODS ACT, 1930 or any other law in force · 2. A PLEDGE OF MOVABLES within the meaning of SECTION 172 OF THE INDIAN CONTRACT ACT, 1872 · 3. CREATION OF ANY SECURITY IN ANY AIRCRAFT as defined in SECTION 2(1) OF THE AIRCRAFT ACT, 1934 · 4. CREATION OF SECURITY INTEREST IN ANY VESSEL as defined in SECTION 3(35) OF THE MERCHANT SHIPPING ACT, 1958 · 5. ANY RIGHT OF UNPAID SELLER under SECTION 47 OF THE SALE OF GOODS ACT, 1930 · 6. ANY PROPERTIES NOT LIABLE TO ATTACHMENT OR SALE, excluding properties specifically charged with the debt recoverable under the Securitisation Act or sale under the FIRST PROVISO TO SECTION 60(1) OF THE CODE OF CIVIL PROCEDURE, 1908 · 7. ANY SECURITY INTEREST CREATED IN AGRICULTURAL LAND.",
+"why": [
+"There are seven, and equitable mortgage of land is not excluded.",
+"Correct — seven exclusions, including security interest created in agricultural land.",
+"There are seven, and hypothecation of stock is not excluded.",
+"There are seven, not ten."
+],
+"trick": "Aircraft, vessels, pledges, liens, unpaid sellers, unattachable property, and agricultural land — seven doors SARFAESI cannot open.",
+"takeaway": "SEVEN EXCLUSIONS FROM SARFAESI: 1. LIEN ON GOODS, MONEY OR SECURITY under the INDIAN CONTRACT ACT 1872 / SALE OF GOODS ACT 1930 · 2. PLEDGE OF MOVABLES under SECTION 172 OF THE INDIAN CONTRACT ACT 1872 · 3. SECURITY IN ANY AIRCRAFT under SECTION 2(1) OF THE AIRCRAFT ACT 1934 · 4. SECURITY INTEREST IN ANY VESSEL under SECTION 3(35) OF THE MERCHANT SHIPPING ACT 1958 · 5. RIGHT OF UNPAID SELLER under SECTION 47 OF THE SALE OF GOODS ACT 1930 · 6. PROPERTIES NOT LIABLE TO ATTACHMENT OR SALE (first proviso to SECTION 60(1) OF THE CPC 1908) · 7. ANY SECURITY INTEREST CREATED IN AGRICULTURAL LAND.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q132",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Authorised officer",
+"level": 4,
+"type": "direct",
+"q": "Who acts as the Authorised Officer for issue of SARFAESI notices in the Bank?",
+"options": [
+"Any officer of Scale II and above",
+"THE CHIEF MANAGER of a public sector bank or equivalent; a Chief Manager posted at Administrative Offices may act for any of the branches under that Administrative Office's control",
+"Only the Branch Manager",
+"The Assistant General Manager only"
+],
+"answer": 1,
+"explain": "AUTHORITY FOR ISSUE OF SARFAESI NOTICES BY OUR BANK: a CHIEF MANAGER OF A PUBLIC SECTOR BANK OR EQUIVALENT ACTS AS AUTHORIZED OFFICER. CHIEF MANAGERS POSTED AT ADMINISTRATIVE OFFICES MAY ACT AS AUTHORIZED OFFICER FOR ANY OF THE BRANCHES UNDER THE CONTROL OF THE ADMINISTRATIVE OFFICE.",
+"why": [
+"The designation is Chief Manager or equivalent.",
+"Correct — Chief Manager or equivalent, and Administrative Office Chief Managers for branches under their control.",
+"The Branch Manager alone is not the designated authority.",
+"Chief Manager, not only AGM."
+],
+"trick": "Chief Manager signs SARFAESI — at the branch or at the Administrative Office.",
+"takeaway": "AUTHORITY FOR ISSUE OF SARFAESI NOTICES: a CHIEF MANAGER OF A PUBLIC SECTOR BANK OR EQUIVALENT acts as AUTHORIZED OFFICER. CHIEF MANAGERS POSTED AT ADMINISTRATIVE OFFICES may act as AUTHORIZED OFFICER FOR ANY OF THE BRANCHES UNDER THE CONTROL OF THE ADMINISTRATIVE OFFICE.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q133",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Section 13(2)",
+"level": 5,
+"type": "numerical",
+"q": "The demand notice under Section 13(2) of the SARFAESI Act gives the borrower/guarantor/mortgagor how long to discharge the liabilities?",
+"options": [
+"30 days",
+"60 DAYS",
+"15 days",
+"90 days"
+],
+"answer": 1,
+"explain": "ISSUE OF NOTICE UNDER SECTION 13(2) OF SARFAESI ACT: a DEMAND NOTICE U/S 13(2) shall be ISSUED BY THE AUTHORISED OFFICER IN WRITING to the BORROWER(S)/GUARANTOR(S)/MORTGAGOR(S) AND LEGAL HEIR(S) IF APPLICABLE, GIVING THE BORROWER(S)/GUARANTOR(S)/MORTGAGOR(S) TIME OF 60 DAYS TO DISCHARGE THE LIABILITIES. If the borrower MAKES A REPRESENTATION OR RAISES AN OBJECTION WITHIN 60 DAYS of receipt of the notice u/s 13(2), and the authorised officer concludes there is a need to make changes or modifications in the demand notice, he shall MODIFY THE NOTICE and SERVE A REVISED NOTICE or PASS SUCH OTHER SUITABLE ORDERS AS DEEMED NECESSARY, WITHIN 15 DAYS FROM THE DATE OF RECEIPT OF THE REPRESENTATION OR OBJECTION.",
+"why": [
+"Not the prescribed period.",
+"Correct — 60 days.",
+"15 days is the time to reply to a representation under 13(3A).",
+"Not the prescribed period."
+],
+"trick": "60 days to pay; 15 days for the Bank to answer an objection.",
+"takeaway": "SECTION 13(2) DEMAND NOTICE: issued by the AUTHORISED OFFICER IN WRITING to BORROWER(S)/GUARANTOR(S)/MORTGAGOR(S) AND LEGAL HEIR(S) if applicable, giving 60 DAYS TO DISCHARGE THE LIABILITIES. SECTION 13(3A): if the borrower makes a REPRESENTATION OR RAISES AN OBJECTION WITHIN 60 DAYS of receipt of the 13(2) notice, and the authorised officer concludes CHANGES OR MODIFICATIONS ARE NEEDED, he shall MODIFY THE NOTICE and SERVE A REVISED NOTICE or PASS SUITABLE ORDERS WITHIN 15 DAYS FROM THE DATE OF RECEIPT of the representation or objection.",
+"src": "pp. 357-384",
+"retest": {
+"q": "Within how many days of receiving a borrower's representation must the authorised officer serve a revised notice or pass suitable orders?",
+"options": [
+"7 days",
+"15 DAYS",
+"30 days",
+"60 days"
+],
+"answer": 1,
+"explain": "On examining the representation or objection, if the authorised officer concludes there is a need to make changes or modifications in the demand notice, he shall modify the notice and serve a revised notice or pass such other suitable orders as deemed necessary WITHIN 15 DAYS FROM THE DATE OF RECEIPT of the representation or objection."
+}
+},
+{
+"id": "c23-q134",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Section 13(4) measures",
+"level": 5,
+"type": "direct",
+"q": "Under Section 13(4) of SARFAESI, which of these measures is available to the secured creditor?",
+"options": [
+"Declaring the borrower a wilful defaulter",
+"TAKE OVER THE MANAGEMENT OF THE BUSINESS OF THE BORROWER, including the right to transfer by way of lease, assignment or sale for realising the secured asset",
+"Filing an FIR",
+"Issuing a Look Out Circular"
+],
+"answer": 1,
+"explain": "If the amount mentioned in the DEMAND NOTICE U/S 13(2) IS NOT PAID WITHIN THE STIPULATED 60 DAYS after receipt of notice, the secured creditor may take recourse to ONE OR MORE of the following measures U/S 13(4): (a) TAKE POSSESSION OF THE SECURED ASSET including the right to transfer by way of LEASE, ASSIGNMENT OR SALE for realising the secured asset · (b) TAKE OVER THE MANAGEMENT OF THE BUSINESS OF THE BORROWER including the right to transfer by way of lease, assignment or sale · (c) APPOINT ANY MANAGER TO MANAGE THE SECURED ASSETS whose possession has been taken over by the secured creditor · (d) SEND A NOTICE IN WRITING TO ANY PERSON(S) WHO HAS ACQUIRED ANY OF THE SECURED ASSETS FROM THE BORROWER and from whom any money is due or may become due to the borrower, TO PAY THE SECURED CREDITOR so much of the money as is sufficient to pay the secured debt.",
+"why": [
+"Wilful defaulter declaration is a separate RBI process.",
+"Correct — taking over the management of the business is one of the four 13(4) measures.",
+"An FIR is a fraud-case step, not a 13(4) measure.",
+"A Look Out Circular is issued by GOI immigration authorities."
+],
+"trick": "Possession, management, a manager, and a notice to those holding the assets — the four tools of 13(4).",
+"takeaway": "SECTION 13(4) MEASURES, after the 13(2) amount is NOT PAID WITHIN 60 DAYS: (a) TAKE POSSESSION OF THE SECURED ASSET including the right to transfer by LEASE, ASSIGNMENT OR SALE · (b) TAKE OVER THE MANAGEMENT OF THE BUSINESS OF THE BORROWER including the right to transfer by lease, assignment or sale · (c) APPOINT ANY MANAGER TO MANAGE THE SECURED ASSETS whose possession has been taken over · (d) SEND A NOTICE IN WRITING TO ANY PERSON(S) who has ACQUIRED ANY OF THE SECURED ASSETS FROM THE BORROWER and from whom money is due, TO PAY THE SECURED CREDITOR so much as is sufficient to pay the secured debt.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q135",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Valuation",
+"level": 5,
+"type": "numerical",
+"q": "For fixing the Reserve Price, the valuation report must be how old at most, and how many reports are needed for properties valued above Rs. 1.00 crore?",
+"options": [
+"6 months; one report",
+"LESS THAN 12 MONTHS OLD; TWO valuation reports for properties valued above Rs. 1.00 crore, the HIGHER of the two being taken for fixing the Reserve Price",
+"24 months; three reports",
+"No limit; one report"
+],
+"answer": 1,
+"explain": "VALUATION OF MOVABLE AND IMMOVABLE ASSETS: the Authorised Officer should ARRANGE FOR VALUATION OF THE ASSETS. The VALUATION REPORT SHOULD BE LESS THAN 12 MONTHS OLD FOR FIXING RESERVE PRICE. TWO VALUATION REPORTS TO BE OBTAINED FOR PROPERTIES VALUED ABOVE RS. 1.00 CRORE, from TWO EMPANELLED SARFAESI VALUERS, and the HIGHER OF THE TWO VALUATIONS SHALL BE TAKEN INTO ACCOUNT FOR FIXING THE RESERVE PRICE. The branch should ALWAYS USE SERVICES OF AN EMPANELLED SARFAESI VALUER. The BRANCH HEAD/AUTHORISED OFFICIAL SHOULD SATISFY HIMSELF WITH THE VALUATION GIVEN BY THE VALUER BEFORE RECOMMENDING RESERVE PRICE.",
+"why": [
+"The limit is 12 months, and above Rs. 1 crore needs two reports.",
+"Correct — less than 12 months old; two reports above Rs. 1.00 crore, higher value taken.",
+"Not the prescribed requirements.",
+"There is a strict age limit."
+],
+"trick": "A year-old valuation is too old; a crore-plus property needs two valuers and the higher figure.",
+"takeaway": "SARFAESI VALUATION: the VALUATION REPORT SHOULD BE LESS THAN 12 MONTHS OLD FOR FIXING RESERVE PRICE. TWO VALUATION REPORTS are to be obtained for properties valued ABOVE Rs. 1.00 CRORE, from TWO EMPANELLED SARFAESI VALUERS, and the HIGHER OF THE TWO VALUATIONS shall be taken for fixing the Reserve Price. Always use an EMPANELLED SARFAESI VALUER. The BRANCH HEAD/AUTHORISED OFFICIAL should SATISFY HIMSELF WITH THE VALUATION before recommending the Reserve Price.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q136",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Reserve price",
+"level": 5,
+"type": "numerical",
+"q": "Reasons must be furnished where the difference between market value and realisable value exceeds:",
+"options": [
+"10%",
+"15%",
+"20%",
+"25%"
+],
+"answer": 1,
+"explain": "FIXATION OF RESERVE PRICE: the RESERVE PRICE of the assets to be sold should be DETERMINED ON THE BASIS OF THE VALUATION REPORT OBTAINED. SANCTION FOR RESERVE PRICE has to be OBTAINED FROM THE APPROPRIATE COMMITTEE AT RBO/AO/LOCAL HEAD OFFICE/CORPORATE CENTRE. The RESERVE PRICE IS TO BE FIXED AT THE REALISABLE VALUE OF THE SECURITIES and the reasons, viz. DEFECTS/ISSUES INVOLVED IN SALE OF THE SECURITIES, have to be FURNISHED WHERE THE DIFFERENCE BETWEEN MARKET VALUE & REALISABLE VALUE IS MORE THAN 15%.",
+"why": [
+"Not the prescribed threshold.",
+"Correct — more than 15%.",
+"Not the prescribed threshold.",
+"Not the prescribed threshold."
+],
+"trick": "A gap of more than 15% between market and realisable value must be explained.",
+"takeaway": "FIXATION OF RESERVE PRICE: determined ON THE BASIS OF THE VALUATION REPORT OBTAINED; SANCTION obtained from the APPROPRIATE COMMITTEE AT RBO/AO/LOCAL HEAD OFFICE/CORPORATE CENTRE. The Reserve Price is FIXED AT THE REALISABLE VALUE OF THE SECURITIES, and REASONS (defects/issues involved in sale of the securities) must be FURNISHED WHERE THE DIFFERENCE BETWEEN MARKET VALUE & REALISABLE VALUE IS MORE THAN 15%. NO SALE SHOULD BE FINALIZED BELOW THE RESERVE PRICE; where the Reserve Price cannot be realized, the Authorised Officer may SUBMIT FRESH RECOMMENDATIONS TO THE COMMITTEE FOR A LOWER RESERVE PRICE and the property may be PUT UP FOR SALE AGAIN FOLLOWING THE SAME PROCEDURE.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q137",
+"ch": 23,
+"topic": "SARFAESI",
+"subtopic": "Sale methods",
+"level": 4,
+"type": "direct",
+"q": "The authorised officer may sell secured assets whose possession has been taken by which methods?",
+"options": [
+"Only public auction",
+"INVITING TENDERS FROM THE PUBLIC, HOLDING PUBLIC AUCTION INCLUDING THROUGH E-AUCTION, or BY PRIVATE TREATY",
+"Only private treaty",
+"Only through DRT"
+],
+"answer": 1,
+"explain": "The authorised officer may SELL THE SECURED ASSETS, WHOSE POSSESSION HAS BEEN TAKEN, IN ONE OR MORE LOTS by adopting ANY of the following methods TO SECURE MAXIMUM SALE PRICE for the assets to be sold: a. INVITING TENDERS FROM THE PUBLIC · b. HOLDING PUBLIC AUCTION INCLUDING THROUGH E-AUCTION · c. BY PRIVATE TREATY.",
+"why": [
+"Three methods are available, not one.",
+"Correct — tenders from the public, public auction including e-auction, or private treaty.",
+"Private treaty is one of three options.",
+"DRT is a separate recovery forum."
+],
+"trick": "Tender, auction, or treaty — whichever secures the maximum sale price.",
+"takeaway": "SALE PROCEDURE FOR MOVABLE/IMMOVABLE ASSETS: the authorised officer may sell the secured assets whose possession has been taken IN ONE OR MORE LOTS, adopting any of the following methods TO SECURE MAXIMUM SALE PRICE: a. INVITING TENDERS FROM THE PUBLIC · b. HOLDING PUBLIC AUCTION INCLUDING THROUGH E-AUCTION · c. BY PRIVATE TREATY.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q138",
+"ch": 23,
+"topic": "DRT",
+"subtopic": "Pecuniary jurisdiction",
+"level": 5,
+"type": "numerical",
+"q": "An Original Application in DRT is to be filed where the total amount of debt due to the Bank is:",
+"options": [
+"Rs. 1.00 lakh and above",
+"RS. 20.00 LAKH AND ABOVE",
+"Rs. 10.00 lakh and above",
+"Rs. 25.00 lakh and above"
+],
+"answer": 1,
+"explain": "The Branches are required to FILE ORIGINAL APPLICATION (OA) for recovery of the Bank's dues before the DEBT RECOVERY TRIBUNAL in cases where the TOTAL DEBT DUE FROM THE BORROWER IS RS. 20.00 LAKH AND ABOVE and they have NOT BEEN ABLE TO RECOVER THE BANK'S DUES EVEN AFTER TAKING ALL OTHER POSSIBLE ACTIONS including RESTRUCTURING OF FACILITIES AND ACTION UNDER SARFAESI ACT etc. PECUNIARY JURISDICTION: O.A. in DRT is to be filed where the total amount of debt due to the Bank is Rs. 20.00 LAKH AND ABOVE. Bank may FILE SUITS BEFORE CIVIL COURTS when the amount of total debt due is LESS THAN RS. 20 LAKH.",
+"why": [
+"Rs. 1.00 lac is the SARFAESI claim threshold.",
+"Correct — Rs. 20.00 lakh and above.",
+"Not the prescribed threshold.",
+"Rs. 25 lac is the wilful defaulter declaration threshold."
+],
+"trick": "Twenty lakh is the line: DRT above it, Civil Court below it.",
+"takeaway": "DRT: OA is filed where the TOTAL DEBT DUE FROM THE BORROWER IS Rs. 20.00 LAKH AND ABOVE and dues could not be recovered even after ALL OTHER POSSIBLE ACTIONS including RESTRUCTURING and ACTION UNDER SARFAESI ACT. TWO TYPES OF JURISDICTION: PECUNIARY — total debt due Rs. 20.00 LAKH AND ABOVE; TERRITORIAL — the Tribunal within whose local limits THE BRANCH MAINTAINING THE ACCOUNT in which the debt claimed is outstanding is situated, OR WHERE THE CAUSE OF ACTION WHOLLY OR PARTLY ARISES, i.e. where the defendant or each of the defendants at the time of making the application ACTUALLY OR VOLUNTARILY RESIDES OR CARRIES ON BUSINESS OR PERSONALLY WORKS FOR GAIN. RECOVERY THROUGH CIVIL COURT where total debt due is LESS THAN Rs. 20 LAKH.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q139",
+"ch": 23,
+"topic": "DRT",
+"subtopic": "Call up notice",
+"level": 4,
+"type": "numerical",
+"q": "A call up notice is served on the borrower/guarantor through the Bank's empanelled advocate demanding payment within:",
+"options": [
+"15 days",
+"30 DAYS",
+"60 days",
+"7 days"
+],
+"answer": 1,
+"explain": "SERVICE OF CALL UP NOTICE: a CALL UP NOTICE IS TO BE SERVED ON THE BORROWER(S)/GUARANTOR(S) THROUGH THE BANK'S EMPANELLED ADVOCATE DEMANDING PAYMENT OF THE BANK'S DUES WITHIN 30 DAYS.",
+"why": [
+"Not the prescribed period.",
+"Correct — 30 days.",
+"60 days is the SARFAESI 13(2) period.",
+"Not the prescribed period."
+],
+"trick": "Thirty days through the advocate before the DRT application.",
+"takeaway": "SERVICE OF CALL UP NOTICE: served on the BORROWER(S)/GUARANTOR(S) THROUGH THE BANK'S EMPANELLED ADVOCATE DEMANDING PAYMENT OF THE BANK'S DUES WITHIN 30 DAYS. TIMELINE FOR FILING OA: (a) OA is to be filed in DRT IMMEDIATELY ON APPROVAL but in any case WITHIN A MAXIMUM PERIOD OF 3 MONTHS FROM THE DATE OF APPROVAL; (b) WHERE DOCUMENTS ARE GETTING TIME BARRED, OA in DRT is to be FILED 2 MONTHS BEFORE EXPIRY OF DOCUMENTS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q140",
+"ch": 23,
+"topic": "DRAT",
+"subtopic": "Appeal timeline",
+"level": 5,
+"type": "numerical",
+"q": "An appeal to the Appellate Tribunal (DRAT) is to be filed within how many days from receipt of copies of the DRT's orders, and may be entertained after how long with condonation?",
+"options": [
+"15 days; after 30 days",
+"WITHIN 30 DAYS from the date on which copies of the DRT orders are received; the appeal can be filed EVEN AFTER THE EXPIRY OF 45 DAYS by filing an application for CONDONATION OF DELAY",
+"60 days; after 90 days",
+"90 days; after 180 days"
+],
+"answer": 1,
+"explain": "APPEAL: the Bank, DEFENDANT(S) [BORROWER(S)/GUARANTOR(S)] OR EVEN A THIRD PARTY AGGRIEVED by an order of DRT may FILE AN APPEAL TO THE APPELLATE TRIBUNAL (DRAT) HAVING JURISDICTION OVER THAT DRT. The appeal is REQUIRED TO BE FILED WITH THE APPELLATE TRIBUNAL (DRAT) WITHIN A PERIOD OF 30 DAYS FROM THE DATE ON WHICH COPIES OF THE ORDERS MADE BY THE DRT ARE RECEIVED. However, the APPEAL CAN BE FILED EVEN AFTER THE EXPIRY OF 45 DAYS BY FILING AN APPLICATION FOR CONDONATION OF DELAY; the Appellate Tribunal MAY ENTERTAIN APPEAL IN SUCH CASES, IF SATISFIED WITH THE REASONS FOR DELAY.",
+"why": [
+"Not the prescribed periods.",
+"Correct — 30 days, and even after 45 days with condonation of delay.",
+"Not the prescribed periods.",
+"Not the prescribed periods."
+],
+"trick": "Thirty days as of right; beyond forty-five only with the Tribunal's indulgence.",
+"takeaway": "APPEAL TO DRAT: the BANK, DEFENDANT(S) [BORROWER(S)/GUARANTOR(S)] OR EVEN A THIRD PARTY AGGRIEVED by a DRT order may appeal to the DRAT having jurisdiction over that DRT, WITHIN 30 DAYS FROM THE DATE ON WHICH COPIES OF THE DRT ORDERS ARE RECEIVED. The appeal CAN BE FILED EVEN AFTER THE EXPIRY OF 45 DAYS by filing an application for CONDONATION OF DELAY; the Appellate Tribunal may entertain it IF SATISFIED WITH THE REASONS FOR DELAY. Where an appeal is preferred, the BORROWER/GUARANTORS are required to DEPOSIT WITH THE APPELLATE TRIBUNAL 50% OF THE AMOUNT OF DEBT DUE AS DETERMINED BY THE DRT so that the appeal is entertained; BUT THE APPELLATE TRIBUNAL MAY WAIVE OR REDUCE THE AMOUNT.",
+"src": "pp. 357-384",
+"retest": {
+"q": "What percentage of the debt determined by the DRT must a borrower deposit with the DRAT for an appeal to be entertained?",
+"options": [
+"25%",
+"50%, though the Appellate Tribunal may WAIVE OR REDUCE the amount",
+"75%",
+"100%"
+],
+"answer": 1,
+"explain": "Where an appeal is preferred, the Borrower/Guarantors are required to deposit with the Appellate Tribunal 50% OF THE AMOUNT OF DEBT DUE AS DETERMINED BY THE DRT so that the appeal is entertained by the DRAT. But the Appellate Tribunal MAY WAIVE OR REDUCE the amount."
+}
+},
+{
+"id": "c23-q141",
+"ch": 23,
+"topic": "Lok Adalat",
+"subtopic": "Statutory status",
+"level": 5,
+"type": "direct",
+"q": "Lok Adalat has been given statutory status under which Act, and an award made by it:",
+"options": [
+"The Arbitration Act 1996; is subject to appeal",
+"THE LEGAL SERVICES AUTHORITY ACT, 1987; an award is DEEMED TO BE A DECREE OF A CIVIL COURT and is FINAL AND BINDING ON ALL PARTIES",
+"The Civil Procedure Code 1908; is advisory only",
+"The SARFAESI Act 2002; is binding on the Bank only"
+],
+"answer": 1,
+"explain": "LOK ADALAT is a FORUM WHERE DISPUTES PENDING IN THE COURT OF LAW OR AT PRE-LITIGATION STAGE ARE SETTLED AMICABLY. Lok Adalat has been GIVEN STATUTORY STATUS UNDER THE LEGAL SERVICES AUTHORITY ACT, 1987. AN AWARD MADE BY THE LOK ADALAT IS DEEMED TO BE A DECREE OF A CIVIL COURT AND IS FINAL AND BINDING ON ALL PARTIES.",
+"why": [
+"It is the Legal Services Authority Act, 1987, and the award is final and binding.",
+"Correct — Legal Services Authority Act, 1987; the award is deemed a civil court decree, final and binding.",
+"Not the governing Act, and the award is binding, not advisory.",
+"SARFAESI does not govern Lok Adalat."
+],
+"trick": "1987 Legal Services Authority Act — the award is as good as a decree, and there is no appeal.",
+"takeaway": "LOK ADALAT: a forum where disputes PENDING IN THE COURT OF LAW OR AT PRE-LITIGATION STAGE are SETTLED AMICABLY; given STATUTORY STATUS UNDER THE LEGAL SERVICES AUTHORITY ACT, 1987. An AWARD MADE BY THE LOK ADALAT IS DEEMED TO BE A DECREE OF A CIVIL COURT AND IS FINAL AND BINDING ON ALL PARTIES. The MONETARY CEILING of cases to be referred to the Lok Adalat organised by CIVIL COURTS is Rs. 20 LACS as fixed by RBI. The compromise amount may be paid in MONTHLY/QUARTERLY INSTALMENTS depending on the income generation of the defendant, but such repayments should be made WITHIN A PERIOD NOT EXCEEDING A TOTAL PERIOD OF 36 MONTHS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q142",
+"ch": 23,
+"topic": "Lok Adalat",
+"subtopic": "Ceiling and repayment",
+"level": 5,
+"type": "numerical",
+"q": "The monetary ceiling for cases referred to Lok Adalat organised by Civil Courts, as fixed by RBI, and the maximum repayment period for the compromise amount are:",
+"options": [
+"Rs. 10 lacs; 24 months",
+"RS. 20 LACS; NOT EXCEEDING A TOTAL PERIOD OF 36 MONTHS",
+"Rs. 20 lacs; 12 months",
+"Rs. 25 lacs; 36 months"
+],
+"answer": 1,
+"explain": "The MONETARY CEILING OF CASES TO BE REFERRED TO THE LOK ADALAT ORGANISED BY CIVIL COURTS IS RS. 20 LACS AS FIXED BY RBI. The COMPROMISE AMOUNT MAY BE AGREED TO BE PAID IN MONTHLY/QUARTERLY INSTALMENTS or depending on the income generation of the defendant; HOWEVER, SUCH REPAYMENTS SHOULD BE MADE WITHIN A PERIOD NOT EXCEEDING A TOTAL PERIOD OF 36 MONTHS.",
+"why": [
+"Not the prescribed figures.",
+"Correct — Rs. 20 lacs ceiling, 36 months maximum.",
+"12 months is the compromise settlement instalment period, not Lok Adalat's.",
+"The ceiling is Rs. 20 lacs."
+],
+"trick": "Twenty lakh ceiling, three years to pay.",
+"takeaway": "LOK ADALAT: MONETARY CEILING of cases to be referred to the Lok Adalat organised by CIVIL COURTS is Rs. 20 LACS AS FIXED BY RBI. The COMPROMISE AMOUNT may be agreed to be paid in MONTHLY/QUARTERLY INSTALMENTS or depending on the income generation of the defendant; such repayments should be made WITHIN A PERIOD NOT EXCEEDING A TOTAL PERIOD OF 36 MONTHS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q143",
+"ch": 23,
+"topic": "Civil Court",
+"subtopic": "Filing timeline",
+"level": 5,
+"type": "numerical",
+"q": "A civil suit is to be filed immediately on approval but within a maximum of how long, with what clear margin before limitation?",
+"options": [
+"1 month; one month margin",
+"WITHIN A MAXIMUM PERIOD OF 3 MONTHS from the date of approval, with a CLEAR MARGIN OF TWO MONTHS after the date of filing to the date on which the documents will be barred by limitation",
+"6 months; three months margin",
+"No fixed period"
+],
+"answer": 1,
+"explain": "TIMELINE FOR FILING OF SUIT(S): a CIVIL SUIT IS TO BE FILED IMMEDIATELY ON APPROVAL BUT IN ANY CASE WITHIN A MAXIMUM PERIOD OF 3 MONTHS FROM THE DATE OF APPROVAL. HOWEVER, THERE HAS TO BE A CLEAR MARGIN OF TWO MONTHS AFTER THE DATE OF FILING TO THE DATE ON WHICH THE DOCUMENTS WILL BE BARRED BY LIMITATION. Before a civil suit, the branch should ARRANGE TO ISSUE NOTICES BY REGISTERED POST WITH AD THROUGH THE ADVOCATE to the borrower(s)/guarantor(s) RECALLING THE ADVANCES AND CLAIMING DUES, COSTS, CHARGES ETC. as the FIRST STEP.",
+"why": [
+"Not the prescribed periods.",
+"Correct — 3 months maximum, with a clear two-month margin before limitation.",
+"Not the prescribed periods.",
+"There are fixed periods."
+],
+"trick": "Three months to file; keep two months in hand before the documents die.",
+"takeaway": "CIVIL SUIT TIMELINE: filed IMMEDIATELY ON APPROVAL but in any case WITHIN A MAXIMUM PERIOD OF 3 MONTHS FROM THE DATE OF APPROVAL; there has to be a CLEAR MARGIN OF TWO MONTHS AFTER THE DATE OF FILING TO THE DATE ON WHICH THE DOCUMENTS WILL BE BARRED BY LIMITATION. ISSUE OF NOTICE: the branch should arrange to ISSUE NOTICES BY REGISTERED POST WITH AD THROUGH THE ADVOCATE to the borrower(s)/guarantor(s) RECALLING THE ADVANCES AND CLAIMING DUES, COSTS, CHARGES ETC. as the FIRST STEP FOR A CIVIL SUIT. DRT OA TIMELINE: filed immediately on approval, in any case WITHIN 3 MONTHS from approval, and WHERE DOCUMENTS ARE GETTING TIME BARRED, 2 MONTHS BEFORE EXPIRY OF DOCUMENTS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q144",
+"ch": 23,
+"topic": "Wilful defaulter",
+"subtopic": "Threshold",
+"level": 5,
+"type": "numerical",
+"q": "Defaulter borrowers with outstanding of what amount and above are declared Wilful Defaulters?",
+"options": [
+"Rs. 1.00 crore and above",
+"RS. 25 LAC AND ABOVE",
+"Rs. 20 lac and above",
+"Rs. 3.00 crore and above"
+],
+"answer": 1,
+"explain": "DEFAULTER BORROWER(S) WITH OUTSTANDING OF RS. 25 LAC AND ABOVE WILL BE DECLARED AS WILFUL DEFAULTERS in terms of the definition of Wilful Default prescribed by RBI. A unit can be considered a Wilful Defaulter if ANY of these events is noted: DEFAULT IN PAYMENT (defaulted even when it has the CAPACITY TO HONOUR the obligations) · DIVERSION OF FUNDS · SIPHONING OF FUNDS · DISPOSAL OR REMOVAL OF MOVABLE FIXED ASSETS OR IMMOVABLE PROPERTY given for securing a term loan WITHOUT THE KNOWLEDGE OF THE BANK/LENDER.",
+"why": [
+"Not the prescribed threshold.",
+"Correct — Rs. 25 lac and above.",
+"Rs. 20 lac is the DRT threshold.",
+"Rs. 3.00 crore is the threshold for PUBLISHING PHOTOGRAPHS of wilful defaulters."
+],
+"trick": "25 lac to be declared; 3 crore to have your photograph printed.",
+"takeaway": "WILFUL DEFAULTER: DEFAULTER BORROWER(S) WITH OUTSTANDING OF Rs. 25 LAC AND ABOVE will be declared Wilful Defaulters in terms of the definition prescribed by RBI. EVENTS: (a) DEFAULT IN PAYMENT — defaulted in meeting payment/repayment obligations EVEN WHEN IT HAS THE CAPACITY TO HONOUR them · (b) DIVERSION OF FUNDS — NOT UTILISED THE FINANCE FOR THE SPECIFIC PURPOSES for which it was availed but DIVERTED THE FUNDS FOR OTHER PURPOSES · (c) SIPHONING OF FUNDS — funds NOT UTILISED for the specific purposes NOR AVAILABLE WITH THE UNIT IN THE FORM OF OTHER ASSETS · (d) DISPOSAL OR REMOVAL OF MOVABLE FIXED ASSETS OR IMMOVABLE PROPERTY given for securing a term loan WITHOUT THE KNOWLEDGE OF THE BANK/LENDER.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q145",
+"ch": 23,
+"topic": "Wilful defaulter",
+"subtopic": "Photograph publication",
+"level": 5,
+"type": "numerical",
+"q": "Photographs of wilful defaulters are published in newspapers where total outstanding is:",
+"options": [
+"Rs. 25 lac and above",
+"RS. 3.00 CRORES AND ABOVE, and one or more specified events has been established",
+"Rs. 1.00 crore and above",
+"Rs. 50.00 crore and above"
+],
+"answer": 1,
+"explain": "PUBLISHING OF PHOTOGRAPHS OF WILFUL DEFAULTERS IN NEWSPAPERS: photographs of ONLY THOSE BORROWERS, INCLUDING PROPRIETORS/PARTNERS/DIRECTORS/GUARANTORS OF BORROWER FIRMS/COMPANIES, WILL BE PUBLISHED who HAVE BEEN DECLARED AS WILFUL DEFAULTERS AND TOTAL OUTSTANDING IN THE ACCOUNTS IS RS. 3.00 CRORES AND ABOVE, AND any ONE OR MORE of the following events has been established: a. A FRAUD CASE HAS BEEN DECLARED · b. IT IS ESTABLISHED THAT THE UNIT HAS SIPHONED OFF THE FUNDS · c. THE UNIT HAS DISPOSED OF OR REMOVED THE MOVABLE FIXED ASSETS OR IMMOVABLE PROPERTY GIVEN FOR SECURING A LOAN WITHOUT THE KNOWLEDGE OF THE BANK/LENDER · d. THE UNIT HAS DEFAULTED IN MEETING ITS PAYMENT/REPAYMENT OBLIGATIONS EVEN WHEN IT HAS THE CAPACITY TO HONOUR THE SAID OBLIGATIONS.",
+"why": [
+"Rs. 25 lac is the declaration threshold, not the publication threshold.",
+"Correct — Rs. 3.00 crores and above, with one or more specified events established.",
+"Not the prescribed threshold.",
+"Rs. 50 crore is the Look Out Circular threshold."
+],
+"trick": "Three crore and a proven event before the photograph goes to print.",
+"takeaway": "PUBLISHING PHOTOGRAPHS OF WILFUL DEFAULTERS: only those borrowers, INCLUDING PROPRIETORS/PARTNERS/DIRECTORS/GUARANTORS of borrower firms/companies, who have been DECLARED WILFUL DEFAULTERS and whose TOTAL OUTSTANDING IS Rs. 3.00 CRORES AND ABOVE, AND against whom ONE OR MORE of these has been established: a. A FRAUD CASE HAS BEEN DECLARED · b. THE UNIT HAS SIPHONED OFF THE FUNDS · c. THE UNIT HAS DISPOSED OF OR REMOVED MOVABLE FIXED ASSETS OR IMMOVABLE PROPERTY given for securing a loan WITHOUT THE BANK'S KNOWLEDGE · d. THE UNIT HAS DEFAULTED EVEN WHEN IT HAS THE CAPACITY TO HONOUR THE OBLIGATIONS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q146",
+"ch": 23,
+"topic": "AUCA",
+"subtopic": "Eligible cases",
+"level": 5,
+"type": "eligibility",
+"q": "Transfer of NPAs to AUCA will be restricted to:",
+"options": [
+"50% of the outstanding",
+"THE AMOUNT OF AVAILABLE PROVISION",
+"100% of the outstanding always",
+"The secured portion only"
+],
+"answer": 1,
+"explain": "As per the Bank's policy, NPAs OF DOUBTFUL/LOSS CATEGORIES WHICH ARE FULLY OR SUBSTANTIALLY PROVIDED FOR are TAKEN OFF THE BALANCE SHEET AND PARKED IN ADVANCE UNDER COLLECTION ACCOUNT (AUCA). TRANSFER OF NPAs TO AUCA WILL BE RESTRICTED TO THE AMOUNT OF AVAILABLE PROVISION. Proposals for transfer of NPAs to AUCA BEFORE FILING OF SUIT can be put up ONLY WITH PRIOR APPROVAL FROM CGM (CIRCLE)/(CAG)/(CCG)/(SARG) where approval for initiation of legal action has been accorded and legal action is in the process of being initiated.",
+"why": [
+"Not the prescribed restriction.",
+"Correct — restricted to the amount of available provision.",
+"The restriction is the available provision.",
+"Not the prescribed restriction."
+],
+"trick": "You can park only as much as you have already provided for.",
+"takeaway": "ELIGIBLE CASES FOR TRANSFER OF NPAs TO AUCA: a. accounts CLASSIFIED AS DOUBTFUL & LOSS ASSETS AND LYING IN RECALLED ASSETS ACCOUNTS · b. where RECOVERY APPLICATIONS HAVE BEEN FILED BEFORE THE DRT or SUITS FILED BEFORE THE COURT · c. where ACTION U/S 13(4) OF SARFAESI ACT 2002 HAS BEEN INITIATED · d. accounts in which LEGAL ACTION has been INITIATED OR EXPRESSLY WAIVED by the competent authority · e. where PERMISSION FOR INITIATION OF LEGAL ACTION HAS BEEN ACCORDED and legal action is in the process of being initiated · f. proposals BEFORE FILING OF SUIT can be put up ONLY WITH PRIOR APPROVAL FROM CGM (CIRCLE)/(CAG)/(CCG)/(SARG) · g. TRANSFER OF NPAs TO AUCA WILL BE RESTRICTED TO THE AMOUNT OF AVAILABLE PROVISION.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q147",
+"ch": 23,
+"topic": "IBC 2016",
+"subtopic": "Adjudicating authorities",
+"level": 5,
+"type": "difference",
+"q": "Under the IBC 2016, the adjudicating authority for corporate entities and for non-corporate entities respectively is:",
+"options": [
+"DRT and NCLT",
+"THE NATIONAL COMPANY LAW TRIBUNAL (NCLT) for corporate entities; the DEBT RECOVERY TRIBUNAL (DRT) for non-corporate entities",
+"NCLAT and DRAT",
+"The Supreme Court in both cases"
+],
+"answer": 1,
+"explain": "Under the provisions of the Code, the NATIONAL COMPANY LAW TRIBUNAL ('NCLT') IS THE ADJUDICATING AUTHORITY FOR THE INSOLVENCY RESOLUTION PROCESS OF CORPORATE ENTITIES viz. COMPANIES, LLPs OR OTHER LIMITED LIABILITY ENTITIES incorporated under any law in force. The DEBT RECOVERY TRIBUNAL ('DRT') IS THE ADJUDICATING AUTHORITY FOR THE INSOLVENCY RESOLUTION PROCESS OR THE BANKRUPTCY PROCESS OF NON-CORPORATE ENTITIES (INDIVIDUALS, PROPRIETORS, PARTNERS OF A PARTNERSHIP, AND PERSONAL GUARANTORS TO CORPORATE DEBTORS). ALL APPEALS against the orders of NCLT and DRT will lie with the NCLAT and DRAT respectively; THE SUPREME COURT OF INDIA HAS THE APPELLATE JURISDICTION OVER THE NCLAT AND DRAT.",
+"why": [
+"These are reversed.",
+"Correct — NCLT for corporates, DRT for non-corporates.",
+"NCLAT and DRAT are the appellate tribunals.",
+"The Supreme Court has appellate jurisdiction over NCLAT and DRAT."
+],
+"trick": "Companies go to the company tribunal; individuals to the debt tribunal.",
+"takeaway": "IBC 2016 deals COMPREHENSIVELY with DEBT RESOLUTION AND RECOVERY IN INDIA (EXCEPT FINANCIAL SERVICE PROVIDERS), covering CORPORATE and NON-CORPORATE BUSINESS STRUCTURES, INDIVIDUALS, and to a LIMITED EXTENT CROSS BORDER INSOLVENCY. NCLT is the adjudicating authority for CORPORATE ENTITIES (Companies, LLPs or other limited liability entities). DRT is the adjudicating authority for NON-CORPORATE ENTITIES (Individuals, Proprietors, Partners of a Partnership, and PERSONAL GUARANTORS TO CORPORATE DEBTORS). Appeals lie with NCLAT and DRAT respectively; THE SUPREME COURT OF INDIA has appellate jurisdiction over NCLAT and DRAT.",
+"src": "pp. 357-384",
+"retest": {
+"q": "Which category is excluded from the scope of the Insolvency and Bankruptcy Code 2016?",
+"options": [
+"Limited Liability Partnerships",
+"FINANCIAL SERVICE PROVIDERS",
+"Individuals",
+"Proprietorships"
+],
+"answer": 1,
+"explain": "The IBC deals comprehensively with debt resolution and recovery in India EXCEPT FOR FINANCIAL SERVICE PROVIDERS, covering both corporate and non-corporate business structures, individuals, and to a limited extent cross border insolvency."
+}
+},
+{
+"id": "c23-q148",
+"ch": 23,
+"topic": "Compromise settlement",
+"subtopic": "Initial deposit",
+"level": 5,
+"type": "numerical",
+"q": "In a compromise settlement, the normal initial deposit taken from the borrower and the minimum upfront payment where instalments are allowed are:",
+"options": [
+"10% and 25%",
+"AT LEAST 5% OF THE OFFER AMOUNT as initial deposit under no lien account; NORMALLY AT LEAST 15% OF THE APPROVED SETTLEMENT AMOUNT (inclusive of initial deposit) payable upfront, with the balance spread over a MAXIMUM PERIOD OF 12 MONTHS",
+"5% and 50%",
+"15% and 25%"
+],
+"answer": 1,
+"explain": "COMPROMISE SETTLEMENT (ONE TIME SETTLEMENT) is a NEGOTIATED SETTLEMENT where a borrower offers to pay, and the Bank agrees to accept IN FULL AND FINAL SETTLEMENT of its dues, AN AMOUNT LESS THAN THE TOTAL AMOUNT DUE under the relative loan contract; it INVARIABLY INVOLVES CERTAIN SACRIFICE BY THE BANK by way of WRITE OFF AND/OR WAIVER of a portion of its dues. INITIAL DEPOSIT: normally AT LEAST 5% OF THE OFFER AMOUNT may be taken from the borrower UNDER NO LIEN ACCOUNT as EVIDENCE OF THE BORROWER'S INTENTION to pursue the compromise settlement, ALONG WITH THE COMPROMISE OFFER LETTER. It is the Bank's endeavour to get the ENTIRE COMPROMISE AMOUNT PAID UP IN LUMP SUM; where the amount is agreed to be recovered in instalments, NORMALLY AT LEAST 15% OF THE APPROVED SETTLEMENT AMOUNT (INCLUSIVE OF INITIAL DEPOSIT) WOULD BE PAYABLE UPFRONT with the BALANCE INSTALMENTS SPREAD OVER A MAXIMUM PERIOD OF 12 MONTHS.",
+"why": [
+"Not the prescribed figures.",
+"Correct — 5% initial deposit, 15% upfront, balance over a maximum of 12 months.",
+"The upfront figure is 15%, not 50%.",
+"The initial deposit is 5%, not 15%."
+],
+"trick": "5 to show intent, 15 upfront, 12 months to finish.",
+"takeaway": "COMPROMISE SETTLEMENT / ONE TIME SETTLEMENT: a NEGOTIATED SETTLEMENT where the Bank accepts IN FULL AND FINAL SETTLEMENT AN AMOUNT LESS THAN THE TOTAL DUE, involving SACRIFICE BY WAY OF WRITE OFF AND/OR WAIVER. Where the VALUE OF PROPERTY IS ABOVE Rs. 1 CR, TWO VALUATION REPORTS from the Bank's approved valuers must be obtained and the HIGHER VALUE taken for deciding the compromise amount. INITIAL DEPOSIT: normally AT LEAST 5% OF THE OFFER AMOUNT under NO LIEN ACCOUNT, as evidence of intention, along with the compromise offer letter. The endeavour is LUMP SUM payment; where instalments are agreed, NORMALLY AT LEAST 15% OF THE APPROVED SETTLEMENT AMOUNT (inclusive of initial deposit) PAYABLE UPFRONT with the BALANCE INSTALMENTS SPREAD OVER A MAXIMUM PERIOD OF 12 MONTHS.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q149",
+"ch": 23,
+"topic": "Vehicle seizure",
+"subtopic": "Loan agreement vs SARFAESI",
+"level": 5,
+"type": "difference",
+"q": "Comparing seizure of vehicles under the Loan Agreement with seizure under SARFAESI, which statement is correct?",
+"options": [
+"Both allow police protection on request",
+"UNDER THE LOAN AGREEMENT police protection is NOT available if the borrower objects; UNDER SARFAESI, POLICE HELP CAN BE TAKEN after approaching the CHIEF METROPOLITAN MAGISTRATE (CMM) OR DISTRICT MAGISTRATE (DM), AND THEY ARE BOUND TO PROVIDE IT",
+"Neither allows police protection",
+"Police protection is available only under the Loan Agreement"
+],
+"answer": 1,
+"explain": "COMPARATIVE CHART: CAUSE OF ACTION — Loan Agreement: WHEN THE ACCOUNT IS IRREGULAR FOR MORE THAN 30 DAYS i.e. SMA 1; SARFAESI: AFTER ACCOUNT BECOMES NPA. ENABLING LAW — TERMS OF LOAN AGREEMENT vs SARFAESI ACT. POLICE PROTECTION — Loan Agreement: IF BORROWER OBJECTS, POLICE PROTECTION IS NOT AVAILABLE; SARFAESI: POLICE HELP CAN BE TAKEN AFTER APPROACHING THE CHIEF METROPOLITAN MAGISTRATE (CMM) OR DISTRICT MAGISTRATE (DM) AND THEY ARE BOUND TO PROVIDE. AMOUNT DUE — NO MINIMUM AMOUNT vs NOT LESS THAN 20% OF PRINCIPAL PLUS INTEREST. VALUE OF SECURITY — NO STIPULATION vs NOT LESS THAN RS. 1 LAC. AUTHORISED OFFICER — SANCTIONING OFFICER OF ANY SCALE vs ONLY OFFICERS OF SCALE IV AND ABOVE. NOTICE PERIOD — MINIMUM 7 DAYS' NOTICE FOR STARTING SEIZURE and MINIMUM 7 DAYS' NOTICE FOR INTENDED SALE vs MINIMUM 60 DAYS OF NOTICE FOR SEIZURE and MINIMUM 30 DAYS' NOTICE FOR INTENDED SALE.",
+"why": [
+"Police protection is not available under the Loan Agreement route if the borrower objects.",
+"Correct — no police protection under the Loan Agreement if the borrower objects; CMM/DM are bound to provide it under SARFAESI.",
+"SARFAESI does allow it through the CMM/DM.",
+"It is the other way round."
+],
+"trick": "The loan agreement route is quick but unprotected; SARFAESI is slow but the magistrate must help.",
+"takeaway": "SEIZURE OF VEHICLES — LOAN AGREEMENT vs SARFAESI: CAUSE OF ACTION — irregular MORE THAN 30 DAYS (SMA 1) vs AFTER ACCOUNT BECOMES NPA · ENABLING LAW — TERMS OF LOAN AGREEMENT vs SARFAESI ACT · POLICE PROTECTION — NOT AVAILABLE if borrower objects vs POLICE HELP after approaching CMM OR DM, who ARE BOUND TO PROVIDE · AMOUNT DUE — NO MINIMUM vs NOT LESS THAN 20% OF PRINCIPAL PLUS INTEREST · VALUE OF SECURITY — NO STIPULATION vs NOT LESS THAN Rs. 1 LAC · AUTHORISED OFFICER — SANCTIONING OFFICER OF ANY SCALE vs ONLY OFFICERS OF SCALE IV AND ABOVE · NOTICE PERIOD — MINIMUM 7 DAYS for starting seizure and 7 DAYS for intended sale vs MINIMUM 60 DAYS for seizure and 30 DAYS for intended sale.",
+"src": "pp. 357-384"
+},
+{
+"id": "c23-q150",
+"ch": 23,
+"topic": "Vehicle seizure",
+"subtopic": "Post-repossession timelines",
+"level": 5,
+"type": "sequence",
+"q": "After repossession of a vehicle, valuation and fixing of the Reserve Price should be completed within:",
+"options": [
+"30 days from seizure",
+"15 DAYS FROM THE DATE OF SEIZURE/REPOSSESSION — valuation WITHIN ONE WEEK of repossession and Reserve Price WITHIN 7 DAYS' TIME thereafter",
+"7 days from seizure",
+"60 days from seizure"
+],
+"answer": 1,
+"explain": "AFTER REPOSSESSION — VALUATION: the valuation of the vehicle should be ARRANGED IMMEDIATELY ON POSSESSION of the vehicle; IT SHOULD BE COMPLETED WITHIN ONE WEEK OF REPOSSESSION. FIXING OF RESERVE PRICE: immediately after the valuation, the Reserve Price should be arranged to be FIXED BY THE ZONAL OFFICE CREDIT COMMITTEE/COMPETENT AUTHORITY; IT SHOULD BE COMPLETED WITHIN 7 DAYS' TIME. VALUATION AND FIXING OF RESERVE PRICE SHOULD BE COMPLETED WITHIN 15 DAYS FROM THE DATE OF SEIZURE/REPOSSESSION OF THE VEHICLE. THIRD NOTICE (SALE NOTICE): before effecting the sale, a NOTICE OF MINIMUM 7 DAYS is to be given to the borrower. SALE CERTIFICATE: after receipt of the sale price, the authorized officer shall ISSUE A CERTIFICATE OF SALE, WHICH SHALL BE THE PRIMA FACIE EVIDENCE OF THE TITLE OF THE PURCHASER.",
+"why": [
+"The combined limit is 15 days.",
+"Correct — 15 days in all: one week for valuation, 7 days for the Reserve Price.",
+"7 days is the Reserve Price step alone, and the minimum sale notice.",
+"Not the prescribed period."
+],
+"trick": "One week to value, one week to price — fifteen days in all.",
+"takeaway": "VEHICLE LOAN SOP: FIRST NOTICE when the account is IRREGULAR FOR MORE THAN 30 DAYS (SMA 1), giving 15 DAYS' TIME from the date of service to clear the overdue. SECOND NOTICE issued AFTER CLASSIFYING THE LOAN ACCOUNT AS NPA, intimating that the LOAN IS RECALLED and the ENTIRE AMOUNT WITH INTEREST BECOMES PAYABLE WITHIN 7 DAYS from the date of the notice; when the second notice is also ignored, the bank has the RIGHT TO REPOSSESS THE VEHICLE. AFTER REPOSSESSION: VALUATION arranged IMMEDIATELY ON POSSESSION, COMPLETED WITHIN ONE WEEK; RESERVE PRICE fixed by the ZONAL OFFICE CREDIT COMMITTEE/COMPETENT AUTHORITY WITHIN 7 DAYS; VALUATION AND FIXING OF RESERVE PRICE COMPLETED WITHIN 15 DAYS FROM THE DATE OF SEIZURE/REPOSSESSION. THIRD NOTICE (SALE NOTICE): MINIMUM 7 DAYS before effecting the sale. SALE CERTIFICATE: after receipt of the sale price, the authorized officer issues a CERTIFICATE OF SALE, which is PRIMA FACIE EVIDENCE OF THE TITLE OF THE PURCHASER.",
+"src": "pp. 357-384"
+}
 ]

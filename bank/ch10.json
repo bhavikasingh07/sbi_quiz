@@ -1,18 +1,1784 @@
 [
-{"id":"c10-q001","ch":10,"topic":"Office accounts","subtopic":"Suspense and Sundry Deposits","level":3,"type":"difference","q":"What is the essential difference between the Suspense Account and the Sundry Deposits Account?","options":["Suspense is an unappropriable credit; Sundry Deposits is an unclassifiable debit","Suspense is an unclassifiable DEBIT; Sundry Deposits is an unappropriable CREDIT","Both record debits only","Both record credits only"],"answer":1,"explain":"Suspense holds an unclassifiable DEBIT, while Sundry Deposits holds an unappropriable CREDIT. The Branch Head authorises debits in the Income Account and Sundry Deposits, and BOTH debit and credit in Suspense.","why":["This reverses the two definitions.","Correct — Suspense = unclassifiable debit; Sundry Deposits = unappropriable credit.","Sundry Deposits records credits.","Suspense records debits."],"trick":"Suspense = money gone out that you cannot classify. Sundry Deposits = money come in that you cannot appropriate.","takeaway":"Suspense: unclassifiable DEBIT. Sundry Deposits: unappropriable CREDIT. Branch Head authorises debits in Income A/c and Sundry Deposits, and both debit and credit in Suspense.","src":"pp. 291-330"},
-{"id":"c10-q002","ch":10,"topic":"Records retention","subtopic":"Retention periods","level":4,"type":"numerical","q":"The Power of Attorney Register must be retained for:","options":["10 years","30 years","60 years","Permanently"],"answer":2,"explain":"The Power of Attorney Register is retained for 60 YEARS. The Income Tax Deduction Register is kept 10 years, while the Record Register, Letter of Indemnity and General Ledger are PERMANENT.","why":["10 years is the Income Tax Deduction Register period.","30 years is not a prescribed period here.","Correct — Power of Attorney Register: 60 years.","Permanent retention applies to the Record Register, Letter of Indemnity and General Ledger."],"trick":"PoA 60 years — a lifetime, because a power of attorney can be questioned decades later.","takeaway":"PoA Register 60 yrs · Income Tax Deduction Register 10 yrs · Record Register, Letter of Indemnity and General Ledger PERMANENT.","src":"pp. 291-330","retest":{"q":"The Old Record Destruction Register is preserved for:","options":["10 years","60 years","Permanently","5 years"],"answer":2,"explain":"Item-wise destruction is recorded in the Old Record Destruction Register, initialled by the BM, and preserved PERMANENTLY as evidence for any Court, Statutory Body or Regulator."}},
-{"id":"c10-q003","ch":10,"topic":"Records retention","subtopic":"Destruction calendar","level":4,"type":"sequence","q":"Record destruction is carried out as on which date, and over what period?","options":["As on 1 June, started 1 June and completed by 21 June","As on 31 March, completed by 30 April","As on 30 June, completed by 31 July","As on 1 January, completed by 31 January"],"answer":0,"explain":"Destruction is carried out as on 1 JUNE, started on 1 June and completed by 21 JUNE, with confirmation sent to the controller. The record room is separately verified quarterly by the Record Keeper and once a year by the Branch Head as on 30 JUNE, after destruction.","why":["Correct — as on 1 June, started 1 June, completed by 21 June.","These dates relate to the financial year close, not record destruction.","30 June is the Branch Head's annual verification date, which follows destruction.","January is the stationery valuation month, not the destruction month."],"trick":"Destroy by 21 June, then the Branch Head verifies on 30 June — destruction first, verification after.","takeaway":"Destruction as on 1 June, 1–21 June, confirmed to the controller. Record room: quarterly by Record Keeper, annually by Branch Head as on 30 June AFTER destruction.","src":"pp. 291-330"},
-{"id":"c10-q004","ch":10,"topic":"Stationery","subtopic":"Valuation","level":3,"type":"numerical","q":"Stationery is valued every year on which date?","options":["31 March","31 January","30 June","1 December"],"answer":1,"explain":"Stationery is valued every year on 31 JANUARY. Obsolete stationery is written off BEFORE the annual stock taking so that it falls outside the 31 January closing stock. The branch's Stationery Account balance represents the cost of HIGH VALUE stationery held.","why":["31 March is the financial year end, not the stationery valuation date.","Correct — 31 January every year.","30 June is the Branch Head's record room verification date.","1 December is the BMMC effective date."],"trick":"Stationery counts in January, records burn in June, books close in March. Three different dates.","takeaway":"Stationery valued on 31 January; obsolete written off BEFORE stock taking; Stationery A/c balance = cost of HIGH VALUE stationery held. Debit Charges A/c (Stationery, BGL 98054), Credit Stationery A/c (BGL 98905).","src":"pp. 291-330"},
-{"id":"c10-q005","ch":10,"topic":"Fixed assets","subtopic":"Classification","level":3,"type":"tricky","q":"Air conditioners, coolers, refrigerators and water filters are classified under which head, and fans under which?","options":["Both under Furniture & Fixtures","ACs, coolers, refrigerators and water filters under Plant & Machinery; fans and initial electrical installations under Furniture & Fixtures","Both under Plant & Machinery","ACs under Furniture & Fixtures; fans under Plant & Machinery"],"answer":1,"explain":"ACs, coolers, refrigerators and water filters go to PLANT & MACHINERY, while fans and initial electrical installations go to FURNITURE & FIXTURES. F&F depreciates at 10% WDV and P&M at 15% WDV.","why":["They are split between two heads.","Correct — ACs/coolers/refrigerators/water filters to P&M; fans and initial electrical installations to F&F.","Fans go to Furniture & Fixtures, not Plant & Machinery.","This reverses the classification."],"trick":"Fan = fixture (F&F, 10%). AC = machine (P&M, 15%). Both cool the room but sit in different heads.","takeaway":"Fans and initial electrical installations → F&F (10% WDV). ACs, coolers, refrigerators, water filters → P&M (15% WDV). Asset in use less than 180 days: 50% of the applicable rate.","src":"pp. 291-330"},
-{"id":"c10-q006","ch":10,"topic":"Depreciation","subtopic":"Computers","level":4,"type":"numerical","q":"Depreciation on computers for P&L purposes and for Income Tax purposes respectively is:","options":["33.33% straight line on original book value; 60% on written down value","60% straight line; 33.33% WDV","33.33% WDV; 60% straight line","Both 60% WDV"],"answer":0,"explain":"For P&L, computers depreciate at 33.33% per annum on the ORIGINAL book value on a STRAIGHT LINE basis, so the book value is NIL at the end of the third year. For Income Tax, the rate is 60% per annum on book value on a WRITTEN DOWN VALUE basis. Software not integral to hardware depreciates at 100%; software integral to hardware at 60% WDV.","why":["Correct — 33.33% SLM on original value for P&L; 60% WDV for Income Tax.","This reverses both the rates and the methods.","The methods are transposed.","The P&L rate is 33.33% straight line, not 60% WDV."],"trick":"Books write it off in exactly 3 years (33.33% × 3 = 100%). The taxman uses 60% WDV.","takeaway":"Computers — P&L: 33.33% SLM on original value, NIL at end of 3rd year. Income Tax: 60% WDV. Software not integral to hardware: 100%. Software integral: 60% WDV.","src":"pp. 291-330"},
-{"id":"c10-q007","ch":10,"topic":"IBTS","subtopic":"Responding branch","level":4,"type":"conceptual","q":"Under IBTS, what are the Responding Branch's options on an entry originated by another branch?","options":["Accept, Decline or Modify","Accept or Decline only, never modify","Modify only","Accept only"],"answer":1,"explain":"The Responding Branch may only ACCEPT or DECLINE — it can NEVER modify. A decline requires a narration and fires no financial transaction. The Responding Branch can never amend in CBS, and there are no correction transactions at the Responding Branch: a correction is made by re-originating afresh.","why":["Modification is expressly not available.","Correct — Accept or Decline only, never modify.","The branch cannot modify at all.","Declining is also available, with a narration."],"trick":"The responder can say yes or no, never 'yes but'. Corrections mean starting again.","takeaway":"IBTS: Responding Branch may Accept or Decline, NEVER modify. Decline needs a narration and fires no financial transaction. Correction only on the SAME DAY at the Originating Branch; otherwise re-originate afresh.","src":"pp. 291-330"},
-{"id":"c10-q008","ch":10,"topic":"Protective arrangements","subtopic":"Gun licence","level":3,"type":"direct","q":"In whose name is the branch gun licence held, and how is the Bank Guard recorded?","options":["In the Bank Guard's name; the BM is the retainer","In the BRANCH MANAGER's name; the Bank Guard is entered as RETAINER","In the Bank's name; no individual is named","In the Controlling Authority's name"],"answer":1,"explain":"The gun licence is held in the BRANCH MANAGER's name and the Bank Guard is entered as a RETAINER. Cartridge details go in the Gun History Book, cartridge life is 2 years, and guards undergo a medical check-up once in two years by the Bank's doctor.","why":["This reverses the two roles.","Correct — licence in the BM's name, guard entered as retainer.","The licence must name an individual.","The Controlling Authority does not hold the branch gun licence."],"trick":"Licence in the Manager's name; the guard merely retains the weapon.","takeaway":"Gun licence in the BRANCH MANAGER's name; Bank Guard as RETAINER; cartridge details in the Gun History Book; cartridge life 2 years; guards' medical check-up once in 2 years.","src":"pp. 291-330"},
-{"id":"c10-q009","ch":10,"topic":"TDS","subtopic":"PAN and Section 206AA","level":4,"type":"numerical","q":"Where a payee has no valid PAN, Section 206AA requires TDS at:","options":["A flat 20%","The higher of 20% or the applicable rate","The applicable rate only","A flat 10%"],"answer":1,"explain":"Section 206AA requires deduction at the HIGHER of 20% or the applicable rate where there is no valid PAN. A Form 121 declaration is also invalid without a valid PAN.","why":["It is not a flat 20%; the applicable rate applies if higher.","Correct — the higher of 20% or the applicable rate.","The applicable rate alone would defeat the purpose of the provision.","10% is not the Section 206AA floor."],"trick":"No PAN means at least 20% — but never less than you would otherwise deduct.","takeaway":"Sec 206AA: higher of 20% or the applicable rate without a valid PAN. Form 121 is invalid without a valid PAN. Sec 197A allows Form 121 (earlier 15G/15H) for nil-tax declarations.","src":"pp. 291-330"},
-{"id":"c10-q010","ch":10,"topic":"Doorstep Banking","subtopic":"Exclusions","level":3,"type":"incorrect","q":"Which category is NOT excluded from Doorstep Banking?","options":["Accounts operated by Power of Attorney","Illiterate customers","NRI and foreign national accounts","Joint accounts operated jointly"],"answer":1,"explain":"Illiterate customers are NOT excluded — they are specifically served, but only through the BRANCH channel. Joint accounts operated jointly, POA-operated accounts, NRI and foreign national accounts, minors' accounts, non-KYC/inoperative accounts, MACT/LISSA accounts, non-individuals and accounts with Stop/Hold status are all excluded.","why":["POA-operated accounts are excluded.","Correct answer — illiterate customers are served, through the branch channel only.","NRI and foreign national accounts are excluded.","Jointly operated joint accounts are excluded."],"trick":"Illiterate customers are a TARGET group for the branch channel, not an exclusion. Easy to misread.","takeaway":"DSB branch channel targets: senior citizens above 70, OR differently abled/infirm/visually impaired of any age except minor, OR illiterate customers of any age except minor.","src":"pp. 291-330","retest":{"q":"The DSB cash limit per transaction under the branch channel and the PSB Alliance channel respectively is:","options":["Rs. 20,000 and Rs. 10,000","Rs. 10,000 and Rs. 20,000","Rs. 20,000 for both","Rs. 50,000 and Rs. 20,000"],"answer":0,"explain":"Branch channel: cash deposit and withdrawal up to Rs. 20,000. PSB Alliance: cash withdrawal up to Rs. 10,000."}},
-{"id":"c10-q011","ch":10,"topic":"Cheque scrutiny","subtopic":"Verification thresholds","level":4,"type":"numerical","q":"Above which amount must a cheque undergo the fugitive ink/water droplet test AND the UV lamp test, with 'UV Lamp verified' stamped on the back?","options":["Rs. 50,000","Rs. 1,00,000","Rs. 2,00,000","Rs. 5,00,000"],"answer":2,"explain":"Above Rs. 2,00,000 both the fugitive ink/water droplet test and the UV lamp test are mandatory, with 'UV Lamp verified' stamped on the BACK. At Rs. 5.00 lakh and above the customer must also be telephoned before payment. Any doubtful cheque gets both tests IRRESPECTIVE of amount.","why":["Rs. 50,000 is the CTS clearing SMS threshold.","Rs. 1,00,000 is not a prescribed scrutiny threshold here.","Correct — above Rs. 2,00,000 for both tests, stamped on the back.","Rs. 5.00 lakh is the threshold for telephoning the customer."],"trick":"2 lakh = test it. 5 lakh = test it AND phone them. Any doubt = test it whatever the amount.","takeaway":"Above Rs. 2 lakh: fugitive ink and UV lamp tests, 'UV Lamp verified' stamped on the back. Rs. 5 lakh and above: telephone the customer. Rs. 50,000+ in CTS clearing: SMS to drawer BEFORE debit, confirm by 12.30 p.m. Any doubtful cheque: both tests irrespective of amount.","src":"pp. 291-330"},
-{"id":"c10-q012","ch":10,"topic":"Banker's Cheque","subtopic":"Validity and signing","level":3,"type":"numerical","q":"A Banker's Cheque is valid for how long, and from what amount do two supervising officials sign?","options":["3 months; two officials beyond Rs. 1,50,000","6 months; two officials beyond Rs. 1,00,000","3 months; two officials beyond Rs. 50,000","12 months; two officials beyond Rs. 1,50,000"],"answer":0,"explain":"A Banker's Cheque is valid for 3 MONTHS and may be revalidated ONCE by the issuing branch for the original purchaser or payee on identification. It is signed by a supervising official not below Accountant; JMGS I may sign up to Rs. 1,50,000, and beyond that TWO supervising officials sign.","why":["Correct — valid 3 months; two officials beyond Rs. 1,50,000.","Validity is 3 months, not 6.","The two-official threshold is Rs. 1,50,000, not Rs. 50,000.","Validity is 3 months, not 12."],"trick":"Three months, one revalidation only. JMGS I signs to 1.5 lakh; above that it takes two.","takeaway":"BC valid 3 months, revalidated ONCE. JMGS I up to Rs. 1,50,000; beyond, two supervising officials. Rs. 50,000+: by debit to account. Rs. 20,000+: invariably A/C PAYEE crossing. Duplicate yes, TRIPLICATE never.","src":"pp. 291-330"},
-{"id":"c10-q013","ch":10,"topic":"Multi City Cheques","subtopic":"Non-home limits","level":4,"type":"numerical","q":"The non-home transfer limit through Multi City Cheques for an SB account (other than HNI/NRI), an SB HNI/NRI account and a Current Account respectively is:","options":["Rs. 10 lakh, Rs. 50 lakh, Rs. 100 lakh","Rs. 5 lakh, Rs. 25 lakh, Rs. 50 lakh","Rs. 10 lakh, Rs. 25 lakh, Rs. 50 lakh","Rs. 25 lakh, Rs. 50 lakh, Rs. 100 lakh"],"answer":0,"explain":"Transfers at a non-home branch are capped at Rs. 10 lakh for SB other than HNI/NRI, Rs. 50 lakh for SB HNI/NRI, and Rs. 100 lakh for a Current Account (non-personal, through cheques). There is no limit at the home branch; the non-home cap is printed on the cheque.","why":["Correct — Rs. 10 lakh / Rs. 50 lakh / Rs. 100 lakh.","These figures are below the prescribed limits.","The HNI/NRI and Current limits are higher than stated here.","The ordinary SB limit is Rs. 10 lakh, not Rs. 25 lakh."],"trick":"10, 50, 100 — ordinary, wealthy, business. The cap is printed right on the cheque.","takeaway":"Non-home transfer: SB Rs. 10 lakh · SB HNI/NRI Rs. 50 lakh · Current Rs. 100 lakh. No limit at the home branch. RTGS/NEFT above Rs. 2 lakh and transfers above Rs. 5 lakh need voluntary Positive Pay registration.","src":"pp. 291-330"},
-{"id":"c10-q014","ch":10,"topic":"Cash at non-home branch","subtopic":"Personal limits","level":4,"type":"numerical","q":"At a non-home branch, a personal customer may withdraw by self withdrawal form, by self cheque and by third party cheque up to:","options":["Rs. 25,000 / Rs. 10,00,000 / Rs. 25,000","Rs. 50,000 / Rs. 5,00,000 / Rs. 50,000","Rs. 25,000 / Rs. 5,00,000 / Rs. 10,000","Rs. 10,000 / Rs. 10,00,000 / Rs. 25,000"],"answer":0,"explain":"Personal customers: Rs. 25,000 by self withdrawal form (on a passbook or any OVD), Rs. 10,00,000 by self cheque, and Rs. 25,000 by third party cheque, with the third party's OVD obtained and recorded.","why":["Correct — Rs. 25,000 / Rs. 10,00,000 / Rs. 25,000.","These figures do not match the schedule.","The self cheque limit is Rs. 10 lakh, not Rs. 5 lakh.","The withdrawal form limit is Rs. 25,000, not Rs. 10,000."],"trick":"The self CHEQUE buys you the big limit (10 lakh); a withdrawal form or a third party gets only Rs. 25,000.","takeaway":"Personal non-home: withdrawal form Rs. 25,000 · self cheque Rs. 10,00,000 · third party cheque Rs. 25,000 (OVD obtained). No cash payment of CAG/CCG/CMP cheques. No limit for self for Wealth Savings (WMBU).","src":"pp. 291-330"},
-{"id":"c10-q015","ch":10,"topic":"MCC security features","subtopic":"Mandatory features","level":4,"type":"numerical","q":"How many security features do Multi City Cheques carry in all, and how many are mandatory?","options":["13 in all, 9 mandatory","9 in all, 5 mandatory","13 in all, 4 mandatory","10 in all, 9 mandatory"],"answer":0,"explain":"There are 13 security features in all, of which 9 are mandatory. The mandatory nine include CTS India watermark paper, VOID pantograph, the Bank's logo in UV ink, micro lettering, cheque colours and background, the new rupee symbol, standard field placements, a pre-printed account number field, and the printer's name with 'CTS-2010'.","why":["Correct — 13 features in total, 9 of them mandatory.","There are 13 in total, not 9.","Nine are mandatory and four further features exist, making 13.","The total is 13, not 10."],"trick":"13 total, 9 mandatory, 4 extra. 9 + 4 = 13.","takeaway":"MCC: 13 security features, 9 mandatory. The further four are fugitive background with secondary fluorescent ink, account number printed in reverse in a black box, UV band in variable fields, and a random alphanumeric key below the date.","src":"pp. 291-330"},
-{"id":"c10-q016","ch":10,"topic":"Bankers' Indemnity Policy","subtopic":"Coverage","level":2,"type":"direct","q":"Under the Bankers' Indemnity Policy, losses up to what amount need NOT be lodged?","options":["Rs. 10,000","Rs. 50,000","Rs. 1,00,000","Rs. 5,00,000"],"answer":2,"explain":"Losses up to Rs. 1,00,000 need NOT be lodged. Section A covers cash and valuables on premises and Section B covers cash and valuables in transit; the policy also covers employee dishonesty and errors and omissions.","why":["Rs. 10,000 is below the stated threshold.","Rs. 50,000 is below the stated threshold.","Correct — losses up to Rs. 1,00,000 need not be lodged.","Rs. 5,00,000 is above the stated threshold."],"trick":"A lakh is the floor — smaller losses are absorbed rather than claimed.","takeaway":"Bankers' Indemnity Policy: Section A on premises, Section B in transit, plus employee dishonesty and errors & omissions. Losses up to Rs. 1,00,000 need NOT be lodged.","src":"pp. 291-330"}
+{
+"id": "c10-q001",
+"ch": 10,
+"topic": "Office accounts",
+"subtopic": "Suspense and Sundry Deposits",
+"level": 3,
+"type": "difference",
+"q": "What is the essential difference between the Suspense Account and the Sundry Deposits Account?",
+"options": [
+"Suspense is an unappropriable credit; Sundry Deposits is an unclassifiable debit",
+"Suspense is an unclassifiable DEBIT; Sundry Deposits is an unappropriable CREDIT",
+"Both record debits only",
+"Both record credits only"
+],
+"answer": 1,
+"explain": "Suspense holds an unclassifiable DEBIT, while Sundry Deposits holds an unappropriable CREDIT. The Branch Head authorises debits in the Income Account and Sundry Deposits, and BOTH debit and credit in Suspense.",
+"why": [
+"This reverses the two definitions.",
+"Correct — Suspense = unclassifiable debit; Sundry Deposits = unappropriable credit.",
+"Sundry Deposits records credits.",
+"Suspense records debits."
+],
+"trick": "Suspense = money gone out that you cannot classify. Sundry Deposits = money come in that you cannot appropriate.",
+"takeaway": "Suspense: unclassifiable DEBIT. Sundry Deposits: unappropriable CREDIT. Branch Head authorises debits in Income A/c and Sundry Deposits, and both debit and credit in Suspense.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q002",
+"ch": 10,
+"topic": "Records retention",
+"subtopic": "Retention periods",
+"level": 4,
+"type": "numerical",
+"q": "The Power of Attorney Register must be retained for:",
+"options": [
+"10 years",
+"30 years",
+"60 years",
+"Permanently"
+],
+"answer": 2,
+"explain": "The Power of Attorney Register is retained for 60 YEARS. The Income Tax Deduction Register is kept 10 years, while the Record Register, Letter of Indemnity and General Ledger are PERMANENT.",
+"why": [
+"10 years is the Income Tax Deduction Register period.",
+"30 years is not a prescribed period here.",
+"Correct — Power of Attorney Register: 60 years.",
+"Permanent retention applies to the Record Register, Letter of Indemnity and General Ledger."
+],
+"trick": "PoA 60 years — a lifetime, because a power of attorney can be questioned decades later.",
+"takeaway": "PoA Register 60 yrs · Income Tax Deduction Register 10 yrs · Record Register, Letter of Indemnity and General Ledger PERMANENT.",
+"src": "pp. 291-330",
+"retest": {
+"q": "The Old Record Destruction Register is preserved for:",
+"options": [
+"10 years",
+"60 years",
+"Permanently",
+"5 years"
+],
+"answer": 2,
+"explain": "Item-wise destruction is recorded in the Old Record Destruction Register, initialled by the BM, and preserved PERMANENTLY as evidence for any Court, Statutory Body or Regulator."
+}
+},
+{
+"id": "c10-q003",
+"ch": 10,
+"topic": "Records retention",
+"subtopic": "Destruction calendar",
+"level": 4,
+"type": "sequence",
+"q": "Record destruction is carried out as on which date, and over what period?",
+"options": [
+"As on 1 June, started 1 June and completed by 21 June",
+"As on 31 March, completed by 30 April",
+"As on 30 June, completed by 31 July",
+"As on 1 January, completed by 31 January"
+],
+"answer": 0,
+"explain": "Destruction is carried out as on 1 JUNE, started on 1 June and completed by 21 JUNE, with confirmation sent to the controller. The record room is separately verified quarterly by the Record Keeper and once a year by the Branch Head as on 30 JUNE, after destruction.",
+"why": [
+"Correct — as on 1 June, started 1 June, completed by 21 June.",
+"These dates relate to the financial year close, not record destruction.",
+"30 June is the Branch Head's annual verification date, which follows destruction.",
+"January is the stationery valuation month, not the destruction month."
+],
+"trick": "Destroy by 21 June, then the Branch Head verifies on 30 June — destruction first, verification after.",
+"takeaway": "Destruction as on 1 June, 1–21 June, confirmed to the controller. Record room: quarterly by Record Keeper, annually by Branch Head as on 30 June AFTER destruction.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q004",
+"ch": 10,
+"topic": "Stationery",
+"subtopic": "Valuation",
+"level": 3,
+"type": "numerical",
+"q": "Stationery is valued every year on which date?",
+"options": [
+"31 March",
+"31 January",
+"30 June",
+"1 December"
+],
+"answer": 1,
+"explain": "Stationery is valued every year on 31 JANUARY. Obsolete stationery is written off BEFORE the annual stock taking so that it falls outside the 31 January closing stock. The branch's Stationery Account balance represents the cost of HIGH VALUE stationery held.",
+"why": [
+"31 March is the financial year end, not the stationery valuation date.",
+"Correct — 31 January every year.",
+"30 June is the Branch Head's record room verification date.",
+"1 December is the BMMC effective date."
+],
+"trick": "Stationery counts in January, records burn in June, books close in March. Three different dates.",
+"takeaway": "Stationery valued on 31 January; obsolete written off BEFORE stock taking; Stationery A/c balance = cost of HIGH VALUE stationery held. Debit Charges A/c (Stationery, BGL 98054), Credit Stationery A/c (BGL 98905).",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q005",
+"ch": 10,
+"topic": "Fixed assets",
+"subtopic": "Classification",
+"level": 3,
+"type": "tricky",
+"q": "Air conditioners, coolers, refrigerators and water filters are classified under which head, and fans under which?",
+"options": [
+"Both under Furniture & Fixtures",
+"ACs, coolers, refrigerators and water filters under Plant & Machinery; fans and initial electrical installations under Furniture & Fixtures",
+"Both under Plant & Machinery",
+"ACs under Furniture & Fixtures; fans under Plant & Machinery"
+],
+"answer": 1,
+"explain": "ACs, coolers, refrigerators and water filters go to PLANT & MACHINERY, while fans and initial electrical installations go to FURNITURE & FIXTURES. F&F depreciates at 10% WDV and P&M at 15% WDV.",
+"why": [
+"They are split between two heads.",
+"Correct — ACs/coolers/refrigerators/water filters to P&M; fans and initial electrical installations to F&F.",
+"Fans go to Furniture & Fixtures, not Plant & Machinery.",
+"This reverses the classification."
+],
+"trick": "Fan = fixture (F&F, 10%). AC = machine (P&M, 15%). Both cool the room but sit in different heads.",
+"takeaway": "Fans and initial electrical installations → F&F (10% WDV). ACs, coolers, refrigerators, water filters → P&M (15% WDV). Asset in use less than 180 days: 50% of the applicable rate.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q006",
+"ch": 10,
+"topic": "Depreciation",
+"subtopic": "Computers",
+"level": 4,
+"type": "numerical",
+"q": "Depreciation on computers for P&L purposes and for Income Tax purposes respectively is:",
+"options": [
+"33.33% straight line on original book value; 60% on written down value",
+"60% straight line; 33.33% WDV",
+"33.33% WDV; 60% straight line",
+"Both 60% WDV"
+],
+"answer": 0,
+"explain": "For P&L, computers depreciate at 33.33% per annum on the ORIGINAL book value on a STRAIGHT LINE basis, so the book value is NIL at the end of the third year. For Income Tax, the rate is 60% per annum on book value on a WRITTEN DOWN VALUE basis. Software not integral to hardware depreciates at 100%; software integral to hardware at 60% WDV.",
+"why": [
+"Correct — 33.33% SLM on original value for P&L; 60% WDV for Income Tax.",
+"This reverses both the rates and the methods.",
+"The methods are transposed.",
+"The P&L rate is 33.33% straight line, not 60% WDV."
+],
+"trick": "Books write it off in exactly 3 years (33.33% × 3 = 100%). The taxman uses 60% WDV.",
+"takeaway": "Computers — P&L: 33.33% SLM on original value, NIL at end of 3rd year. Income Tax: 60% WDV. Software not integral to hardware: 100%. Software integral: 60% WDV.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q007",
+"ch": 10,
+"topic": "IBTS",
+"subtopic": "Responding branch",
+"level": 4,
+"type": "conceptual",
+"q": "Under IBTS, what are the Responding Branch's options on an entry originated by another branch?",
+"options": [
+"Accept, Decline or Modify",
+"Accept or Decline only, never modify",
+"Modify only",
+"Accept only"
+],
+"answer": 1,
+"explain": "The Responding Branch may only ACCEPT or DECLINE — it can NEVER modify. A decline requires a narration and fires no financial transaction. The Responding Branch can never amend in CBS, and there are no correction transactions at the Responding Branch: a correction is made by re-originating afresh.",
+"why": [
+"Modification is expressly not available.",
+"Correct — Accept or Decline only, never modify.",
+"The branch cannot modify at all.",
+"Declining is also available, with a narration."
+],
+"trick": "The responder can say yes or no, never 'yes but'. Corrections mean starting again.",
+"takeaway": "IBTS: Responding Branch may Accept or Decline, NEVER modify. Decline needs a narration and fires no financial transaction. Correction only on the SAME DAY at the Originating Branch; otherwise re-originate afresh.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q008",
+"ch": 10,
+"topic": "Protective arrangements",
+"subtopic": "Gun licence",
+"level": 3,
+"type": "direct",
+"q": "In whose name is the branch gun licence held, and how is the Bank Guard recorded?",
+"options": [
+"In the Bank Guard's name; the BM is the retainer",
+"In the BRANCH MANAGER's name; the Bank Guard is entered as RETAINER",
+"In the Bank's name; no individual is named",
+"In the Controlling Authority's name"
+],
+"answer": 1,
+"explain": "The gun licence is held in the BRANCH MANAGER's name and the Bank Guard is entered as a RETAINER. Cartridge details go in the Gun History Book, cartridge life is 2 years, and guards undergo a medical check-up once in two years by the Bank's doctor.",
+"why": [
+"This reverses the two roles.",
+"Correct — licence in the BM's name, guard entered as retainer.",
+"The licence must name an individual.",
+"The Controlling Authority does not hold the branch gun licence."
+],
+"trick": "Licence in the Manager's name; the guard merely retains the weapon.",
+"takeaway": "Gun licence in the BRANCH MANAGER's name; Bank Guard as RETAINER; cartridge details in the Gun History Book; cartridge life 2 years; guards' medical check-up once in 2 years.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q009",
+"ch": 10,
+"topic": "TDS",
+"subtopic": "PAN and Section 206AA",
+"level": 4,
+"type": "numerical",
+"q": "Where a payee has no valid PAN, Section 206AA requires TDS at:",
+"options": [
+"A flat 20%",
+"The higher of 20% or the applicable rate",
+"The applicable rate only",
+"A flat 10%"
+],
+"answer": 1,
+"explain": "Section 206AA requires deduction at the HIGHER of 20% or the applicable rate where there is no valid PAN. A Form 121 declaration is also invalid without a valid PAN.",
+"why": [
+"It is not a flat 20%; the applicable rate applies if higher.",
+"Correct — the higher of 20% or the applicable rate.",
+"The applicable rate alone would defeat the purpose of the provision.",
+"10% is not the Section 206AA floor."
+],
+"trick": "No PAN means at least 20% — but never less than you would otherwise deduct.",
+"takeaway": "Sec 206AA: higher of 20% or the applicable rate without a valid PAN. Form 121 is invalid without a valid PAN. Sec 197A allows Form 121 (earlier 15G/15H) for nil-tax declarations.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q010",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Exclusions",
+"level": 3,
+"type": "incorrect",
+"q": "Which category is NOT excluded from Doorstep Banking?",
+"options": [
+"Accounts operated by Power of Attorney",
+"Illiterate customers",
+"NRI and foreign national accounts",
+"Joint accounts operated jointly"
+],
+"answer": 1,
+"explain": "Illiterate customers are NOT excluded — they are specifically served, but only through the BRANCH channel. Joint accounts operated jointly, POA-operated accounts, NRI and foreign national accounts, minors' accounts, non-KYC/inoperative accounts, MACT/LISSA accounts, non-individuals and accounts with Stop/Hold status are all excluded.",
+"why": [
+"POA-operated accounts are excluded.",
+"Correct answer — illiterate customers are served, through the branch channel only.",
+"NRI and foreign national accounts are excluded.",
+"Jointly operated joint accounts are excluded."
+],
+"trick": "Illiterate customers are a TARGET group for the branch channel, not an exclusion. Easy to misread.",
+"takeaway": "DSB branch channel targets: senior citizens above 70, OR differently abled/infirm/visually impaired of any age except minor, OR illiterate customers of any age except minor.",
+"src": "pp. 291-330",
+"retest": {
+"q": "The DSB cash limit per transaction under the branch channel and the PSB Alliance channel respectively is:",
+"options": [
+"Rs. 20,000 and Rs. 10,000",
+"Rs. 10,000 and Rs. 20,000",
+"Rs. 20,000 for both",
+"Rs. 50,000 and Rs. 20,000"
+],
+"answer": 0,
+"explain": "Branch channel: cash deposit and withdrawal up to Rs. 20,000. PSB Alliance: cash withdrawal up to Rs. 10,000."
+}
+},
+{
+"id": "c10-q011",
+"ch": 10,
+"topic": "Cheque scrutiny",
+"subtopic": "Verification thresholds",
+"level": 4,
+"type": "numerical",
+"q": "Above which amount must a cheque undergo the fugitive ink/water droplet test AND the UV lamp test, with 'UV Lamp verified' stamped on the back?",
+"options": [
+"Rs. 50,000",
+"Rs. 1,00,000",
+"Rs. 2,00,000",
+"Rs. 5,00,000"
+],
+"answer": 2,
+"explain": "Above Rs. 2,00,000 both the fugitive ink/water droplet test and the UV lamp test are mandatory, with 'UV Lamp verified' stamped on the BACK. At Rs. 5.00 lakh and above the customer must also be telephoned before payment. Any doubtful cheque gets both tests IRRESPECTIVE of amount.",
+"why": [
+"Rs. 50,000 is the CTS clearing SMS threshold.",
+"Rs. 1,00,000 is not a prescribed scrutiny threshold here.",
+"Correct — above Rs. 2,00,000 for both tests, stamped on the back.",
+"Rs. 5.00 lakh is the threshold for telephoning the customer."
+],
+"trick": "2 lakh = test it. 5 lakh = test it AND phone them. Any doubt = test it whatever the amount.",
+"takeaway": "Above Rs. 2 lakh: fugitive ink and UV lamp tests, 'UV Lamp verified' stamped on the back. Rs. 5 lakh and above: telephone the customer. Rs. 50,000+ in CTS clearing: SMS to drawer BEFORE debit, confirm by 12.30 p.m. Any doubtful cheque: both tests irrespective of amount.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q012",
+"ch": 10,
+"topic": "Banker's Cheque",
+"subtopic": "Validity and signing",
+"level": 3,
+"type": "numerical",
+"q": "A Banker's Cheque is valid for how long, and from what amount do two supervising officials sign?",
+"options": [
+"3 months; two officials beyond Rs. 1,50,000",
+"6 months; two officials beyond Rs. 1,00,000",
+"3 months; two officials beyond Rs. 50,000",
+"12 months; two officials beyond Rs. 1,50,000"
+],
+"answer": 0,
+"explain": "A Banker's Cheque is valid for 3 MONTHS and may be revalidated ONCE by the issuing branch for the original purchaser or payee on identification. It is signed by a supervising official not below Accountant; JMGS I may sign up to Rs. 1,50,000, and beyond that TWO supervising officials sign.",
+"why": [
+"Correct — valid 3 months; two officials beyond Rs. 1,50,000.",
+"Validity is 3 months, not 6.",
+"The two-official threshold is Rs. 1,50,000, not Rs. 50,000.",
+"Validity is 3 months, not 12."
+],
+"trick": "Three months, one revalidation only. JMGS I signs to 1.5 lakh; above that it takes two.",
+"takeaway": "BC valid 3 months, revalidated ONCE. JMGS I up to Rs. 1,50,000; beyond, two supervising officials. Rs. 50,000+: by debit to account. Rs. 20,000+: invariably A/C PAYEE crossing. Duplicate yes, TRIPLICATE never.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q013",
+"ch": 10,
+"topic": "Multi City Cheques",
+"subtopic": "Non-home limits",
+"level": 4,
+"type": "numerical",
+"q": "The non-home transfer limit through Multi City Cheques for an SB account (other than HNI/NRI), an SB HNI/NRI account and a Current Account respectively is:",
+"options": [
+"Rs. 10 lakh, Rs. 50 lakh, Rs. 100 lakh",
+"Rs. 5 lakh, Rs. 25 lakh, Rs. 50 lakh",
+"Rs. 10 lakh, Rs. 25 lakh, Rs. 50 lakh",
+"Rs. 25 lakh, Rs. 50 lakh, Rs. 100 lakh"
+],
+"answer": 0,
+"explain": "Transfers at a non-home branch are capped at Rs. 10 lakh for SB other than HNI/NRI, Rs. 50 lakh for SB HNI/NRI, and Rs. 100 lakh for a Current Account (non-personal, through cheques). There is no limit at the home branch; the non-home cap is printed on the cheque.",
+"why": [
+"Correct — Rs. 10 lakh / Rs. 50 lakh / Rs. 100 lakh.",
+"These figures are below the prescribed limits.",
+"The HNI/NRI and Current limits are higher than stated here.",
+"The ordinary SB limit is Rs. 10 lakh, not Rs. 25 lakh."
+],
+"trick": "10, 50, 100 — ordinary, wealthy, business. The cap is printed right on the cheque.",
+"takeaway": "Non-home transfer: SB Rs. 10 lakh · SB HNI/NRI Rs. 50 lakh · Current Rs. 100 lakh. No limit at the home branch. RTGS/NEFT above Rs. 2 lakh and transfers above Rs. 5 lakh need voluntary Positive Pay registration.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q014",
+"ch": 10,
+"topic": "Cash at non-home branch",
+"subtopic": "Personal limits",
+"level": 4,
+"type": "numerical",
+"q": "At a non-home branch, a personal customer may withdraw by self withdrawal form, by self cheque and by third party cheque up to:",
+"options": [
+"Rs. 25,000 / Rs. 10,00,000 / Rs. 25,000",
+"Rs. 50,000 / Rs. 5,00,000 / Rs. 50,000",
+"Rs. 25,000 / Rs. 5,00,000 / Rs. 10,000",
+"Rs. 10,000 / Rs. 10,00,000 / Rs. 25,000"
+],
+"answer": 0,
+"explain": "Personal customers: Rs. 25,000 by self withdrawal form (on a passbook or any OVD), Rs. 10,00,000 by self cheque, and Rs. 25,000 by third party cheque, with the third party's OVD obtained and recorded.",
+"why": [
+"Correct — Rs. 25,000 / Rs. 10,00,000 / Rs. 25,000.",
+"These figures do not match the schedule.",
+"The self cheque limit is Rs. 10 lakh, not Rs. 5 lakh.",
+"The withdrawal form limit is Rs. 25,000, not Rs. 10,000."
+],
+"trick": "The self CHEQUE buys you the big limit (10 lakh); a withdrawal form or a third party gets only Rs. 25,000.",
+"takeaway": "Personal non-home: withdrawal form Rs. 25,000 · self cheque Rs. 10,00,000 · third party cheque Rs. 25,000 (OVD obtained). No cash payment of CAG/CCG/CMP cheques. No limit for self for Wealth Savings (WMBU).",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q015",
+"ch": 10,
+"topic": "MCC security features",
+"subtopic": "Mandatory features",
+"level": 4,
+"type": "numerical",
+"q": "How many security features do Multi City Cheques carry in all, and how many are mandatory?",
+"options": [
+"13 in all, 9 mandatory",
+"9 in all, 5 mandatory",
+"13 in all, 4 mandatory",
+"10 in all, 9 mandatory"
+],
+"answer": 0,
+"explain": "There are 13 security features in all, of which 9 are mandatory. The mandatory nine include CTS India watermark paper, VOID pantograph, the Bank's logo in UV ink, micro lettering, cheque colours and background, the new rupee symbol, standard field placements, a pre-printed account number field, and the printer's name with 'CTS-2010'.",
+"why": [
+"Correct — 13 features in total, 9 of them mandatory.",
+"There are 13 in total, not 9.",
+"Nine are mandatory and four further features exist, making 13.",
+"The total is 13, not 10."
+],
+"trick": "13 total, 9 mandatory, 4 extra. 9 + 4 = 13.",
+"takeaway": "MCC: 13 security features, 9 mandatory. The further four are fugitive background with secondary fluorescent ink, account number printed in reverse in a black box, UV band in variable fields, and a random alphanumeric key below the date.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q016",
+"ch": 10,
+"topic": "Bankers' Indemnity Policy",
+"subtopic": "Coverage",
+"level": 2,
+"type": "direct",
+"q": "Under the Bankers' Indemnity Policy, losses up to what amount need NOT be lodged?",
+"options": [
+"Rs. 10,000",
+"Rs. 50,000",
+"Rs. 1,00,000",
+"Rs. 5,00,000"
+],
+"answer": 2,
+"explain": "Losses up to Rs. 1,00,000 need NOT be lodged. Section A covers cash and valuables on premises and Section B covers cash and valuables in transit; the policy also covers employee dishonesty and errors and omissions.",
+"why": [
+"Rs. 10,000 is below the stated threshold.",
+"Rs. 50,000 is below the stated threshold.",
+"Correct — losses up to Rs. 1,00,000 need not be lodged.",
+"Rs. 5,00,000 is above the stated threshold."
+],
+"trick": "A lakh is the floor — smaller losses are absorbed rather than claimed.",
+"takeaway": "Bankers' Indemnity Policy: Section A on premises, Section B in transit, plus employee dishonesty and errors & omissions. Losses up to Rs. 1,00,000 need NOT be lodged.",
+"src": "pp. 291-330"
+},
+{
+"id": "c10-q101",
+"ch": 10,
+"topic": "Bankers' Indemnity",
+"subtopic": "Sections",
+"level": 4,
+"type": "direct",
+"q": "The Bankers' Indemnity Insurance Policy covers losses under which two sections?",
+"options": [
+"Section A — Fraud; Section B — Forgery",
+"SECTION A — CASH AND VALUABLES ON PREMISES; SECTION B — CASH AND VALUABLES IN TRANSIT",
+"Section A — Fire; Section B — Burglary",
+"Section A — Employee dishonesty; Section B — Errors"
+],
+"answer": 1,
+"explain": "The policy covers SECTION A — CASH AND VALUABLES ON PREMISES and SECTION B — CASH AND VALUABLES IN TRANSIT. LOSS OF CASH & VALUABLES DUE TO EMPLOYEE'S DISHONESTY OR ERRORS & OMISSIONS ARE ALSO COVERED under the policy.",
+"why": [
+"Fraud and forgery are not the two section headings.",
+"Correct — on premises and in transit.",
+"Fire and burglary are not the two section headings.",
+"Employee dishonesty and errors are covered, but are not the section headings."
+],
+"trick": "Where the cash is — on the premises or on the move.",
+"takeaway": "BANKERS' INDEMNITY INSURANCE POLICY: SECTION A — CASH AND VALUABLES ON PREMISES; SECTION B — CASH AND VALUABLES IN TRANSIT. Loss due to EMPLOYEE'S DISHONESTY or ERRORS & OMISSIONS is ALSO COVERED. For LOSSES UP TO Rs. 1,00,000, claims NEED NOT BE LODGED by the Branches/offices, to save time and effort on documentation and follow-up with the Surveyor, Insurance Company and Insurance Broker.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q102",
+"ch": 10,
+"topic": "Bankers' Indemnity",
+"subtopic": "Claim threshold",
+"level": 4,
+"type": "numerical",
+"q": "Claims under the Bankers' Indemnity Policy need NOT be lodged by branches for losses up to:",
+"options": [
+"Rs. 10,000",
+"RS. 1,00,000",
+"Rs. 50,000",
+"Rs. 5,00,000"
+],
+"answer": 1,
+"explain": "For LOSSES UP TO RS. 1,00,000 claims NEED NOT BE LODGED by the Branches/offices, to save time and effort on the part of Branches/Offices for submission of documents and for following up with the Surveyor, Insurance Company and the Insurance Broker.",
+"why": [
+"Not the prescribed figure.",
+"Correct — up to Rs. 1,00,000.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "Below a lakh, the paperwork costs more than the claim.",
+"takeaway": "Losses UP TO Rs. 1,00,000 NEED NOT BE LODGED as claims by Branches/Offices under the Bankers' Indemnity Insurance Policy.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q103",
+"ch": 10,
+"topic": "Office Account (BGL)",
+"subtopic": "Suspense vs Sundry",
+"level": 5,
+"type": "difference",
+"q": "An amount of credit which cannot be appropriated to a particular account is credited to:",
+"options": [
+"Suspense Account",
+"SUNDRY DEPOSIT ACCOUNT",
+"Charges Account",
+"Income Account"
+],
+"answer": 1,
+"explain": "Items which CANNOT BE CLASSIFIED IMMEDIATELY AND DEBITED to their respective accounts are placed in SUSPENSE A/C. The amount of CREDIT WHICH CANNOT BE APPROPRIATED to a particular account is CREDITED TO SUNDRY DEPOSIT ACCOUNT. Debits in Income A/c, debits in Sundry Deposits, and BOTH DEBIT & CREDIT in Suspense A/c should all be AUTHORISED BY THE BRANCH HEAD.",
+"why": [
+"Suspense takes unclassifiable DEBITS.",
+"Correct — unappropriated CREDITS go to Sundry Deposit.",
+"Charges Account records expenses and specified recoveries.",
+"Income Account records the Bank's income."
+],
+"trick": "Debits you cannot place go to Suspense; credits you cannot place go to Sundry Deposit.",
+"takeaway": "OFFICE ACCOUNT (BGL): DEBITS IN INCOME A/C authorised by BRANCH HEAD · DEBITS IN SUNDRY DEPOSITS authorised by BRANCH HEAD · BOTH DEBIT & CREDIT IN SUSPENSE A/C authorised by BRANCH HEAD. Items that CANNOT BE CLASSIFIED IMMEDIATELY and debited to their respective accounts go to SUSPENSE A/C. Credits that CANNOT BE APPROPRIATED to a particular account are credited to SUNDRY DEPOSIT ACCOUNT.",
+"src": "pp. 127-163",
+"retest": {
+"q": "Who authorises BOTH debit and credit entries in the Suspense Account?",
+"options": [
+"The Accountant",
+"THE BRANCH HEAD",
+"Any officer",
+"The Controlling Authority"
+],
+"answer": 1,
+"explain": "BOTH DEBIT & CREDIT in the Suspense A/c should be authorised by the BRANCH HEAD, as should debits in Income A/c and debits in Sundry Deposits."
+}
+},
+{
+"id": "c10-q104",
+"ch": 10,
+"topic": "Office Account (BGL)",
+"subtopic": "Charges Account credits",
+"level": 5,
+"type": "match",
+"q": "Recoveries made from officials for providing residential accommodation are credited to:",
+"options": [
+"Sundry Deposit Account",
+"CHARGES ACCOUNT (OTHER RENT)",
+"Income Account",
+"Premises Account"
+],
+"answer": 1,
+"explain": "Recoveries made from officials for providing RESIDENTIAL ACCOMMODATION are credited to CHARGES ACCOUNT (OTHER RENT). Recoveries on account of WRITTEN OFF ACCOUNTS are credited to CHARGES ACCOUNT (RECOVERY FROM WRITTEN OFF ACCOUNT). BANKERS CHEQUES (prepared by debiting Charges Account only) OUTSTANDING FOR MORE THAN 3 YEARS are credited to CHARGES ACCOUNT (SUNDRIES).",
+"why": [
+"Sundry Deposit holds unappropriated credits.",
+"Correct — Charges Account (Other Rent).",
+"Not the prescribed head.",
+"Premises Account (Land) at LHO takes land improvement expenditure."
+],
+"trick": "Rent recovered from staff goes back against the rent the Bank pays.",
+"takeaway": "CHARGES ACCOUNT CREDITS: recoveries from officials for RESIDENTIAL ACCOMMODATION → CHARGES ACCOUNT (OTHER RENT) · recoveries on WRITTEN OFF ACCOUNTS → CHARGES ACCOUNT (RECOVERY FROM WRITTEN OFF ACCOUNT) · BANKERS CHEQUES (prepared by debiting Charges Account only) OUTSTANDING MORE THAN 3 YEARS → CHARGES ACCOUNT (SUNDRIES) · SALE PROCEEDS OF OLD RECORDS → CHARGES ACCOUNT (SUNDRIES) · SALE PROCEEDS OF OBSOLETE STATIONERY → CHARGES ACCOUNT (SUNDRIES).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q105",
+"ch": 10,
+"topic": "Office Account (BGL)",
+"subtopic": "Yearly entries",
+"level": 5,
+"type": "numerical",
+"q": "Expenses on account of training of all branch staff are transferred to LHO on which date each year?",
+"options": [
+"31st March",
+"28TH/29TH FEBRUARY",
+"31st January",
+"30th June"
+],
+"answer": 1,
+"explain": "Every year, EXPENSES ON ACCOUNT OF TRAINING OF ALL THE BRANCH STAFF ARE TRANSFERRED TO LHO ON 28TH/29TH FEBRUARY. The YEARLY ENTRY RELATING TO STAFF WELFARE FUND is also passed on 28TH/29TH FEBRUARY. The PERIODICITY OF BALANCING OF STAMPS IS MONTHLY.",
+"why": [
+"Not the prescribed date.",
+"Correct — 28th/29th February, for both training expenses and the staff welfare fund entry.",
+"31st January is the date for VALUATION OF STATIONERY.",
+"30th June is the Branch Head's yearly records verification date."
+],
+"trick": "End of February carries two yearly entries — training expenses and staff welfare fund.",
+"takeaway": "YEARLY ENTRIES: TRAINING EXPENSES of all branch staff transferred to LHO on 28TH/29TH FEBRUARY · STAFF WELFARE FUND yearly entry passed on 28TH/29TH FEBRUARY · VALUATION OF STATIONERY on 31ST JANUARY · PERIODICITY OF BALANCING OF STAMPS — MONTHLY. Reversal of an entry pertaining to EXCESS FOUND IN CASH can be authorised by the BRANCH MANAGER OR CONTROLLING AUTHORITY as per discretionary powers.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q106",
+"ch": 10,
+"topic": "Records retention",
+"subtopic": "Retention periods",
+"level": 5,
+"type": "numerical",
+"q": "The retention period for the Power of Attorney Register is:",
+"options": [
+"10 years",
+"60 YEARS",
+"Permanent",
+"8 years"
+],
+"answer": 1,
+"explain": "The RETENTION PERIOD FOR THE POWER OF ATTORNEY REGISTER IS 60 YEARS. The INCOME TAX DEDUCTION REGISTER is to be preserved for AT LEAST 10 YEARS. The RECORD REGISTER, LETTER OF INDEMNITY and GENERAL LEDGER are to be PRESERVED PERMANENTLY.",
+"why": [
+"10 years applies to the Income Tax Deduction Register.",
+"Correct — 60 years.",
+"Permanent preservation applies to the Record Register, Letter of Indemnity and General Ledger.",
+"Not the prescribed period."
+],
+"trick": "POA 60 years, IT deduction register 10 years, and three registers forever.",
+"takeaway": "RETENTION: POWER OF ATTORNEY REGISTER 60 YEARS · INCOME TAX DEDUCTION REGISTER at least 10 YEARS · RECORD REGISTER, LETTER OF INDEMNITY and GENERAL LEDGER PRESERVED PERMANENTLY. PRESERVATION OF RECORDS comes under the provisions of the BANKING REGULATION ACT, RIGHT TO INFORMATION ACT and PREVENTION OF MONEY LAUNDERING ACT. Meticulous compliance is required for maintenance of proper record of transactions prescribed under RULE 3 OF THE PREVENTION OF MONEY LAUNDERING (MAINTENANCE OF RECORDS) RULES, 2005.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q107",
+"ch": 10,
+"topic": "Records retention",
+"subtopic": "Inspection frequency",
+"level": 5,
+"type": "difference",
+"q": "Records in the record room are verified by the Record Keeper/Custodian at what interval, and by the Branch Head when?",
+"options": [
+"Monthly; quarterly",
+"QUARTERLY at the end of every calendar quarter by the Record Keeper/Custodian; ONCE IN A YEAR AS ON 30TH JUNE by the Branch/Office Head, after yearly destruction is over",
+"Yearly; monthly",
+"Half-yearly; yearly"
+],
+"answer": 1,
+"explain": "The records retained/preserved in the record room/godown should be INSPECTED/VERIFIED AT QUARTERLY INTERVAL AT THE END OF EVERY CALENDAR QUARTER by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE, to avoid damage caused by rodents, termites, pests, insects, water seepage etc. The BRANCH/OFFICE HEAD or representative should inspect/verify the records ONCE IN A YEAR, AS ON 30TH JUNE, AFTER THE JOB OF YEARLY DESTRUCTION OF RECORDS IS OVER.",
+"why": [
+"The custodian checks quarterly, the Branch Head yearly.",
+"Correct — quarterly by custodian, yearly on 30th June by the Branch Head.",
+"These are reversed.",
+"Neither matches."
+],
+"trick": "30th June, just after destruction finishes on 21st June.",
+"takeaway": "RECORDS VERIFICATION: QUARTERLY at the end of every calendar quarter by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE, against rodents/termites/pests/insects/water seepage. ONCE IN A YEAR AS ON 30TH JUNE by the BRANCH/OFFICE HEAD or representative, AFTER THE JOB OF YEARLY DESTRUCTION IS OVER. ONE KEY of the Records Room is kept by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE; ANOTHER KEY is kept DULY TAGGED with all other duplicate keys under the custody of the BRANCH/OFFICE HEAD or representative. Records may, if feasible, be categorised in THREE RISK BUCKETS — HIGH RISK, MEDIUM RISK and LOW RISK — depending on the nature of the Record.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q108",
+"ch": 10,
+"topic": "Records destruction",
+"subtopic": "Dates",
+"level": 5,
+"type": "sequence",
+"q": "Destruction of old records whose retention period has expired is carried out:",
+"options": [
+"Any time during the year",
+"Starting 1ST JUNE every year and COMPLETED WITHIN 21ST JUNE, with a confirmation sent to the controller",
+"On 31st March",
+"On 30th June"
+],
+"answer": 1,
+"explain": "DESTRUCTION OF OLD RECORDS, for which the retention period has expired, is to be carried out AS ON 1ST JUNE EVERY YEAR. The PROCESS SHOULD BE STARTED ON 1ST JUNE AND BE COMPLETED WITHIN 21ST JUNE EVERY YEAR, and a CONFIRMATION SENT TO THE CONTROLLER. ITEM WISE DATE OF DESTRUCTION should be recorded in the OLD RECORD DESTRUCTION REGISTER with authentication/initial by the BM or representative.",
+"why": [
+"There is a fixed window.",
+"Correct — 1st June to 21st June, with confirmation to the controller.",
+"Not the prescribed date.",
+"30th June is the Branch Head's verification date, after destruction is over."
+],
+"trick": "1 June to 21 June destroy; 30 June the Branch Head verifies what is left.",
+"takeaway": "DESTRUCTION OF OLD RECORDS: carried out AS ON 1ST JUNE EVERY YEAR; process STARTED ON 1ST JUNE and COMPLETED WITHIN 21ST JUNE, with CONFIRMATION SENT TO THE CONTROLLER. ITEM WISE DATE OF DESTRUCTION recorded in the OLD RECORD DESTRUCTION REGISTER with authentication/initial by the BM or representative. THE REGISTER CONTAINING THE DETAILS OF ITEM WISE DESTRUCTION SHOULD BE PRESERVED PERMANENTLY, as it might need to be produced to any COURT/STATUTORY BODY/REGULATOR as evidence of destruction.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q109",
+"ch": 10,
+"topic": "Stationery",
+"subtopic": "Valuation and accounting",
+"level": 5,
+"type": "numerical",
+"q": "Valuation of stationery is done every year on:",
+"options": [
+"31st March",
+"31ST JANUARY",
+"28th February",
+"1st June"
+],
+"answer": 1,
+"explain": "Every year the VALUATION OF STATIONERY IS TO BE DONE ON 31ST JANUARY. The VALUE OF STATIONERY CONSUMED during the year is CREDITED TO STATIONERY ACCOUNT. The BALANCE IN THE STATIONERY A/C of the Branch represents the COST OF HIGH VALUE STATIONERY HELD AT THE BRANCH.",
+"why": [
+"Not the prescribed date.",
+"Correct — 31st January.",
+"28th/29th February carries the training and staff welfare entries.",
+"1st June starts records destruction."
+],
+"trick": "Stock-take the stationery on the last day of January.",
+"takeaway": "STATIONERY: VALUATION every year on 31ST JANUARY. VALUE OF STATIONERY CONSUMED during the year is CREDITED TO STATIONERY ACCOUNT. The BALANCE IN THE STATIONERY A/C represents the COST OF HIGH VALUE STATIONERY HELD AT THE BRANCH. WRITING OFF of obsolete stationery should be done WELL BEFORE the ANNUAL STOCK TAKING so these items are NOT INCLUDED IN THE CLOSING STOCK AS ON 31ST JANUARY. The BOOK VALUE of obsolete (high value) stationery written off is DEBITED TO CHARGES ACCOUNT (STATIONERY, BGL 98054) and CREDITED TO STATIONERY ACCOUNT (BGL 98905).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q110",
+"ch": 10,
+"topic": "Stationery",
+"subtopic": "Obsolete security forms",
+"level": 5,
+"type": "sequence",
+"q": "Obsolete security forms are destroyed in the presence of:",
+"options": [
+"The Branch Manager alone",
+"THE JOINT CUSTODIANS AND THE BRANCH MANAGER / MANAGER (ACCOUNTS), by BURNING (small quantity) or SHREDDING into minute pieces so the forms are rendered IRRETRIEVABLE",
+"Any two officers",
+"The Record Keeper"
+],
+"answer": 1,
+"explain": "Obsolete security forms should be SEGREGATED AND RETAINED IN THE CUSTODY OF THE TWO OFFICERS HOLDING JOINT CUSTODY of the security forms, with details recorded in a separate register called the 'OBSOLETE SECURITY FORMS REGISTER'. AFTER WRITING OFF THE VALUE, they should be EFFECTIVELY DESTROYED IN THE PRESENCE OF THE SAID JOINT CUSTODIANS AND THE BRANCH MANAGER / MANAGER (ACCOUNTS), either by BURNING (if small quantity) or by SHREDDING INTO MINUTE PIECES, manually or otherwise, SO THAT THE FORMS ARE RENDERED IRRETRIEVABLE.",
+"why": [
+"The joint custodians must also be present.",
+"Correct — joint custodians plus BM/Manager (Accounts), burning or shredding.",
+"It must be the designated joint custodians.",
+"The Record Keeper handles records, not security forms."
+],
+"trick": "Write off first, then destroy — and never alone.",
+"takeaway": "OBSOLETE SECURITY FORMS: SEGREGATED and retained in the custody of the TWO OFFICERS HOLDING JOINT CUSTODY; details recorded in the 'OBSOLETE SECURITY FORMS REGISTER'. AFTER WRITING OFF THE VALUE, EFFECTIVELY DESTROYED IN THE PRESENCE OF THE JOINT CUSTODIANS AND THE BRANCH MANAGER / MANAGER (ACCOUNTS), by BURNING (if small quantity) or SHREDDING INTO MINUTE PIECES, so that the forms are RENDERED IRRETRIEVABLE. SALE PROCEEDS OF OBSOLETE STATIONERY are credited to CHARGES ACCOUNT (SUNDRIES).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q111",
+"ch": 10,
+"topic": "Fixed assets",
+"subtopic": "Small purchases",
+"level": 5,
+"type": "match",
+"q": "Purchases below Rs. 1,000 in the fixed assets account are debited to which subsidiary head?",
+"options": [
+"Fixed Asset Account (Furniture & Fixture)",
+"CHARGES ACCOUNT (SUNDRIES)",
+"Premises Account (Land)",
+"Exchange Account"
+],
+"answer": 1,
+"explain": "The SUBSIDIARY HEAD OF CHARGES to which purchases made BELOW RS. 1,000 in fixed assets account are debited is CHARGES ACCOUNT (SUNDRIES). Expenditure for IMPROVEMENT OF LAND OWNED BY THE BANK is debited to PREMISES ACCOUNT (LAND) AT LHO. An initial Rs. 10,000 spent to have WOODEN PARTITIONS of rented premises is debited to FIXED ASSET ACCOUNT (FURNITURE & FIXTURE). The cost of a TRUNK BOX for Rs. 700 for cash remittances is debited to EXCHANGE ACCOUNT.",
+"why": [
+"That head takes the Rs. 10,000 wooden partition.",
+"Correct — Charges Account (Sundries) for purchases below Rs. 1,000.",
+"Premises Account (Land) at LHO takes land improvement expenditure.",
+"Exchange Account takes the trunk box for cash remittances."
+],
+"trick": "Under a thousand rupees is not worth capitalising — it goes to Charges (Sundries).",
+"takeaway": "FIXED ASSETS: purchases BELOW Rs. 1,000 → CHARGES ACCOUNT (SUNDRIES) · expenditure for IMPROVEMENT OF LAND OWNED BY BANK → PREMISES ACCOUNT (LAND) AT LHO · initial Rs. 10,000 for WOODEN PARTITIONS of rented premises → FIXED ASSET ACCOUNT (FURNITURE & FIXTURE) · cost of a TRUNK BOX of Rs. 700 for cash remittances → EXCHANGE ACCOUNT. DEPRECIATION for FURNITURE AND FIXTURES is CREDITED TO FIXED ASSETS A/C (FURNITURE AND FIXTURES).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q112",
+"ch": 10,
+"topic": "Depreciation",
+"subtopic": "Less than 180 days",
+"level": 5,
+"type": "numerical",
+"q": "When an asset is purchased and put to use for LESS THAN 180 DAYS in a financial year, the depreciation rate applied is:",
+"options": [
+"The full original rate",
+"50% OF THE ORIGINAL APPLICABLE DEPRECIATION RATE",
+"25% of the original rate",
+"Nil"
+],
+"answer": 1,
+"explain": "When an asset is purchased and PUT TO USE FOR LESS THAN 180 DAYS IN A FINANCIAL YEAR, the RATE OF DEPRECIATION TO BE APPLIED IS 50% OF THE ORIGINAL APPLICABLE DEPRECIATION RATE.",
+"why": [
+"The rate is halved.",
+"Correct — 50% of the original applicable rate.",
+"Not the prescribed proportion.",
+"Depreciation is still charged, at half rate."
+],
+"trick": "Less than half a year in use, half the rate.",
+"takeaway": "When an asset is purchased and PUT TO USE FOR LESS THAN 180 DAYS in a financial year, the depreciation rate applied is 50% OF THE ORIGINAL APPLICABLE DEPRECIATION RATE.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q113",
+"ch": 10,
+"topic": "Depreciation",
+"subtopic": "Computers",
+"level": 5,
+"type": "difference",
+"q": "Depreciation on computers for PROFIT AND LOSS ACCOUNT purposes and for INCOME TAX purposes is:",
+"options": [
+"33.33% WDV and 60% SLM",
+"33.33% P.A. ON ORIGINAL BOOK VALUE, STRAIGHT LINE METHOD for P&L; 60% P.A. ON BOOK VALUE, WRITTEN DOWN VALUE METHOD for Income Tax",
+"60% SLM and 33.33% WDV",
+"Both 33.33% SLM"
+],
+"answer": 1,
+"explain": "For the PROFIT AND LOSS ACCOUNT, depreciation on computers is 33.33% P.A. ON THE ORIGINAL BOOK VALUE, STRAIGHT LINE METHOD — ensuring the BOOK VALUE BECOMES NIL AT THE END OF THE 3RD YEAR from the year of purchase. For INCOME TAX LIABILITY, it is 60% P.A. ON THE BOOK VALUE, WRITTEN DOWN VALUE METHOD.",
+"why": [
+"The methods are swapped.",
+"Correct — 33.33% SLM for P&L, 60% WDV for Income Tax.",
+"These are reversed.",
+"The two purposes use different rates and methods."
+],
+"trick": "Books: a third a year, straight line, nil in three years. Tax: 60% on the reducing balance.",
+"takeaway": "COMPUTERS — P&L: 33.33% P.A. ON ORIGINAL BOOK VALUE, STRAIGHT LINE METHOD (book value NIL at the end of the 3RD YEAR from the year of purchase). INCOME TAX: 60% P.A. ON BOOK VALUE, WRITTEN DOWN VALUE METHOD. COMPUTER SOFTWARE NOT FORMING AN INTEGRAL PART OF HARDWARE: 100% (M.S. Office tools — Word, Excel, PowerPoint etc.). COMPUTER SOFTWARE FORMING AN INTEGRAL PART OF HARDWARE: 60% ON BOOK VALUE, WRITTEN DOWN VALUE METHOD.",
+"src": "pp. 127-163",
+"retest": {
+"q": "What is the depreciation rate on computer software NOT forming an integral part of hardware?",
+"options": [
+"60% WDV",
+"100%",
+"33.33% SLM",
+"10% WDV"
+],
+"answer": 1,
+"explain": "Computer software NOT forming an integral part of hardware (M.S. Office tools such as Word, Excel, PowerPoint) is depreciated at 100%. Software FORMING an integral part of hardware is 60% on book value, written down value method."
+}
+},
+{
+"id": "c10-q114",
+"ch": 10,
+"topic": "Fixed assets",
+"subtopic": "Classification",
+"level": 5,
+"type": "tricky",
+"q": "Air conditioners, air coolers, refrigerators and water filters at Bank premises are classified under:",
+"options": [
+"Furniture & Fixtures",
+"FIXED ASSETS — PLANT AND MACHINERY",
+"Premises",
+"Charges Account"
+],
+"answer": 1,
+"explain": "AIR CONDITIONERS, AIR COOLERS, REFRIGERATORS and WATER FILTERS at the Bank's premises are classified under FIXED ASSETS — PLANT AND MACHINERY. By contrast, the COST OF ALL TYPES OF ELECTRICAL FANS and the COST OF ELECTRICAL INSTALLATIONS INCURRED INITIALLY are classified under FURNITURE & FIXTURES.",
+"why": [
+"Fans and initial electrical installations go under Furniture & Fixtures.",
+"Correct — Plant and Machinery.",
+"Premises covers land and building.",
+"Charges Account is for expenses, not assets of this kind."
+],
+"trick": "Fans are furniture; air conditioners are machinery.",
+"takeaway": "CLASSIFICATION: ALL TYPES OF ELECTRICAL FANS → FURNITURE & FIXTURES · COST OF ELECTRICAL INSTALLATIONS INCURRED INITIALLY → FURNITURE & FIXTURES · AIR CONDITIONERS, AIR COOLERS, REFRIGERATORS, WATER FILTERS → FIXED ASSETS — PLANT AND MACHINERY. DEPRECIATION: FURNITURE & FIXTURES 10% WDV; PLANT & MACHINERY 15% WDV.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q115",
+"ch": 10,
+"topic": "Depreciation",
+"subtopic": "Furniture and P&M",
+"level": 4,
+"type": "numerical",
+"q": "Depreciation charged on Fixed Assets (Furniture & Fixtures) and Fixed Assets (Plant & Machinery) respectively is:",
+"options": [
+"15% WDV and 10% WDV",
+"10% WDV and 15% WDV",
+"10% SLM and 15% SLM",
+"Both 10% WDV"
+],
+"answer": 1,
+"explain": "Depreciation to be charged on FIXED ASSETS (FURNITURE & FIXTURES) is 10% WDV and on FIXED ASSETS (PLANT & MACHINERY) is 15% WDV.",
+"why": [
+"These are reversed.",
+"Correct — 10% WDV furniture, 15% WDV plant and machinery.",
+"The method is WDV, not SLM.",
+"The rates differ."
+],
+"trick": "Machinery wears faster than furniture — 15 against 10.",
+"takeaway": "DEPRECIATION: FIXED ASSETS (FURNITURE & FIXTURES) 10% WDV · FIXED ASSETS (PLANT & MACHINERY) 15% WDV.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q116",
+"ch": 10,
+"topic": "IBTS",
+"subtopic": "Implementation",
+"level": 4,
+"type": "direct",
+"q": "The Inter Branch Transfer System (IBTS) was implemented with effect from, and on a pilot basis from:",
+"options": [
+"15th March 2011; Mumbai",
+"15TH MARCH, 2011; on pilot basis from BANGALORE",
+"1st April 2011; Bangalore",
+"15th March 2010; Bangalore"
+],
+"answer": 1,
+"explain": "The IBTS System was IMPLEMENTED W.E.F. 15TH MARCH, 2011, ON PILOT BASIS FROM BANGALORE. MONITORING / RECONCILIATION OF BCGA IBTS is done by IOA MUMBAI.",
+"why": [
+"The pilot was from Bangalore; IOA Mumbai does monitoring/reconciliation.",
+"Correct — 15th March 2011, pilot from Bangalore.",
+"The date is 15th March 2011.",
+"The year is 2011."
+],
+"trick": "Pilot in Bangalore, monitoring from Mumbai.",
+"takeaway": "IBTS implemented W.E.F. 15TH MARCH, 2011, ON PILOT BASIS FROM BANGALORE. MONITORING/RECONCILIATION OF BCGA IBTS is done by IOA MUMBAI. The ORIGINATING BRANCH initiates transactions (Debit/Credit) through its Inter Branch Transfer Account ENTRY BY ENTRY, and sends the relevant documents to the RESPONDING BRANCH along with a SYSTEM GENERATED COVERING LETTER. SC/DDP TRANSACTIONS shall be routed through the REVISED SC/DDP AUTOMATION PROCESS AND NOT THROUGH IBTS.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q117",
+"ch": 10,
+"topic": "IBTS",
+"subtopic": "Accept and decline",
+"level": 5,
+"type": "application",
+"q": "In IBTS, once the Responding Branch declines a transaction:",
+"options": [
+"The Responding Branch corrects and re-responds",
+"ONLY THE ORIGINATING BRANCH can REVERSE the transaction in case of a wrong originating entry and RE-ORIGINATE the entries fresh",
+"The transaction stands cancelled automatically",
+"IOA Mumbai makes the correction"
+],
+"answer": 1,
+"explain": "Once the Responding Branch DECLINES the transaction, ONLY THE ORIGINATING BRANCH CAN REVERSE the transaction in case of a wrong originating entry and RE-ORIGINATE THE ENTRIES FRESH. NO CORRECTION TRANSACTIONS ARE PERMITTED AT THE RESPONDING BRANCH for erroneously responded transactions — they have to REVERSE THE ENTRIES BY RE-ORIGINATING ENTRIES AFRESH.",
+"why": [
+"No correction transactions are permitted at the Responding Branch.",
+"Correct — only the Originating Branch may reverse and re-originate.",
+"A positive action by the Originating Branch is required.",
+"IOA Mumbai monitors and reconciles; it does not correct entries."
+],
+"trick": "The branch that created the entry is the only one that can undo it.",
+"takeaway": "IBTS: funds lie in one of 2 NEW BGL ACCOUNTS in the ORIGINATING BRANCH depending on the type of transaction, TILL THE RESPONDING BRANCH 'ACCEPTS' it. The Responding Branch can either 'ACCEPT' or 'DECLINE'; THE ORIGINATING ENTRY DETAILS CANNOT BE MODIFIED BY THE RESPONDING BRANCH. On ACCEPT, the amount is transferred to the DESTINATION BGL through the CORE INTER BRANCH ACCOUNT (CIBA) and status updated in CBS as 'ACCEPTED'. On DECLINE with suitable narration, NO FINANCIAL TRANSACTION SHALL BE FIRED. An entry originated may be CORRECTED ONLY ON THE SAME DAY; from the next day NO TRANSACTION CAN BE REVERSED by the Originating Branch WITHOUT THE ENTRY BEING DECLINED by the Responding Branch, and NO TRANSACTION CAN BE AMENDED by the Responding Branch in CBS.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q118",
+"ch": 10,
+"topic": "Registers",
+"subtopic": "Which register",
+"level": 5,
+"type": "match",
+"q": "LIC policies given as security for overdrafts are entered in which register?",
+"options": [
+"Deposit Receipt Joint Custody Register",
+"MISCELLANEOUS SECURITY REGISTER",
+"Sundry Documents Register",
+"Branch Document Register"
+],
+"answer": 1,
+"explain": "LIC POLICIES given as security for OVERDRAFTS are entered in the MISCELLANEOUS SECURITY REGISTER. TDRs given as security for DL/OD go in the DEPOSIT RECEIPT JOINT CUSTODY REGISTER. POWER OF ATTORNEYS go in the POWER OF ATTORNEY REGISTER. DEATH CERTIFICATES, SUCCESSION CERTIFICATES, LETTERS OF ADMINISTRATION, PROBATES and COURT ORDERS APPOINTING RECEIVERS FOR PROPERTY go in the SUNDRY DOCUMENTS REGISTER.",
+"why": [
+"That register takes TDRs given as security for DL/OD.",
+"Correct — Miscellaneous Security Register.",
+"Sundry Documents Register takes death/succession certificates, probates and court orders.",
+"Branch Document Register takes licences, retention limits, insurance, title deeds, leases, agreements and indemnity bonds."
+],
+"trick": "TDRs are the bank's own paper — joint custody; everything else of that kind is 'miscellaneous security'.",
+"takeaway": "REGISTERS: POWER OF ATTORNEYS → POWER OF ATTORNEY REGISTER · LIC POLICIES as security for OVERDRAFTS → MISCELLANEOUS SECURITY REGISTER · TDRs as security for DL/OD → DEPOSIT RECEIPT JOINT CUSTODY REGISTER · DEATH CERTIFICATES, SUCCESSION CERTIFICATES, LETTERS OF ADMINISTRATION, PROBATES, COURT ORDERS APPOINTING RECEIVERS FOR PROPERTY → SUNDRY DOCUMENTS REGISTER · LICENCES, RETENTION LIMITS, INSURANCE, TITLE DEEDS of Bank's Property, LEASES, AGREEMENTS and INDEMNITY BONDS → BRANCH DOCUMENT REGISTER · UNUSED CHEQUE LEAVES NOT SURRENDERED → LOST DOCUMENT REGISTER.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q119",
+"ch": 10,
+"topic": "Branch Document Register",
+"subtopic": "Sections",
+"level": 5,
+"type": "numerical",
+"q": "The Branch Document Register has how many sections?",
+"options": [
+"Five",
+"SEVEN",
+"Four",
+"Ten"
+],
+"answer": 1,
+"explain": "The BRANCH DOCUMENT REGISTER HAS SEVEN SECTIONS: 1. BRIEF PARTICULARS OF THE BRANCH · 2. CHECK SIGNAL SYSTEM (NOW OBSOLETE) · 3. LICENCES/RETENTION LIMIT/LEASES/TITLE DEEDS/RECEIPTS/INSURANCE AND AGREEMENTS · 4. IMPORTANT BOOKS/FILES/CIRCULARS ETC. · 5. INDEMNITY BONDS/LETTERS · 6. DOCUMENTS RELATING TO LAWSUITS/FRAUDS · 7. MISCELLANEOUS.",
+"why": [
+"Not the prescribed number.",
+"Correct — seven sections.",
+"Not the prescribed number.",
+"Not the prescribed number."
+],
+"trick": "Seven sections, of which the second — Check Signal System — is now obsolete.",
+"takeaway": "BRANCH DOCUMENT REGISTER — SEVEN SECTIONS: 1. BRIEF PARTICULARS OF THE BRANCH · 2. CHECK SIGNAL SYSTEM (NOW OBSOLETE) · 3. LICENCES/RETENTION LIMIT/LEASES/TITLE DEEDS/RECEIPTS/INSURANCE AND AGREEMENTS · 4. IMPORTANT BOOKS/FILES/CIRCULARS ETC. · 5. INDEMNITY BONDS/LETTERS · 6. DOCUMENTS RELATING TO LAWSUITS/FRAUDS · 7. MISCELLANEOUS. BCOR is also kept in the Branch Document Register.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q120",
+"ch": 10,
+"topic": "Protective arrangements",
+"subtopic": "Gun licence",
+"level": 5,
+"type": "direct",
+"q": "The licence for a gun at the branch is obtained in the name of, and the Bank Guard's name is entered as:",
+"options": [
+"The Bank Guard; licensee",
+"THE BRANCH MANAGER; the Bank Guard's name is entered in the Gun Licence as RETAINER",
+"The Controlling Authority; holder",
+"The Bank; user"
+],
+"answer": 1,
+"explain": "The LICENCE FOR A GUN at the Branch is obtained IN THE NAME OF THE BRANCH MANAGER, and the BANK GUARD'S NAME IS ENTERED IN THE GUN LICENCE AS RETAINER. DETAILS OF CARTRIDGES are available in the GUN HISTORY BOOK. The LIFE OF A CARTRIDGE IS 02 YEARS. MEDICAL CHECK UP OF GUARDS is ONCE IN TWO YEARS BY THE BANK'S DOCTOR.",
+"why": [
+"The licence is in the Branch Manager's name.",
+"Correct — Branch Manager holds it; the guard is the Retainer.",
+"Not the prescribed arrangement.",
+"A licence is issued to a person, not the institution."
+],
+"trick": "Manager holds the licence, guard holds the gun — as Retainer.",
+"takeaway": "PROTECTIVE ARRANGEMENTS: GUN LICENCE obtained in the name of the BRANCH MANAGER; the BANK GUARD'S NAME entered in the GUN LICENCE as RETAINER. DETAILS OF CARTRIDGES in the GUN HISTORY BOOK. LIFE OF A CARTRIDGE 02 YEARS. MEDICAL CHECK UP OF GUARDS ONCE IN TWO YEARS by the Bank's Doctor. In case of SUDDEN INCAPACITATION OF THE BRANCH MANAGER, emergency arrangements are reviewed at YEARLY INTERVAL. BCOR is prepared in the FIRST WEEK OF JULY every year, approved by the CONTROLLING AUTHORITY, and kept in the BRANCH DOCUMENT REGISTER.",
+"src": "pp. 127-163",
+"retest": {
+"q": "BCOR is prepared when, and approved by whom?",
+"options": [
+"First week of April; the Branch Manager",
+"FIRST WEEK OF JULY every year; approved by the CONTROLLING AUTHORITY",
+"30th June; the Record Keeper",
+"1st June; LHO"
+],
+"answer": 1,
+"explain": "BCOR is prepared in the FIRST WEEK OF JULY every year and is approved by the CONTROLLING AUTHORITY; it is kept in the Branch Document Register."
+}
+},
+{
+"id": "c10-q121",
+"ch": 10,
+"topic": "TDS sections",
+"subtopic": "Section mapping",
+"level": 5,
+"type": "match",
+"q": "TDS on 'Fees for professional or technical services' falls under which section of the Income Tax Act?",
+"options": [
+"Section 194 H",
+"SECTION 194J",
+"Section 194 I",
+"Section 193"
+],
+"answer": 1,
+"explain": "FEES FOR PROFESSIONAL OR TECHNICAL SERVICES falls under SECTION 194J. SECTION 193 covers INTEREST ON SECURITIES (OTHER THAN GOVT. SECURITIES); SECTION 194 covers DIVIDEND; SECTION 194H covers COMMISSION, BROKERAGE ETC.; SECTION 194I covers RENT; SECTION 194IB covers PAYMENT OF RENT BY CERTAIN INDIVIDUALS OR HUF.",
+"why": [
+"194H is commission and brokerage.",
+"Correct — Section 194J.",
+"194I is rent.",
+"193 is interest on securities other than Government securities."
+],
+"trick": "J for 'job done' — professional and technical services.",
+"takeaway": "TDS SECTIONS: INTEREST ON SECURITIES (other than Govt. securities) — SECTION 193 · DIVIDEND — SECTION 194 · COMMISSION, BROKERAGE ETC. — SECTION 194H · RENT — SECTION 194I · PAYMENT OF RENT BY CERTAIN INDIVIDUALS OR HUF — SECTION 194IB · FEES FOR PROFESSIONAL OR TECHNICAL SERVICES — SECTION 194J · TRANSFER OF IMMOVABLE PROPERTY (other than agricultural land) — SECTION 194IA · COMPENSATION ON COMPULSORY ACQUISITION of any immovable property (other than agricultural land) — SECTION 194LA · INCOME IN RESPECT OF INVESTMENT IN SECURITIZATION TRUST — SECTION 194LBC.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q122",
+"ch": 10,
+"topic": "TDS centralisation",
+"subtopic": "TRS streams",
+"level": 5,
+"type": "direct",
+"q": "The TDS Reporting System (TRS) manages TDS deducted by which source systems?",
+"options": [
+"CBS only",
+"CBS (interest on deposits), VPS (vendor payments), HRMS (salary & staff pension) and CPPC (pension payments)",
+"CBS and HRMS only",
+"VPS and CPPC only"
+],
+"answer": 1,
+"explain": "The TDS REPORTING SYSTEM (TRS) manages TDS deducted by: (a) TDS ON INTEREST ON DEPOSITS in CORE BANKING SOLUTIONS (CBS) · (b) TDS ON VENDOR PAYMENTS in VENDOR PAYMENT SYSTEMS (VPS) · (c) TDS ON SALARY PAYMENTS & STAFF PENSION in HUMAN RESOURCE MANAGEMENT SYSTEM (HRMS) · (d) TDS ON PENSION PAYMENTS in CENTRAL PENSION PROCESSING CENTRE (CPPC). TDS from each stream is PARKED IN THE RESPECTIVE BRANCH'S NEW TDS BGL ACCOUNTS — FIVE NEW BGL ACCOUNTS for TDS are available at all branches/offices.",
+"why": [
+"All four streams are covered.",
+"Correct — CBS, VPS, HRMS and CPPC.",
+"VPS and CPPC are also covered.",
+"CBS and HRMS are also covered."
+],
+"trick": "Four streams in, five BGL accounts out.",
+"takeaway": "The Bank CENTRALISED TDS COMPLIANCE at the WHOLE BANK LEVEL at CORPORATE CENTRE, MUMBAI FROM 1ST APRIL 2017. The TDS REPORTING SYSTEM (TRS) manages TDS from: CBS (TDS on INTEREST ON DEPOSITS) · VPS (TDS on VENDOR PAYMENTS) · HRMS (TDS on SALARY PAYMENTS & STAFF PENSION) · CPPC (TDS on PENSION PAYMENTS). TDS from each stream is PARKED IN THE RESPECTIVE BRANCH'S NEW TDS BGL ACCOUNTS; FIVE NEW BGL ACCOUNTS for TDS are available at all branches/offices. There is NO TAX COLLECTION AT SOURCE (TCS) ON FOREIGN REMITTANCES OF UP TO Rs. 10 LAKH PER FINANCIAL YEAR.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q123",
+"ch": 10,
+"topic": "TCS",
+"subtopic": "Foreign remittances",
+"level": 4,
+"type": "numerical",
+"q": "There is no Tax Collection at Source (TCS) on foreign remittances of up to:",
+"options": [
+"Rs. 7 lakh per financial year",
+"RS. 10 LAKH PER FINANCIAL YEAR",
+"Rs. 20 lakh per financial year",
+"Rs. 5 lakh per financial year"
+],
+"answer": 1,
+"explain": "There will be NO TAX COLLECTION AT SOURCE (TCS) ON FOREIGN REMITTANCES OF UP TO RS. 10 LAKH PER FINANCIAL YEAR.",
+"why": [
+"Not the prescribed figure.",
+"Correct — Rs. 10 lakh per financial year.",
+"Not the prescribed figure.",
+"Not the prescribed figure."
+],
+"trick": "Ten lakh a year goes abroad free of TCS.",
+"takeaway": "NO TAX COLLECTION AT SOURCE (TCS) on FOREIGN REMITTANCES OF UP TO Rs. 10 LAKH PER FINANCIAL YEAR.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q124",
+"ch": 10,
+"topic": "PAN",
+"subtopic": "Section 206AA",
+"level": 5,
+"type": "numerical",
+"q": "Under Section 206AA of the Income Tax Act, where a valid PAN is not quoted, the rate of TDS is:",
+"options": [
+"20% flat",
+"THE HIGHER OF 20% OR THE APPLICABLE RATE",
+"10% flat",
+"Double the applicable rate"
+],
+"answer": 1,
+"explain": "Under SECTION 206AA of the Income Tax Act, the RATE OF TDS IS HIGHER OF 20% OR THE APPLICABLE RATE in all cases where a VALID PAN IS NOT QUOTED BY THE RECIPIENT. The declaration filed in FORM 121 (earlier 15G and 15H) IS NOT VALID UNLESS THE PERSON FILING FURNISHES THEIR VALID PAN in such declaration.",
+"why": [
+"It is the higher of 20% or the applicable rate, not a flat 20%.",
+"Correct — higher of 20% or the applicable rate.",
+"Not the prescribed treatment.",
+"Not the prescribed treatment."
+],
+"trick": "No PAN means at least 20% — and more if the normal rate is higher.",
+"takeaway": "SECTION 206AA: the rate of TDS is the HIGHER OF 20% OR THE APPLICABLE RATE in all cases where a VALID PAN IS NOT QUOTED by the recipient. The declaration filed in FORM 121 (earlier 15G and 15H) is NOT VALID UNLESS the person filing FURNISHES THEIR VALID PAN in such declaration.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q125",
+"ch": 10,
+"topic": "Form 15G/15H",
+"subtopic": "Section 197A",
+"level": 5,
+"type": "difference",
+"q": "Under Section 197A, who may furnish Form 121 (earlier Form 15H)?",
+"options": [
+"Any individual",
+"A RESIDENT SENIOR CITIZEN — 60 YEARS OR MORE anytime during the previous year",
+"A company",
+"A firm"
+],
+"answer": 1,
+"explain": "Under SECTION 197A, an INDIVIDUAL OF LESS THAN 60 YEARS OF AGE, or a PERSON (NOT BEING A COMPANY OR FIRM) who is RESIDENT IN INDIA, may request the Bank not to deduct tax at source on interest paid/payable on TIME DEPOSITS and RENT PAYABLE, by furnishing a declaration in FORM 121 (EARLIER 15G) to the effect that the tax on their ESTIMATED TOTAL INCOME of the relevant financial year WILL BE NIL. A RESIDENT SENIOR CITIZEN (60 YEARS OR MORE ANYTIME DURING THE PREVIOUS YEAR) can furnish a similar undertaking in FORM 121 (EARLIER 15H).",
+"why": [
+"Individuals under 60 use the former 15G route.",
+"Correct — resident senior citizens of 60 years or more.",
+"Companies cannot furnish these declarations.",
+"Firms cannot furnish these declarations."
+],
+"trick": "15G for the under-60s, 15H for senior citizens — both now Form 121.",
+"takeaway": "SECTION 197A: an INDIVIDUAL OF LESS THAN 60 YEARS, or a PERSON (NOT BEING A COMPANY OR FIRM) RESIDENT IN INDIA, may request the Bank NOT TO DEDUCT TAX AT SOURCE on interest paid/payable on TIME DEPOSITS and RENT PAYABLE, by furnishing FORM 121 (EARLIER 15G) declaring tax on ESTIMATED TOTAL INCOME will be NIL. A RESIDENT SENIOR CITIZEN (60 YEARS OR MORE ANYTIME DURING THE PREVIOUS YEAR) furnishes FORM 121 (EARLIER 15H).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q126",
+"ch": 10,
+"topic": "BMMC",
+"subtopic": "Total certificates",
+"level": 5,
+"type": "numerical",
+"q": "With effect from 1st December 2025, the total number of certificates in the Branch Manager's Monthly Certificate (BMMC) is:",
+"options": [
+"36",
+"46",
+"11",
+"12"
+],
+"answer": 1,
+"explain": "W.E.F. 1ST DECEMBER 2025, the TOTAL BMMC IS 46 CERTIFICATES. The breakdown: MONTHLY — 11 certificates common for all Branches, 0 additional for Currency Chest Branches, 1 for branches in MAHARASHTRA STATE ONLY, 3 LCPC RELATED (REINTRODUCED), and 12 TRADE FINANCE related certificates by TF branches; QUARTERLY — 10, submitted as on 30TH JUNE, 30TH SEPTEMBER, 31ST DECEMBER and 31ST MARCH along with the Monthly Certificates; HALF YEARLY — 9, submitted as on 30TH SEPTEMBER and 31ST MARCH along with Monthly and Quarterly Certificates.",
+"why": [
+"Not the stated total.",
+"Correct — 46 certificates in all.",
+"11 is the monthly count common to all branches.",
+"12 is the Trade Finance count."
+],
+"trick": "46 in total; 11 of them are the ones every branch files monthly.",
+"takeaway": "BMMC W.E.F. 1ST DECEMBER 2025 — TOTAL 46 CERTIFICATES. MONTHLY: 11 common for all Branches · 0 additional for CURRENCY CHEST BRANCHES · 1 for branches in MAHARASHTRA STATE ONLY · 3 LCPC RELATED (REINTRODUCED) · 12 TRADE FINANCE related by TF BRANCHES. QUARTERLY: 10, as on 30TH JUNE, 30TH SEPTEMBER, 31ST DECEMBER and 31ST MARCH, along with the Monthly Certificates. HALF YEARLY: 9, as on 30TH SEPTEMBER and 31ST MARCH, along with Monthly and Quarterly Certificates.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q127",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Branch channel eligibility",
+"level": 5,
+"type": "eligibility",
+"q": "Under the Branch Channel, Doorstep Banking Services are offered to:",
+"options": [
+"All individual customers",
+"SENIOR CITIZENS OF MORE THAN 70 YEARS; DIFFERENTLY ABLED OR INFIRM PERSONS including the VISUALLY IMPAIRED of ANY AGE (except minor); and ILLITERATE CUSTOMERS of any age (except minor)",
+"Only senior citizens above 60",
+"Only visually impaired customers"
+],
+"answer": 1,
+"explain": "BRANCH CHANNEL DSB eligibility (22.05.2024): (i) SENIOR CITIZEN OF MORE THAN 70 YEARS OF AGE; (ii) DIFFERENTLY ABLED OR INFIRM PERSON INCLUDING THOSE WHO ARE VISUALLY IMPAIRED, OF ANY AGE (EXCEPT MINOR); (iii) ILLITERATE CUSTOMERS (OF ANY AGE, EXCEPT MINOR).",
+"why": [
+"All individual customers is the PSB Alliance target group, not the Branch Channel.",
+"Correct — the three categories.",
+"More than 70, not 60, for the Branch Channel.",
+"Differently abled and illiterate customers also qualify."
+],
+"trick": "Branch channel is 70+; PSB Alliance free services are for 60+.",
+"takeaway": "BRANCH CHANNEL DSB (22.05.2024) ELIGIBILITY: (i) SENIOR CITIZEN OF MORE THAN 70 YEARS · (ii) DIFFERENTLY ABLED OR INFIRM PERSON including VISUALLY IMPAIRED, ANY AGE (EXCEPT MINOR) · (iii) ILLITERATE CUSTOMERS (ANY AGE, EXCEPT MINOR). CONDITIONS: (a) account KYC COMPLIANT · (b) CBS has a VALID MOBILE NUMBER · (c) SINGLE HOLDERS and JOINT ACCOUNT HOLDERS WITH E OR S, F OR S ONLY · (d) available in SAVINGS BANK/CURRENT ACCOUNT of RESIDENT INDIAN customers of INDIVIDUAL SEGMENT ONLY · (e) customers must have a REGISTERED ADDRESS WITHIN A RADIUS OF 5 KMs FROM THE HOME BRANCH.",
+"src": "pp. 127-163",
+"retest": {
+"q": "Under the Branch Channel, what is the maximum distance from the home branch for DSB eligibility?",
+"options": [
+"2 KMs",
+"5 KMs",
+"10 KMs",
+"No limit"
+],
+"answer": 1,
+"explain": "Customers must have a registered address WITHIN A RADIUS OF 5 KMs FROM THE HOME BRANCH to be eligible for Doorstep Banking Services through the Branch Channel."
+}
+},
+{
+"id": "c10-q128",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Exclusions",
+"level": 5,
+"type": "incorrect",
+"q": "Which of these customers IS eligible for Doorstep Banking Services?",
+"options": [
+"A joint account operated JOINTLY",
+"A SINGLE-HOLDER KYC-COMPLIANT SAVINGS ACCOUNT HOLDER with a registered mobile number",
+"An account operated through Power of Attorney",
+"An NRI / Foreign National account holder"
+],
+"answer": 1,
+"explain": "DSB is available to all individual customers HAVING A KYC COMPLIANT SAVINGS BANK/CURRENT ACCOUNT WITH REGISTERED MOBILE NUMBER IN CBS. It is NOT available for: JOINT ACCOUNTS OPERATED JOINTLY · MINORS' ACCOUNTS INCLUDING UNDER GUARDIANSHIP · ACCOUNTS OPERATED THROUGH POWER OF ATTORNEY · NON-KYC COMPLIANT AND INOPERATIVE ACCOUNTS · SAVINGS ACCOUNTS OPENED UNDER MACT CLAIMS/LISSA · NRI/FOREIGN NATIONAL ACCOUNT HOLDERS · NON-INDIVIDUAL CUSTOMERS like TRUST, HUF, ASSOCIATIONS · ACCOUNTS HAVING STATUS AS STOP AND/OR HOLD · ILLITERATE CUSTOMERS (DSB provided ONLY THROUGH BRANCH CHANNEL) · ACCOUNTS NOT HAVING A MOBILE NUMBER REGISTERED.",
+"why": [
+"Jointly operated accounts are excluded.",
+"Correct — a KYC-compliant single holder with a registered mobile number qualifies.",
+"POA-operated accounts are excluded.",
+"NRI/Foreign National account holders are excluded."
+],
+"trick": "Anything that needs two signatures, a guardian, an attorney, or has no mobile number, is out.",
+"takeaway": "DSB NOT AVAILABLE FOR: (a) JOINT ACCOUNTS OPERATED JOINTLY · (b) MINORS' ACCOUNTS INCLUDING UNDER GUARDIANSHIP · (c) ACCOUNTS OPERATED THROUGH POWER OF ATTORNEY · (d) NON-KYC COMPLIANT & INOPERATIVE ACCOUNTS · (e) SAVINGS ACCOUNTS OPENED UNDER MACT CLAIMS / LISSA · (f) NRI / FOREIGN NATIONAL ACCOUNT HOLDERS · (g) NON-INDIVIDUAL CUSTOMERS like TRUST, HUF, ASSOCIATIONS · (h) ACCOUNTS HAVING STATUS AS STOP AND/OR HOLD · (i) ILLITERATE CUSTOMERS (DSB provided ONLY THROUGH BRANCH CHANNEL) · (j) NOT HAVING MOBILE NUMBER REGISTERED IN ACCOUNT.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q129",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Cash limits",
+"level": 5,
+"type": "numerical",
+"q": "Under DSB, the cash limits per transaction are:",
+"options": [
+"Minimum Rs. 500, maximum Rs. 50,000",
+"MINIMUM RS. 1,000 and MAXIMUM RS. 20,000, 1 TRANSACTION PER DAY each for pickup and delivery, in MULTIPLES OF RS. 100",
+"Minimum Rs. 100, maximum Rs. 20,000",
+"No limits"
+],
+"answer": 1,
+"explain": "DSB cash limits: PER DAY TRANSACTION ALLOWED — 1 for CASH PICKUP (DEPOSIT) and 1 for CASH DELIVERY (WITHDRAWAL). PER TRANSACTION CASH LIMIT (MAXIMUM) RS. 20,000 each. PER TRANSACTION CASH LIMIT (MINIMUM) RS. 1,000 each. DEPOSIT/WITHDRAWAL can be made in MULTIPLES OF RS. 100 ONLY.",
+"why": [
+"Neither figure matches.",
+"Correct — Rs. 1,000 to Rs. 20,000, one per day each, multiples of Rs. 100.",
+"The minimum is Rs. 1,000.",
+"There are explicit limits."
+],
+"trick": "One pickup and one delivery a day, Rs. 1,000 to Rs. 20,000, in hundreds.",
+"takeaway": "DSB CASH: PER DAY TRANSACTION ALLOWED 1 (cash pickup) and 1 (cash delivery). PER TRANSACTION MAXIMUM Rs. 20,000 each; MINIMUM Rs. 1,000 each. Deposit/withdrawal in MULTIPLES OF Rs. 100 ONLY. SERVICE CHARGES: Rs. 60 + GST for NON-FINANCIAL transactions and Rs. 100 + GST for FINANCIAL transactions, per transaction. MODALITY OF DELIVERY: by an AUTHORISED OFFICIAL / PERMANENT STAFF at the branch.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q130",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Turnaround time",
+"level": 5,
+"type": "difference",
+"q": "The DSB turnaround time is T+1 on a mandatory basis for which branches?",
+"options": [
+"All branches",
+"Branches SERVICED THROUGH OUTSOURCED AGENTS (Vendors of PSB Alliance Pvt Ltd) and branches having INCUMBENCY OF SCALE-III & ABOVE",
+"Scale I and II branches only",
+"Only currency chest branches"
+],
+"answer": 1,
+"explain": "MANDATORY BASIS (T+1): (i) BRANCHES SERVICED THROUGH OUTSOURCED AGENTS (VENDORS OF PSB ALLIANCE PVT LTD); (ii) BRANCHES HAVING INCUMBENCY OF SCALE-III & ABOVE. BEST EFFORT BASIS (T+4): SCALE I AND II BRANCHES WHERE SERVICES OF OUTSOURCED AGENTS ARE NOT AVAILABLE. Service requests shall be completed EXPEDITIOUSLY but NOT LATER THAN T+1 WORKING DAY (excluding holidays) on a mandatory basis, and NOT LATER THAN T+4 WORKING DAYS on a best effort basis.",
+"why": [
+"Scale I and II branches without outsourced agents work on a best-effort T+4 basis.",
+"Correct — outsourced-agent branches and Scale-III & above.",
+"Those are the T+4 best effort branches.",
+"Currency chest status is not the test."
+],
+"trick": "Bigger branches and vendor-served branches must deliver next day; smaller ones get four.",
+"takeaway": "DSB TURNAROUND TIME: MANDATORY BASIS T+1 WORKING DAY (excluding holidays) for (i) BRANCHES SERVICED THROUGH OUTSOURCED AGENTS (Vendors of PSB Alliance Pvt Ltd) and (ii) BRANCHES HAVING INCUMBENCY OF SCALE-III & ABOVE. BEST EFFORT BASIS T+4 WORKING DAYS for SCALE I AND II BRANCHES where services of outsourced agents are not available. COMPLAINTS: lodge with the HOME BRANCH or through the TOLL-FREE HELPLINE 1800 8888 (Helpline for Senior Citizen & Differently abled Customers).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q131",
+"ch": 10,
+"topic": "PSB Alliance DSB",
+"subtopic": "Free services",
+"level": 5,
+"type": "numerical",
+"q": "Under PSB Alliance free DSB services for senior citizens, which services carry a cap of TWO PER MONTH?",
+"options": [
+"Cheques for collection and standing instructions",
+"FUND TRANSFER REQUEST (pickup) and CASH WITHDRAWAL (delivery)",
+"Statement of account and life certificate",
+"Demand drafts and pay orders"
+],
+"answer": 1,
+"explain": "Under the PSB Alliance free services to SENIOR CITIZENS (AGED 60 YEARS AND ABOVE), effective 22 MAY 2024: FUND TRANSFER REQUEST is capped at TWO PER MONTH and CASH WITHDRAWAL at TWO PER MONTH; STATEMENT OF ACCOUNT is ONE PER MONTH; all the rest — CHEQUES/INSTRUMENTS FOR COLLECTION/CLEARING, IT/GOVT./GST CHALLAN WITH CHEQUE, STANDING INSTRUCTIONS, LIFE CERTIFICATE, NOMINATION FORM, TERM DEPOSIT ADVICE/TDS & FORM 16 CERTIFICATE ISSUANCE, PRE-PAID INSTRUMENT/GIFT CARD, and DEMAND DRAFT/PAY ORDERS — carry NO CAP.",
+"why": [
+"These carry no cap.",
+"Correct — fund transfer request and cash withdrawal, two per month each.",
+"Statement of account is ONE per month; life certificate has no cap.",
+"These carry no cap."
+],
+"trick": "Only the money-moving services are rationed — two fund transfers, two withdrawals, one statement.",
+"takeaway": "PSB ALLIANCE FREE DSB for SENIOR CITIZENS (60 YEARS AND ABOVE), 22 MAY 2024 — PICKUP: Cheques/Instruments for Collection/Clearing NO CAP · IT/Govt./GST Challan with Cheque NO CAP · Standing Instructions NO CAP · Life Certificate NO CAP · Nomination Form NO CAP · FUND TRANSFER REQUEST TWO PER MONTH. DELIVERY: CASH WITHDRAWAL TWO PER MONTH · STATEMENT OF ACCOUNT ONE PER MONTH · Term Deposit Advice/TDS & Form 16 Certificate Issuance NO CAP · Pre-paid Instrument/Gift Card NO CAP · Demand Draft, Pay Orders NO CAP. Beyond these, senior citizens may avail services by paying the prescribed fee of Rs. 75 + GST.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q132",
+"ch": 10,
+"topic": "PSB Alliance",
+"subtopic": "Vendors and channels",
+"level": 5,
+"type": "direct",
+"q": "The PSB Alliance DSB free services can be availed through which vendors?",
+"options": [
+"Only through the branch",
+"M/s INTEGRA MICROSYSTEMS PVT LTD and M/s BLS INTERNATIONAL SERVICES LIMITED, via the PSB DSB Mobile App, www.psballiance.com, or toll free 9152220220",
+"Any IBA-approved vendor",
+"Through YONO only"
+],
+"answer": 1,
+"explain": "The free services can be availed by Senior Citizens through these channels ONLY: VENDORS — 1. M/s INTEGRA MICROSYSTEMS PVT LTD and 2. M/s BLS INTERNATIONAL SERVICES LIMITED; MOBILE APP — PSB DSB MOBILE APP; WEBSITE — www.psballiance.com; TOLL FREE NO. — 9152220220. These vendors are APPROVED BY IBA. The services are provided at 2,756 CENTRES PAN INDIA covering 8,275 BRANCHES as on 10.05.2024.",
+"why": [
+"The branch channel is the separate DSB variant.",
+"Correct — Integra Microsystems and BLS International, with the named app, website and number.",
+"Only these two named vendors.",
+"YONO is not the DSB channel."
+],
+"trick": "Two vendors, one app, one website, one number.",
+"takeaway": "PSB ALLIANCE PVT LTD — VENDORS: M/s INTEGRA MICROSYSTEMS PVT LTD and M/s BLS INTERNATIONAL SERVICES LIMITED (approved by IBA). MOBILE APP: PSB DSB MOBILE APP. WEBSITE: www.psballiance.com. TOLL FREE: 9152220220. Services provided at 2,756 CENTRES PAN INDIA covering 8,275 BRANCHES AS ON 10.05.2024; remaining branches covered as PSB Alliance expands its footprint. Extra services beyond the free caps: Rs. 75 + GST.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q133",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Service charges",
+"level": 4,
+"type": "numerical",
+"q": "Branch Channel DSB service charges per transaction are:",
+"options": [
+"Rs. 75 + GST for both",
+"RS. 60 + GST for NON-FINANCIAL and RS. 100 + GST for FINANCIAL transactions",
+"Rs. 100 + GST for both",
+"Free for all"
+],
+"answer": 1,
+"explain": "The current service charges are RS. 60 + GST for NON-FINANCIAL TRANSACTIONS and RS. 100 + GST for FINANCIAL TRANSACTIONS, per transaction. (The Rs. 75 + GST figure is the PSB Alliance charge where senior citizens exceed their free caps.)",
+"why": [
+"Rs. 75 + GST is the PSB Alliance charge beyond the free caps.",
+"Correct — Rs. 60 + GST non-financial, Rs. 100 + GST financial.",
+"Rs. 100 + GST applies to financial transactions only.",
+"Branch Channel DSB carries charges."
+],
+"trick": "Moving money costs more than moving paper — Rs. 100 against Rs. 60.",
+"takeaway": "BRANCH CHANNEL DSB SERVICE CHARGES: Rs. 60 + GST per transaction for NON-FINANCIAL and Rs. 100 + GST per transaction for FINANCIAL transactions. PSB ALLIANCE: senior citizens exceeding the free caps pay Rs. 75 + GST.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q134",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Branch pickup services",
+"level": 4,
+"type": "direct",
+"q": "Under the Branch Channel, which of these is a PICKUP service?",
+"options": [
+"Cash withdrawal",
+"FORM 15G/15H and KYC DOCUMENTS",
+"Demand Draft, Pay Orders",
+"Statement of Account"
+],
+"answer": 1,
+"explain": "BRANCH CHANNEL PICKUP SERVICES (from customer to branch): 1 CHEQUES/INSTRUMENTS FOR COLLECTION/CLEARING · 2 CHEQUE BOOK REQUISITION SLIP · 3 IT/GOVT./GST CHALLAN WITH CHEQUE · 4 STANDING INSTRUCTIONS · 5 LIFE CERTIFICATE · 6 NOMINATION FORM · 7 FUND TRANSFER REQUEST · 8 CASH DEPOSIT (MAXIMUM LIMIT RS. 20,000) · 9 FORM 15G/15H · 10 KYC DOCUMENTS. DELIVERY SERVICES (branch to customer): CASH WITHDRAWAL · STATEMENT OF ACCOUNT · TERM DEPOSIT ADVICE · TDS & FORM 16 CERTIFICATE ISSUANCE · PRE-PAID INSTRUMENT/GIFT CARD · DEMAND DRAFT, PAY ORDERS.",
+"why": [
+"Cash withdrawal is a DELIVERY service.",
+"Correct — Form 15G/15H and KYC documents are picked up.",
+"These are DELIVERY services.",
+"Statement of Account is a DELIVERY service."
+],
+"trick": "Paper the customer signs goes in; money and certificates come out.",
+"takeaway": "BRANCH CHANNEL PICKUP (customer→branch): CHEQUES/INSTRUMENTS FOR COLLECTION/CLEARING · CHEQUE BOOK REQUISITION SLIP · IT/GOVT./GST CHALLAN WITH CHEQUE · STANDING INSTRUCTIONS · LIFE CERTIFICATE · NOMINATION FORM · FUND TRANSFER REQUEST · CASH DEPOSIT (MAX Rs. 20,000) · FORM 15G/15H · KYC DOCUMENTS. DELIVERY (branch→customer): CASH WITHDRAWAL · STATEMENT OF ACCOUNT · TERM DEPOSIT ADVICE · TDS & FORM 16 CERTIFICATE ISSUANCE · PRE-PAID INSTRUMENT/GIFT CARD · DEMAND DRAFT, PAY ORDERS. Services under the Branch Channel are offered by the CONFIRMED BANK EMPLOYEE/OFFICER ONLY; under PSB Alliance, by VENDORS APPROVED BY IBA.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q135",
+"ch": 10,
+"topic": "Office Account",
+"subtopic": "Bankers Cheques",
+"level": 5,
+"type": "numerical",
+"q": "Bankers Cheques prepared by debiting Charges Account outstanding for more than how long are credited to Charges Account (Sundries)?",
+"options": [
+"1 year",
+"3 YEARS",
+"5 years",
+"10 years"
+],
+"answer": 1,
+"explain": "BANKERS CHEQUES (prepared by debiting Charges Account only) OUTSTANDING FOR MORE THAN 3 YEARS are CREDITED TO CHARGES ACCOUNT (SUNDRIES).",
+"why": [
+"Not the prescribed period.",
+"Correct — more than 3 years.",
+"Not the prescribed period.",
+"Not the prescribed period."
+],
+"trick": "Three years unclaimed and it returns to Charges (Sundries) — but only those drawn against Charges Account.",
+"takeaway": "BANKERS CHEQUES (prepared by debiting CHARGES ACCOUNT ONLY) OUTSTANDING FOR MORE THAN 3 YEARS are CREDITED TO CHARGES ACCOUNT (SUNDRIES).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q136",
+"ch": 10,
+"topic": "Records",
+"subtopic": "Governing statutes",
+"level": 4,
+"type": "direct",
+"q": "Preservation of records comes under the provisions of:",
+"options": [
+"The Companies Act alone",
+"The BANKING REGULATION ACT, the RIGHT TO INFORMATION ACT and the PREVENTION OF MONEY LAUNDERING ACT",
+"The Income Tax Act alone",
+"The Negotiable Instruments Act"
+],
+"answer": 1,
+"explain": "PRESERVATION OF RECORDS comes under the provisions of the BANKING REGULATION ACT, RIGHT TO INFORMATION ACT and PREVENTION OF MONEY LAUNDERING ACT. Meticulous compliance is required for maintenance of proper record of transactions prescribed under RULE 3 OF THE PREVENTION OF MONEY LAUNDERING (MAINTENANCE OF RECORDS) RULES, 2005.",
+"why": [
+"The Companies Act is not among the three named.",
+"Correct — BR Act, RTI Act and PMLA.",
+"The Income Tax Act governs the IT Deduction Register's 10-year period, not preservation generally.",
+"The NI Act is not among the three named."
+],
+"trick": "Three statutes: banking regulation, the citizen's right to know, and anti-money-laundering.",
+"takeaway": "PRESERVATION OF RECORDS comes under the provisions of the BANKING REGULATION ACT, RIGHT TO INFORMATION ACT and PREVENTION OF MONEY LAUNDERING ACT. Meticulous compliance to be adhered regarding maintenance of proper record of transactions prescribed under RULE 3 OF THE PREVENTION OF MONEY LAUNDERING (MAINTENANCE OF RECORDS) RULES, 2005 (PML RULES, 2005).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q137",
+"ch": 10,
+"topic": "Records room",
+"subtopic": "Keys",
+"level": 4,
+"type": "direct",
+"q": "The keys of the Records Room are held by:",
+"options": [
+"The Branch Head alone",
+"ONE KEY by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE; ANOTHER KEY DULY TAGGED with all other duplicate keys under the custody of the BRANCH/OFFICE HEAD or representative",
+"Two officers in joint custody",
+"The Accountant and the Cashier"
+],
+"answer": 1,
+"explain": "ONE KEY of the Records Room will be kept by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE, while ANOTHER KEY will be kept, DULY TAGGED, WITH ALL OTHER DUPLICATE KEYS OF THE BRANCH/OFFICE UNDER THE CUSTODY OF THE BRANCH/OFFICE HEAD OR HIS/HER REPRESENTATIVE.",
+"why": [
+"The record keeper holds one key.",
+"Correct — record keeper one key, Branch Head the tagged duplicate.",
+"Joint custody applies to security forms and TDRs, not the records room keys.",
+"Not the prescribed arrangement."
+],
+"trick": "The working key with the keeper; the duplicate tagged with the Branch Head's bunch.",
+"takeaway": "RECORDS ROOM KEYS: ONE KEY kept by the RECORD KEEPER/CUSTODIAN/CONCERNED EMPLOYEE; ANOTHER KEY kept DULY TAGGED with all other DUPLICATE KEYS of the Branch/Office under the custody of the BRANCH/OFFICE HEAD or representative. Records may be categorised in THREE RISK BUCKETS — HIGH RISK, MEDIUM RISK, LOW RISK — depending on the nature of the Record, if feasible depending on local resources.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q138",
+"ch": 10,
+"topic": "Guards",
+"subtopic": "Medical and cartridges",
+"level": 4,
+"type": "numerical",
+"q": "The life of a cartridge and the frequency of medical check-up of guards are:",
+"options": [
+"1 year; yearly",
+"02 YEARS; ONCE IN TWO YEARS by the Bank's Doctor",
+"3 years; yearly",
+"2 years; yearly"
+],
+"answer": 1,
+"explain": "The LIFE OF A CARTRIDGE IS 02 YEARS. MEDICAL CHECK UP OF GUARDS is ONCE IN TWO YEARS BY THE BANK'S DOCTOR. DETAILS OF CARTRIDGES are available in the GUN HISTORY BOOK.",
+"why": [
+"Both periods are two years.",
+"Correct — 2 years for the cartridge, and medical check-up once in two years.",
+"The cartridge life is 2 years.",
+"The medical check-up is once in two years, not yearly."
+],
+"trick": "Both the cartridge and the guard's check-up run on a two-year cycle.",
+"takeaway": "LIFE OF A CARTRIDGE 02 YEARS. MEDICAL CHECK UP OF GUARDS ONCE IN TWO YEARS BY THE BANK'S DOCTOR. DETAILS OF CARTRIDGES available in the GUN HISTORY BOOK. In case of SUDDEN INCAPACITATION OF THE BRANCH MANAGER, emergency arrangements are reviewed at YEARLY INTERVAL.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q139",
+"ch": 10,
+"topic": "Registers",
+"subtopic": "Lost Document Register",
+"level": 4,
+"type": "application",
+"q": "When unused cheque leaves are NOT surrendered, the details should be entered in:",
+"options": [
+"The Branch Document Register",
+"THE LOST DOCUMENT REGISTER",
+"The Sundry Documents Register",
+"The Miscellaneous Security Register"
+],
+"answer": 1,
+"explain": "When the UNUSED CHEQUE LEAVES ARE NOT SURRENDERED, the details should be entered in the LOST DOCUMENT REGISTER.",
+"why": [
+"The Branch Document Register holds licences, leases, title deeds and indemnity bonds.",
+"Correct — the Lost Document Register.",
+"The Sundry Documents Register holds death/succession certificates, probates and court orders.",
+"The Miscellaneous Security Register holds LIC policies given as security."
+],
+"trick": "Cheque leaves that never came back are treated as lost documents.",
+"takeaway": "When UNUSED CHEQUE LEAVES ARE NOT SURRENDERED, the details should be entered in the LOST DOCUMENT REGISTER.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q140",
+"ch": 10,
+"topic": "Office Account",
+"subtopic": "Excess cash found",
+"level": 4,
+"type": "application",
+"q": "Reversal of an entry pertaining to EXCESS FOUND IN CASH can be authorised by:",
+"options": [
+"Any officer",
+"THE BRANCH MANAGER OR CONTROLLING AUTHORITY, as per discretionary powers",
+"The Cashier",
+"LHO only"
+],
+"answer": 1,
+"explain": "REVERSAL OF ENTRY PERTAINING TO EXCESS FOUND IN CASH can be authorised by the BRANCH MANAGER OR CONTROLLING AUTHORITY AS PER DISCRETIONARY POWERS.",
+"why": [
+"It requires the Branch Manager or Controlling Authority.",
+"Correct — Branch Manager or Controlling Authority, per discretionary powers.",
+"The Cashier cannot authorise the reversal.",
+"LHO is not required for this."
+],
+"trick": "Excess cash is a sensitive entry — it needs the Manager's hand or higher.",
+"takeaway": "REVERSAL OF ENTRY pertaining to EXCESS FOUND IN CASH can be authorised by the BRANCH MANAGER OR CONTROLLING AUTHORITY AS PER DISCRETIONARY POWERS.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q141",
+"ch": 10,
+"topic": "Stationery",
+"subtopic": "BGL codes",
+"level": 5,
+"type": "numerical",
+"q": "The book value of obsolete high-value stationery written off is debited to Charges Account (Stationery) under which BGL, and credited to Stationery Account under which BGL?",
+"options": [
+"98905 and 98054",
+"DEBITED TO BGL 98054 (Charges Account — Stationery) and CREDITED TO BGL 98905 (Stationery Account)",
+"Both 98054",
+"Both 98905"
+],
+"answer": 1,
+"explain": "The BOOK VALUE OF THE OBSOLETE STATIONERY (HIGH VALUE) to be written off is DEBITED TO THE CHARGES ACCOUNT (STATIONERY BGL 98054) and CREDITED TO STATIONERY ACCOUNT (BGL 98905).",
+"why": [
+"These are reversed.",
+"Correct — debit 98054, credit 98905.",
+"The two BGLs differ.",
+"The two BGLs differ."
+],
+"trick": "Charges takes the hit (98054); Stationery is relieved (98905).",
+"takeaway": "The BOOK VALUE of OBSOLETE STATIONERY (HIGH VALUE) to be written off is DEBITED TO CHARGES ACCOUNT (STATIONERY, BGL 98054) and CREDITED TO STATIONERY ACCOUNT (BGL 98905). The WRITING OFF should be done WELL BEFORE the ANNUAL STOCK TAKING so these items are not included in the CLOSING STOCK AS ON 31ST JANUARY.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q142",
+"ch": 10,
+"topic": "IBTS",
+"subtopic": "Same-day correction",
+"level": 5,
+"type": "sequence",
+"q": "In IBTS, an entry originated may be corrected:",
+"options": [
+"At any time within 7 days",
+"ONLY ON THE SAME DAY; from the NEXT DAY no transaction can be reversed by the Originating Branch WITHOUT THE ENTRY BEING DECLINED by the Responding Branch",
+"Only after the Responding Branch accepts",
+"Never"
+],
+"answer": 1,
+"explain": "An ENTRY ORIGINATED MAY BE CORRECTED ONLY ON THE SAME DAY. FROM THE NEXT DAY OF THE ENTRY ORIGINATED, NO TRANSACTION CAN BE REVERSED BY THE ORIGINATING BRANCH WITHOUT THE ENTRY BEING DECLINED BY THE RESPONDING BRANCH. Further, NO TRANSACTION CAN BE AMENDED BY THE RESPONDING BRANCH IN THE CBS SYSTEM.",
+"why": [
+"The window is the same day only.",
+"Correct — same day only; thereafter the Responding Branch must decline first.",
+"Acceptance completes the transaction; it does not open a correction window.",
+"Same-day correction is permitted."
+],
+"trick": "Same day you can fix it yourself; after that you need the other branch to decline.",
+"takeaway": "IBTS: an entry originated may be CORRECTED ONLY ON THE SAME DAY. FROM THE NEXT DAY, NO TRANSACTION CAN BE REVERSED BY THE ORIGINATING BRANCH WITHOUT THE ENTRY BEING DECLINED BY THE RESPONDING BRANCH. NO TRANSACTION CAN BE AMENDED BY THE RESPONDING BRANCH IN CBS. NO CORRECTION TRANSACTIONS are permitted at the Responding Branch for erroneously responded transactions — they must REVERSE THE ENTRIES BY RE-ORIGINATING ENTRIES AFRESH.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q143",
+"ch": 10,
+"topic": "IBTS",
+"subtopic": "CIBA",
+"level": 4,
+"type": "direct",
+"q": "On acceptance in IBTS, the amount is transferred to the destination BGL through:",
+"options": [
+"The Inter Branch Transfer Account",
+"THE CORE INTER BRANCH ACCOUNT (CIBA)",
+"Suspense Account",
+"Sundry Deposit Account"
+],
+"answer": 1,
+"explain": "The Responding Branch responds ONLINE to the entry of the originating branch by 'ACCEPTING' the transaction THROUGH THE INTER BRANCH TRANSFER ACCOUNT; THE AMOUNT SHALL BE TRANSFERRED TO THE DESTINATION BGL THROUGH THE CORE INTER BRANCH ACCOUNT (CIBA). The status is then UPDATED IN CBS AS 'ACCEPTED'.",
+"why": [
+"The Inter Branch Transfer Account is where the acceptance is made; CIBA carries the amount to the destination BGL.",
+"Correct — the Core Inter Branch Account (CIBA).",
+"Suspense holds unclassifiable debits.",
+"Sundry Deposit holds unappropriated credits."
+],
+"trick": "Accept through the Inter Branch Transfer Account; the money travels through CIBA.",
+"takeaway": "IBTS: the Responding Branch responds ONLINE by 'ACCEPTING' the transaction through the INTER BRANCH TRANSFER ACCOUNT; the amount is TRANSFERRED TO THE DESTINATION BGL THROUGH THE CORE INTER BRANCH ACCOUNT (CIBA); the status is UPDATED IN CBS AS 'ACCEPTED'. Until acceptance, the funds lie in one of 2 NEW BGL ACCOUNTS in the ORIGINATING BRANCH, depending on the type of transaction.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q144",
+"ch": 10,
+"topic": "BMMC",
+"subtopic": "Quarterly and half-yearly",
+"level": 5,
+"type": "numerical",
+"q": "The BMMC quarterly certificates number how many, and are submitted as on which dates?",
+"options": [
+"9; 30th September and 31st March",
+"10; as on 30TH JUNE, 30TH SEPTEMBER, 31ST DECEMBER and 31ST MARCH, along with the Monthly Certificates",
+"11; monthly",
+"12; quarterly"
+],
+"answer": 1,
+"explain": "QUARTERLY certificates number 10 and are submitted AS ON 30TH JUNE, 30TH SEPTEMBER, 31ST DECEMBER AND 31ST MARCH, ALONG WITH THE MONTHLY CERTIFICATES. HALF YEARLY certificates number 9 and are submitted AS ON 30TH SEPTEMBER AND 31ST MARCH, along with Monthly and Quarterly Certificates.",
+"why": [
+"9 certificates on those two dates is the HALF YEARLY set.",
+"Correct — 10 quarterly certificates on the four quarter-ends.",
+"11 is the monthly count common to all branches.",
+"12 is the Trade Finance count."
+],
+"trick": "11 monthly, 10 quarterly, 9 half-yearly — descending by one.",
+"takeaway": "BMMC: MONTHLY 11 common for all branches (plus 0 for Currency Chest, 1 for Maharashtra-only branches, 3 LCPC related reintroduced, 12 Trade Finance by TF branches). QUARTERLY 10, as on 30TH JUNE, 30TH SEPTEMBER, 31ST DECEMBER and 31ST MARCH along with the Monthly Certificates. HALF YEARLY 9, as on 30TH SEPTEMBER and 31ST MARCH along with Monthly and Quarterly Certificates. TOTAL 46.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q145",
+"ch": 10,
+"topic": "Fixed assets",
+"subtopic": "Land improvement",
+"level": 4,
+"type": "match",
+"q": "Expenditure for improvement of land owned by the Bank is debited to:",
+"options": [
+"Charges Account (Sundries)",
+"PREMISES ACCOUNT (LAND) AT LHO",
+"Fixed Asset Account (Furniture & Fixture)",
+"Exchange Account"
+],
+"answer": 1,
+"explain": "The account to be debited for EXPENDITURE FOR IMPROVEMENT OF LAND OWNED BY THE BANK is the PREMISES ACCOUNT (LAND) AT LHO.",
+"why": [
+"Charges Account (Sundries) takes fixed asset purchases below Rs. 1,000.",
+"Correct — Premises Account (Land) at LHO.",
+"That head takes the Rs. 10,000 wooden partitions of rented premises.",
+"Exchange Account takes the trunk box for cash remittances."
+],
+"trick": "Land is held at LHO, so improvements to it are booked there.",
+"takeaway": "EXPENDITURE FOR IMPROVEMENT OF LAND OWNED BY THE BANK is debited to the PREMISES ACCOUNT (LAND) AT LHO.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q146",
+"ch": 10,
+"topic": "Fixed assets",
+"subtopic": "Trunk box",
+"level": 4,
+"type": "tricky",
+"q": "The cost of a trunk box of Rs. 700 used for cash remittances is debited to:",
+"options": [
+"Charges Account (Sundries)",
+"EXCHANGE ACCOUNT",
+"Fixed Assets (Plant & Machinery)",
+"Stationery Account"
+],
+"answer": 1,
+"explain": "The COST OF A TRUNK BOX FOR AN AMOUNT OF RS. 700 FOR USING CASH REMITTANCES IS DEBITED TO THE EXCHANGE ACCOUNT. This is a specific exception — purchases below Rs. 1,000 in fixed assets generally go to Charges Account (Sundries), but a trunk box for cash remittance goes to Exchange Account.",
+"why": [
+"That is the general rule for fixed-asset purchases below Rs. 1,000; the trunk box is treated separately.",
+"Correct — Exchange Account.",
+"It is not capitalised as plant and machinery.",
+"Stationery Account holds high-value stationery."
+],
+"trick": "It serves remittance, so it is charged to Exchange — not to Sundries, despite being under Rs. 1,000.",
+"takeaway": "The COST OF A TRUNK BOX for Rs. 700 FOR USING CASH REMITTANCES is DEBITED TO THE EXCHANGE ACCOUNT.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q147",
+"ch": 10,
+"topic": "Office Account",
+"subtopic": "Written off recoveries",
+"level": 4,
+"type": "match",
+"q": "Recoveries made on account of written off accounts are credited to:",
+"options": [
+"Income Account",
+"CHARGES ACCOUNT (RECOVERY FROM WRITTEN OFF ACCOUNT)",
+"Sundry Deposit Account",
+"Suspense Account"
+],
+"answer": 1,
+"explain": "RECOVERIES MADE ON ACCOUNT OF WRITTEN OFF ACCOUNTS are CREDITED TO CHARGES ACCOUNT (RECOVERY FROM WRITTEN OFF ACCOUNT).",
+"why": [
+"Not the prescribed head.",
+"Correct — Charges Account (Recovery from written off Account).",
+"Sundry Deposit takes credits that cannot be appropriated to a particular account.",
+"Suspense takes unclassifiable debits."
+],
+"trick": "Money written off came out of Charges, so money recovered goes back to Charges.",
+"takeaway": "RECOVERIES MADE ON ACCOUNT OF WRITTEN OFF ACCOUNTS are CREDITED TO CHARGES ACCOUNT (RECOVERY FROM WRITTEN OFF ACCOUNT).",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q148",
+"ch": 10,
+"topic": "Records",
+"subtopic": "Destruction register",
+"level": 5,
+"type": "direct",
+"q": "The register containing details of item-wise destruction of old records should be:",
+"options": [
+"Destroyed with the records",
+"PRESERVED PERMANENTLY, as it might be required to produce to any COURT/STATUTORY BODY/REGULATOR as evidence of destruction",
+"Preserved for 10 years",
+"Preserved for 60 years"
+],
+"answer": 1,
+"explain": "The REGISTER CONTAINING THE DETAILS OF ITEM WISE DESTRUCTION of various old records SHOULD BE PRESERVED PERMANENTLY, which might be required to be produced to any COURT/STATUTORY BODY/REGULATOR, in case of need, in SUPPORT/AS AN EVIDENCE OF DESTRUCTION of a particular record.",
+"why": [
+"It is the evidence that destruction took place, so it must survive.",
+"Correct — preserved permanently as evidence.",
+"It is permanent, not 10 years.",
+"60 years is the Power of Attorney Register's period."
+],
+"trick": "The proof that a record was destroyed must outlive the record itself.",
+"takeaway": "ITEM WISE DATE OF DESTRUCTION should be recorded in the OLD RECORD DESTRUCTION REGISTER with authentication/initial by the BM or representative. THE REGISTER CONTAINING THE DETAILS OF ITEM WISE DESTRUCTION SHOULD BE PRESERVED PERMANENTLY, as it might be required to be produced to any COURT/STATUTORY BODY/REGULATOR as EVIDENCE OF DESTRUCTION.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q149",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Who delivers",
+"level": 4,
+"type": "difference",
+"q": "Under the Branch Channel, DSB services are offered by:",
+"options": [
+"Vendors approved by IBA",
+"THE CONFIRMED BANK EMPLOYEE/OFFICER ONLY — an AUTHORISED OFFICIAL / PERMANENT STAFF at the branch",
+"Any outsourced agent",
+"The customer's relationship manager only"
+],
+"answer": 1,
+"explain": "Under the BRANCH CHANNEL, services are offered by the CONFIRMED BANK EMPLOYEE/OFFICER ONLY, and the MODALITY OF DELIVERY is BY AN AUTHORISED OFFICIAL / PERMANENT STAFF AT THE BRANCH. Under PSB ALLIANCE, services are offered by VENDORS APPROVED BY IBA — M/s INTEGRA MICROSYSTEMS PVT LTD and M/s BLS INTERNATIONAL PVT LTD.",
+"why": [
+"IBA-approved vendors serve the PSB Alliance channel.",
+"Correct — confirmed Bank employee/officer, authorised official or permanent staff.",
+"Outsourced agents belong to the PSB Alliance channel.",
+"Not the prescribed description."
+],
+"trick": "Branch channel means the Bank's own staff; PSB Alliance means the IBA-approved vendors.",
+"takeaway": "BRANCH CHANNEL: services offered by the CONFIRMED BANK EMPLOYEE/OFFICER ONLY; MODALITY OF DELIVERY by an AUTHORISED OFFICIAL / PERMANENT STAFF at the branch. PSB ALLIANCE: services offered by VENDORS APPROVED BY IBA — M/s INTEGRA MICROSYSTEMS PVT LTD and M/s BLS INTERNATIONAL PVT LTD.",
+"src": "pp. 127-163"
+},
+{
+"id": "c10-q150",
+"ch": 10,
+"topic": "Doorstep Banking",
+"subtopic": "Complaint route",
+"level": 4,
+"type": "direct",
+"q": "A complaint about Doorstep Banking Service is lodged with the home branch or through which toll-free helpline?",
+"options": [
+"1800 11 2211",
+"1800 8888 — the Helpline for Senior Citizen & Differently abled Customers",
+"1800 1111 09",
+"9152220220"
+],
+"answer": 1,
+"explain": "In case of any complaints on the service, the customer has to LODGE A COMPLAINT WITH THE HOME BRANCH or lodge a complaint through the TOLL-FREE HELPLINE NO. 1800 8888 — the HELPLINE FOR SENIOR CITIZEN & DIFFERENTLY ABLED CUSTOMERS. (9152220220 is the PSB Alliance toll free number for availing the services themselves.)",
+"why": [
+"That is the agricultural services line.",
+"Correct — 1800 8888, the senior citizen and differently abled helpline.",
+"That reports unauthorised transactions.",
+"9152220220 is PSB Alliance's number for availing services, not for DSB complaints."
+],
+"trick": "The same 1800 8888 line that serves senior citizens takes DSB complaints.",
+"takeaway": "DSB COMPLAINTS: lodge with the HOME BRANCH or through the TOLL-FREE HELPLINE NO. 1800 8888 (HELPLINE FOR SENIOR CITIZEN & DIFFERENTLY ABLED CUSTOMERS). PSB Alliance services themselves are availed through the PSB DSB MOBILE APP, www.psballiance.com, or TOLL FREE 9152220220.",
+"src": "pp. 127-163"
+}
 ]
