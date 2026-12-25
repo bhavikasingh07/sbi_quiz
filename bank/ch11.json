@@ -1,18 +1,1850 @@
 [
-{"id":"c11-q001","ch":11,"topic":"Minors","subtopic":"Contractual capacity","level":3,"type":"conceptual","q":"A contract with a minor is void ab-initio under Section 11 of the Indian Contract Act. What is the position of a contract for the necessaries of life?","options":["Equally void ab-initio","Not void — it is a quasi-contract","Voidable at the minor's option","Valid only with the guardian's consent"],"answer":1,"explain":"A contract with a minor is void ab-initio under Section 11, but a contract for the NECESSARIES of life is not void — it is treated as a QUASI-CONTRACT, so the supplier can recover from the minor's estate.","why":["Necessaries are an exception to the void ab-initio rule.","Correct — a contract for necessaries is a quasi-contract, not void.","It is not merely voidable; it is enforceable as a quasi-contract.","Guardian's consent is not what saves it; the nature of the supply does."],"trick":"A minor cannot contract — but someone who feeds or clothes him can still recover. That is the quasi-contract.","takeaway":"Minor: below 18 (Sec 3 Majority Act), or where a court appoints the guardian. Contract void ab-initio (Sec 11 Contract Act) EXCEPT necessaries of life, which form a quasi-contract.","src":"pp. 331-360"},
-{"id":"c11-q002","ch":11,"topic":"Minors","subtopic":"Deposit ceilings","level":4,"type":"numerical","q":"For a SOLE minor account, the ceilings on the savings balance and on time deposits respectively are:","options":["Rs. 10 lakh and Rs. 2 lakh","Rs. 20 lakh and Rs. 20 lakh","Rs. 5 lakh and Rs. 10 lakh","Rs. 2 lakh and Rs. 10 lakh"],"answer":0,"explain":"A sole minor may hold up to Rs. 10 lakh in SB and Rs. 2 lakh in time deposits. Where the account is joint with guardianship, the ceiling is Rs. 20 lakh either way. Pehli Udaan and Pehla Kadam are capped at Rs. 5 lakh in the account and Rs. 10 lakh aggregate on the minor's CIF.","why":["Correct — sole minor: SB Rs. 10 lakh, time deposit Rs. 2 lakh.","Rs. 20 lakh either way applies to joint accounts with guardianship.","These are the Pehli Udaan/Pehla Kadam figures.","This reverses the two ceilings."],"trick":"Sole minor 10 and 2. With a guardian, 20 both ways. Pehla Kadam/Pehli Udaan 5 in account, 10 on CIF.","takeaway":"Sole minor: SB Rs. 10 lakh, TD Rs. 2 lakh. Joint with guardianship: Rs. 20 lakh either way. Pehli Udaan/Pehla Kadam: Rs. 5 lakh in account, Rs. 10 lakh aggregate on CIF.","src":"pp. 331-360","retest":{"q":"Accounts where minors attain majority are monitored from which daily CBS report?","options":["depd0622.txt","depd0226.txt","cbs0622.txt","minor0622.txt"],"answer":0,"explain":"The daily CBS report depd0622.txt is used to monitor accounts where minors attain majority."}},
-{"id":"c11-q003","ch":11,"topic":"Minors","subtopic":"Nomination restriction","level":4,"type":"exception","q":"A Legal Guardian CANNOT be authorised to appoint a nominee for a person with Autism, Cerebral Palsy, Mental Retardation or multiple Disabilities. Why?","options":["Because such persons cannot hold accounts","Because a nominee benefits only after that person's death","Because the guardian is not KYC compliant","Because nomination requires a court order"],"answer":1,"explain":"The restriction exists because a nomination takes effect ONLY after the death of the account holder. A guardian appointed to look after the person's affairs during life has no mandate over what happens after death, so cannot appoint a nominee.","why":["Such persons can and do hold accounts through a guardian.","Correct — a nominee benefits only after death, which is outside the guardian's mandate.","KYC compliance is not the reason for the restriction.","No court order cures this; the issue is the scope of the guardianship."],"trick":"The guardian looks after life, not death. Nomination operates after death, so it is outside the mandate.","takeaway":"A Legal Guardian cannot appoint a nominee for a person with Autism, Cerebral Palsy, Mental Retardation or multiple Disabilities — a nominee benefits only after death.","src":"pp. 331-360"},
-{"id":"c11-q004","ch":11,"topic":"Illiterate persons","subtopic":"Account formalities","level":3,"type":"direct","q":"For an illiterate depositor, which thumb impression is taken and who fills the account opening form?","options":["Right-hand thumb impression; the customer fills the AOF","LEFT-HAND thumb impression; the TELLER fills the AOF and the cash deposit voucher","Either thumb; a witness fills the AOF","Left-hand thumb impression; the Branch Manager fills the AOF"],"answer":1,"explain":"The LEFT-HAND thumb impression is taken on the AOF in the signature space and on the specimen signature sheets, before a supervising official authorised to sanction account opening, who attests it like a specimen signature. The TELLER fills the AOF and the cash deposit voucher. One or two identification marks such as a mole or scar are noted on the AOF.","why":["The left hand is prescribed, and the teller fills the form.","Correct — left-hand thumb impression; teller fills the AOF and cash deposit voucher.","The hand is specified and the teller fills the form.","The teller, not the Branch Manager, fills the AOF."],"trick":"LEFT thumb for illiterate depositors, and the teller does the writing.","takeaway":"Illiterate: LEFT-hand thumb impression attested by a supervising official; teller fills AOF and cash deposit voucher; 1-2 identification marks noted. At closure the impression is witnessed by an independent witness and the officer explains that nothing further is due.","src":"pp. 331-360"},
-{"id":"c11-q005","ch":11,"topic":"Married woman","subtopic":"Liability of husband","level":3,"type":"exception","q":"A married woman defaults on a loan. When is the husband liable?","options":["Always, as her legal guardian","Never, in any circumstance","Only where the loan was taken with his express consent or authority, or for her necessities","Only if they hold a joint account"],"answer":2,"explain":"A married woman has a separate legal identity and is on par with men. Her personal assets are liable and the husband is NOT liable, EXCEPT where the loan was taken with his express consent or authority, or for her necessities.","why":["The husband is not liable by virtue of marriage.","There are two defined exceptions where he is liable.","Correct — express consent/authority, or necessities.","A joint account does not by itself create this liability."],"trick":"Two doors to the husband's liability: his consent, or her necessities. Nothing else.","takeaway":"Married woman: separate legal identity, her assets liable, husband NOT liable except (i) express consent/authority or (ii) her necessities. She may guarantee for third parties. A woman cannot be arrested for non-payment of a judgment debt, and a married woman dependent on her husband cannot be adjudged insolvent.","src":"pp. 331-360"},
-{"id":"c11-q006","ch":11,"topic":"Pardanashin woman","subtopic":"Account restriction","level":3,"type":"application","q":"What restriction applies to an illiterate pardanashin woman?","options":["No restriction at all","No account may be opened in her SINGLE name","She may not hold any deposit","She may only hold a current account"],"answer":1,"explain":"Because a pardanashin woman has no contact outside the family circle, a contract with an ILLITERATE pardanashin woman may not be free of undue influence and she may not understand the transaction. Accordingly, no account is opened in the SINGLE name of an illiterate pardanashin woman.","why":["A specific restriction applies.","Correct — no account in her single name.","She may hold deposits, but not singly where illiterate.","The restriction is about single-name holding, not the account type."],"trick":"The concern is undue influence. A joint holding brings in another eye.","takeaway":"No account in the SINGLE name of an ILLITERATE pardanashin woman — risk of undue influence and lack of understanding.","src":"pp. 331-360"},
-{"id":"c11-q007","ch":11,"topic":"Drunken person","subtopic":"Validity","level":3,"type":"tricky","q":"A contract entered into by a person while drunk is:","options":["Always void","Valid if he could understand the nature of the transaction while drunk","Always voidable","Valid only if ratified when sober"],"answer":1,"explain":"The contract is VALID if the person could understand the nature of the transaction at the time, notwithstanding intoxication. The test is comprehension, not sobriety.","why":["Intoxication does not automatically void a contract.","Correct — valid if he could understand the nature of the transaction.","It is not automatically voidable.","Ratification when sober is not the test."],"trick":"The question is whether he understood, not whether he had been drinking.","takeaway":"Drunken person: contract VALID if he could understand the nature of the transaction while drunk.","src":"pp. 331-360"},
-{"id":"c11-q008","ch":11,"topic":"Lunatic","subtopic":"Account handling","level":3,"type":"application","q":"A sound customer becomes insane. What should the branch do, and to whom is the balance eventually paid?","options":["Continue operations until a court order; pay the family","Stop operations forthwith (but never on a hearsay report); pay the balance to the RECEIVER appointed by a court under the Mental Health Act","Close the account and pay the nominee","Freeze the account permanently"],"answer":1,"explain":"Operations stop forthwith when a sound person becomes insane, but NEVER on a hearsay report. A near relative approaches a court for appointment as RECEIVER under the Mental Health Act, and the balance is paid to the Receiver. No account may be opened for a person of unsound mind in the first place, as he is not competent to contract.","why":["Operations must stop, and payment is to a court-appointed Receiver.","Correct — stop forthwith but not on hearsay; pay the court-appointed Receiver.","A nominee's right arises only on death, not on insanity.","The account is not frozen permanently; a Receiver route exists."],"trick":"Stop at once — but verify. Hearsay is not enough to freeze a customer's money.","takeaway":"Lunatic: no account may be opened. If a sound person becomes insane, stop operations forthwith but never on hearsay; pay the balance to the court-appointed Receiver under the Mental Health Act.","src":"pp. 331-360"},
-{"id":"c11-q009","ch":11,"topic":"Insolvent","subtopic":"Capacity after adjudication","level":4,"type":"incorrect","q":"After adjudication as insolvent, which of the following CAN the person still do?","options":["Be a company Director","Be a partner in a firm","Act as an AGENT, and operate his PPF account and a Trust account as trustee","Operate his own current account"],"answer":2,"explain":"Insolvency is 'civil death'. The insolvent cannot be a company Director and cannot be a partner, but CAN act as an AGENT, and CAN operate his PPF account and a Trust account as trustee. His own account is closed and the balance paid to the Official Receiver by Banker's Cheque.","why":["An insolvent cannot be a company Director.","An insolvent cannot be a partner.","Correct — agent, PPF and trustee capacities survive.","His own account is closed on adjudication."],"trick":"He cannot act for himself, but he can act for others — agent and trustee are fine.","takeaway":"Insolvency = civil death. Threshold: debts of Rs. 500 or more. Operations stop from NOTICE of the petition; on adjudication the account is closed and paid to the OFFICIAL RECEIVER by Banker's Cheque. Can still be an agent, operate PPF and act as trustee.","src":"pp. 331-360"},
-{"id":"c11-q010","ch":11,"topic":"Prisoners","subtopic":"Account opening","level":3,"type":"application","q":"A prisoner without the prescribed KYC documents may be given which account, and on what continuing condition?","options":["A Regular account, with no further condition","A 'Small Account' on a self-attested photograph and thumb print affixed before the jail Officer-in-Charge, staying operational on an ANNUAL certificate of proof of address","No account at all","A BSBD account with no annual requirement"],"answer":1,"explain":"Without prescribed KYC documents, a prisoner gets a 'Small Account' on a self-attested photograph with signature or thumb print affixed in the presence of the Officer-in-Charge of the jail, who certifies it. The account stays operational on an ANNUAL certificate of proof of address from the jail officer-in-charge, and the Small Account limitations must be advised. With prescribed KYC documents, a Regular or BSBD account may be opened at the prisoner's option.","why":["A Regular account requires prescribed KYC documents.","Correct — Small Account, certified by the jail Officer-in-Charge, annual address certificate.","An account is available through the Small Account route.","The annual certificate requirement is essential."],"trick":"No documents means Small Account, and the jailer must certify it every year.","takeaway":"Prisoner without KYC documents: 'Small Account' certified by the jail Officer-in-Charge, continuing on an ANNUAL proof-of-address certificate. With KYC documents: Regular or BSBD at the prisoner's option.","src":"pp. 331-360"},
-{"id":"c11-q011","ch":11,"topic":"Minimum balance","subtopic":"Free transactions","level":3,"type":"numerical","q":"Free branch cash withdrawals are graded by Monthly Average Balance. For an MAB above Rs. 1 lakh, the number of free withdrawals is:","options":["15","20","No limit","10"],"answer":2,"explain":"Free branch cash withdrawals by MAB are: up to Rs. 25,000 — 2; Rs. 25,000 to Rs. 50,000 — 10; Rs. 50,000 to Rs. 1 lakh — 15; above Rs. 1 lakh — NO LIMIT. Free ATM transactions are 10 at SBI ATMs and 5 at non-SBI ATMs, a single figure across all slabs.","why":["15 applies to the Rs. 50,000 to Rs. 1 lakh slab.","20 is not a prescribed figure.","Correct — above Rs. 1 lakh MAB, there is no limit.","10 applies to the Rs. 25,000 to Rs. 50,000 slab."],"trick":"2, 10, 15, unlimited. The ATM figures (10 SBI, 5 non-SBI) do NOT change by slab.","takeaway":"Free branch withdrawals by MAB: ≤Rs. 25,000 — 2 · Rs. 25,000–50,000 — 10 · Rs. 50,000–1 lakh — 15 · above Rs. 1 lakh — NO LIMIT. ATM: 10 SBI and 5 non-SBI across all slabs. Excludes BSBDA and BSBD Small Accounts. Last updated 01.02.2025.","src":"pp. 331-360"},
-{"id":"c11-q012","ch":11,"topic":"Interest","subtopic":"Computation and rounding","level":3,"type":"numerical","q":"Savings interest is computed on a daily product basis and credited quarterly. It is paid only if it works out to:","options":["Re. 1 or more, with 50 paise and above rounded up thereafter","Rs. 10 or more","Any amount, however small","Rs. 5 or more"],"answer":0,"explain":"Interest is paid only if it works out to Re. 1 or more; thereafter 50 paise and above rounds up and less is ignored. Credit falls in June, September, December and March. Accounts frozen by Enforcement Authorities continue to be credited with interest regularly.","why":["Correct — Re. 1 threshold, then 50 paise rounds up.","Rs. 10 is not the threshold.","There is a Re. 1 threshold.","Rs. 5 is not the threshold."],"trick":"One rupee minimum, then normal rounding. Frozen accounts still earn interest.","takeaway":"Daily product basis, credited quarterly in June, September, December and March; paid only if Re. 1 or more; 50 paise and above rounds up. Frozen accounts continue to earn interest.","src":"pp. 331-360"},
-{"id":"c11-q013","ch":11,"topic":"Unclaimed deposits","subtopic":"DEAF","level":4,"type":"numerical","q":"An inoperative account becomes an unclaimed deposit after how long, and under which statutory provision is the DEAF Scheme 2014 framed?","options":["5 years; Section 26 of the BR Act","10 years; SECTION 26A of the BR Act 1949","2 years; Section 24 of the BR Act","7 years; Section 35A of the BR Act"],"answer":1,"explain":"An account not claimed or operated for 10 YEARS or more becomes an unclaimed deposit. The Depositors Education and Awareness Fund Scheme 2014 is framed under SECTION 26A of the BR Act 1949. Unclaimed deposits as on 23.05.2014 were transferred on 30.06.2014; later ones are transferred MONTHLY through Central Accounts Office Kolkata, with interest applied before transfer.","why":["The period is 10 years and the provision is 26A, not 26.","Correct — 10 years; Section 26A BR Act 1949.","2 years is when an account becomes INOPERATIVE, not unclaimed.","7 years relates to presumption of death, not unclaimed deposits."],"trick":"2 years inoperative → 10 years unclaimed → DEAF under Sec 26A. Section 26 is the return of unclaimed deposits; 26A is the Fund.","takeaway":"Inoperative after 2 years of no transaction (the dormant concept is withdrawn by RBI). Unclaimed after 10 years. DEAF Scheme 2014 under Sec 26A BR Act; transfers monthly via Central Accounts Office Kolkata with interest applied before transfer.","src":"pp. 331-360"},
-{"id":"c11-q014","ch":11,"topic":"Joint Hindu Family","subtopic":"Coparceners","level":4,"type":"exception","q":"In a Joint Hindu Family, who are NOT coparceners?","options":["The eldest son","All female members","The MOTHER and the DAUGHTER-IN-LAW","Minor sons"],"answer":2,"explain":"All other male and female members are coparceners EXCEPT the mother and the daughter-in-law. The Karta is the eldest coparcener, and on the Karta's death the eldest surviving coparcener becomes Karta. A JHF cannot be a partner in a firm.","why":["The eldest son is a coparcener.","Female members other than the mother and daughter-in-law are coparceners.","Correct — the mother and the daughter-in-law are not coparceners.","Minor sons are coparceners, though they do not sign COS 38."],"trick":"The two women who married IN rather than being born in — mother and daughter-in-law — are not coparceners.","takeaway":"JHF: coparceners are all members EXCEPT the MOTHER and DAUGHTER-IN-LAW. Dayabhaga (West Bengal only) — right after the father's death. Mitakshara (rest of India) — right by BIRTH. COS 38 signed by all ADULT coparceners including the Karta; minors do not sign.","src":"pp. 331-360","retest":{"q":"The Dayabhaga school of Hindu law applies in:","options":["The whole of India","West Bengal only","South India only","Rajasthan and Gujarat"],"answer":1,"explain":"Dayabhaga applies in West Bengal only; Mitakshara applies in the rest of India. Under Mitakshara the right arises by BIRTH, under Dayabhaga only after the father's death."}},
-{"id":"c11-q015","ch":11,"topic":"Partnership","subtopic":"Implied authority","level":4,"type":"incorrect","q":"Which act is NOT within a partner's implied authority?","options":["Selling or pledging movable goods of the firm","Borrowing and contracting debts for the business","Drawing, making or accepting negotiable instruments","MORTGAGING partnership property or extending guarantees"],"answer":3,"explain":"A partner has NO implied power to MORTGAGE partnership property or to extend GUARANTEES, unless guaranteeing is the firm's business. Selling or pledging movable goods, borrowing for the business and dealing in negotiable instruments are all within implied authority.","why":["Selling or pledging movables is within implied authority.","Borrowing for the business is within implied authority.","Negotiable instruments are within implied authority.","Correct — mortgage and guarantee are OUTSIDE implied authority."],"trick":"Movables yes, immovables no. A partner can pledge the stock but not mortgage the building.","takeaway":"Partner's implied powers: sell/pledge movable goods, borrow for the business, draw/make/accept negotiable instruments. NO implied power to MORTGAGE property or give GUARANTEES unless that is the firm's business. Every partner is an AGENT of the others.","src":"pp. 331-360"},
-{"id":"c11-q016","ch":11,"topic":"Current accounts","subtopic":"Interest exception","level":4,"type":"exception","q":"No interest is payable on current accounts. What is the exception?","options":["There is no exception","Balances of a deceased individual depositor or sole proprietorship earn the SAVINGS rate from the date of death till repayment","Balances above Rs. 10 lakh earn savings rate","Senior citizens earn savings rate"],"answer":1,"explain":"The single exception is that balances of a deceased INDIVIDUAL depositor or SOLE PROPRIETORSHIP earn the SAVINGS rate from the date of death until repayment, at the rate prevailing on the date of payment.","why":["There is a defined exception.","Correct — deceased individual or sole proprietorship balances earn savings rate from death till repayment.","Balance size does not create an entitlement to interest.","Senior citizen status does not create an entitlement on a current account."],"trick":"The heirs should not lose out while the claim is processed — so the money earns savings rate from the date of death.","takeaway":"No interest on current accounts EXCEPT deceased individual/sole proprietorship balances, which earn SAVINGS rate from the date of death till repayment at the rate on the date of payment. CA opening TAT: T+5 maximum, T+2 expected.","src":"pp. 331-360"}
+{
+"id": "c11-q001",
+"ch": 11,
+"topic": "Minors",
+"subtopic": "Contractual capacity",
+"level": 3,
+"type": "conceptual",
+"q": "A contract with a minor is void ab-initio under Section 11 of the Indian Contract Act. What is the position of a contract for the necessaries of life?",
+"options": [
+"Equally void ab-initio",
+"Not void — it is a quasi-contract",
+"Voidable at the minor's option",
+"Valid only with the guardian's consent"
+],
+"answer": 1,
+"explain": "A contract with a minor is void ab-initio under Section 11, but a contract for the NECESSARIES of life is not void — it is treated as a QUASI-CONTRACT, so the supplier can recover from the minor's estate.",
+"why": [
+"Necessaries are an exception to the void ab-initio rule.",
+"Correct — a contract for necessaries is a quasi-contract, not void.",
+"It is not merely voidable; it is enforceable as a quasi-contract.",
+"Guardian's consent is not what saves it; the nature of the supply does."
+],
+"trick": "A minor cannot contract — but someone who feeds or clothes him can still recover. That is the quasi-contract.",
+"takeaway": "Minor: below 18 (Sec 3 Majority Act), or where a court appoints the guardian. Contract void ab-initio (Sec 11 Contract Act) EXCEPT necessaries of life, which form a quasi-contract.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q002",
+"ch": 11,
+"topic": "Minors",
+"subtopic": "Deposit ceilings",
+"level": 4,
+"type": "numerical",
+"q": "For a SOLE minor account, the ceilings on the savings balance and on time deposits respectively are:",
+"options": [
+"Rs. 10 lakh and Rs. 2 lakh",
+"Rs. 20 lakh and Rs. 20 lakh",
+"Rs. 5 lakh and Rs. 10 lakh",
+"Rs. 2 lakh and Rs. 10 lakh"
+],
+"answer": 0,
+"explain": "A sole minor may hold up to Rs. 10 lakh in SB and Rs. 2 lakh in time deposits. Where the account is joint with guardianship, the ceiling is Rs. 20 lakh either way. Pehli Udaan and Pehla Kadam are capped at Rs. 5 lakh in the account and Rs. 10 lakh aggregate on the minor's CIF.",
+"why": [
+"Correct — sole minor: SB Rs. 10 lakh, time deposit Rs. 2 lakh.",
+"Rs. 20 lakh either way applies to joint accounts with guardianship.",
+"These are the Pehli Udaan/Pehla Kadam figures.",
+"This reverses the two ceilings."
+],
+"trick": "Sole minor 10 and 2. With a guardian, 20 both ways. Pehla Kadam/Pehli Udaan 5 in account, 10 on CIF.",
+"takeaway": "Sole minor: SB Rs. 10 lakh, TD Rs. 2 lakh. Joint with guardianship: Rs. 20 lakh either way. Pehli Udaan/Pehla Kadam: Rs. 5 lakh in account, Rs. 10 lakh aggregate on CIF.",
+"src": "pp. 331-360",
+"retest": {
+"q": "Accounts where minors attain majority are monitored from which daily CBS report?",
+"options": [
+"depd0622.txt",
+"depd0226.txt",
+"cbs0622.txt",
+"minor0622.txt"
+],
+"answer": 0,
+"explain": "The daily CBS report depd0622.txt is used to monitor accounts where minors attain majority."
+}
+},
+{
+"id": "c11-q003",
+"ch": 11,
+"topic": "Minors",
+"subtopic": "Nomination restriction",
+"level": 4,
+"type": "exception",
+"q": "A Legal Guardian CANNOT be authorised to appoint a nominee for a person with Autism, Cerebral Palsy, Mental Retardation or multiple Disabilities. Why?",
+"options": [
+"Because such persons cannot hold accounts",
+"Because a nominee benefits only after that person's death",
+"Because the guardian is not KYC compliant",
+"Because nomination requires a court order"
+],
+"answer": 1,
+"explain": "The restriction exists because a nomination takes effect ONLY after the death of the account holder. A guardian appointed to look after the person's affairs during life has no mandate over what happens after death, so cannot appoint a nominee.",
+"why": [
+"Such persons can and do hold accounts through a guardian.",
+"Correct — a nominee benefits only after death, which is outside the guardian's mandate.",
+"KYC compliance is not the reason for the restriction.",
+"No court order cures this; the issue is the scope of the guardianship."
+],
+"trick": "The guardian looks after life, not death. Nomination operates after death, so it is outside the mandate.",
+"takeaway": "A Legal Guardian cannot appoint a nominee for a person with Autism, Cerebral Palsy, Mental Retardation or multiple Disabilities — a nominee benefits only after death.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q004",
+"ch": 11,
+"topic": "Illiterate persons",
+"subtopic": "Account formalities",
+"level": 3,
+"type": "direct",
+"q": "For an illiterate depositor, which thumb impression is taken and who fills the account opening form?",
+"options": [
+"Right-hand thumb impression; the customer fills the AOF",
+"LEFT-HAND thumb impression; the TELLER fills the AOF and the cash deposit voucher",
+"Either thumb; a witness fills the AOF",
+"Left-hand thumb impression; the Branch Manager fills the AOF"
+],
+"answer": 1,
+"explain": "The LEFT-HAND thumb impression is taken on the AOF in the signature space and on the specimen signature sheets, before a supervising official authorised to sanction account opening, who attests it like a specimen signature. The TELLER fills the AOF and the cash deposit voucher. One or two identification marks such as a mole or scar are noted on the AOF.",
+"why": [
+"The left hand is prescribed, and the teller fills the form.",
+"Correct — left-hand thumb impression; teller fills the AOF and cash deposit voucher.",
+"The hand is specified and the teller fills the form.",
+"The teller, not the Branch Manager, fills the AOF."
+],
+"trick": "LEFT thumb for illiterate depositors, and the teller does the writing.",
+"takeaway": "Illiterate: LEFT-hand thumb impression attested by a supervising official; teller fills AOF and cash deposit voucher; 1-2 identification marks noted. At closure the impression is witnessed by an independent witness and the officer explains that nothing further is due.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q005",
+"ch": 11,
+"topic": "Married woman",
+"subtopic": "Liability of husband",
+"level": 3,
+"type": "exception",
+"q": "A married woman defaults on a loan. When is the husband liable?",
+"options": [
+"Always, as her legal guardian",
+"Never, in any circumstance",
+"Only where the loan was taken with his express consent or authority, or for her necessities",
+"Only if they hold a joint account"
+],
+"answer": 2,
+"explain": "A married woman has a separate legal identity and is on par with men. Her personal assets are liable and the husband is NOT liable, EXCEPT where the loan was taken with his express consent or authority, or for her necessities.",
+"why": [
+"The husband is not liable by virtue of marriage.",
+"There are two defined exceptions where he is liable.",
+"Correct — express consent/authority, or necessities.",
+"A joint account does not by itself create this liability."
+],
+"trick": "Two doors to the husband's liability: his consent, or her necessities. Nothing else.",
+"takeaway": "Married woman: separate legal identity, her assets liable, husband NOT liable except (i) express consent/authority or (ii) her necessities. She may guarantee for third parties. A woman cannot be arrested for non-payment of a judgment debt, and a married woman dependent on her husband cannot be adjudged insolvent.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q006",
+"ch": 11,
+"topic": "Pardanashin woman",
+"subtopic": "Account restriction",
+"level": 3,
+"type": "application",
+"q": "What restriction applies to an illiterate pardanashin woman?",
+"options": [
+"No restriction at all",
+"No account may be opened in her SINGLE name",
+"She may not hold any deposit",
+"She may only hold a current account"
+],
+"answer": 1,
+"explain": "Because a pardanashin woman has no contact outside the family circle, a contract with an ILLITERATE pardanashin woman may not be free of undue influence and she may not understand the transaction. Accordingly, no account is opened in the SINGLE name of an illiterate pardanashin woman.",
+"why": [
+"A specific restriction applies.",
+"Correct — no account in her single name.",
+"She may hold deposits, but not singly where illiterate.",
+"The restriction is about single-name holding, not the account type."
+],
+"trick": "The concern is undue influence. A joint holding brings in another eye.",
+"takeaway": "No account in the SINGLE name of an ILLITERATE pardanashin woman — risk of undue influence and lack of understanding.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q007",
+"ch": 11,
+"topic": "Drunken person",
+"subtopic": "Validity",
+"level": 3,
+"type": "tricky",
+"q": "A contract entered into by a person while drunk is:",
+"options": [
+"Always void",
+"Valid if he could understand the nature of the transaction while drunk",
+"Always voidable",
+"Valid only if ratified when sober"
+],
+"answer": 1,
+"explain": "The contract is VALID if the person could understand the nature of the transaction at the time, notwithstanding intoxication. The test is comprehension, not sobriety.",
+"why": [
+"Intoxication does not automatically void a contract.",
+"Correct — valid if he could understand the nature of the transaction.",
+"It is not automatically voidable.",
+"Ratification when sober is not the test."
+],
+"trick": "The question is whether he understood, not whether he had been drinking.",
+"takeaway": "Drunken person: contract VALID if he could understand the nature of the transaction while drunk.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q008",
+"ch": 11,
+"topic": "Lunatic",
+"subtopic": "Account handling",
+"level": 3,
+"type": "application",
+"q": "A sound customer becomes insane. What should the branch do, and to whom is the balance eventually paid?",
+"options": [
+"Continue operations until a court order; pay the family",
+"Stop operations forthwith (but never on a hearsay report); pay the balance to the RECEIVER appointed by a court under the Mental Health Act",
+"Close the account and pay the nominee",
+"Freeze the account permanently"
+],
+"answer": 1,
+"explain": "Operations stop forthwith when a sound person becomes insane, but NEVER on a hearsay report. A near relative approaches a court for appointment as RECEIVER under the Mental Health Act, and the balance is paid to the Receiver. No account may be opened for a person of unsound mind in the first place, as he is not competent to contract.",
+"why": [
+"Operations must stop, and payment is to a court-appointed Receiver.",
+"Correct — stop forthwith but not on hearsay; pay the court-appointed Receiver.",
+"A nominee's right arises only on death, not on insanity.",
+"The account is not frozen permanently; a Receiver route exists."
+],
+"trick": "Stop at once — but verify. Hearsay is not enough to freeze a customer's money.",
+"takeaway": "Lunatic: no account may be opened. If a sound person becomes insane, stop operations forthwith but never on hearsay; pay the balance to the court-appointed Receiver under the Mental Health Act.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q009",
+"ch": 11,
+"topic": "Insolvent",
+"subtopic": "Capacity after adjudication",
+"level": 4,
+"type": "incorrect",
+"q": "After adjudication as insolvent, which of the following CAN the person still do?",
+"options": [
+"Be a company Director",
+"Be a partner in a firm",
+"Act as an AGENT, and operate his PPF account and a Trust account as trustee",
+"Operate his own current account"
+],
+"answer": 2,
+"explain": "Insolvency is 'civil death'. The insolvent cannot be a company Director and cannot be a partner, but CAN act as an AGENT, and CAN operate his PPF account and a Trust account as trustee. His own account is closed and the balance paid to the Official Receiver by Banker's Cheque.",
+"why": [
+"An insolvent cannot be a company Director.",
+"An insolvent cannot be a partner.",
+"Correct — agent, PPF and trustee capacities survive.",
+"His own account is closed on adjudication."
+],
+"trick": "He cannot act for himself, but he can act for others — agent and trustee are fine.",
+"takeaway": "Insolvency = civil death. Threshold: debts of Rs. 500 or more. Operations stop from NOTICE of the petition; on adjudication the account is closed and paid to the OFFICIAL RECEIVER by Banker's Cheque. Can still be an agent, operate PPF and act as trustee.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q010",
+"ch": 11,
+"topic": "Prisoners",
+"subtopic": "Account opening",
+"level": 3,
+"type": "application",
+"q": "A prisoner without the prescribed KYC documents may be given which account, and on what continuing condition?",
+"options": [
+"A Regular account, with no further condition",
+"A 'Small Account' on a self-attested photograph and thumb print affixed before the jail Officer-in-Charge, staying operational on an ANNUAL certificate of proof of address",
+"No account at all",
+"A BSBD account with no annual requirement"
+],
+"answer": 1,
+"explain": "Without prescribed KYC documents, a prisoner gets a 'Small Account' on a self-attested photograph with signature or thumb print affixed in the presence of the Officer-in-Charge of the jail, who certifies it. The account stays operational on an ANNUAL certificate of proof of address from the jail officer-in-charge, and the Small Account limitations must be advised. With prescribed KYC documents, a Regular or BSBD account may be opened at the prisoner's option.",
+"why": [
+"A Regular account requires prescribed KYC documents.",
+"Correct — Small Account, certified by the jail Officer-in-Charge, annual address certificate.",
+"An account is available through the Small Account route.",
+"The annual certificate requirement is essential."
+],
+"trick": "No documents means Small Account, and the jailer must certify it every year.",
+"takeaway": "Prisoner without KYC documents: 'Small Account' certified by the jail Officer-in-Charge, continuing on an ANNUAL proof-of-address certificate. With KYC documents: Regular or BSBD at the prisoner's option.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q011",
+"ch": 11,
+"topic": "Minimum balance",
+"subtopic": "Free transactions",
+"level": 3,
+"type": "numerical",
+"q": "Free branch cash withdrawals are graded by Monthly Average Balance. For an MAB above Rs. 1 lakh, the number of free withdrawals is:",
+"options": [
+"15",
+"20",
+"No limit",
+"10"
+],
+"answer": 2,
+"explain": "Free branch cash withdrawals by MAB are: up to Rs. 25,000 — 2; Rs. 25,000 to Rs. 50,000 — 10; Rs. 50,000 to Rs. 1 lakh — 15; above Rs. 1 lakh — NO LIMIT. Free ATM transactions are 10 at SBI ATMs and 5 at non-SBI ATMs, a single figure across all slabs.",
+"why": [
+"15 applies to the Rs. 50,000 to Rs. 1 lakh slab.",
+"20 is not a prescribed figure.",
+"Correct — above Rs. 1 lakh MAB, there is no limit.",
+"10 applies to the Rs. 25,000 to Rs. 50,000 slab."
+],
+"trick": "2, 10, 15, unlimited. The ATM figures (10 SBI, 5 non-SBI) do NOT change by slab.",
+"takeaway": "Free branch withdrawals by MAB: ≤Rs. 25,000 — 2 · Rs. 25,000–50,000 — 10 · Rs. 50,000–1 lakh — 15 · above Rs. 1 lakh — NO LIMIT. ATM: 10 SBI and 5 non-SBI across all slabs. Excludes BSBDA and BSBD Small Accounts. Last updated 01.02.2025.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q012",
+"ch": 11,
+"topic": "Interest",
+"subtopic": "Computation and rounding",
+"level": 3,
+"type": "numerical",
+"q": "Savings interest is computed on a daily product basis and credited quarterly. It is paid only if it works out to:",
+"options": [
+"Re. 1 or more, with 50 paise and above rounded up thereafter",
+"Rs. 10 or more",
+"Any amount, however small",
+"Rs. 5 or more"
+],
+"answer": 0,
+"explain": "Interest is paid only if it works out to Re. 1 or more; thereafter 50 paise and above rounds up and less is ignored. Credit falls in June, September, December and March. Accounts frozen by Enforcement Authorities continue to be credited with interest regularly.",
+"why": [
+"Correct — Re. 1 threshold, then 50 paise rounds up.",
+"Rs. 10 is not the threshold.",
+"There is a Re. 1 threshold.",
+"Rs. 5 is not the threshold."
+],
+"trick": "One rupee minimum, then normal rounding. Frozen accounts still earn interest.",
+"takeaway": "Daily product basis, credited quarterly in June, September, December and March; paid only if Re. 1 or more; 50 paise and above rounds up. Frozen accounts continue to earn interest.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q013",
+"ch": 11,
+"topic": "Unclaimed deposits",
+"subtopic": "DEAF",
+"level": 4,
+"type": "numerical",
+"q": "An inoperative account becomes an unclaimed deposit after how long, and under which statutory provision is the DEAF Scheme 2014 framed?",
+"options": [
+"5 years; Section 26 of the BR Act",
+"10 years; SECTION 26A of the BR Act 1949",
+"2 years; Section 24 of the BR Act",
+"7 years; Section 35A of the BR Act"
+],
+"answer": 1,
+"explain": "An account not claimed or operated for 10 YEARS or more becomes an unclaimed deposit. The Depositors Education and Awareness Fund Scheme 2014 is framed under SECTION 26A of the BR Act 1949. Unclaimed deposits as on 23.05.2014 were transferred on 30.06.2014; later ones are transferred MONTHLY through Central Accounts Office Kolkata, with interest applied before transfer.",
+"why": [
+"The period is 10 years and the provision is 26A, not 26.",
+"Correct — 10 years; Section 26A BR Act 1949.",
+"2 years is when an account becomes INOPERATIVE, not unclaimed.",
+"7 years relates to presumption of death, not unclaimed deposits."
+],
+"trick": "2 years inoperative → 10 years unclaimed → DEAF under Sec 26A. Section 26 is the return of unclaimed deposits; 26A is the Fund.",
+"takeaway": "Inoperative after 2 years of no transaction (the dormant concept is withdrawn by RBI). Unclaimed after 10 years. DEAF Scheme 2014 under Sec 26A BR Act; transfers monthly via Central Accounts Office Kolkata with interest applied before transfer.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q014",
+"ch": 11,
+"topic": "Joint Hindu Family",
+"subtopic": "Coparceners",
+"level": 4,
+"type": "exception",
+"q": "In a Joint Hindu Family, who are NOT coparceners?",
+"options": [
+"The eldest son",
+"All female members",
+"The MOTHER and the DAUGHTER-IN-LAW",
+"Minor sons"
+],
+"answer": 2,
+"explain": "All other male and female members are coparceners EXCEPT the mother and the daughter-in-law. The Karta is the eldest coparcener, and on the Karta's death the eldest surviving coparcener becomes Karta. A JHF cannot be a partner in a firm.",
+"why": [
+"The eldest son is a coparcener.",
+"Female members other than the mother and daughter-in-law are coparceners.",
+"Correct — the mother and the daughter-in-law are not coparceners.",
+"Minor sons are coparceners, though they do not sign COS 38."
+],
+"trick": "The two women who married IN rather than being born in — mother and daughter-in-law — are not coparceners.",
+"takeaway": "JHF: coparceners are all members EXCEPT the MOTHER and DAUGHTER-IN-LAW. Dayabhaga (West Bengal only) — right after the father's death. Mitakshara (rest of India) — right by BIRTH. COS 38 signed by all ADULT coparceners including the Karta; minors do not sign.",
+"src": "pp. 331-360",
+"retest": {
+"q": "The Dayabhaga school of Hindu law applies in:",
+"options": [
+"The whole of India",
+"West Bengal only",
+"South India only",
+"Rajasthan and Gujarat"
+],
+"answer": 1,
+"explain": "Dayabhaga applies in West Bengal only; Mitakshara applies in the rest of India. Under Mitakshara the right arises by BIRTH, under Dayabhaga only after the father's death."
+}
+},
+{
+"id": "c11-q015",
+"ch": 11,
+"topic": "Partnership",
+"subtopic": "Implied authority",
+"level": 4,
+"type": "incorrect",
+"q": "Which act is NOT within a partner's implied authority?",
+"options": [
+"Selling or pledging movable goods of the firm",
+"Borrowing and contracting debts for the business",
+"Drawing, making or accepting negotiable instruments",
+"MORTGAGING partnership property or extending guarantees"
+],
+"answer": 3,
+"explain": "A partner has NO implied power to MORTGAGE partnership property or to extend GUARANTEES, unless guaranteeing is the firm's business. Selling or pledging movable goods, borrowing for the business and dealing in negotiable instruments are all within implied authority.",
+"why": [
+"Selling or pledging movables is within implied authority.",
+"Borrowing for the business is within implied authority.",
+"Negotiable instruments are within implied authority.",
+"Correct — mortgage and guarantee are OUTSIDE implied authority."
+],
+"trick": "Movables yes, immovables no. A partner can pledge the stock but not mortgage the building.",
+"takeaway": "Partner's implied powers: sell/pledge movable goods, borrow for the business, draw/make/accept negotiable instruments. NO implied power to MORTGAGE property or give GUARANTEES unless that is the firm's business. Every partner is an AGENT of the others.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q016",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Interest exception",
+"level": 4,
+"type": "exception",
+"q": "No interest is payable on current accounts. What is the exception?",
+"options": [
+"There is no exception",
+"Balances of a deceased individual depositor or sole proprietorship earn the SAVINGS rate from the date of death till repayment",
+"Balances above Rs. 10 lakh earn savings rate",
+"Senior citizens earn savings rate"
+],
+"answer": 1,
+"explain": "The single exception is that balances of a deceased INDIVIDUAL depositor or SOLE PROPRIETORSHIP earn the SAVINGS rate from the date of death until repayment, at the rate prevailing on the date of payment.",
+"why": [
+"There is a defined exception.",
+"Correct — deceased individual or sole proprietorship balances earn savings rate from death till repayment.",
+"Balance size does not create an entitlement to interest.",
+"Senior citizen status does not create an entitlement on a current account."
+],
+"trick": "The heirs should not lose out while the claim is processed — so the money earns savings rate from the date of death.",
+"takeaway": "No interest on current accounts EXCEPT deceased individual/sole proprietorship balances, which earn SAVINGS rate from the date of death till repayment at the rate on the date of payment. CA opening TAT: T+5 maximum, T+2 expected.",
+"src": "pp. 331-360"
+},
+{
+"id": "c11-q101",
+"ch": 11,
+"topic": "KYC - Officially Valid Documents",
+"subtopic": "List of OVDs",
+"level": 2,
+"type": "incorrect",
+"q": "Which of the following is NOT included in the list of Officially Valid Documents (OVDs) given in the unit?",
+"options": [
+"Passport",
+"Proof of possession of Aadhaar Number",
+"PAN Card",
+"Job Card issued by NREGA"
+],
+"answer": 2,
+"explain": "The unit lists exactly six OVDs: (i) Passport, (ii) the Driving Licence, (iii) Proof of possession of Aadhaar Number, (iv) the Voter's Identity Card issued by the Election Commission of India, (v) Job Card issued by NREGA duly signed by an officer of the State Government, and (vi) Letter issued by the National Population Register containing details of name and address. PAN Card does not appear in this list of six.",
+"why": [
+"Passport is OVD number (i) in the list.",
+"Proof of possession of Aadhaar Number is OVD number (iii) in the list.",
+"Correct - PAN Card is not among the six OVDs listed; the list ends with the NREGA Job Card and the National Population Register letter.",
+"Job Card issued by NREGA duly signed by an officer of the State Government is OVD number (v)."
+],
+"trick": "OVD six = Passport, Driving Licence, Aadhaar proof, Voter ID, NREGA Job Card, NPR letter. PAN is a tax document, not an OVD.",
+"takeaway": "SIX OVDs: Passport, Driving Licence, Proof of possession of AADHAAR Number, Voter's Identity Card (Election Commission of India), NREGA JOB CARD signed by an officer of the STATE GOVERNMENT, and letter from the NATIONAL POPULATION REGISTER with name and address. PAN is NOT in this list.",
+"src": "pp. 164-181",
+"retest": {
+"q": "The NREGA Job Card is accepted as an OVD only if it is duly signed by:",
+"options": [
+"An officer of the Central Government",
+"A Gazetted Officer of the rank of Deputy Secretary",
+"An officer of the State Government",
+"The Branch Manager of the bank"
+],
+"answer": 2,
+"explain": "The list of OVDs specifies 'Job Card issued by NREGA duly signed by an officer of the State Government'."
+}
+},
+{
+"id": "c11-q102",
+"ch": 11,
+"topic": "Banker-customer relationship",
+"subtopic": "Deposit account",
+"level": 1,
+"type": "conceptual",
+"q": "In the case of a deposit account, what is the relationship between the banker and the customer?",
+"options": [
+"Debtor and Creditor - the bank is the debtor",
+"Creditor and Debtor - the bank is the creditor",
+"Principal and Agent - the bank is the principal",
+"Bailor and Bailee - the bank is the bailor"
+],
+"answer": 0,
+"explain": "The unit states plainly: 'Relationship between Banker & Customer in case of Deposit Account - Debtor & Creditor'. The bank owes the money back to the depositor, so the bank is the debtor and the customer the creditor.",
+"why": [
+"Correct - the unit records the deposit-account relationship as Debtor & Creditor, with the bank owing the deposit back to the customer.",
+"This reverses the roles; in a deposit the bank holds the customer's money and therefore owes it.",
+"Principal-Agent is the relationship in collection of cheques, not in a deposit account.",
+"Bailor-Bailee relates to safe custody of articles, not to a deposit account."
+],
+"trick": "Deposit -> bank has your money -> bank is the DEBTOR. Loan -> you have the bank's money -> bank is the creditor.",
+"takeaway": "DEPOSIT ACCOUNT relationship = DEBTOR (bank) & CREDITOR (customer), as stated in the unit.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q103",
+"ch": 11,
+"topic": "Minor accounts",
+"subtopic": "Independent operation",
+"level": 3,
+"type": "direct",
+"q": "Minors above which age may be allowed to open and operate savings bank accounts independently, if they so desire, and under which special product?",
+"options": [
+"Above 14 years - Pehla Kadam",
+"Above 12 years - Pehli Udaan",
+"Above 14 years - Pehli Udaan",
+"Above 10 years - Pehli Udaan"
+],
+"answer": 3,
+"explain": "The unit states: 'Minors above the age of 10 years may be allowed to open and operate savings bank accounts independently, if they so desire (SPECIAL PRODUCT : PEHLI UDAAN)'.",
+"why": [
+"The age in the unit is above 10 years, not 14, and the named product is Pehli Udaan.",
+"The product name is right but the age is above 10 years, not 12.",
+"Pehli Udaan is the right product but the age threshold is above 10 years.",
+"Correct - above the age of 10 years, independently if they so desire, under the special product PEHLI UDAAN."
+],
+"trick": "PEHLI UDAAN = the minor's own first flight, so the minor flies alone from above 10.",
+"takeaway": "Minor of ANY AGE can open SB/FD/RD through natural or legally appointed guardian; minors ABOVE 10 YEARS may open and operate SB accounts INDEPENDENTLY (special product PEHLI UDAAN). Majority = below 18 years per Sec 3 of The Majority Act.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q104",
+"ch": 11,
+"topic": "Minor accounts",
+"subtopic": "Maximum deposits",
+"level": 4,
+"type": "numerical",
+"q": "For a minor's JOINT account with guardianship, what are the maximum deposits permitted in savings deposit and in time deposit respectively?",
+"options": [
+"Rs. 10 lac and Rs. 2 lac",
+"Rs. 20 lac and Rs. 20 lac",
+"Rs. 20 lac and Rs. 10 lac",
+"Rs. 10 lac and Rs. 20 lac"
+],
+"answer": 1,
+"explain": "The maximum-deposit table in the unit shows: Sole minor account - saving deposit 10 LAC, time deposit 2 LAC; Joint Account with Guardianship - 20 LAC and 20 LAC. The text repeats that maximum deposits in savings bank accounts of minors in single name is Rs. 10,00,000/- and with guardian is Rs. 20,00,000/-.",
+"why": [
+"Rs. 10 lac / Rs. 2 lac is the SOLE minor account combination, not the joint-with-guardianship one.",
+"Correct - joint account with guardianship carries Rs. 20 LAC for savings deposit and Rs. 20 LAC for time deposit.",
+"The time deposit ceiling for the joint-with-guardianship account is also Rs. 20 lac, not Rs. 10 lac.",
+"This mixes the sole-account savings figure with the joint time-deposit figure."
+],
+"trick": "SOLE minor: 10 and 2 (small and smaller). WITH GUARDIAN: 20 and 20 (twenty-twenty).",
+"takeaway": "MINOR DEPOSIT CEILINGS - Sole minor: savings Rs. 10 LAC, time deposit Rs. 2 LAC. Joint with guardianship: Rs. 20 LAC savings and Rs. 20 LAC time deposit. Single-name SB maximum Rs. 10,00,000; with guardian Rs. 20,00,000.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q105",
+"ch": 11,
+"topic": "Minor accounts",
+"subtopic": "Pehli Udaan / Pehla Kadam dispensation",
+"level": 4,
+"type": "exception",
+"q": "A separate dispensation applies to Pehli Udaan and Pehla Kadam accounts. What are the two limits under that dispensation?",
+"options": [
+"Maximum Rs. 2 lac in the account and Rs. 5 lac aggregate on the CIF",
+"Maximum Rs. 10 lac in the account and Rs. 20 lac aggregate on the CIF",
+"Maximum Rs. 5 lac in the account and Rs. 10 lac aggregate deposit on the CIF of the minor",
+"Maximum Rs. 5 lac in the account with no aggregate CIF ceiling"
+],
+"answer": 2,
+"explain": "The unit says: 'A separate dispensation is available for Pehli Udaan and Pehla Kadam accounts (Maximum Rs. 5 lac in the Account, Rs. 10 lac aggregate deposit on the CIF of the Minor).'",
+"why": [
+"These are not the figures given; the account limit is Rs. 5 lac and the CIF aggregate is Rs. 10 lac.",
+"Rs. 10 lac / Rs. 20 lac are the general minor single-name and with-guardian savings ceilings, not the Pehli Udaan dispensation.",
+"Correct - Maximum Rs. 5 LAC in the account and Rs. 10 LAC aggregate deposit on the CIF of the minor.",
+"There is an aggregate CIF ceiling of Rs. 10 lac, so this is wrong."
+],
+"trick": "Pehli Udaan / Pehla Kadam: 5 in one account, 10 across the whole CIF - double it at CIF level.",
+"takeaway": "PEHLI UDAAN and PEHLA KADAM dispensation: maximum Rs. 5 LAC in the account, Rs. 10 LAC aggregate deposit on the CIF of the minor - separate from the general Rs. 10 lac single-name / Rs. 20 lac with-guardian minor SB ceilings.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q106",
+"ch": 11,
+"topic": "Minor accounts",
+"subtopic": "Monitoring on attaining majority",
+"level": 4,
+"type": "direct",
+"q": "Branches monitor accounts where minors have attained majority from a daily report sent by CBS. What is that report?",
+"options": [
+"depd0622.txt",
+"depd0226.txt",
+"minr0622.txt",
+"majr0622.txt"
+],
+"answer": 0,
+"explain": "The unit states: 'All branches should monitor these accounts (accounts where minors have attained majority) from the daily report (depd0622.txt) sent to them by CBS.'",
+"why": [
+"Correct - the daily CBS report for minors attaining majority is depd0622.txt.",
+"The digits are reversed; the report named in the unit is depd0622.txt.",
+"The prefix in the unit is 'depd' (deposit), not 'minr'.",
+"The prefix in the unit is 'depd' (deposit), not 'majr'."
+],
+"trick": "DEPosit Daily report 0622 - depd0622.txt tracks the minor who just turned major.",
+"takeaway": "Accounts where minors have ATTAINED MAJORITY are monitored from the CBS daily report depd0622.txt. On attaining majority the bank must get the balance confirmed, fresh operating instructions (if guardian-operated) and the specimen signature of the now-major customer.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q107",
+"ch": 11,
+"topic": "Minor accounts",
+"subtopic": "Joint accounts with minors",
+"level": 4,
+"type": "tricky",
+"q": "When must a bank NOT open a joint account with an 'Either or Survivor' / 'Former or Survivor' mandate?",
+"options": [
+"Whenever any one of the account holders is a minor, without exception",
+"Where one account holder is a minor and the other is a major who might not be a legal or natural guardian",
+"Where both account holders are minors above 10 years of age",
+"Where the guardian is appointed by a court rather than being a natural guardian"
+],
+"answer": 1,
+"explain": "The unit states: 'Banks must not open joint account with Either or Survivor / former or Survivor mandate where one account holder is a minor and other one is a major who might not be a legal/natural guardian.' The bar is specifically about the major co-holder not being the legal or natural guardian.",
+"why": [
+"The prohibition is not unconditional on minors; it is tied to the co-holder not being a legal or natural guardian.",
+"Correct - the bar applies where one holder is a minor and the other is a major who might not be a legal or natural guardian.",
+"The unit frames the restriction around a minor with a major co-holder, not two minors.",
+"A court-appointed guardian is expressly covered by the guardianship provisions (Sec 3 of The Majority Act also applies where the guardian is appointed by court), so this is not the bar."
+],
+"trick": "Survivorship mandate + minor + a non-guardian adult = NO. The survivor clause must not hand a minor's money to a stranger.",
+"takeaway": "NO 'Either or Survivor' / 'Former or Survivor' joint account where ONE HOLDER IS A MINOR and the other is a MAJOR who may NOT be the LEGAL/NATURAL GUARDIAN. Minors of any age may open SB/FD/RD through a natural or legally appointed guardian.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q108",
+"ch": 11,
+"topic": "Illiterate persons",
+"subtopic": "Joint account with a literate depositor",
+"level": 3,
+"type": "application",
+"q": "An illiterate person opens a cheque-operated joint account payable to 'either or survivor' with a literate person. Who may withdraw money from the account by means of cheques?",
+"options": [
+"Either depositor, since the mandate is either or survivor",
+"Both depositors, but only jointly",
+"The illiterate depositor, after thumb impression attested by two witnesses",
+"Only the literate depositor"
+],
+"answer": 3,
+"explain": "The unit says that where one of the depositors is literate, a cheque-operated joint account payable to 'any one, survivors or survivor' or 'either or survivor' etc. may be opened 'in which event only the literate depositor will be allowed to withdraw moneys from the account by means of cheques'.",
+"why": [
+"The 'either or survivor' mandate does not extend cheque-drawing rights to the illiterate depositor in this arrangement.",
+"The unit does not restrict operation to joint signing; it restricts cheque withdrawal to the literate depositor.",
+"The thumb-impression route is for the illiterate person's own ordinary account, not for cheque withdrawal in this joint account.",
+"Correct - only the LITERATE depositor will be allowed to withdraw moneys from the account by means of cheques."
+],
+"trick": "Cheque-operated joint account with an illiterate partner: the pen belongs to the one who can write.",
+"takeaway": "An ILLITERATE person can open an ORDINARY SB account in sole name or jointly. Where one depositor is literate, a CHEQUE-OPERATED joint account ('any one, survivors or survivor' / 'either or survivor') may be opened, but ONLY THE LITERATE DEPOSITOR may withdraw by cheque. The AOF and cash deposit voucher are filled in by the TELLER and the LEFT-HAND THUMB IMPRESSION is taken in the presence of an authorised supervising official.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q109",
+"ch": 11,
+"topic": "Inoperative accounts",
+"subtopic": "Customer communication",
+"level": 4,
+"type": "sequence",
+"q": "As per the prescribed SMS schedule for non-operation of an account, after how many months of non-operation is the customer warned that the account 'will become Inoperative which will lead freezing of debit transactions'?",
+"options": [
+"After 12 months",
+"After 18 months",
+"After 21 months",
+"After 24 months"
+],
+"answer": 2,
+"explain": "The unit gives three SMS stages. The first SMS is after one year of non-operation. The second, at 21 months, reads: 'there are no transactions in your account since last 21 months, please operate the account immediately else it will become Inoperative which will lead freezing of debit transactions.' The third SMS goes out on stamping of the account as inoperative.",
+"why": [
+"The 12-month (one year) SMS only says the account would become inoperative if no operations are carried out during the next one year.",
+"18 months is not one of the three SMS trigger points in the unit.",
+"Correct - the 21-month SMS is the urgent warning about freezing of debit transactions and fresh KYC.",
+"At 24 months the account is actually stamped inoperative; the third SMS is sent then, not as a warning."
+],
+"trick": "SMS ladder: 12 months (gentle), 21 months (urgent), stamping (done). 21 is the last call.",
+"takeaway": "INOPERATIVE SMS LADDER: after ONE YEAR of non-operation (warning it will turn inoperative in the next one year) -> after 21 MONTHS (operate immediately or debit transactions will be frozen, fresh KYC needed) -> on STAMPING as inoperative. SMS/e-mail/letter is sent from the back end (GITC / Corporate Centre).",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q110",
+"ch": 11,
+"topic": "Married woman",
+"subtopic": "Legal position",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following statements about a married woman as a depositor or borrower is INCORRECT as per the unit?",
+"options": [
+"A woman can be arrested or imprisoned for non-payment of a judgment debt",
+"Personal assets of a married woman are liable for any loan availed from the Bank",
+"A married woman may extend a guarantee on behalf of third parties",
+"A married woman dependent on her husband cannot be adjudged as insolvent"
+],
+"answer": 0,
+"explain": "The unit states that 'A woman cannot be arrested or imprisoned for non-payment of judgment debt', so the first option reverses the rule. The other three are stated as given: her personal assets are liable for her loans, she may extend guarantees for third parties, and a married woman dependent on her husband cannot be adjudged insolvent.",
+"why": [
+"Correct - this is the INCORRECT statement; the unit says a woman CANNOT be arrested or imprisoned for non-payment of a judgment debt.",
+"This is correct as stated - personal assets of a married woman are liable for any loan availed from the Bank.",
+"This is correct as stated - a married woman may extend guarantee on behalf of third parties.",
+"This is correct as stated - a married woman dependent on her husband cannot be adjudged as insolvent."
+],
+"trick": "No arrest, no insolvency (if dependent) - but her own assets and her guarantees do bind her.",
+"takeaway": "MARRIED WOMAN: separate legal identity, treated on par with men for advances; HER PERSONAL ASSETS are liable for her loans; HUSBAND NOT LIABLE unless the loan was taken with his express consent/authority or for her necessities; she MAY extend guarantees for third parties; she CANNOT be arrested or imprisoned for non-payment of a judgment debt; if DEPENDENT on her husband she CANNOT be adjudged insolvent.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q111",
+"ch": 11,
+"topic": "Visually challenged customers",
+"subtopic": "Thumb / toe impression",
+"level": 3,
+"type": "direct",
+"q": "Whenever the thumb or toe impression of a visually challenged account holder is obtained, how must it be identified?",
+"options": [
+"By one independent witness known to the Bank",
+"By two independent witnesses known to the Bank, one of whom should be a responsible Bank official",
+"By two Bank officials of supervisory grade",
+"By the Branch Manager alone"
+],
+"answer": 1,
+"explain": "The unit states: 'Whenever thumb or toe impression of the Visually Challenged account holder is obtained, it should be identified by two independent witnesses known to the Bank, one of whom should be a responsible Bank official.' The same two-witness rule applies where only a mark can be obtained, and to sick/old/incapacitated holders and patients affected by leprosy.",
+"why": [
+"One witness is not enough; two independent witnesses are required.",
+"Correct - TWO independent witnesses known to the Bank, ONE of whom should be a responsible Bank official.",
+"Both witnesses need not be Bank officials; only one of the two must be a responsible Bank official and both must be independent witnesses known to the Bank.",
+"The Branch Manager alone does not satisfy the two-witness requirement."
+],
+"trick": "Thumb/toe/mark = TWO witnesses, ONE of them a responsible Bank official. Same rule for blind, sick, old, incapacitated and leprosy patients.",
+"takeaway": "THUMB/TOE IMPRESSION or MARK of a visually challenged, sick, old, incapacitated or leprosy-affected customer: identified by TWO INDEPENDENT WITNESSES known to the bank, ONE of whom must be a RESPONSIBLE BANK OFFICIAL. For NOMINATION with a thumb impression, TWO WITNESSES are required.",
+"src": "pp. 164-181",
+"retest": {
+"q": "What must the branch provide and display for persons with low vision?",
+"options": [
+"Braille passbooks, with a notice at the entrance",
+"Magnifying glasses, with a notice at a prominent place about their availability",
+"A dedicated counter manned by a Bank official",
+"Audio ATMs within the branch premises"
+],
+"answer": 1,
+"explain": "Magnifying glasses shall be provided by the branch for persons with low vision wherever required, and the branch shall display at a prominent place a notice about the availability of magnifying glasses and other facilities available for persons with disabilities."
+}
+},
+{
+"id": "c11-q112",
+"ch": 11,
+"topic": "Visually challenged customers",
+"subtopic": "Cheque book facility",
+"level": 4,
+"type": "direct",
+"q": "Where a blind or visually challenged depositor feels his signature may not show consistency, cheque book facility can still be given if he does not mind the branding of which rubber stamp?",
+"options": [
+"'SPECIAL CARE ACCOUNT'",
+"'ASSISTED OPERATION - Visually Challenged'",
+"'DISABILITY - Depositor Blind'",
+"'CARE - Depositor Blind/ Visually Challenged'"
+],
+"answer": 3,
+"explain": "The unit permits cheque book facility if (i) the blind/visually challenged depositor is able to sign cheques consistently, or (ii) the depositor feels his/her signature may not exhibit consistency due to the impairment or some other infirmity and does not mind branding of the rubber stamp 'CARE - Depositor Blind/ Visually Challenged'.",
+"why": [
+"No such stamp is prescribed in the unit.",
+"No such stamp is prescribed in the unit.",
+"The stamp wording in the unit begins with CARE, not DISABILITY.",
+"Correct - the prescribed rubber stamp is 'CARE - Depositor Blind/ Visually Challenged'."
+],
+"trick": "The bank takes CARE of the signature risk - stamp reads CARE - Depositor Blind/ Visually Challenged.",
+"takeaway": "Blind/visually challenged depositors get DEPOSIT ACCOUNTS, ATM CARDS, INTERNET BANKING, SAFE DEPOSIT LOCKER, LOANS and CHEQUE BOOK facility. Cheque book is given if the depositor signs consistently, or accepts branding of the rubber stamp 'CARE - Depositor Blind/ Visually Challenged' where consistency may be affected.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q113",
+"ch": 11,
+"topic": "Visually challenged customers",
+"subtopic": "Self-operated cheque facility",
+"level": 5,
+"type": "tricky",
+"q": "In a 'self-operated cheque facility account' of a blind / visually challenged depositor, third party cash payment of self-drawn cheques is permitted at:",
+"options": [
+"Home Branches only",
+"Any branch in the same city",
+"Any CBS branch after telephonic confirmation",
+"Non-Home Branches up to Rs. 5 lakh only"
+],
+"answer": 0,
+"explain": "The unit states: 'In case of self-operated cheque facility account of blind/ visually challenged depositors, third party cash payment of self-drawn cheques is permitted at Home Branches only.'",
+"why": [
+"Correct - third party cash payment of self-drawn cheques in such accounts is permitted at HOME BRANCHES ONLY.",
+"The unit restricts it to Home Branches, not to the city.",
+"No telephonic-confirmation relaxation is provided for this facility.",
+"The Rs. 5 lakh non-home limit belongs to the general cheque-payment scrutiny rules, not to this facility."
+],
+"trick": "Blind depositor + self-drawn cheque + third party cash = HOME branch only. Home is where the signature is known.",
+"takeaway": "SELF-OPERATED CHEQUE FACILITY ACCOUNT of a blind / visually challenged depositor: third party CASH payment of SELF-DRAWN cheques only at HOME BRANCHES. If the depositor declines a Power of Attorney and insists on self-operated cheque facility, the request may be acceded to on the laid-down terms; where both joint holders are blind, operation is through a duly constituted attorney or, on their insistence, a self/jointly operated cheque facility account.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q114",
+"ch": 11,
+"topic": "Insolvents",
+"subtopic": "Declaration of insolvency",
+"level": 3,
+"type": "numerical",
+"q": "A person who cannot pay debts of what amount or more may be declared insolvent by the Court, and who may make the application?",
+"options": [
+"Rs. 100 or more - only the creditors",
+"Rs. 500 or more - only the creditors",
+"Rs. 500 or more - either the person himself or his creditors",
+"Rs. 1,000 or more - either the person himself or his creditors"
+],
+"answer": 2,
+"explain": "The unit states that insolvency of a person is civil death and that 'A person who cannot pay his debts of Rs 500/- or more may be declared insolvent by the Court. Application for declaring a person insolvent can be made either by the person himself or his creditors.'",
+"why": [
+"The threshold is Rs. 500 and the person himself may also apply.",
+"The threshold figure is right but the application may also be made by the person himself.",
+"Correct - Rs. 500/- or more, and the application may be made either by the person himself or by his creditors.",
+"The threshold in the unit is Rs. 500/-, not Rs. 1,000/-."
+],
+"trick": "Insolvency = civil death at just Rs. 500 - and you can ask for your own civil death.",
+"takeaway": "INSOLVENCY is CIVIL DEATH. Debts of Rs. 500/- OR MORE unpaid -> the Court may declare insolvency, on application by the PERSON HIMSELF or his CREDITORS. Operations stop from the DATE OF NOTICE that an insolvency petition has been filed by or against the customer.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q115",
+"ch": 11,
+"topic": "Insolvents",
+"subtopic": "Order of adjudication",
+"level": 4,
+"type": "sequence",
+"q": "Once an order of adjudication is issued against a customer, what must the branch do with the account?",
+"options": [
+"Freeze only debits and await the Court's directions",
+"Close the account and pay the balance to the Official Receiver through a banker's cheque",
+"Convert the account into a Small Account and continue operations",
+"Transfer the balance to the Depositors Education and Awareness Fund"
+],
+"answer": 1,
+"explain": "The unit states that operations must stop from the date of notice of an insolvency petition, and that 'Once an order of adjudication is issued, the account should be closed and paid to the Official Receiver through banker's cheque.'",
+"why": [
+"Mere freezing is the position only from the date of notice of the petition; after adjudication the account is closed.",
+"Correct - the account is CLOSED and the balance paid to the OFFICIAL RECEIVER through a BANKER'S CHEQUE.",
+"No such conversion is provided; a Small Account is the dispensation for prisoners lacking KYC documents.",
+"The DEAF Fund route applies to unclaimed deposits of 10 years or more, not to insolvency."
+],
+"trick": "Notice of petition -> STOP. Order of adjudication -> CLOSE and pay the Official Receiver by banker's cheque.",
+"takeaway": "INSOLVENT: operations STOP from the DATE OF NOTICE of the petition; on the ORDER OF ADJUDICATION the account is CLOSED and paid to the OFFICIAL RECEIVER by BANKER'S CHEQUE. An insolvent cannot be a company DIRECTOR or a PARTNER, but CAN act as an AGENT of another person and CAN operate his PPF A/c and a Trust A/c as trustee.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q116",
+"ch": 11,
+"topic": "Official Liquidator",
+"subtopic": "Account operation",
+"level": 4,
+"type": "conceptual",
+"q": "In the account of an Official Liquidator, which type of cheques will be issued and why?",
+"options": [
+"Bearer cheques, to speed up realisation of the company's assets",
+"Crossed 'Account Payee' cheques, to route payments through banks only",
+"Self cheques, so that the liquidator can draw cash as required",
+"Only order cheques, to facilitate verification of disposal of the estate through endorsement of the payee"
+],
+"answer": 3,
+"explain": "The unit states that a Liquidator is appointed as per the Court's order when a company goes into liquidation, all monies received by him from disposal of the company's assets will be deposited in the account, and 'Only order cheques will be issued to facilitate verification of disposal of the estate through endorsement of payee'.",
+"why": [
+"Bearer cheques would defeat the verification purpose; the unit prescribes order cheques.",
+"The unit specifies order cheques for payee-endorsement verification, not account payee crossing.",
+"Self cheques would leave no payee endorsement to verify.",
+"Correct - ONLY ORDER CHEQUES, so that disposal of the estate can be verified through the endorsement of the payee."
+],
+"trick": "Liquidator -> ORDER cheques -> the payee's endorsement is the audit trail of the estate.",
+"takeaway": "OFFICIAL LIQUIDATOR is appointed by COURT ORDER when a company goes into liquidation; all monies from disposal of the company's assets are deposited in the account; ONLY ORDER CHEQUES are issued so disposal of the estate can be verified through the PAYEE'S ENDORSEMENT.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q117",
+"ch": 11,
+"topic": "Inoperative accounts",
+"subtopic": "Undelivered letters",
+"level": 5,
+"type": "direct",
+"q": "Undelivered letters received back at the home branch in respect of non-operation of accounts are recorded in a register and kept in whose custody, and for how long?",
+"options": [
+"Deputy Branch Manager / Service Manager, till the first customer induced financial transaction or two years, whichever is earlier",
+"Branch Manager, till the account is stamped inoperative",
+"Joint Custodians, for a period of two months",
+"Deputy Branch Manager / Service Manager, for a fixed period of three years"
+],
+"answer": 0,
+"explain": "The unit states: 'Record of undelivered letters received at branches should be maintained in a register and kept in the custody of Deputy Branch Manager / Service Manager till the first customer induced financial transaction or two years whichever is earlier.'",
+"why": [
+"Correct - custody of the Deputy Branch Manager / Service Manager till the FIRST CUSTOMER INDUCED FINANCIAL TRANSACTION or TWO YEARS, whichever is EARLIER.",
+"The unit names the Deputy Branch Manager / Service Manager, not the Branch Manager, and sets a different end point.",
+"Joint Custodians and two months relate to UNDELIVERED CHEQUE BOOKS, not undelivered letters.",
+"The period is two years or the first customer induced financial transaction, whichever is earlier - not three years."
+],
+"trick": "Letters -> Deputy BM / Service Manager, 2 years OR first customer-induced transaction, whichever comes first. Cheque books -> Joint Custodians, destroy after 2 months.",
+"takeaway": "UNDELIVERED LETTERS go back to the HOME BRANCH, are entered in a REGISTER and kept with the DEPUTY BRANCH MANAGER / SERVICE MANAGER till the FIRST CUSTOMER INDUCED FINANCIAL TRANSACTION or TWO YEARS, whichever is EARLIER. If letters return undelivered or there is no response by registered e-mail, the branch must immediately enquire into the whereabouts of the account holder or his nominee/legal heirs.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q118",
+"ch": 11,
+"topic": "Trust accounts",
+"subtopic": "Trust deed",
+"level": 3,
+"type": "direct",
+"q": "With whom is a Trust Deed required to be registered?",
+"options": [
+"The Registrar of Companies",
+"The Charity Commissioner",
+"The Registrar of Assurances",
+"The Sub-Registrar of Societies"
+],
+"answer": 2,
+"explain": "The unit states: 'Trust deed is required to be registered with the Registrar of Assurances.' Trusts are created by the settler (also called creator or donor) for the benefit of a third party (beneficiary) through a Trust Deed, and the trustee's powers and obligations must be thoroughly examined through that deed.",
+"why": [
+"The Registrar of Companies registers companies, not trust deeds.",
+"The unit names the Registrar of Assurances.",
+"Correct - the Trust Deed is registered with the REGISTRAR OF ASSURANCES.",
+"The unit names the Registrar of Assurances."
+],
+"trick": "A trust is an ASSURANCE for the beneficiary - registered with the Registrar of ASSURANCES.",
+"takeaway": "TRUST: created by the SETTLER (creator/donor) for a BENEFICIARY through a TRUST DEED registered with the REGISTRAR OF ASSURANCES. Operate strictly per the deed or the bank is party to breach of trust; a trustee CANNOT delegate powers to other trustees except as provided in the trust; INSOLVENCY of a trustee DOES affect his functions as trustee.",
+"src": "pp. 164-181",
+"retest": {
+"q": "A cheque drawn in favour of a Trust is presented by a trustee for credit to his own personal account. What is the position?",
+"options": [
+"It may be credited if all trustees jointly authorise it",
+"A cheque favouring a Trust shall not be credited to the personal account of a trustee",
+"It may be credited if the trust deed is silent on the point",
+"It may be credited up to the trustee's remuneration for the year"
+],
+"answer": 1,
+"explain": "The unit states flatly: 'Cheque favouring Trust shall not be credited to personal A/c of Trustee.'"
+}
+},
+{
+"id": "c11-q119",
+"ch": 11,
+"topic": "KYC periodic updation",
+"subtopic": "RBI KYC (Amendment) Directions, June 12, 2025",
+"level": 5,
+"type": "exception",
+"q": "Under the RBI KYC (Amendment) Directions of June 12, 2025, what is the dispensation for an individual customer categorised as LOW RISK whose periodic KYC updation has fallen due?",
+"options": [
+"Transactions are frozen until KYC is updated, with no outer date",
+"All transactions shall be allowed and KYC updated within one year of its falling due or up to June 30, 2026, whichever is later",
+"Only credit transactions are allowed and KYC must be updated by January 01, 2026",
+"All transactions are allowed for six months from the due date without any further monitoring"
+],
+"answer": 1,
+"explain": "The amendment provides that notwithstanding the provision on stamping an account inoperative in two years, 'in respect of an individual customer who is categorized as low risk, the RE shall allow all transactions and ensure the updation of KYC within one year of its falling due for KYC or upto June 30, 2026, whichever is later', with such accounts subject to regular monitoring. This also applies to low-risk individual customers whose periodic updation has already fallen due.",
+"why": [
+"The amendment expressly allows ALL transactions for low-risk individuals, so freezing is wrong.",
+"Correct - ALL transactions allowed, KYC updated within ONE YEAR of falling due or up to JUNE 30, 2026, WHICHEVER IS LATER, with regular monitoring.",
+"January 01, 2026 is the implementation date for the due-notices/reminders requirement, not this low-risk KYC deadline; and all transactions, not only credits, are allowed.",
+"There is no six-month window, and the accounts ARE subject to regular monitoring."
+],
+"trick": "LOW RISK = LATER of (one year from due date) and (30 June 2026) - and the account keeps running, but under watch.",
+"takeaway": "RBI KYC (AMENDMENT) DIRECTIONS, JUNE 12, 2025: for LOW-RISK individual customers, allow ALL TRANSACTIONS and update KYC within ONE YEAR of its falling due or up to JUNE 30, 2026, WHICHEVER IS LATER, with REGULAR MONITORING - including those whose periodic updation has already fallen due. New para 38(a)(iia) permits KYC updation/periodic updation through an authorised BUSINESS CORRESPONDENT after successful BIOMETRIC-BASED e-KYC authentication, with ultimate responsibility remaining with the bank.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q120",
+"ch": 11,
+"topic": "Joint Hindu Family",
+"subtopic": "Schools of Hindu law",
+"level": 4,
+"type": "difference",
+"q": "Which statement correctly distinguishes the two schools of Hindu law governing a Joint Hindu Family?",
+"options": [
+"Mitakshara applies to West Bengal only; under it a son acquires rights only after the father's death",
+"Dayabhaga applies to the rest of India; under it a son acquires rights by birth",
+"Mitakshara applies to West Bengal only; under it a son acquires rights by birth",
+"Dayabhaga applies to West Bengal only; under it a son/daughter acquires the right in the JHF only after the father's death"
+],
+"answer": 3,
+"explain": "The unit states that a JHF is governed by two schools of Hindu law - Dayabhaga and Mitakshara; 'Dayabhaga School is applicable to West Bengal only & Mitakshara School is applicable to the rest of India'; and under Mitakshara every son/daughter of a coparcener acquires a right in the JHF by birth, whereas under Dayabhaga he/she acquires the right only after the father's death.",
+"why": [
+"It is Dayabhaga, not Mitakshara, that applies to West Bengal only.",
+"Dayabhaga applies to West Bengal only, and rights by birth belong to Mitakshara.",
+"Mitakshara applies to the rest of India, not to West Bengal only.",
+"Correct - DAYABHAGA applies to WEST BENGAL ONLY and the right in the JHF arises only AFTER THE FATHER'S DEATH."
+],
+"trick": "DAYabhaga = you wait for the DAY the father dies, and only in West Bengal. MITakshara = right from the MINute you are born, rest of India.",
+"takeaway": "JHF: holds ancestral property and ancestral business; a LEGAL ENTITY with PERPETUAL SUCCESSION without any registration. DAYABHAGA = WEST BENGAL ONLY, right only AFTER FATHER'S DEATH. MITAKSHARA = REST OF INDIA, right BY BIRTH for every son/daughter of a coparcener. Head is the KARTA (eldest coparcener); on his death the ELDEST SURVIVING COPARCENER becomes Karta; all other male/female members are coparceners EXCEPT MOTHER and DAUGHTER-IN-LAW. A JHF CANNOT become a partner in a partnership firm.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q121",
+"ch": 11,
+"topic": "Joint Hindu Family",
+"subtopic": "JHF letter",
+"level": 4,
+"type": "direct",
+"q": "Which form is obtained as the JHF letter while opening the account of a Joint Hindu Family, and who signs it?",
+"options": [
+"COS 38 - signed by all adult coparceners including the Karta; minor coparceners do not sign",
+"COS 37 - signed by the Karta alone",
+"COS 38 - signed by the Karta and all coparceners including minors",
+"COS 37 - signed by all adult coparceners including the Karta"
+],
+"answer": 0,
+"explain": "The unit states that 'JHF letter (COS 38) is obtained while opening account of a JHF' and that 'It is signed by all adult coparceners including Karta. Minor coparceners do not sign this letter.' COS 37 is the Partnership letter.",
+"why": [
+"Correct - COS 38 is the JHF letter, signed by all ADULT coparceners INCLUDING the Karta; MINOR coparceners do NOT sign.",
+"COS 37 is the Partnership letter, and the JHF letter is not signed by the Karta alone.",
+"The form is right but minor coparceners do not sign the letter.",
+"COS 37 is the Partnership letter, not the JHF letter."
+],
+"trick": "JHF = 38 (the bigger family), Partnership = 37. Minors never sign the JHF letter.",
+"takeaway": "JHF LETTER = COS 38, signed by ALL ADULT COPARCENERS INCLUDING THE KARTA; MINOR coparceners do NOT sign. Advantages: it presumes the business is ancestral (binding the Karta and coparceners even if it turns out not to be), and it undertakes to advise the bank of any change in family membership. PARTNERSHIP LETTER = COS 37.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q122",
+"ch": 11,
+"topic": "Partnership firm",
+"subtopic": "Number of partners",
+"level": 3,
+"type": "numerical",
+"q": "As per Sec 11 of the Companies Act referred to in the unit, what are the minimum and maximum numbers of partners for a banking firm and a non-banking firm?",
+"options": [
+"Minimum 2; maximum 20 for banking and 10 for non-banking",
+"Minimum 3; maximum 10 for banking and 20 for non-banking",
+"Minimum 2; maximum 10 for banking and 20 for non-banking",
+"Minimum 2; maximum 50 for both banking and non-banking"
+],
+"answer": 2,
+"explain": "The unit states: Minimum Number of Partners - 2; Maximum Number of Partners (Banking Firm) - 10 (As per Sec 11 of Companies Act); Maximum Number of Partners (Non Banking Firm) - 20 (As per Sec 11 of Companies Act).",
+"why": [
+"The figures are swapped; banking firms are capped at 10 and non-banking at 20.",
+"The minimum is 2 partners, not 3.",
+"Correct - MINIMUM 2, MAXIMUM 10 for a BANKING firm and 20 for a NON-BANKING firm, under Sec 11 of the Companies Act.",
+"No figure of 50 appears in the unit."
+],
+"trick": "Banking is tighter: 10. Non-banking is looser: 20. Both start at 2.",
+"takeaway": "PARTNERSHIP: not a legal entity, an association of persons to run a business. MINIMUM 2 partners; MAXIMUM 10 (BANKING firm) and 20 (NON-BANKING firm) as per SEC 11 of the COMPANIES ACT. Registration is NOT mandatory. Every partner is an AGENT of the other partners. DEATH or INSOLVENCY of a partner DISSOLVES the partnership.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q123",
+"ch": 11,
+"topic": "Partnership firm",
+"subtopic": "Partnership letter",
+"level": 3,
+"type": "direct",
+"q": "While opening the account of a partnership firm, the Partnership letter (COS 37) is obtained duly signed by all the partners. What is its rationale?",
+"options": [
+"It registers the firm with the Registrar of Firms",
+"The partners undertake to notify the Bank of any change in their constitution, and it gives the firm an implied authority to open an account",
+"It converts an unregistered firm into a registered firm for the purpose of suing debtors",
+"It authorises the bank to mortgage partnership property for the firm's borrowings"
+],
+"answer": 1,
+"explain": "The unit states that while opening a partnership firm's account, the Partnership letter (COS 37) is obtained duly signed by all the partners, with the rationale: 'Through this Letter, the Partners undertake to notify the Bank of any change in their constitution & It gives the firm an implied authority to open an account.' A partnership deed, registered or unregistered, is also obtained.",
+"why": [
+"The letter is a bank document; registration of a firm is with the Registrar of Firms and is in any case not mandatory.",
+"Correct - the partners undertake to NOTIFY ANY CHANGE IN CONSTITUTION and the letter gives the firm IMPLIED AUTHORITY TO OPEN AN ACCOUNT.",
+"The letter cannot cure non-registration; an unregistered firm still cannot sue its debtors or partners.",
+"A partner has NO implied power to mortgage partnership property, and the letter does not confer it."
+],
+"trick": "COS 37 does two jobs: tell us if the firm changes, and let the firm open the account.",
+"takeaway": "PARTNERSHIP LETTER COS 37 is signed by ALL PARTNERS: they undertake to NOTIFY the Bank of any CHANGE IN CONSTITUTION, and it gives the firm IMPLIED AUTHORITY TO OPEN AN ACCOUNT. A PARTNERSHIP DEED (registered or unregistered) is also obtained.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q124",
+"ch": 11,
+"topic": "Partnership firm",
+"subtopic": "Registration",
+"level": 4,
+"type": "conceptual",
+"q": "Registration of a partnership firm is not mandatory. What is the disadvantage of remaining unregistered?",
+"options": [
+"The firm cannot open a bank account until it registers",
+"Neither the firm nor its creditors can go to court",
+"The firm's partners become personally liable for all firm debts",
+"Creditors of the firm can sue an unregistered firm, but the unregistered firm cannot sue its debtors or partners"
+],
+"answer": 3,
+"explain": "The unit records that registration of a partnership firm is not mandatory, with the disadvantage that 'Creditors of firm can sue an unregistered firm but the unregistered firm cannot sue its debtors or partners'.",
+"why": [
+"Nothing in the unit bars an unregistered firm from opening an account; a partnership deed may be registered or unregistered.",
+"Creditors of the firm CAN sue it; only the firm's own right to sue is lost.",
+"The unit does not state this as the disadvantage of non-registration.",
+"Correct - creditors CAN sue the unregistered firm, but the unregistered firm CANNOT sue its debtors or partners."
+],
+"trick": "Unregistered firm: it can be sued, but it cannot sue. The door swings only one way.",
+"takeaway": "REGISTRATION of a partnership firm is NOT MANDATORY. Disadvantage: CREDITORS CAN SUE the unregistered firm, but the UNREGISTERED FIRM CANNOT SUE its debtors or partners. Compulsory dissolution follows when ALL PARTNERS ARE DECLARED INSOLVENT, the BUSINESS BECOMES UNLAWFUL, or a COMPETENT COURT orders dissolution.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q125",
+"ch": 11,
+"topic": "Partnership firm",
+"subtopic": "Minor and partnership",
+"level": 3,
+"type": "eligibility",
+"q": "What is the position of a minor in relation to a partnership firm?",
+"options": [
+"A minor cannot become a partner in a firm but can be admitted to the benefits of partnership",
+"A minor can become a partner through his natural guardian",
+"A minor can become a partner only in a non-banking firm",
+"A minor can neither become a partner nor be admitted to the benefits of partnership"
+],
+"answer": 0,
+"explain": "The unit states: 'A minor cannot become partner in a firm but he can be admitted to the benefits of partnership.' This follows from the rule that any contract with a minor is void ab-initio under Section 11 of the Indian Contract Act.",
+"why": [
+"Correct - a minor CANNOT become a partner but CAN be admitted to the BENEFITS of partnership.",
+"A guardian cannot make a minor a partner; partnership rests on contract, which is void with a minor.",
+"The unit draws no banking/non-banking distinction on this point.",
+"The minor can be admitted to the benefits of partnership, so this is too absolute."
+],
+"trick": "A minor takes the BENEFITS, never the BURDEN - benefits of partnership, not partnership itself.",
+"takeaway": "A MINOR CANNOT BE A PARTNER but CAN BE ADMITTED TO THE BENEFITS OF PARTNERSHIP, because any contract with a minor is VOID AB-INITIO under SECTION 11 of the INDIAN CONTRACT ACT (a contract for the NECESSARIES of life is not void and is a QUASI-CONTRACT). A JHF also cannot become a partner in a partnership firm.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q126",
+"ch": 11,
+"topic": "Savings Bank operations",
+"subtopic": "Minimum cash deposit and withdrawal",
+"level": 2,
+"type": "numerical",
+"q": "What are the minimum cash deposit and minimum cash withdrawal amounts stated in the unit?",
+"options": [
+"Rs. 50 deposit and Rs. 100 withdrawal",
+"Rs. 10 deposit and Rs. 10 withdrawal",
+"Rs. 10 deposit and Rs. 50 withdrawal",
+"Rs. 50 deposit and Rs. 50 withdrawal"
+],
+"answer": 2,
+"explain": "Under 'Ceiling on number of withdrawals/deposit' the unit states: Minimum Cash Deposit is Rs.10/- and Minimum Cash withdrawal: Rs.50/-.",
+"why": [
+"The deposit minimum is Rs. 10, not Rs. 50, and the withdrawal minimum is Rs. 50, not Rs. 100.",
+"The withdrawal minimum is Rs. 50, not Rs. 10.",
+"Correct - MINIMUM CASH DEPOSIT Rs. 10/- and MINIMUM CASH WITHDRAWAL Rs. 50/-.",
+"The deposit minimum is Rs. 10/-, not Rs. 50/-."
+],
+"trick": "Easy in, harder out: deposit from Rs. 10, withdraw from Rs. 50.",
+"takeaway": "MINIMUM CASH DEPOSIT Rs. 10/-; MINIMUM CASH WITHDRAWAL Rs. 50/-. FREE CASH DEPOSIT transactions: 3 PER MONTH. An account becomes INOPERATIVE if there is no transaction for 2 YEARS; the DORMANT account concept has been WITHDRAWN as per RBI.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q127",
+"ch": 11,
+"topic": "Savings Bank operations",
+"subtopic": "Free transactions and charges",
+"level": 3,
+"type": "numerical",
+"q": "How many free cash deposit transactions are allowed per month, and what service charge applies beyond the free number of transactions at the branch?",
+"options": [
+"2 free transactions; Rs. 25 plus GST",
+"3 free transactions; Rs. 50 plus GST as applicable",
+"5 free transactions; Rs. 50 plus GST",
+"3 free transactions; Rs. 100 plus GST"
+],
+"answer": 1,
+"explain": "The unit states 'Free Cash Deposit transaction: 3 transactions per month' and 'Beyond free number of transaction at branch Service charges for applicable is Rs 50 (+ GST applicable)'.",
+"why": [
+"The free number is 3 per month and the charge is Rs. 50 plus GST.",
+"Correct - 3 FREE CASH DEPOSIT transactions per month, and Rs. 50 (+ GST as applicable) beyond the free number of transactions at the branch.",
+"The free number is 3, not 5.",
+"The charge is Rs. 50 plus GST, not Rs. 100."
+],
+"trick": "Three free deposits, then fifty rupees plus GST each time.",
+"takeaway": "FREE CASH DEPOSIT: 3 TRANSACTIONS PER MONTH. Beyond the free number of transactions at the branch: Rs. 50 + GST as applicable. Charges for non-maintenance of AVERAGE MONTHLY BALANCE have been WAIVED for ALL Savings Bank Accounts, though facilities anchored with AMB remain unchanged.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q128",
+"ch": 11,
+"topic": "Savings Bank operations",
+"subtopic": "Free withdrawals by MAB slab",
+"level": 4,
+"type": "numerical",
+"q": "As per the Monthly Average Balance slabs for free cash withdrawals at the branch, how many free withdrawals are allowed for MAB of Rs. 25,000 to Rs. 50,000 and for MAB of Rs. 50,000 to Rs. 1 lakh respectively?",
+"options": [
+"2 and 10",
+"5 and 10",
+"10 and 20",
+"10 and 15"
+],
+"answer": 3,
+"explain": "The MAB table in the unit shows free cash withdrawals at branch as: less than or equal to Rs. 25,000 - 2; Rs. 25,000 to Rs. 50,000 - 10; Rs. 50,000 to Rs. 1 lac - 15; above Rs. 1 lac - no limit.",
+"why": [
+"2 is the figure for MAB up to Rs. 25,000, not for the Rs. 25,000-50,000 slab.",
+"5 is not a free-withdrawal figure in the branch column of this table.",
+"The Rs. 50,000 to Rs. 1 lac slab allows 15 free withdrawals, not 20.",
+"Correct - 10 free withdrawals for MAB of Rs. 25,000 to Rs. 50,000 and 15 for MAB of Rs. 50,000 to Rs. 1 lac."
+],
+"trick": "2 - 10 - 15 - unlimited, as the MAB climbs 25k, 50k, 1 lakh, above 1 lakh.",
+"takeaway": "FREE CASH WITHDRAWALS AT BRANCH by MAB: up to Rs. 25,000 -> 2; Rs. 25,000 to Rs. 50,000 -> 10; Rs. 50,000 to Rs. 1 LAC -> 15; ABOVE Rs. 1 LAC -> NO LIMIT. Beyond the free number, Rs. 50 + GST applies. Last updated 01.02.2025.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q129",
+"ch": 11,
+"topic": "Savings Bank operations",
+"subtopic": "Free withdrawals - scope and exclusions",
+"level": 4,
+"type": "exception",
+"q": "The maximum number of free withdrawals per month in a Savings Bank Account depends on the Monthly Average Balance maintained. Which accounts are EXCEPTED from this MAB-linked rule?",
+"options": [
+"Basic Savings Bank Deposit Accounts and Basic Savings Bank Deposit - Small Accounts",
+"Pehla Kadam and Pehli Udaan accounts",
+"Salary Package accounts and Pension accounts",
+"Savings Plus accounts and Motor Accident Claims Tribunal Savings Bank Accounts"
+],
+"answer": 0,
+"explain": "The unit states that the maximum number of free withdrawals per month in a Savings Bank Account 'except Basic Savings Bank Deposit Accounts and Basic Savings Bank Deposit - Small Accounts' depends on the Monthly Average Balance maintained in the account and is decided by the Bank from time to time, last updated 01.02.2025.",
+"why": [
+"Correct - BSBD Accounts and BSBD - Small Accounts are the accounts excepted from the MAB-linked free withdrawal rule.",
+"Pehla Kadam and Pehli Udaan have a separate deposit-ceiling dispensation, not an exception from this rule.",
+"These account types are listed among accounts that can be opened, but are not named as exceptions here.",
+"These account types are listed among accounts that can be opened, but are not named as exceptions here."
+],
+"trick": "Basic accounts are already basic - the MAB ladder does not apply to BSBDA or BSBD-Small.",
+"takeaway": "MAB-LINKED FREE WITHDRAWALS apply to Savings Bank Accounts EXCEPT BSBD ACCOUNTS and BSBD - SMALL ACCOUNTS; the number is decided by the Bank from time to time, LAST UPDATED 01.02.2025. Accounts that can be opened include SB (with and without cheque book), SAVINGS PLUS, BSBDA, BSBDA-SMALL, MOTOR ACCIDENT CLAIMS TRIBUNAL-SB, SALARY PACKAGE, PEHLA KADAM and PEHLI UDAAN, and PENSION accounts.",
+"src": "pp. 164-181",
+"retest": {
+"q": "What is the present position on charges for non-maintenance of Average Monthly Balance in Savings Bank accounts?",
+"options": [
+"Charges have been waived for all Savings Bank Accounts, but facilities anchored with AMB remain unchanged",
+"Charges apply only to accounts with MAB below Rs. 25,000",
+"Charges have been waived only for BSBD accounts",
+"Charges have been doubled with effect from 01.02.2025"
+],
+"answer": 0,
+"explain": "The unit states that charges for non-maintenance of Average Monthly balance have been waived for all Savings Bank Accounts, however facilities anchored with Average Monthly balance will remain unchanged."
+}
+},
+{
+"id": "c11-q130",
+"ch": 11,
+"topic": "Inoperative accounts",
+"subtopic": "Classification",
+"level": 3,
+"type": "direct",
+"q": "A savings or current account is treated as inoperative if there are no customer induced transactions for what period, and what has happened to the 'dormant' account concept?",
+"options": [
+"Over one year; the dormant concept continues alongside",
+"Over three years; dormant accounts are a separate category",
+"Over two years; the dormant account concept has been withdrawn as per RBI",
+"Over ten years; dormant accounts become unclaimed deposits"
+],
+"answer": 2,
+"explain": "The unit states 'Account become Inoperative if No transaction for a period of 2 years' and 'Dormant account concept is withdrawn as per RBI'. It repeats that a savings/current account shall be treated as inoperative if there are no 'customer induced transactions' in the account for a period of over two years.",
+"why": [
+"Two years, and the dormant concept has been withdrawn.",
+"The period is over two years, and dormant is no longer a separate category.",
+"Correct - OVER TWO YEARS of no customer induced transactions, and the DORMANT account concept has been WITHDRAWN as per RBI.",
+"Ten years is the threshold for UNCLAIMED DEPOSITS, not for inoperative classification."
+],
+"trick": "2 years = INOPERATIVE. 10 years = UNCLAIMED. Dormant is dead and gone.",
+"takeaway": "INOPERATIVE = no CUSTOMER INDUCED TRANSACTIONS for OVER 2 YEARS; the DORMANT concept is WITHDRAWN as per RBI. Inoperative accounts not claimed or operated upon for 10 YEARS OR MORE become UNCLAIMED DEPOSITS. No PENAL CHARGES are levied for non-maintenance of minimum balance in an inoperative account.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q131",
+"ch": 11,
+"topic": "Nomination",
+"subtopic": "Thumb impression",
+"level": 2,
+"type": "direct",
+"q": "In the case of a thumb impression on the Nomination, how many witnesses are required to be obtained?",
+"options": [
+"One witness",
+"Two witnesses",
+"Three witnesses, one of whom must be a Bank official",
+"No witness, if the branch official attests it"
+],
+"answer": 1,
+"explain": "The unit states: 'In case of thumb impression on the Nomination, two witness is required to be obtained.'",
+"why": [
+"One witness is insufficient for a thumb-impressed nomination.",
+"Correct - TWO WITNESSES are required where the Nomination carries a thumb impression.",
+"The requirement is two witnesses, not three.",
+"Witnesses cannot be dispensed with where a thumb impression is used on a nomination."
+],
+"trick": "Thumb on a nomination = TWO witnesses, just like thumb/toe impressions of blind and incapacitated customers.",
+"takeaway": "THUMB IMPRESSION ON NOMINATION -> TWO WITNESSES required. A LEGAL GUARDIAN CANNOT be authorised to appoint a nominee for the bank account of a person with AUTISM, CEREBRAL PALSY, MENTAL RETARDATION or MULTIPLE DISABILITIES, since nomination benefits the nominee only after the death of the person with disability.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q132",
+"ch": 11,
+"topic": "KYC periodic updation",
+"subtopic": "Due notices (para 38(e))",
+"level": 5,
+"type": "numerical",
+"q": "Under the new paragraph 38(e) on Due Notices for Periodic Updation of KYC, how many intimations and reminders must an RE give, and by when must this be implemented?",
+"options": [
+"Two advance intimations and two reminders, implemented not later than June 30, 2026",
+"At least three advance intimations including at least one by letter, and at least three reminders including at least one by letter, implemented not later than January 01, 2026",
+"One advance intimation by letter and three reminders by SMS, implemented not later than January 01, 2026",
+"At least three advance intimations by e-mail only, and three reminders, implemented not later than March 31, 2026"
+],
+"answer": 1,
+"explain": "Paragraph 38(e) requires that prior to the due date of periodic updation the RE shall give at least three advance intimations, including at least one intimation by letter, and subsequent to the due date at least three reminders, including at least one reminder by letter, with issue of such intimation/reminder duly recorded in the RE's system for audit trail, and implementation 'expeditiously... but not later than January 01, 2026'.",
+"why": [
+"The requirement is three intimations and three reminders, and the implementation date is January 01, 2026; June 30, 2026 is the low-risk KYC outer date.",
+"Correct - AT LEAST 3 ADVANCE INTIMATIONS (at least one BY LETTER) and AT LEAST 3 REMINDERS (at least one BY LETTER), implemented NOT LATER THAN JANUARY 01, 2026.",
+"Three advance intimations are required, not one.",
+"At least one of the three advance intimations must be BY LETTER, and the date is January 01, 2026."
+],
+"trick": "3 before and 3 after, at least one letter in each set, live by 1 January 2026.",
+"takeaway": "PARA 38(e) DUE NOTICES: AT LEAST 3 ADVANCE INTIMATIONS before the KYC due date (including AT LEAST ONE BY LETTER) and AT LEAST 3 REMINDERS after it (including AT LEAST ONE BY LETTER); letters to carry easy instructions, an ESCALATION MECHANISM and the CONSEQUENCES of failure; every intimation/reminder RECORDED IN THE SYSTEM for AUDIT TRAIL; implement NOT LATER THAN JANUARY 01, 2026.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q133",
+"ch": 11,
+"topic": "Payment of interest",
+"subtopic": "Savings Bank interest",
+"level": 3,
+"type": "direct",
+"q": "In which months is savings bank interest paid, and what happens to accounts frozen by Enforcement Authorities?",
+"options": [
+"June, September, December and March; the Bank shall continue to credit the interest to the account on a regular basis",
+"March and September only; interest credit is suspended until the freeze is lifted",
+"June, September, December and March; interest is held in a suspense account until the freeze is lifted",
+"At the end of each financial year; interest is not credited to frozen accounts"
+],
+"answer": 0,
+"explain": "The unit states interest is calculated on daily product basis, credited quarterly, and 'Interest is paid in the months of June September, December and March every year'. It adds: 'In case of accounts frozen by the Enforcement Authorities, Bank shall continue to credit the interest to the account on regular basis.'",
+"why": [
+"Correct - interest is paid in JUNE, SEPTEMBER, DECEMBER and MARCH, and frozen accounts CONTINUE to be credited with interest regularly.",
+"Interest is credited quarterly in four months, and frozen accounts do continue to earn credited interest.",
+"There is no suspense-account treatment; the interest is credited to the account itself.",
+"Interest is credited quarterly, not annually, and frozen accounts are credited."
+],
+"trick": "Quarter-end credits: JUNE-SEPT-DEC-MARCH. A freeze stops debits, not the interest credit.",
+"takeaway": "SB INTEREST: DAILY PRODUCT basis, credited at QUARTERLY intervals in JUNE, SEPTEMBER, DECEMBER and MARCH; paid only if it works out to Re 1/- or more; thereafter FIFTY PAISE AND MORE is rounded up to the next higher rupee and anything less is ignored. Accounts FROZEN BY ENFORCEMENT AUTHORITIES continue to be credited with interest on a regular basis.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q134",
+"ch": 11,
+"topic": "Transfer of account",
+"subtopic": "Procedure",
+"level": 4,
+"type": "application",
+"q": "A joint account with mode of operation 'former or survivor' is to be transferred to another branch. Which statement reflects the Bank's instructions?",
+"options": [
+"Only the former holder need sign, since he alone operates the account",
+"Fresh proof of address must be insisted upon at the transferee branch",
+"All the joint account holders must sign the request letter, and fresh proof of address is not insisted upon where full KYC has been done",
+"The request can be submitted only at the transferor branch"
+],
+"answer": 2,
+"explain": "The unit states that in the case of joint accounts with mode of operation as both/all/jointly, either or survivor, former or survivor, latter or survivor etc., all the joint account holders must sign the request letter for transfer of accounts. It also states customers may transfer accounts without insistence on fresh proof of address, KYC verification once done by one branch being valid for transfer provided full KYC verification has been done and is not due for periodic updation, and that the request may be submitted at either the transferor or the transferee branch.",
+"why": [
+"Even in 'former or survivor' accounts all joint holders must sign the transfer request.",
+"Fresh proof of address is expressly not insisted upon where full KYC verification has already been done and is not due for updation.",
+"Correct - ALL joint account holders must sign the request letter, and FRESH PROOF OF ADDRESS is NOT insisted upon where full KYC has been done.",
+"A customer can submit the request at the transferor OR the transferee branch."
+],
+"trick": "Transfer needs EVERY signature on a joint account, but NO fresh address proof.",
+"takeaway": "ACCOUNT TRANSFER: no insistence on FRESH PROOF OF ADDRESS - KYC done by one branch is valid, provided FULL KYC is done and not due for PERIODIC UPDATION. Request may be given at the TRANSFEROR or TRANSFEREE branch (if at transferee, a scanned copy goes to the transferor branch by official e-mail). ALL JOINT HOLDERS must sign for both/all/jointly, either or survivor, former or survivor and latter or survivor accounts. If the customer has only ONE account the CIF is also transferred; with MORE THAN ONE account and a partial transfer, the customer decides where the CIF is kept.",
+"src": "pp. 164-181",
+"retest": {
+"q": "KYC compliant accounts can be transferred 'Online' for which customers and how often?",
+"options": [
+"For all customers, any number of times",
+"Only for single holders with CIF, once in a quarter",
+"Only for joint holders, once in a year",
+"Only at non-home branches, twice in a quarter"
+],
+"answer": 1,
+"explain": "The unit states: 'KYC Compliant Accounts, can be transferred Online only for Single holders With CIF ONCE IN QUARTER.'"
+}
+},
+{
+"id": "c11-q135",
+"ch": 11,
+"topic": "Unclaimed deposits",
+"subtopic": "DEAF Scheme 2014",
+"level": 5,
+"type": "numerical",
+"q": "Under the Depositors Education and Awareness Fund Scheme 2014, banks were instructed to transfer the unclaimed deposits as on which date, and on which date was the transfer to be made?",
+"options": [
+"As on 31.03.2014, transferred on 30.06.2014",
+"As on 23.05.2014, transferred on 30.06.2014",
+"As on 23.05.2014, transferred on 31.03.2015",
+"As on 30.06.2014, transferred on 23.05.2015"
+],
+"answer": 1,
+"explain": "The unit states that RBI formulated the 'Depositors Education and Awareness Fund Scheme 2014' under Section 26 A of the Banking Regulation Act, 1949, and 'accordingly instructed banks to transfer the Unclaimed Deposits as on 23.05.2014, to this Fund on 30.06.2014'.",
+"why": [
+"The cut-off date in the unit is 23.05.2014, not 31.03.2014.",
+"Correct - unclaimed deposits AS ON 23.05.2014 were to be transferred to the Fund ON 30.06.2014.",
+"The transfer date is 30.06.2014, not 31.03.2015.",
+"The dates are reversed; the balances were as on 23.05.2014 and the transfer was on 30.06.2014."
+],
+"trick": "Snapshot 23 May 2014, cheque to the Fund 30 June 2014 - about five weeks later.",
+"takeaway": "DEPOSITORS EDUCATION AND AWARENESS FUND SCHEME 2014 under SECTION 26 A of the BANKING REGULATION ACT, 1949: unclaimed deposits AS ON 23.05.2014 transferred ON 30.06.2014; all accounts becoming unclaimed later are transferred at MONTHLY INTERVALS through CENTRAL ACCOUNTS OFFICE KOLKATA, with INTEREST at applicable rates applied to the balance BEFORE transfer. Unclaimed = inoperative and not claimed or operated for 10 YEARS OR MORE; only KYC COMPLIANT accounts are entertained for claims.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q136",
+"ch": 11,
+"topic": "Closure of accounts",
+"subtopic": "Closure by the Bank",
+"level": 3,
+"type": "numerical",
+"q": "If the Bank needs to close a depositor's account, how much notice must it give, and what further right does it have if the Savings Bank account is used for commercial, business, dubious or undesirable purposes?",
+"options": [
+"7 days' notice; the Bank may only levy penal charges",
+"15 days' notice; the Bank may convert the account into a Current Account",
+"60 days' notice; the Bank must obtain RBI approval before closure",
+"At least 30 days' notice indicating the reasons; the Bank can unilaterally freeze operations and/or close the account"
+],
+"answer": 3,
+"explain": "The unit states that under normal circumstances depositors' accounts will not be closed by the Bank, but if needed accounts can be closed by giving at least 30 days' notice indicating the reasons for such closure, with the account holder required to make alternate arrangements for cheques already issued. If a Savings Bank account is used for commercial/business/dubious or undesirable purpose, the bank has the right to unilaterally freeze operations in such accounts and/or close the account.",
+"why": [
+"The notice period is at least 30 days and the Bank has freeze/closure rights for misuse.",
+"The notice period is at least 30 days; no conversion to Current Account is prescribed.",
+"The notice period is at least 30 days and no RBI approval is mentioned.",
+"Correct - AT LEAST 30 DAYS' notice with reasons, and for commercial/business/dubious/undesirable use the Bank may UNILATERALLY FREEZE and/or CLOSE the account."
+],
+"trick": "30 days' notice with reasons to close - but misuse of an SB account earns an instant unilateral freeze.",
+"takeaway": "BANK-INITIATED CLOSURE: normally accounts are not closed, but if needed, AT LEAST 30 DAYS' NOTICE indicating the REASONS; the holder must make alternate arrangements for cheques already issued and stop issuing fresh cheques. If an SB account is used for COMMERCIAL / BUSINESS / DUBIOUS / UNDESIRABLE purposes, the Bank may UNILATERALLY FREEZE operations and/or CLOSE the account. Current Accounts with non-lender banks must be CLOSED WITHIN 30 DAYS or converted to a COLLECTION ACCOUNT.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q137",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Beneficial owner thresholds",
+"level": 5,
+"type": "match",
+"q": "Match the correct beneficial-owner identification thresholds given in the unit.",
+"options": [
+"Company more than 10 per cent; Trust 10% or more; Partnership firm more than 10 per cent; Unincorporated association more than 15 per cent",
+"Company 25 per cent; Trust 15% or more; Partnership firm 15 per cent; Unincorporated association 25 per cent",
+"Company more than 15 per cent; Trust 10% or more; Partnership firm more than 15 per cent; Unincorporated association more than 10 per cent",
+"Company 10 per cent; Trust 25% or more; Partnership firm more than 25 per cent; Unincorporated association more than 10 per cent"
+],
+"answer": 0,
+"explain": "The unit gives the thresholds for identification of Beneficial Owner as: COMPANY - more than 10 percent; TRUST - 10% or more; Partnership firm - more than 10 percent; Unincorporated association or body of individuals - more than 15 per cent.",
+"why": [
+"Correct - Company MORE THAN 10%, Trust 10% OR MORE, Partnership firm MORE THAN 10%, Unincorporated association/body of individuals MORE THAN 15%.",
+"These percentages do not match the unit's figures.",
+"The company and partnership thresholds are more than 10 per cent, and the unincorporated association threshold is more than 15 per cent.",
+"These percentages do not match the unit's figures."
+],
+"trick": "Ten per cent for company, trust and partnership; only the unincorporated body gets fifteen.",
+"takeaway": "BENEFICIAL OWNER = the NATURAL PERSON who ultimately owns or controls a client, or on whose behalf a transaction is conducted, including one exercising ULTIMATE EFFECTIVE CONTROL over a juridical person. Thresholds: COMPANY more than 10%; TRUST 10% OR MORE; PARTNERSHIP FIRM more than 10%; UNINCORPORATED ASSOCIATION or BODY OF INDIVIDUALS more than 15%.",
+"src": "pp. 164-181",
+"retest": {
+"q": "No current account may be opened without the authority of whom?",
+"options": [
+"The Circle Head or the Chief General Manager",
+"The Authorised Official / Branch Manager / Divisional Manager or any official designated for this purpose",
+"Two Joint Custodians of the branch",
+"The Single Window Operator after UV lamp verification"
+],
+"answer": 1,
+"explain": "The unit states that no current account may be opened without the authority of the Authorised Official/ Branch Manager/ Divisional Manager/ or any official designated for this purpose."
+}
+},
+{
+"id": "c11-q138",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Turn Around Time",
+"level": 4,
+"type": "numerical",
+"q": "What is the Turn Around Time (TAT) for opening of Current Accounts including lifting of Debit Freeze?",
+"options": [
+"T + 2 days maximum, expected T + 1 day",
+"T + 3 days maximum, expected T + 1 day",
+"T + 5 days maximum, expected T + 2 days",
+"T + 7 days maximum, expected T + 5 days"
+],
+"answer": 2,
+"explain": "The unit states: 'TAT for opening of CAs including lifting of Debit Freeze is T + 5 days maximum. expected T + 2 days.'",
+"why": [
+"T + 2 is the expected TAT, not the maximum.",
+"The maximum is T + 5 days, not T + 3.",
+"Correct - T + 5 DAYS MAXIMUM, with T + 2 DAYS expected.",
+"The maximum TAT in the unit is T + 5 days."
+],
+"trick": "Aim for 2, never worse than 5 - T+2 expected, T+5 maximum.",
+"takeaway": "CURRENT ACCOUNT OPENING TAT including LIFTING OF DEBIT FREEZE: T + 5 DAYS MAXIMUM, EXPECTED T + 2 DAYS. Current Account CLOSURES are monitored at CONTROLLER'S level and any closure application must first be approved by the CM (SALES AND BD) at RBO.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q139",
+"ch": 11,
+"topic": "CKYCR",
+"subtopic": "Central KYC Records Registry",
+"level": 4,
+"type": "direct",
+"q": "Which entity has been notified to perform the functions of the Central KYC Records Registry (CKYCR), and following the amendment of which rules was the CKYCR set up?",
+"options": [
+"NSDL, following the amendment of the Banking Regulation Act in July 2015",
+"CERSAI, following the amendment of the Prevention of Money Laundering Rules (PMLA) in July, 2015",
+"CCIL, following the amendment of the PMLA Rules in June 2016",
+"NITI Aayog, following the amendment of the FCRA Rules in January 2015"
+],
+"answer": 1,
+"explain": "The unit states that the Central Registry of Securitisation, Asset Reconstruction and Security Interest of India (CERSAI) has been notified to act as the entity to perform the functions of the CKYCR, and that the Government of India set up the CKYCR following the amendment of the Prevention of Money Laundering Rules (PMLA) in July, 2015, for storage of data and allotment of a uniform KYC number (CKYC Identifier) to customers of Regulated Entities.",
+"why": [
+"The unit names CERSAI and the PMLA Rules amendment of July 2015.",
+"Correct - CERSAI performs the CKYCR functions, set up after the PMLA Rules amendment of JULY 2015.",
+"CCIL is the Local Operating Unit for LEI, not the CKYCR.",
+"NITI Aayog maintains the NGO-DARPAN portal, not the CKYCR."
+],
+"trick": "CERSAI keeps the KYC records; CCIL hands out LEIs; NITI Aayog runs NGO-DARPAN.",
+"takeaway": "CKYCR is run by CERSAI (Central Registry of Securitisation, Asset Reconstruction and Security Interest of India), set up by the Government of India after the PMLA RULES AMENDMENT of JULY 2015, storing data and allotting a uniform KYC number (CKYC IDENTIFIER). Where the CKYCR number is given by the customer or available with the Bank, the CIF and account are opened WITHOUT insisting on original KYC documents/OVDs; but if the OVD/address/KYC information has CHANGED from the CKYCR record, the usual CIF and account opening procedure applies.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q140",
+"ch": 11,
+"topic": "Cheque books",
+"subtopic": "Undelivered cheque books",
+"level": 4,
+"type": "numerical",
+"q": "If a cheque book is not delivered to the customer within what period from the date of issuance, and in whose presence must it then be destroyed?",
+"options": [
+"1 month, in the presence of the Branch Manager",
+"3 months, in the presence of two independent witnesses",
+"6 months, in the presence of the Service Manager",
+"2 months, in the presence of Joint Custodians, duly recorded in the Register"
+],
+"answer": 3,
+"explain": "The unit states that cheque books returned undelivered are received back at the Home Branch, blocked and marked 'STOPPED' in CBS, entered in the undelivered Cheque Book register immediately and kept in Joint Custody; and 'If Cheque Book is not delivered to customer within 2 months from the date of issuance, the Branch will arrange to destroy the undelivered Cheque Book in the presence of Joint Custodians duly recorded in the Register maintained for the purpose.'",
+"why": [
+"The period is 2 months and destruction is before Joint Custodians, not the Branch Manager.",
+"The period is 2 months and the witnesses are the Joint Custodians.",
+"The period is 2 months, not 6.",
+"Correct - 2 MONTHS from date of issuance, destroyed in the presence of JOINT CUSTODIANS and duly recorded in the Register."
+],
+"trick": "Undelivered cheque book: STOPPED in CBS, Joint Custody, destroyed at 2 months before the Joint Custodians.",
+"takeaway": "UNDELIVERED CHEQUE BOOKS come back to the HOME BRANCH, are BLOCKED and marked 'STOPPED' in CBS, entered IMMEDIATELY in the undelivered Cheque Book REGISTER and held in JOINT CUSTODY; if not delivered within 2 MONTHS of issuance they are DESTROYED in the presence of the JOINT CUSTODIANS, duly recorded in the Register.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q141",
+"ch": 11,
+"topic": "Payment of cheques",
+"subtopic": "Preliminary scrutiny",
+"level": 4,
+"type": "numerical",
+"q": "Above what amount must a cheque be subjected to the fugitive ink / water droplet test AND the ultraviolet lamp test, with a 'UV Lamp verified' stamp affixed on the back?",
+"options": [
+"Above Rs. 2,00,000",
+"Above Rs. 50,000",
+"Above Rs. 5,00,000",
+"Above Rs. 10,00,000"
+],
+"answer": 0,
+"explain": "The checkpoints for preliminary scrutiny state that all cheques above Rs. 2,00,000/- be subjected to the fugitive ink / water droplet test, and all cheques above Rs. 2,00,000/- be subjected to the ultraviolet lamp test, with a stamp 'UV Lamp verified' affixed on the back of the cheque.",
+"why": [
+"Correct - ABOVE Rs. 2,00,000/- for both the fugitive ink / water droplet test and the UV lamp test, with the 'UV Lamp verified' stamp on the back.",
+"Rs. 50,000 is not a scrutiny threshold in the unit.",
+"Rs. 5.00 lakh is the threshold for contacting the customer by phone and for non-home both-leg payments, not for the ink/UV tests.",
+"Rs. 50 lakh and above requires physical authorisation by two officials; Rs. 10 lakh is not a threshold here."
+],
+"trick": "2 lakh = test the paper (ink + UV). 5 lakh = test the person (phone call). 50 lakh = two officials sign.",
+"takeaway": "CHEQUE SCRUTINY by the SINGLE WINDOW OPERATOR (SWO): logo and name under UV lamp, within validity, words = figures, leaf from the customer's own series, drawer's signature tallying, instrument duly discharged. ABOVE Rs. 2,00,000 -> FUGITIVE INK / WATER DROPLET TEST and ULTRAVIOLET LAMP TEST with 'UV Lamp verified' stamped on the back. Rs. 5.00 LAKH AND ABOVE -> contact the customer on the registered phone/mobile (Circles may fix a lower limit based on fraud history). Rs. 50 LAKH AND ABOVE -> physically authorised by TWO OFFICIALS.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q142",
+"ch": 11,
+"topic": "Payment of cheques",
+"subtopic": "High value and non-home payments",
+"level": 5,
+"type": "numerical",
+"q": "For what amount of cheque must the customer be contacted over the registered phone/mobile before payment, and up to what amount may Non-Home Branch payments with both legs Non-Home be allowed after usual scrutiny?",
+"options": [
+"Rs. 2.00 lakh and above for tele-calling; up to Rs. 2.00 lakh for both-leg Non-Home payments",
+"Rs. 10.00 lakh and above for tele-calling; up to Rs. 5.00 lakh for both-leg Non-Home payments",
+"Rs. 5.00 lakh and above for tele-calling; up to Rs. 5.00 lakh for both-leg Non-Home payments",
+"Rs. 50.00 lakh and above for tele-calling; up to Rs. 10.00 lakh for both-leg Non-Home payments"
+],
+"answer": 2,
+"explain": "The unit states the customer is to be contacted over the phone/mobile number registered with the Bank before making payment of a cheque for an amount of Rs. 5.00 lakh and above (Circles may fix a lower limit based on fraud history), and that payment of cheques at Non-Home Branches where both legs are Non-Home is allowed after usual scrutiny for amounts up to Rs. 5.00 lakh.",
+"why": [
+"Rs. 2.00 lakh is the fugitive ink / UV lamp test threshold, not the tele-calling or non-home limit.",
+"The tele-calling threshold is Rs. 5.00 lakh and above, not Rs. 10.00 lakh.",
+"Correct - Rs. 5.00 LAKH AND ABOVE for tele-calling, and UP TO Rs. 5.00 LAKH for payments at Non-Home Branches where both legs are Non-Home.",
+"Rs. 50 lakh and above is the two-official physical authorisation threshold, not the tele-calling trigger."
+],
+"trick": "Five and five: phone the customer at Rs. 5 lakh and above; both-leg non-home pays up to Rs. 5 lakh.",
+"takeaway": "Rs. 5.00 LAKH AND ABOVE: customer contacted on the phone/mobile REGISTERED with the Bank before payment (Circles may fix a LOWER limit based on FRAUD HISTORY). NON-HOME BRANCH payments where BOTH LEGS ARE NON-HOME: allowed after usual scrutiny UP TO Rs. 5.00 LAKH. Rs. 50 LAKH AND ABOVE: physically authorised by TWO OFFICIALS.",
+"src": "pp. 164-181",
+"retest": {
+"q": "Passing for payment of high value cheques of what amount and above must be physically authorised by two officials?",
+"options": [
+"Rs. 5 lakh and above",
+"Rs. 10 lakh and above",
+"Rs. 25 lakh and above",
+"Rs. 50 lakh and above"
+],
+"answer": 3,
+"explain": "The unit states that passing for payment of high value cheques of Rs. 50 lakh and above will be physically authorised by two officials."
+}
+},
+{
+"id": "c11-q143",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Banking system exposure - below Rs. 5 crore",
+"level": 5,
+"type": "eligibility",
+"q": "For borrowers where the exposure of the banking system is LESS THAN Rs. 5 crore, what is the position on opening current accounts or providing CC/OD facility?",
+"options": [
+"No current account may be opened by a non-lending bank",
+"There is no restriction, subject to an undertaking that the borrower will inform the bank(s) when credit facilities from the banking system reach Rs. 5 crore or more",
+"Only a collection account may be opened",
+"A current account may be opened only with the bank holding at least 10 per cent of the exposure"
+],
+"answer": 1,
+"explain": "The unit states: 'For borrowers, where the exposure of the banking system is less than Rs. 5 crore, there is no restriction on opening of current accounts or on provision of CC/OD facility by banks, subject to obtaining an undertaking from such borrowers that they shall inform the bank(s), as and when the credit facilities availed by them from the banking system reaches Rs. 5 crore or more.'",
+"why": [
+"Below Rs. 5 crore there is no such bar; the restriction regime starts at Rs. 5 crore and above.",
+"Correct - NO RESTRICTION below Rs. 5 crore, subject to an UNDERTAKING to inform the bank(s) when banking-system credit facilities reach Rs. 5 CRORE OR MORE.",
+"The collection-account-only restriction applies to non-lending banks where exposure is Rs. 5 crore or more but less than Rs. 50 crore.",
+"The 10 per cent exposure condition applies where banking system exposure is Rs. 5 crore or more."
+],
+"trick": "Under Rs. 5 crore: open freely, but get the promise to shout when it touches Rs. 5 crore.",
+"takeaway": "CURRENT ACCOUNT RULES BY BANKING SYSTEM EXPOSURE: LESS THAN Rs. 5 CRORE -> NO RESTRICTION on CA or CC/OD, subject to an UNDERTAKING to inform the bank(s) on reaching Rs. 5 CRORE OR MORE. Rs. 5 CRORE OR MORE -> CA only with a bank having AT LEAST 10 PER CENT of the banking system exposure to that borrower. Rs. 5 CRORE to LESS THAN Rs. 50 CRORE -> no restriction for LENDING banks; NON-LENDING banks may open only a COLLECTION ACCOUNT. Rs. 50 CRORE OR MORE -> NON-LENDING banks shall NOT open any Current Account.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q144",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Banking system exposure - Rs. 5 crore or more",
+"level": 5,
+"type": "numerical",
+"q": "Where the exposure of the banking system to a borrower is Rs. 5 crore or more, with which bank can the borrower maintain a current account?",
+"options": [
+"Any bank, provided an undertaking is obtained",
+"Only the bank with the largest single exposure, irrespective of percentage",
+"Only a bank that is not part of the lending arrangement",
+"Any one of the banks with which it has a CC/OD facility, provided that bank has at least 10 per cent of the banking system exposure to that borrower"
+],
+"answer": 3,
+"explain": "The unit states: 'In respect of borrowers where exposure of the banking system is Rs. 5 crore or more, such borrower can maintain current accounts with any one of the banks with which it has CC/OD facility, provided that the bank has at least 10 per cent of the exposure of the banking system to that borrower.'",
+"why": [
+"The undertaking route applies where exposure is less than Rs. 5 crore.",
+"The test is a 10 per cent share of banking system exposure, not the largest single exposure.",
+"The current account must be with a bank that HAS a CC/OD facility with the borrower, i.e. a lending bank.",
+"Correct - with ANY ONE of the banks having a CC/OD facility, provided that bank holds AT LEAST 10 PER CENT of the banking system exposure to the borrower."
+],
+"trick": "At Rs. 5 crore and above, the current account follows the money: CC/OD bank with at least a 10% share.",
+"takeaway": "Exposure of the banking system Rs. 5 CRORE OR MORE: the borrower may keep a CURRENT ACCOUNT with ANY ONE of the banks with which it has a CC/OD facility, provided that bank has AT LEAST 10 PER CENT of the banking system exposure to that borrower. Where SBI is the SOLE BANKER, closure of Current Accounts with other banks (without any lending exposure) may be insisted upon.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q145",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Non-lending banks",
+"level": 5,
+"type": "exception",
+"q": "Non-lending banks shall NOT open any Current Account for borrowers who have a lending arrangement with other banks having exposure of what amount, and what may non-lending banks open where the exposure is Rs. 5 crore or more but less than Rs. 50 crore?",
+"options": [
+"Rs. 50 crore or more; non-lending banks may open only a collection account where exposure is Rs. 5 crore to less than Rs. 50 crore",
+"Rs. 25 crore or more; non-lending banks may open a current account with a debit freeze",
+"Rs. 100 crore or more; non-lending banks may open an escrow account only",
+"Rs. 10 crore or more; non-lending banks may open a CC/OD account only"
+],
+"answer": 0,
+"explain": "The unit states: 'Non-lending banks shall not open any Current Account for such borrowers who has lending arrangement with other bank having exposure of Rs.50 crore or more', and 'In case of borrowers where exposure of the banking system is Rs.5 crore or more but less than Rs.50 crore, there is no restriction on opening of Current Accounts by the lending banks. However, non-lending banks may open only collection account'.",
+"why": [
+"Correct - NO Current Account by non-lending banks where the lending arrangement exposure is Rs. 50 CRORE OR MORE; between Rs. 5 crore and less than Rs. 50 crore, non-lending banks may open ONLY a COLLECTION ACCOUNT.",
+"The threshold in the unit is Rs. 50 crore or more.",
+"The threshold in the unit is Rs. 50 crore or more, and the permitted account is a collection account.",
+"The threshold in the unit is Rs. 50 crore or more, and non-lending banks may open only a collection account."
+],
+"trick": "Rs. 50 crore is the wall for non-lenders: no CA at all. Between Rs. 5 cr and Rs. 50 cr they may only collect.",
+"takeaway": "NON-LENDING BANKS: shall NOT open any CURRENT ACCOUNT where the borrower has a lending arrangement with another bank with exposure of Rs. 50 CRORE OR MORE. Where banking system exposure is Rs. 5 CRORE OR MORE BUT LESS THAN Rs. 50 CRORE, LENDING banks face no restriction while NON-LENDING banks may open only a COLLECTION ACCOUNT. Current Accounts with NON-LENDER banks must be CLOSED WITHIN 30 DAYS or converted to a 'COLLECTION ACCOUNT'.",
+"src": "pp. 164-181",
+"retest": {
+"q": "Current Accounts with non-lender banks are to be closed within what period, or else converted to what?",
+"options": [
+"Within 15 days, or converted to a Savings Bank account",
+"Within 30 days, or converted to a 'Collection Account'",
+"Within 60 days, or converted to a CC/OD account",
+"Within 90 days, or converted to an escrow account"
+],
+"answer": 1,
+"explain": "The unit states: 'Current Accounts with non-lender Banks to be closed within a period of 30 days or converted to Collection Account.'"
+}
+},
+{
+"id": "c11-q146",
+"ch": 11,
+"topic": "Special accounts",
+"subtopic": "FCRA account",
+"level": 3,
+"type": "direct",
+"q": "As specified by the Central Government, the FCRA account shall be opened in which branch of State Bank of India?",
+"options": [
+"Mumbai Main Branch",
+"Kolkata Main Branch",
+"New Delhi Main Branch (NDMB)",
+"Chennai Main Branch"
+],
+"answer": 2,
+"explain": "The unit states: 'The FCRA account shall be opened in State Bank of India, New Delhi Main Branch (NDMB), as specified by Central Government.'",
+"why": [
+"The Central Government has specified New Delhi Main Branch, not Mumbai.",
+"Central Accounts Office KOLKATA handles unclaimed deposit transfers to the DEAF Fund, but the FCRA account is at New Delhi Main Branch.",
+"Correct - FCRA accounts are opened at SBI, NEW DELHI MAIN BRANCH (NDMB), as specified by the Central Government.",
+"The specified branch is New Delhi Main Branch."
+],
+"trick": "Foreign contribution money sits in the capital - SBI New Delhi Main Branch (NDMB).",
+"takeaway": "FCRA ACCOUNT: opened at STATE BANK OF INDIA, NEW DELHI MAIN BRANCH (NDMB), as specified by the CENTRAL GOVERNMENT. The NGO-DARPAN portal (https://ngodarpan.gov.in) is maintained by NITI AAYOG w.e.f. 1st JANUARY 2015, where Voluntary Organizations / NGOs sign up.",
+"src": "pp. 164-181",
+"retest": {
+"q": "The NGO-DARPAN website is maintained by which body and with effect from what date?",
+"options": [
+"Ministry of Home Affairs, w.e.f. 1st April 2016",
+"Reserve Bank of India, w.e.f. 1st January 2015",
+"NITI Aayog, w.e.f. 1st January 2015",
+"CERSAI, w.e.f. July 2015"
+],
+"answer": 2,
+"explain": "The unit states the NGO-DARPAN website (https://ngodarpan.gov.in) is maintained by NITI Aayog w.e.f. 1st January 2015, and NITI Aayog invites all Voluntary Organizations / NGOs to sign up on the portal."
+}
+},
+{
+"id": "c11-q147",
+"ch": 11,
+"topic": "Current accounts",
+"subtopic": "Minor's current account",
+"level": 4,
+"type": "eligibility",
+"q": "Under what condition may a current account be opened in the name of, or on behalf of, a minor without reference to the controlling authority, and in what form is it styled?",
+"options": [
+"If the natural guardian signs an indemnity; styled as 'C.D. for A.B., a minor'",
+"If a guardian of the PROPERTY (not merely of the person) of the minor has been appointed under the Guardians and Wards Act; styled as 'A.B., a minor, by his guardian, C.D.'",
+"If the minor is above 10 years and holds a Pehli Udaan account; styled as 'A.B. (minor)'",
+"If the Branch Manager records the reasons in writing; styled as 'A.B., minor, self-operated'"
+],
+"answer": 1,
+"explain": "The unit states that no current account should be opened in the name of, or on behalf of, a minor without reference to the controlling authority 'unless a guardian of the property (not merely of the person) of the minor has been appointed under the Guardians and Wards Act. In such cases the account should be opened in the form A.B., a minor, by his guardian, C.D.' The guardian must not be allowed to draw on the account after the minor comes of age or after the minor's death.",
+"why": [
+"No indemnity route is provided, and the prescribed style begins with the minor's name.",
+"Correct - a GUARDIAN OF THE PROPERTY (not merely of the person) appointed under the GUARDIANS AND WARDS ACT, with the account styled 'A.B., A MINOR, BY HIS GUARDIAN, C.D.'",
+"Pehli Udaan is a savings product for minors above 10, not a current account dispensation.",
+"The Branch Manager cannot substitute for a property guardian appointed under the Guardians and Wards Act."
+],
+"trick": "For a minor's CURRENT account the guardian must guard the PROPERTY, not just the person - and the account reads 'A.B., a minor, by his guardian, C.D.'",
+"takeaway": "MINOR'S CURRENT ACCOUNT: not to be opened without reference to the CONTROLLING AUTHORITY unless a GUARDIAN OF THE PROPERTY (not merely of the person) is appointed under the GUARDIANS AND WARDS ACT; style: 'A.B., a minor, by his guardian, C.D.'. The guardian must NOT be allowed to draw on the account AFTER the minor COMES OF AGE or AFTER HIS DEATH.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q148",
+"ch": 11,
+"topic": "Legal Entity Identifier",
+"subtopic": "LEI",
+"level": 4,
+"type": "direct",
+"q": "Which statement about the Legal Entity Identifier (LEI) is correct as per the unit?",
+"options": [
+"RBI itself assigns LEIs to legal entities in India",
+"The LEI is a 16 character numeric code assigned to both individuals and entities",
+"Individuals are assigned LEIs once they become parties to a financial transaction",
+"RBI has authorised CCIL as a Local Operating Unit to assign LEIs; it is a 20 character alphanumeric code and individuals are not assigned any LEIs"
+],
+"answer": 3,
+"explain": "The unit states that the LEI is a global reference number uniquely identifying every legal entity or structure that is a party to a financial transaction in any jurisdiction; in India RBI has authorised Clearing Corporation of India Ltd (CCIL) as a Local Operating Unit (LOU) to assign LEI to legal entities; all legal entities are eligible to apply for the LEI with CCIL; individuals are not assigned any LEIs; and the LEI is a 20 character alphanumeric code which CBS captures in all Non-Personal Customer types.",
+"why": [
+"RBI has authorised CCIL as the Local Operating Unit; RBI does not itself assign LEIs.",
+"The LEI is a 20 character ALPHANUMERIC code and individuals are NOT assigned LEIs.",
+"Individuals are expressly NOT assigned any LEIs.",
+"Correct - CCIL is the RBI-authorised LOCAL OPERATING UNIT, the LEI is a 20 CHARACTER ALPHANUMERIC code, and INDIVIDUALS are NOT assigned LEIs."
+],
+"trick": "LEI = 20 characters, alphanumeric, only for Legal Entities - never for individuals. CCIL is the Indian LOU.",
+"takeaway": "LEI is a GLOBAL reference number identifying every LEGAL ENTITY or structure party to a financial transaction in ANY jurisdiction. In India, RBI has authorised CLEARING CORPORATION OF INDIA LTD (CCIL) as the LOCAL OPERATING UNIT (LOU) to assign LEIs. ALL legal entities may apply; INDIVIDUALS are NOT assigned LEIs. The LEI is a 20 CHARACTER ALPHANUMERIC code, captured by CBS in ALL NON-PERSONAL CUSTOMER TYPES.",
+"src": "pp. 164-181"
+},
+{
+"id": "c11-q149",
+"ch": 11,
+"topic": "Inoperative accounts",
+"subtopic": "Customer induced transaction",
+"level": 4,
+"type": "tricky",
+"q": "A customer has given a mandate for crediting Fixed Deposit interest or share dividend to his savings account, and there is no other activity for over two years. How is the account treated?",
+"options": [
+"It should NOT be treated as inoperative, because such a credit is a customer induced transaction",
+"It becomes inoperative, since interest and dividend credits are system generated",
+"It becomes inoperative after three years instead of two",
+"It is classified as an unclaimed deposit straightaway"
+],
+"answer": 0,
+"explain": "The unit states: 'In case the customer has given a mandate for crediting the interest on Fixed Deposit or dividend on shares to the bank account, it should be treated as a customer induced transaction. As such, the account should not be treated as Inoperative if the interest / dividend is credited to the account.'",
+"why": [
+"Correct - a mandated credit of FD interest or share dividend IS a CUSTOMER INDUCED TRANSACTION, so the account is NOT treated as inoperative.",
+"The unit expressly classifies such mandated credits as customer induced, not as system generated.",
+"There is no three-year variant; the inoperative test is over two years of no customer induced transactions.",
+"Unclaimed deposit status needs 10 years or more of no claim or operation."
+],
+"trick": "The customer gave the mandate, so the credit is the customer's own act - it keeps the account alive.",
+"takeaway": "A mandated credit of FD INTEREST or SHARE DIVIDEND counts as a CUSTOMER INDUCED TRANSACTION, so the account is NOT treated as INOPERATIVE. Inoperative accounts are NOT 'well conducted accounts' under the Cheque Collection Policy and are NOT entitled to IMMEDIATE CREDIT of (a) instruments drawn on the Bank's own CBS branches, (b) outstation cheques of other banks for collection, and (c) cheques drawn in foreign currency. No PENAL CHARGES are levied for non-maintenance of minimum balance in inoperative accounts.",
+"src": "pp. 164-181",
+"retest": {
+"q": "Under the Bank's Cheque Collection Policy, inoperative accounts are NOT entitled to which facility?",
+"options": [
+"Payment of quarterly savings bank interest",
+"Issue of a free passbook",
+"Immediate credit of outstation cheques of other banks tendered for collection",
+"Transfer of the account to another branch"
+],
+"answer": 2,
+"explain": "Inoperative accounts do not fall in the category of well conducted accounts and so are not entitled to immediate credit of instruments drawn on the Bank's CBS branches, immediate credit of outstation cheques of other banks tendered for collection, or immediate credit of cheques drawn in foreign currency."
+}
+},
+{
+"id": "c11-q150",
+"ch": 11,
+"topic": "Inoperative accounts",
+"subtopic": "Re-activation",
+"level": 5,
+"type": "case",
+"q": "With effect from which date was the system level development rolled out to re-activate inoperative accounts with KYC updation only, and what is no longer required?",
+"options": [
+"01.02.2025; the account holder's personal visit to the branch is no longer required",
+"01.01.2026; the undelivered letters register is no longer required",
+"01.03.2025; a mandatory debit transaction is no longer required, and recording the first debit in the Cheques Referred and Returned Register is also no longer required",
+"12.06.2025; uploading KYC documents on the RIA portal is no longer required"
+],
+"answer": 2,
+"explain": "The unit states: 'System level development has been rolled out w.e.f. 01.03.2025 to re-activate inoperative accounts with KYC updation only... With the roll out of above functionality, mandatory debit transaction is no longer required for re-activation of inoperative accounts. Accordingly, recording of first debit transaction in Cheques Referred and Returned Register at branches, while activating the account, is also not required to be maintained by the branches.' Branches are now required to upload only the KYC documents obtained from customers on the RIA portal (Re-activated Inoperative Account portal) for concurrent audit.",
+"why": [
+"01.02.2025 is the last-updated date for the MAB-linked free withdrawals, not this roll-out date.",
+"01.01.2026 is the implementation date for the KYC due-notices requirement under para 38(e).",
+"Correct - w.e.f. 01.03.2025 inoperative accounts re-activate on KYC updation alone; the MANDATORY DEBIT TRANSACTION and the recording of the first debit in the CHEQUES REFERRED AND RETURNED REGISTER are no longer required.",
+"12.06.2025 is the date of the RBI KYC (Amendment) Directions, and uploading KYC documents on the RIA portal IS still required."
+],
+"trick": "From 1 March 2025: KYC in, debit transaction out. Only the RIA portal upload remains.",
+"takeaway": "RE-ACTIVATION OF INOPERATIVE ACCOUNTS w.e.f. 01.03.2025: status changes to operative during EOD for all inoperative accounts under the CIF whose KYC is updated that day; MANDATORY DEBIT TRANSACTION is NO LONGER REQUIRED and the first debit need NOT be recorded in the CHEQUES REFERRED AND RETURNED REGISTER. Branches upload only the KYC documents on the RIA PORTAL (Re-activated Inoperative Account portal) for CONCURRENT AUDIT. Activation is allowed at NON-HOME branches after KYC updation and DUE DILIGENCE (genuineness of transaction, verification of signature and identity); a PERSONAL VISIT of the account holder must NOT be insisted upon.",
+"src": "pp. 164-181"
+}
 ]

@@ -1,18 +1,1850 @@
 [
-{"id":"c27-q001","ch":27,"topic":"General instructions","subtopic":"Loan term and age","level":3,"type":"numerical","q":"The general Home Loan term is up to 30 years, subject to liquidation before the borrower reaches which age?","options":["60 years","70 YEARS — 75 for Privilege, Shaurya HL, Apon Ghar and Shaurya Flexi HL, and 65 under Realty loan","65 years for all","75 years for all"],"answer":1,"explain":"The loan term is UP TO 30 YEARS, subject to liquidation of the Home Loan BEFORE THE BORROWER REACHES 70 YEARS. The exceptions are 75 YEARS for PRIVILEGE and SHAURYA Home Loan, APON GHAR and SHAURYA FLEXI HL, and 65 YEARS under the REALTY loan. The AGE OF THE YOUNGEST EARNING CO-BORROWER may be considered for arriving at the maximum loan tenor.","why":["60 is not the general ceiling.","Correct — 70 generally, 75 for the named schemes, 65 for Realty.","65 applies only to the Realty loan.","75 applies only to the named schemes."],"trick":"Seventy is the rule; the uniformed and north-east schemes get seventy-five; Realty, which buys only land, stops at sixty-five.","takeaway":"HOME LOAN TERM: UP TO 30 YEARS, subject to liquidation BEFORE AGE 70 (75 for PRIVILEGE and SHAURYA HL, APON GHAR, SHAURYA FLEXI HL; 65 under REALTY). Eligibility: INDIVIDUAL(S) OVER 18 YEARS with a STEADY SOURCE OF INCOME, INCLUDING PERSONS ENGAGED IN AGRICULTURE & ALLIED ACTIVITIES. AGE OF THE YOUNGEST EARNING CO-BORROWER may be used for the maximum tenor. PURPOSE: purchase a PLOT for construction (under Realty) · purchase/construct a NEW house/flat · purchase an EXISTING (old) house/flat or EXTEND one · REPAIR or RENOVATE · TAKEOVER from other Banks/HFCs/FIs.","src":"pp. 457-473"},
-{"id":"c27-q002","ch":27,"topic":"General instructions","subtopic":"LTV slabs","level":4,"type":"numerical","q":"For a Home Loan above Rs. 75 lacs, the maximum against realizable value is:","options":["90%","80%","75%","70%"],"answer":2,"explain":"The LTV slabs run: UP TO RS. 30 LACS — up to 90% of agreement-to-sale value and up to 90% of realizable value; ABOVE RS. 30 LACS AND UP TO RS. 75 LACS — up to 80%; ABOVE RS. 75 LACS — up to 75%.","why":["90% applies up to Rs. 30 lacs.","80% applies above Rs. 30 lacs and up to Rs. 75 lacs.","Correct — 75% above Rs. 75 lacs.","70% is an EMI/NMI figure, not an LTV figure."],"trick":"Ninety, eighty, seventy-five — the LTV falls as the loan grows.","takeaway":"LTV: up to Rs. 30 LACS ≤90% · above Rs. 30 LACS and up to Rs. 75 LACS ≤80% · above Rs. 75 LACS ≤75%. MAXIMUM LOAN AMOUNT is the LOWEST OF FOUR: (i) EMI/NMI ratio, (ii) LTV ratio, (iii) APPLICATION AMOUNT, and (iv) ≤90% OF SALE AGREEMENT VALUE. For LTV, UPWARD REVISION in Realizable Value can be considered ONLY AFTER 1 YEAR from the date of sanction or the sale deed execution date, WHICHEVER IS LATER.","src":"pp. 457-473","retest":{"q":"The maximum Home Loan amount is the LOWEST of how many factors?","options":["Two","Three","FOUR — EMI/NMI ratio, LTV ratio, application amount, and ≤90% of sale agreement value","Five"],"answer":2,"explain":"The maximum loan amount is the LOWEST OF FOUR: (i) EMI/NMI ratio, (ii) LTV ratio, (iii) application amount, and (iv) ≤90% of sale agreement value."}},
-{"id":"c27-q003","ch":27,"topic":"General instructions","subtopic":"EMI/NMI ratio","level":5,"type":"numerical","q":"For a salaried borrower with net annual income above Rs. 10 lacs and a CIBIL score of 750 and above, the EMI/NMI ratio permitted is:","options":["70%","75%","65%","60%"],"answer":1,"explain":"Above Rs. 10 lacs net annual income the EMI/NMI ratio is 70%, rising to 75% FOR THE SALARIED SEGMENT WITH A CIBIL SCORE OF 750 AND ABOVE. The full ladder: ≤Rs. 1.20 L — 20% · >Rs. 1.20 L to ≤Rs. 3.00 L — 30% · >Rs. 3 lacs to ≤Rs. 5 lacs — 55% · >Rs. 5 lacs to ≤Rs. 8 lacs — 60% · >Rs. 8 lacs to ≤Rs. 10 lacs — 65% · >Rs. 10 lacs — 70%, or 75% for salaried with CIBIL ≥750.","why":["70% is the general figure above Rs. 10 lacs; the salaried CIBIL-750 case gets more.","Correct — 75% for salaried with CIBIL 750 and above.","65% applies to the Rs. 8–10 lacs band.","60% applies to the Rs. 5–8 lacs band."],"trick":"20-30-55-60-65-70, and 75 only for salaried borrowers with CIBIL 750+.","takeaway":"EMI/NMI RATIO by NET ANNUAL INCOME: ≤Rs. 1.20 L — 20% · >Rs. 1.20 L–3.00 L — 30% · >Rs. 3–5 lacs — 55% · >Rs. 5–8 lacs — 60% · >Rs. 8–10 lacs — 65% · >Rs. 10 lacs — 70%, and 75% FOR SALARIED SEGMENT WITH CIBIL SCORE 750 AND ABOVE. THERE IS NO DISCRETION VESTED WITH THE CIRCLE AUTHORITIES for approval of relaxation in the EMI/NMI ratio. Pricing for the CIBIL BAND '750-799' has been approved AT PAR WITH the band '>=800'.","src":"pp. 457-473"},
-{"id":"c27-q004","ch":27,"topic":"General instructions","subtopic":"Prohibitions","level":5,"type":"incorrect","q":"Which of the following is PERMITTED in Home Loans?","options":["Acquiring more than two units in the same Residential Housing project","A Builder/Partner/Director acquiring a flat in a project developed by them or their Company","TAKEOVER OF HOME LOANS FROM OTHER BANKS, HFCs AND FIs","Take-over from Co-operative Banks, Regional Rural Banks and Gramin Banks"],"answer":2,"explain":"TAKEOVER OF HOME LOANS FROM OTHER BANKS/HFCs/FIs IS A PERMITTED PURPOSE. NOT permitted: proposals for acquiring MORE THAN TWO UNITS in the same Residential Housing project or Cooperative residential housing Complex; loans where the BUILDER/PARTNER/DIRECTOR is acquiring a flat/house in the project developed by them or their Company; and TAKE-OVER FROM CO-OPERATIVE BANKS, REGIONAL RURAL BANKS AND GRAMIN BANKS.","why":["More than two units in the same project is not permitted.","This is expressly not permitted.","Correct — takeover from other Banks/HFCs/FIs is a listed purpose.","Take-over from Co-operative Banks, RRBs and Gramin Banks is NOT permitted."],"trick":"Takeover is allowed from banks, housing finance companies and FIs — but never from co-operative banks, RRBs or Gramin banks.","takeaway":"NOT PERMITTED: MORE THAN TWO UNITS in the same Residential Housing project/Cooperative residential housing Complex · loans where the BUILDER/PARTNER/DIRECTOR is acquiring a flat/house in their own project · TAKE-OVER FROM CO-OPERATIVE BANKS, REGIONAL RURAL BANKS AND GRAMIN BANKS · reimbursement for SMALL EXPENDITURE like furnishing and woodwork, or for INVESTMENT IN ACQUIRING VACANT PLOTS. PERMITTED: takeover from other Banks/HFCs/FIs.","src":"pp. 457-473"},
-{"id":"c27-q005","ch":27,"topic":"General instructions","subtopic":"Co-borrowers and validity","level":4,"type":"numerical","q":"The number of co-borrowers is restricted to 6, but may be allowed up to 10 with the approval of:","options":["The Branch Manager","AGM (CPC)","GM (Network)","DGM (B&O)"],"answer":1,"explain":"The number of co-borrowers is restricted to 6, but may be allowed UP TO 10 WITH APPROVAL OF AGM (CPC). The sanction of a home loan is VALID FOR 3 MONTHS (INCLUDING PAL) FROM THE DATE OF SANCTION.","why":["The Branch Manager cannot relax this.","Correct — AGM (CPC).","GM (Network) approves longer moratoriums, not extra co-borrowers.","DGM (B&O) gives administrative approval for same-date ITR cases."],"trick":"Six is the rule, ten the ceiling, and AGM (CPC) holds the key.","takeaway":"CO-BORROWERS: restricted to 6; up to 10 WITH APPROVAL OF AGM (CPC). SANCTION VALID FOR 3 MONTHS (INCLUDING PAL) from the date of sanction. SECURITY: EM/RM of the property to be financed; the property must be FREE FROM ALL ENCUMBRANCES. The house/flat purchased/constructed with the Bank's finance MUST MANDATORILY BE INSURED against fire/riots/earthquakes/lightning/floods etc.","src":"pp. 457-473"},
-{"id":"c27-q006","ch":27,"topic":"General instructions","subtopic":"Repair and interiors","level":4,"type":"numerical","q":"The repair and renovation limit is the lowest of:","options":["20% of Realisable Value, or Rs. 50 lacs, or the loan amount applied","30% of Realisable Value or Rs. 50 lacs","25% of Agreement Value with no ceiling","Rs. 50 lacs only"],"answer":0,"explain":"REPAIR & RENOVATION is the LOWEST of 20% OF REALISABLE VALUE, RS. 50 LACS, or the LOAN AMOUNT APPLIED. INTERIORS AND FURNISHING can also be considered as part of project cost at 25% OF AGREEMENT VALUE WITHOUT ANY MONETARY CEILING — a separate and more generous provision.","why":["Correct — the lowest of 20% of RV, Rs. 50 lacs, or the amount applied.","The percentage is 20%, not 30%, and the loan applied also binds.","25% of Agreement Value without a ceiling is the INTERIORS provision.","The Rs. 50 lacs cap is only one of three tests."],"trick":"Repairs: 20% / Rs. 50 lacs / amount applied, whichever is least. Interiors: 25% of agreement value, no cap at all.","takeaway":"REPAIR & RENOVATION — 20% OF REALISABLE VALUE or Rs. 50 LACS or LOAN AMOUNT APPLIED, WHICHEVER IS THE LOWEST. INTERIORS AND FURNISHING can also be considered as part of PROJECT COST — 25% OF AGREEMENT VALUE WITHOUT ANY MONETARY CEILING. For NRI Home Loan, maximum under Repairs & Renovation is the LOWEST of 20% of the Realizable/Estimated Value and Rs. 50 LACS.","src":"pp. 457-473"},
-{"id":"c27-q007","ch":27,"topic":"General instructions","subtopic":"Moratorium by floors","level":5,"type":"match","q":"For a project of more than 21 floors, the maximum moratorium and approving authority are:","options":["30 months; AGM (RBO)","36 MONTHS; GM NETWORK","48 months; Loan Sanctioning Authority","24 months; GM Network"],"answer":1,"explain":"The moratorium ladder for flats: UP TO 7 FLOORS — 18 MONTHS, approved by the LOAN SANCTIONING AUTHORITY · >7 and ≤14 FLOORS — 24 MONTHS, approved by AGM (RBO)/(Branch) if the project is under a Builder Tie-up and by GM (NETWORK) if not · >14 and ≤21 FLOORS — 30 MONTHS, GM NETWORK · >21 FLOORS — 36 MONTHS, GM NETWORK. For MEGA/INTEGRATED TOWNSHIP projects approved under the Builder Tie-up arrangement, GM (Network) may approve UP TO 48 MONTHS IRRESPECTIVE OF THE NUMBER OF FLOORS.","why":["30 months applies to 14–21 floors, and GM Network approves it.","Correct — 36 months, GM Network.","48 months is the Mega/Integrated Township and construction ceiling.","24 months applies to 7–14 floors."],"trick":"18-24-30-36 as the tower rises; 48 only for Mega/Integrated Townships, whatever the height.","takeaway":"MORATORIUM FOR FLATS: UP TO 7 FLOORS 18 MONTHS (Loan Sanctioning Authority) · >7–14 FLOORS 24 MONTHS (AGM RBO/Branch if under Builder Tie-up; GM Network if not) · >14–21 FLOORS 30 MONTHS (GM Network) · >21 FLOORS 36 MONTHS (GM Network). MEGA/INTEGRATED TOWNSHIP projects approved under the Builder Tie-up arrangement — GM (Network) may approve UP TO 48 MONTHS IRRESPECTIVE OF THE NUMBER OF FLOORS. GENERAL MORATORIUM — MAX 48 MONTHS.","src":"pp. 457-473"},
-{"id":"c27-q008","ch":27,"topic":"General instructions","subtopic":"Repayment start","level":4,"type":"difference","q":"For construction, the moratorium runs up to 48 months or till 2 months after completion, whichever is earlier. For the purchase of a ready built house/flat or a plot under 'SBI Realty':","options":["The same moratorium applies","Repayment should start ONE MONTH FROM THE DATE OF DISBURSEMENT of the loan","Repayment starts after 12 months","There is no repayment obligation until registration"],"answer":1,"explain":"For CONSTRUCTION, the moratorium from disbursement of the first instalment may be allowed UP TO 48 MONTHS in conformity with the authority structure, OR TILL 2 MONTHS AFTER COMPLETION OF CONSTRUCTION, WHICHEVER IS EARLIER. For the PURCHASE OF A READY BUILT HOUSE/FLAT and for the purchase of a plot for construction under 'SBI REALTY', REPAYMENT SHOULD START ONE MONTH FROM THE DATE OF DISBURSEMENT.","why":["A ready property needs no construction moratorium.","Correct — repayment starts one month from disbursement.","There is no 12-month grace for ready properties.","Repayment begins one month from disbursement."],"trick":"Nothing to build means nothing to wait for — repayment starts the next month.","takeaway":"CONSTRUCTION: moratorium from disbursement of the FIRST INSTALMENT up to 48 MONTHS in conformity with the authority structure, OR TILL 2 MONTHS AFTER COMPLETION OF CONSTRUCTION, WHICHEVER IS EARLIER. PURCHASE OF READY BUILT HOUSE/FLAT and PURCHASE OF PLOT under 'SBI REALTY': REPAYMENT SHOULD START ONE MONTH FROM THE DATE OF DISBURSEMENT.","src":"pp. 457-473"},
-{"id":"c27-q009","ch":27,"topic":"General instructions","subtopic":"Two TIR and two valuation","level":5,"type":"exception","q":"Two TIRs and two valuations are required where:","options":["Every home loan above Rs. 50 lacs","RERA registration is NOT available and the loan is Rs. 1 CRORE AND ABOVE; or it is a SECOND SALE and the loan is Rs. 1 CRORE AND ABOVE; or RERA registration IS available and the loan is ABOVE Rs. 5 CRORE","All loans above Rs. 1 crore regardless of RERA","Only for second sales"],"answer":1,"explain":"Two TIR and two valuation are required in three situations: (a) where RERA REGISTRATION IS NOT AVAILABLE and the loan amount is RS. 1 CRORE AND ABOVE; (b) SECOND SALES where the loan amount is RS. 1 CRORE AND ABOVE; and (c) housing loans where RERA REGISTRATION IS AVAILABLE and the loan amount is ABOVE RS. 5 CRORE.","why":["Rs. 50 lacs is not a trigger.","Correct — the three stated triggers.","RERA availability raises the threshold to above Rs. 5 crore.","Second sales are only one of the three triggers."],"trick":"No RERA or a second sale: one crore. With RERA: five crore.","takeaway":"2 TIR AND 2 VALUATION: (a) where RERA REGISTRATION IS NOT AVAILABLE and loan amount is Rs. 1 CRORE AND ABOVE · (b) SECOND SALES and loan amount Rs. 1 CRORE AND ABOVE · (c) housing loans where RERA REGISTRATION IS AVAILABLE and loan amount is ABOVE Rs. 5 CRORE. In accordance with RBI and IBA instructions, and to obviate the Bank's exposure to development in PROHIBITED/REGULATED AREAS, a 'CERTIFICATE OF TITLE' certification has been included in the TIR.","src":"pp. 457-473"},
-{"id":"c27-q010","ch":27,"topic":"General instructions","subtopic":"Maximum number of home loans","level":4,"type":"numerical","q":"The maximum number of Home Loans a customer may now avail has been increased to:","options":["3","5 — made up of 3 CRE and 2 DWELLING UNITS","4","No limit"],"answer":1,"explain":"The maximum number of Home Loans has been INCREASED TO 5 FROM 3, made up of 3 CRE and 2 DWELLING UNITS.","why":["3 was the earlier limit.","Correct — 5 in all: 3 CRE and 2 dwelling units.","Not the prescribed figure.","There is an explicit limit."],"trick":"Five in total — three commercial real estate and two to live in.","takeaway":"MAXIMUM HOME LOANS increased TO 5 FROM 3 — 3 CRE and 2 DWELLING UNITS. Centralised Processing Centres (RACPCs/RASMECCs) are set up for quick processing and sanction. The Bank has a MASTER GUARANTEE AGREEMENT (MGA) with IMGC (INDIA MORTGAGE GUARANTEE CORPORATION), THE ONLY PROVIDER OF MORTGAGE DEFAULT GUARANTEE for Home Loans to lending institutions in India, to increase market share in the NON-SALARIED segment. As part of the EASE initiative, a CONTACTLESS LENDING PLATFORM (CLP) for P-Segment borrowers is available at www.psbloansin59minutes.com. If ITRs of the last two years submitted by NON-SALARIED applicants were FILED ON THE SAME DATE / IN THE SAME FINANCIAL YEAR, proposals are considered only after ADMINISTRATIVE APPROVAL FROM DGM (B&O), duly verifying the ITRs and the reason for delay.","src":"pp. 457-473"},
-{"id":"c27-q011","ch":27,"topic":"NRI Home Loan","subtopic":"Eligibility","level":5,"type":"eligibility","q":"Which NRI qualifies for an NRI Home Loan?","options":["An NRI with 6 months' total work experience","An NRI with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; or an NRI with a JOB CONTRACT FOR A MINIMUM OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT","Any NRI over 18 with no experience requirement","Only Indian citizens working with foreign Governments"],"answer":1,"explain":"Eligible are NRI, OCI and PIO individuals over 18 years: (a) NRIs with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; (b) NRIs with a JOB CONTRACT FOR A MINIMUM PERIOD OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT; and (c) Indian citizens working abroad on assignments with foreign Governments/government agencies or International/Regional Agencies.","why":["Six months alone is insufficient; two years' total experience or a two-year contract after six months in the job is required.","Correct — both routes stated.","There is an experience requirement.","That is only the third of three eligible categories."],"trick":"Two years of experience, or a two-year contract once you have six months in the job.","takeaway":"NRI HOME LOAN: for NRI, OCI, PIO — individuals over 18. (a) NRIs with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; (b) NRIs with a JOB CONTRACT FOR A MINIMUM OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT; (c) Indian citizens working abroad on assignments with FOREIGN GOVERNMENTS/government agencies or INTERNATIONAL/REGIONAL AGENCIES. TERM: MAX 30 YEARS, liquidated BY AGE 70 OR BY THE AGE OF RETIREMENT, WHICHEVER OCCURS EARLIER. AMOUNT: MIN Rs. 15 LAC, MAX NO LIMIT.","src":"pp. 457-473"},
-{"id":"c27-q012","ch":27,"topic":"NRI Home Loan","subtopic":"Power of Attorney","level":5,"type":"exception","q":"An NRI may appoint a Power of Attorney to execute documents in their absence, restricted to which relatives?","options":["Any person of the NRI's choice","CLOSE RELATIVES ONLY — Spouse, Father, Mother, Brother, Sister, Children, Father-in-Law and Mother-in-Law","Only the spouse","Only blood relatives"],"answer":1,"explain":"The Power of Attorney is RESTRICTED TO CLOSE RELATIVES, namely SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW and MOTHER-IN-LAW. Separately, CLOSE RELATIVES OF THE BORROWER IN INDIA may repay the instalments, interest and other charges through their own bank account directly to the borrower's NRI Home Loan account.","why":["The choice is restricted to a defined list.","Correct — the eight listed close relatives.","Seven other relatives also qualify.","Father-in-law and mother-in-law are included, so it is not limited to blood relatives."],"trick":"Eight names — and note that both parents-in-law are included, but no uncles, aunts or cousins.","takeaway":"NRI POWER OF ATTORNEY restricted to CLOSE RELATIVES: SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW and MOTHER-IN-LAW. CLOSE RELATIVES OF THE BORROWER IN INDIA can repay the instalment of loans, interest and other charges through their bank account DIRECTLY TO THE BORROWER'S NRI HOME LOAN ACCOUNT.","src":"pp. 457-473"},
-{"id":"c27-q013","ch":27,"topic":"SBI Maxgain","subtopic":"Nature and limits","level":5,"type":"exception","q":"SBI Maxgain is available only for which properties, and at what interest premium?","options":["Under-construction properties; same rate as a term loan","READY TO MOVE-IN / RE-SALE PROPERTIES ONLY (not under construction); 50 BPS MORE than the Term Loan variant","Any property; 25 bps more","Plots only; 100 bps more"],"answer":1,"explain":"Maxgain is given ONLY FOR READY TO MOVE-IN PROPERTIES AND RE-SALE PROPERTIES — NOT FOR UNDER-CONSTRUCTION PROPERTY. The rate of interest is 50 BPS MORE than the Term Loan variant of the Home Loan. It is an OVERDRAFT FACILITY ONLY, minimum RS. 20 LAC and maximum RS. 4 CRORE, and applicants must MAINTAIN A DEPOSIT ACCOUNT with the Bank.","why":["Under-construction property is expressly excluded.","Correct — ready/re-sale only, 50 bps above the term loan rate.","Under-construction property is excluded, and the premium is 50 bps.","It is not a plot product."],"trick":"Maxgain needs a finished house and costs half a percent more.","takeaway":"SBI MAXGAIN: applicants must MAINTAIN A DEPOSIT ACCOUNT with us; given ONLY FOR READY TO MOVE-IN / RE-SALE PROPERTIES, NOT FOR UNDER-CONSTRUCTION PROPERTY. TERM up to 30 YEARS, liquidated before age 70. AMOUNT MIN Rs. 20 LAC, MAX Rs. 4 CRORE. OVERDRAFT FACILITY ONLY. LTV as per the Home Loan Scheme. RATE OF INTEREST 50 BPS MORE than the Term Loan variant. INB AND CHEQUE BOOK TO BE ISSUED AFTER FULL DISBURSEMENT. DRAWING POWER on the Overdraft is REDUCED MONTHLY to the extent of the PRINCIPAL COMPONENT OF THE EMI, so the Overdraft is liquidated at the end of the loan tenure.","src":"pp. 457-473","retest":{"q":"In SBI Maxgain, how is the Drawing Power managed?","options":["It stays constant for the whole tenure","It is REDUCED MONTHLY to the extent of the PRINCIPAL COMPONENT OF THE EMI, so the Overdraft is liquidated at the end of the loan tenure","It is reduced annually","The borrower chooses the reduction"],"answer":1,"explain":"Drawing Power on the Overdraft is reduced on a MONTHLY basis to the extent of the PRINCIPAL COMPONENT OF THE EMI, so that the Overdraft is liquidated at the end of the loan tenure."}},
-{"id":"c27-q014","ch":27,"topic":"Maxgain Hybrid","subtopic":"Ratio and amount","level":5,"type":"numerical","q":"The Maxgain Hybrid product combines Term Loan and Overdraft in what ratio, and for what loan range?","options":["40:60; Rs. 20 lac to Rs. 4 crore","60:40 — Term Loan MINIMUM 60% and Overdraft MAXIMUM 40%; MINIMUM RS. 1 CRORE to MAXIMUM RS. 10 CRORE","50:50; Rs. 1 crore to Rs. 5 crore","70:30; Rs. 2 crore to Rs. 10 crore"],"answer":1,"explain":"Maxgain Hybrid offers a combination of TERM LOAN AND OVERDRAFT IN THE RATIO 60:40 — TERM LOAN MINIMUM 60% and OVERDRAFT MAXIMUM UP TO 40%. The eligible loan amount is MINIMUM RS. 1.00 CRORE and MAXIMUM RS. 10.00 CRORE. The eligible property is READY TO OCCUPY, and the facility is currently NOT AVAILABLE FOR UNDER-CONSTRUCTION PROPERTY.","why":["The ratio is 60:40 in favour of the term loan, and the range is far higher.","Correct — 60:40, Rs. 1 crore to Rs. 10 crore.","The ratio is 60:40 and the maximum is Rs. 10 crore.","The ratio is 60:40."],"trick":"At least sixty percent must be a plain term loan; the overdraft tail is capped at forty.","takeaway":"MAXGAIN HYBRID: TERM LOAN + OVERDRAFT in the ratio 60:40 (TERM LOAN MINIMUM 60%, OVERDRAFT MAXIMUM 40%). Eligibility as for regular Home Loan; ELIGIBLE PROPERTY READY TO OCCUPY; NOT AVAILABLE FOR UNDER-CONSTRUCTION PROPERTY. TERM up to 30 YEARS, liquidated before age 70. AMOUNT MINIMUM Rs. 1.00 CRORE, MAXIMUM Rs. 10.00 CRORE. CHEQUE BOOK AND INB FACILITY FOR THE OD COMPONENT ONLY. ATM CUM DEBIT CARD WILL NOT BE ISSUED in a Maxgain Account. NO ANNUAL MAINTENANCE CHARGES OR FOLIO CHARGES on overdraft accounts opened under 'Hybrid Maxgain'.","src":"pp. 457-473"},
-{"id":"c27-q015","ch":27,"topic":"Flexipay","subtopic":"Age and moratorium","level":5,"type":"numerical","q":"SBI Flexipay Home Loan has what age range, and what moratorium for under-construction properties?","options":["21–60 years; 36 months","MIN AGE 21, MAX AGE 45; up to 36 MONTHS PLUS THE REMAINING CONSTRUCTION PERIOD, MAX 60 MONTHS","25–45 years; 48 months","21–45 years; 36 months flat"],"answer":1,"explain":"SBI Flexipay is for ALL SALARIED APPLICANTS with a MINIMUM OF 2 YEARS' EXPERIENCE, MINIMUM AGE 21 and MAXIMUM AGE 45. It is a TERM LOAN ONLY (NO OVERDRAFT FACILITY), with a term of MIN 25 YEARS and MAX 30 YEARS, and a minimum amount of Rs. 20 L up to 1.2 TIMES the loan quantum calculated by the normal EMI/NMI ratio method. Moratorium: for READY TO MOVE IN properties UP TO 36 MONTHS; for UNDER CONSTRUCTION properties UP TO 36 MONTHS PLUS THE REMAINING CONSTRUCTION PERIOD, MAX 60 MONTHS.","why":["The maximum age is 45, and the under-construction moratorium can reach 60 months.","Correct — 21 to 45 years; 36 months plus remaining construction, capped at 60.","The minimum age is 21.","Under-construction properties get the additional construction period, up to 60 months."],"trick":"Flexipay is for the young — max age 45 — and is the only scheme whose moratorium can reach 60 months.","takeaway":"SBI FLEXIPAY HOME LOAN: ALL SALARIED APPLICANTS with MINIMUM 2 YEARS' EXPERIENCE; MIN AGE 21, MAX AGE 45. TERM LOAN ONLY (NO OVERDRAFT). TERM MIN 25 YEARS, MAX 30 YEARS. AMOUNT MIN Rs. 20 L, MAX 1.2 TIMES the loan quantum calculated as per the normal EMI/NMI Ratio method. MORATORIUM: READY TO MOVE IN up to 36 MONTHS; UNDER CONSTRUCTION up to 36 MONTHS PLUS REMAINING CONSTRUCTION PERIOD (MAX 60 MONTHS).","src":"pp. 457-473"},
-{"id":"c27-q016","ch":27,"topic":"Scheme list","subtopic":"Coverage","level":3,"type":"direct","q":"Which of these is one of the twenty-one Home Loan and related products listed in this unit?","options":["SBI Xpress Credit","SBI REALTY","SBI Rishtey","Jai Jawan Pension Loan"],"answer":1,"explain":"SBI REALTY is listed. The full list runs: General Instructions · NRI Home Loan · SBI REALTY · SBI Maxgain · CRE Home Loan · SBI Flexi Pay Home Loan · Privilege and Shaurya Home Loan · Shaurya Flexi Home Loan (and Vishista) · Home Loan to Non-Salaried · SBI Tribal Plus · Apon Ghar · Home Loan to Employees of Govt of Kerala · Combo Home Loan · SBI Home Loan Top-Up Loan · Loan Against Property (LAP) · YONO Insta Home Top-Up Loan · Earnest Money Deposit Scheme · SBI Suraksha · Reverse Mortgage Loan · Ashray Home Loan · PMAY-U 2.0 Home Loans.","why":["Xpress Credit is a personal loan product (Unit 28).","Correct — SBI Realty is in the Home Loan list.","SBI Rishtey is a family savings account (Unit 24).","Jai Jawan Pension Loan belongs to Unit 28."],"trick":"Realty finances the plot; the rest finance what stands on it.","takeaway":"UNIT 27 PRODUCTS: General Instructions · NRI HOME LOAN · SBI REALTY · SBI MAXGAIN · CRE HOME LOAN · SBI FLEXI PAY HOME LOAN · PRIVILEGE AND SHAURYA HOME LOAN · SHAURYA FLEXI HOME LOAN (+ VISHISTA) · HOME LOAN TO NON-SALARIED · SBI TRIBAL PLUS · APON GHAR · HOME LOAN TO EMPLOYEES OF GOVT OF KERALA · COMBO HOME LOAN · SBI HOME LOAN TOP-UP LOAN · LOAN AGAINST PROPERTY (LAP) · YONO INSTA HOME TOP-UP LOAN · EARNEST MONEY DEPOSIT SCHEME · SBI SURAKSHA · REVERSE MORTGAGE LOAN · ASHRAY HOME LOAN · PMAY-U 2.0 HOME LOANS.","src":"pp. 457-473"}
+{
+"id": "c27-q001",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Loan term and age",
+"level": 3,
+"type": "numerical",
+"q": "The general Home Loan term is up to 30 years, subject to liquidation before the borrower reaches which age?",
+"options": [
+"60 years",
+"70 YEARS — 75 for Privilege, Shaurya HL, Apon Ghar and Shaurya Flexi HL, and 65 under Realty loan",
+"65 years for all",
+"75 years for all"
+],
+"answer": 1,
+"explain": "The loan term is UP TO 30 YEARS, subject to liquidation of the Home Loan BEFORE THE BORROWER REACHES 70 YEARS. The exceptions are 75 YEARS for PRIVILEGE and SHAURYA Home Loan, APON GHAR and SHAURYA FLEXI HL, and 65 YEARS under the REALTY loan. The AGE OF THE YOUNGEST EARNING CO-BORROWER may be considered for arriving at the maximum loan tenor.",
+"why": [
+"60 is not the general ceiling.",
+"Correct — 70 generally, 75 for the named schemes, 65 for Realty.",
+"65 applies only to the Realty loan.",
+"75 applies only to the named schemes."
+],
+"trick": "Seventy is the rule; the uniformed and north-east schemes get seventy-five; Realty, which buys only land, stops at sixty-five.",
+"takeaway": "HOME LOAN TERM: UP TO 30 YEARS, subject to liquidation BEFORE AGE 70 (75 for PRIVILEGE and SHAURYA HL, APON GHAR, SHAURYA FLEXI HL; 65 under REALTY). Eligibility: INDIVIDUAL(S) OVER 18 YEARS with a STEADY SOURCE OF INCOME, INCLUDING PERSONS ENGAGED IN AGRICULTURE & ALLIED ACTIVITIES. AGE OF THE YOUNGEST EARNING CO-BORROWER may be used for the maximum tenor. PURPOSE: purchase a PLOT for construction (under Realty) · purchase/construct a NEW house/flat · purchase an EXISTING (old) house/flat or EXTEND one · REPAIR or RENOVATE · TAKEOVER from other Banks/HFCs/FIs.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q002",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "LTV slabs",
+"level": 4,
+"type": "numerical",
+"q": "For a Home Loan above Rs. 75 lacs, the maximum against realizable value is:",
+"options": [
+"90%",
+"80%",
+"75%",
+"70%"
+],
+"answer": 2,
+"explain": "The LTV slabs run: UP TO RS. 30 LACS — up to 90% of agreement-to-sale value and up to 90% of realizable value; ABOVE RS. 30 LACS AND UP TO RS. 75 LACS — up to 80%; ABOVE RS. 75 LACS — up to 75%.",
+"why": [
+"90% applies up to Rs. 30 lacs.",
+"80% applies above Rs. 30 lacs and up to Rs. 75 lacs.",
+"Correct — 75% above Rs. 75 lacs.",
+"70% is an EMI/NMI figure, not an LTV figure."
+],
+"trick": "Ninety, eighty, seventy-five — the LTV falls as the loan grows.",
+"takeaway": "LTV: up to Rs. 30 LACS ≤90% · above Rs. 30 LACS and up to Rs. 75 LACS ≤80% · above Rs. 75 LACS ≤75%. MAXIMUM LOAN AMOUNT is the LOWEST OF FOUR: (i) EMI/NMI ratio, (ii) LTV ratio, (iii) APPLICATION AMOUNT, and (iv) ≤90% OF SALE AGREEMENT VALUE. For LTV, UPWARD REVISION in Realizable Value can be considered ONLY AFTER 1 YEAR from the date of sanction or the sale deed execution date, WHICHEVER IS LATER.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The maximum Home Loan amount is the LOWEST of how many factors?",
+"options": [
+"Two",
+"Three",
+"FOUR — EMI/NMI ratio, LTV ratio, application amount, and ≤90% of sale agreement value",
+"Five"
+],
+"answer": 2,
+"explain": "The maximum loan amount is the LOWEST OF FOUR: (i) EMI/NMI ratio, (ii) LTV ratio, (iii) application amount, and (iv) ≤90% of sale agreement value."
+}
+},
+{
+"id": "c27-q003",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "EMI/NMI ratio",
+"level": 5,
+"type": "numerical",
+"q": "For a salaried borrower with net annual income above Rs. 10 lacs and a CIBIL score of 750 and above, the EMI/NMI ratio permitted is:",
+"options": [
+"70%",
+"75%",
+"65%",
+"60%"
+],
+"answer": 1,
+"explain": "Above Rs. 10 lacs net annual income the EMI/NMI ratio is 70%, rising to 75% FOR THE SALARIED SEGMENT WITH A CIBIL SCORE OF 750 AND ABOVE. The full ladder: ≤Rs. 1.20 L — 20% · >Rs. 1.20 L to ≤Rs. 3.00 L — 30% · >Rs. 3 lacs to ≤Rs. 5 lacs — 55% · >Rs. 5 lacs to ≤Rs. 8 lacs — 60% · >Rs. 8 lacs to ≤Rs. 10 lacs — 65% · >Rs. 10 lacs — 70%, or 75% for salaried with CIBIL ≥750.",
+"why": [
+"70% is the general figure above Rs. 10 lacs; the salaried CIBIL-750 case gets more.",
+"Correct — 75% for salaried with CIBIL 750 and above.",
+"65% applies to the Rs. 8–10 lacs band.",
+"60% applies to the Rs. 5–8 lacs band."
+],
+"trick": "20-30-55-60-65-70, and 75 only for salaried borrowers with CIBIL 750+.",
+"takeaway": "EMI/NMI RATIO by NET ANNUAL INCOME: ≤Rs. 1.20 L — 20% · >Rs. 1.20 L–3.00 L — 30% · >Rs. 3–5 lacs — 55% · >Rs. 5–8 lacs — 60% · >Rs. 8–10 lacs — 65% · >Rs. 10 lacs — 70%, and 75% FOR SALARIED SEGMENT WITH CIBIL SCORE 750 AND ABOVE. THERE IS NO DISCRETION VESTED WITH THE CIRCLE AUTHORITIES for approval of relaxation in the EMI/NMI ratio. Pricing for the CIBIL BAND '750-799' has been approved AT PAR WITH the band '>=800'.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q004",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Prohibitions",
+"level": 5,
+"type": "incorrect",
+"q": "Which of the following is PERMITTED in Home Loans?",
+"options": [
+"Acquiring more than two units in the same Residential Housing project",
+"A Builder/Partner/Director acquiring a flat in a project developed by them or their Company",
+"TAKEOVER OF HOME LOANS FROM OTHER BANKS, HFCs AND FIs",
+"Take-over from Co-operative Banks, Regional Rural Banks and Gramin Banks"
+],
+"answer": 2,
+"explain": "TAKEOVER OF HOME LOANS FROM OTHER BANKS/HFCs/FIs IS A PERMITTED PURPOSE. NOT permitted: proposals for acquiring MORE THAN TWO UNITS in the same Residential Housing project or Cooperative residential housing Complex; loans where the BUILDER/PARTNER/DIRECTOR is acquiring a flat/house in the project developed by them or their Company; and TAKE-OVER FROM CO-OPERATIVE BANKS, REGIONAL RURAL BANKS AND GRAMIN BANKS.",
+"why": [
+"More than two units in the same project is not permitted.",
+"This is expressly not permitted.",
+"Correct — takeover from other Banks/HFCs/FIs is a listed purpose.",
+"Take-over from Co-operative Banks, RRBs and Gramin Banks is NOT permitted."
+],
+"trick": "Takeover is allowed from banks, housing finance companies and FIs — but never from co-operative banks, RRBs or Gramin banks.",
+"takeaway": "NOT PERMITTED: MORE THAN TWO UNITS in the same Residential Housing project/Cooperative residential housing Complex · loans where the BUILDER/PARTNER/DIRECTOR is acquiring a flat/house in their own project · TAKE-OVER FROM CO-OPERATIVE BANKS, REGIONAL RURAL BANKS AND GRAMIN BANKS · reimbursement for SMALL EXPENDITURE like furnishing and woodwork, or for INVESTMENT IN ACQUIRING VACANT PLOTS. PERMITTED: takeover from other Banks/HFCs/FIs.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q005",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Co-borrowers and validity",
+"level": 4,
+"type": "numerical",
+"q": "The number of co-borrowers is restricted to 6, but may be allowed up to 10 with the approval of:",
+"options": [
+"The Branch Manager",
+"AGM (CPC)",
+"GM (Network)",
+"DGM (B&O)"
+],
+"answer": 1,
+"explain": "The number of co-borrowers is restricted to 6, but may be allowed UP TO 10 WITH APPROVAL OF AGM (CPC). The sanction of a home loan is VALID FOR 3 MONTHS (INCLUDING PAL) FROM THE DATE OF SANCTION.",
+"why": [
+"The Branch Manager cannot relax this.",
+"Correct — AGM (CPC).",
+"GM (Network) approves longer moratoriums, not extra co-borrowers.",
+"DGM (B&O) gives administrative approval for same-date ITR cases."
+],
+"trick": "Six is the rule, ten the ceiling, and AGM (CPC) holds the key.",
+"takeaway": "CO-BORROWERS: restricted to 6; up to 10 WITH APPROVAL OF AGM (CPC). SANCTION VALID FOR 3 MONTHS (INCLUDING PAL) from the date of sanction. SECURITY: EM/RM of the property to be financed; the property must be FREE FROM ALL ENCUMBRANCES. The house/flat purchased/constructed with the Bank's finance MUST MANDATORILY BE INSURED against fire/riots/earthquakes/lightning/floods etc.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q006",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Repair and interiors",
+"level": 4,
+"type": "numerical",
+"q": "The repair and renovation limit is the lowest of:",
+"options": [
+"20% of Realisable Value, or Rs. 50 lacs, or the loan amount applied",
+"30% of Realisable Value or Rs. 50 lacs",
+"25% of Agreement Value with no ceiling",
+"Rs. 50 lacs only"
+],
+"answer": 0,
+"explain": "REPAIR & RENOVATION is the LOWEST of 20% OF REALISABLE VALUE, RS. 50 LACS, or the LOAN AMOUNT APPLIED. INTERIORS AND FURNISHING can also be considered as part of project cost at 25% OF AGREEMENT VALUE WITHOUT ANY MONETARY CEILING — a separate and more generous provision.",
+"why": [
+"Correct — the lowest of 20% of RV, Rs. 50 lacs, or the amount applied.",
+"The percentage is 20%, not 30%, and the loan applied also binds.",
+"25% of Agreement Value without a ceiling is the INTERIORS provision.",
+"The Rs. 50 lacs cap is only one of three tests."
+],
+"trick": "Repairs: 20% / Rs. 50 lacs / amount applied, whichever is least. Interiors: 25% of agreement value, no cap at all.",
+"takeaway": "REPAIR & RENOVATION — 20% OF REALISABLE VALUE or Rs. 50 LACS or LOAN AMOUNT APPLIED, WHICHEVER IS THE LOWEST. INTERIORS AND FURNISHING can also be considered as part of PROJECT COST — 25% OF AGREEMENT VALUE WITHOUT ANY MONETARY CEILING. For NRI Home Loan, maximum under Repairs & Renovation is the LOWEST of 20% of the Realizable/Estimated Value and Rs. 50 LACS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q007",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Moratorium by floors",
+"level": 5,
+"type": "match",
+"q": "For a project of more than 21 floors, the maximum moratorium and approving authority are:",
+"options": [
+"30 months; AGM (RBO)",
+"36 MONTHS; GM NETWORK",
+"48 months; Loan Sanctioning Authority",
+"24 months; GM Network"
+],
+"answer": 1,
+"explain": "The moratorium ladder for flats: UP TO 7 FLOORS — 18 MONTHS, approved by the LOAN SANCTIONING AUTHORITY · >7 and ≤14 FLOORS — 24 MONTHS, approved by AGM (RBO)/(Branch) if the project is under a Builder Tie-up and by GM (NETWORK) if not · >14 and ≤21 FLOORS — 30 MONTHS, GM NETWORK · >21 FLOORS — 36 MONTHS, GM NETWORK. For MEGA/INTEGRATED TOWNSHIP projects approved under the Builder Tie-up arrangement, GM (Network) may approve UP TO 48 MONTHS IRRESPECTIVE OF THE NUMBER OF FLOORS.",
+"why": [
+"30 months applies to 14–21 floors, and GM Network approves it.",
+"Correct — 36 months, GM Network.",
+"48 months is the Mega/Integrated Township and construction ceiling.",
+"24 months applies to 7–14 floors."
+],
+"trick": "18-24-30-36 as the tower rises; 48 only for Mega/Integrated Townships, whatever the height.",
+"takeaway": "MORATORIUM FOR FLATS: UP TO 7 FLOORS 18 MONTHS (Loan Sanctioning Authority) · >7–14 FLOORS 24 MONTHS (AGM RBO/Branch if under Builder Tie-up; GM Network if not) · >14–21 FLOORS 30 MONTHS (GM Network) · >21 FLOORS 36 MONTHS (GM Network). MEGA/INTEGRATED TOWNSHIP projects approved under the Builder Tie-up arrangement — GM (Network) may approve UP TO 48 MONTHS IRRESPECTIVE OF THE NUMBER OF FLOORS. GENERAL MORATORIUM — MAX 48 MONTHS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q008",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Repayment start",
+"level": 4,
+"type": "difference",
+"q": "For construction, the moratorium runs up to 48 months or till 2 months after completion, whichever is earlier. For the purchase of a ready built house/flat or a plot under 'SBI Realty':",
+"options": [
+"The same moratorium applies",
+"Repayment should start ONE MONTH FROM THE DATE OF DISBURSEMENT of the loan",
+"Repayment starts after 12 months",
+"There is no repayment obligation until registration"
+],
+"answer": 1,
+"explain": "For CONSTRUCTION, the moratorium from disbursement of the first instalment may be allowed UP TO 48 MONTHS in conformity with the authority structure, OR TILL 2 MONTHS AFTER COMPLETION OF CONSTRUCTION, WHICHEVER IS EARLIER. For the PURCHASE OF A READY BUILT HOUSE/FLAT and for the purchase of a plot for construction under 'SBI REALTY', REPAYMENT SHOULD START ONE MONTH FROM THE DATE OF DISBURSEMENT.",
+"why": [
+"A ready property needs no construction moratorium.",
+"Correct — repayment starts one month from disbursement.",
+"There is no 12-month grace for ready properties.",
+"Repayment begins one month from disbursement."
+],
+"trick": "Nothing to build means nothing to wait for — repayment starts the next month.",
+"takeaway": "CONSTRUCTION: moratorium from disbursement of the FIRST INSTALMENT up to 48 MONTHS in conformity with the authority structure, OR TILL 2 MONTHS AFTER COMPLETION OF CONSTRUCTION, WHICHEVER IS EARLIER. PURCHASE OF READY BUILT HOUSE/FLAT and PURCHASE OF PLOT under 'SBI REALTY': REPAYMENT SHOULD START ONE MONTH FROM THE DATE OF DISBURSEMENT.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q009",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Two TIR and two valuation",
+"level": 5,
+"type": "exception",
+"q": "Two TIRs and two valuations are required where:",
+"options": [
+"Every home loan above Rs. 50 lacs",
+"RERA registration is NOT available and the loan is Rs. 1 CRORE AND ABOVE; or it is a SECOND SALE and the loan is Rs. 1 CRORE AND ABOVE; or RERA registration IS available and the loan is ABOVE Rs. 5 CRORE",
+"All loans above Rs. 1 crore regardless of RERA",
+"Only for second sales"
+],
+"answer": 1,
+"explain": "Two TIR and two valuation are required in three situations: (a) where RERA REGISTRATION IS NOT AVAILABLE and the loan amount is RS. 1 CRORE AND ABOVE; (b) SECOND SALES where the loan amount is RS. 1 CRORE AND ABOVE; and (c) housing loans where RERA REGISTRATION IS AVAILABLE and the loan amount is ABOVE RS. 5 CRORE.",
+"why": [
+"Rs. 50 lacs is not a trigger.",
+"Correct — the three stated triggers.",
+"RERA availability raises the threshold to above Rs. 5 crore.",
+"Second sales are only one of the three triggers."
+],
+"trick": "No RERA or a second sale: one crore. With RERA: five crore.",
+"takeaway": "2 TIR AND 2 VALUATION: (a) where RERA REGISTRATION IS NOT AVAILABLE and loan amount is Rs. 1 CRORE AND ABOVE · (b) SECOND SALES and loan amount Rs. 1 CRORE AND ABOVE · (c) housing loans where RERA REGISTRATION IS AVAILABLE and loan amount is ABOVE Rs. 5 CRORE. In accordance with RBI and IBA instructions, and to obviate the Bank's exposure to development in PROHIBITED/REGULATED AREAS, a 'CERTIFICATE OF TITLE' certification has been included in the TIR.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q010",
+"ch": 27,
+"topic": "General instructions",
+"subtopic": "Maximum number of home loans",
+"level": 4,
+"type": "numerical",
+"q": "The maximum number of Home Loans a customer may now avail has been increased to:",
+"options": [
+"3",
+"5 — made up of 3 CRE and 2 DWELLING UNITS",
+"4",
+"No limit"
+],
+"answer": 1,
+"explain": "The maximum number of Home Loans has been INCREASED TO 5 FROM 3, made up of 3 CRE and 2 DWELLING UNITS.",
+"why": [
+"3 was the earlier limit.",
+"Correct — 5 in all: 3 CRE and 2 dwelling units.",
+"Not the prescribed figure.",
+"There is an explicit limit."
+],
+"trick": "Five in total — three commercial real estate and two to live in.",
+"takeaway": "MAXIMUM HOME LOANS increased TO 5 FROM 3 — 3 CRE and 2 DWELLING UNITS. Centralised Processing Centres (RACPCs/RASMECCs) are set up for quick processing and sanction. The Bank has a MASTER GUARANTEE AGREEMENT (MGA) with IMGC (INDIA MORTGAGE GUARANTEE CORPORATION), THE ONLY PROVIDER OF MORTGAGE DEFAULT GUARANTEE for Home Loans to lending institutions in India, to increase market share in the NON-SALARIED segment. As part of the EASE initiative, a CONTACTLESS LENDING PLATFORM (CLP) for P-Segment borrowers is available at www.psbloansin59minutes.com. If ITRs of the last two years submitted by NON-SALARIED applicants were FILED ON THE SAME DATE / IN THE SAME FINANCIAL YEAR, proposals are considered only after ADMINISTRATIVE APPROVAL FROM DGM (B&O), duly verifying the ITRs and the reason for delay.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q011",
+"ch": 27,
+"topic": "NRI Home Loan",
+"subtopic": "Eligibility",
+"level": 5,
+"type": "eligibility",
+"q": "Which NRI qualifies for an NRI Home Loan?",
+"options": [
+"An NRI with 6 months' total work experience",
+"An NRI with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; or an NRI with a JOB CONTRACT FOR A MINIMUM OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT",
+"Any NRI over 18 with no experience requirement",
+"Only Indian citizens working with foreign Governments"
+],
+"answer": 1,
+"explain": "Eligible are NRI, OCI and PIO individuals over 18 years: (a) NRIs with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; (b) NRIs with a JOB CONTRACT FOR A MINIMUM PERIOD OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT; and (c) Indian citizens working abroad on assignments with foreign Governments/government agencies or International/Regional Agencies.",
+"why": [
+"Six months alone is insufficient; two years' total experience or a two-year contract after six months in the job is required.",
+"Correct — both routes stated.",
+"There is an experience requirement.",
+"That is only the third of three eligible categories."
+],
+"trick": "Two years of experience, or a two-year contract once you have six months in the job.",
+"takeaway": "NRI HOME LOAN: for NRI, OCI, PIO — individuals over 18. (a) NRIs with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; (b) NRIs with a JOB CONTRACT FOR A MINIMUM OF 2 YEARS ABROAD AFTER COMPLETION OF 6 MONTHS IN THE EMPLOYMENT; (c) Indian citizens working abroad on assignments with FOREIGN GOVERNMENTS/government agencies or INTERNATIONAL/REGIONAL AGENCIES. TERM: MAX 30 YEARS, liquidated BY AGE 70 OR BY THE AGE OF RETIREMENT, WHICHEVER OCCURS EARLIER. AMOUNT: MIN Rs. 15 LAC, MAX NO LIMIT.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q012",
+"ch": 27,
+"topic": "NRI Home Loan",
+"subtopic": "Power of Attorney",
+"level": 5,
+"type": "exception",
+"q": "An NRI may appoint a Power of Attorney to execute documents in their absence, restricted to which relatives?",
+"options": [
+"Any person of the NRI's choice",
+"CLOSE RELATIVES ONLY — Spouse, Father, Mother, Brother, Sister, Children, Father-in-Law and Mother-in-Law",
+"Only the spouse",
+"Only blood relatives"
+],
+"answer": 1,
+"explain": "The Power of Attorney is RESTRICTED TO CLOSE RELATIVES, namely SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW and MOTHER-IN-LAW. Separately, CLOSE RELATIVES OF THE BORROWER IN INDIA may repay the instalments, interest and other charges through their own bank account directly to the borrower's NRI Home Loan account.",
+"why": [
+"The choice is restricted to a defined list.",
+"Correct — the eight listed close relatives.",
+"Seven other relatives also qualify.",
+"Father-in-law and mother-in-law are included, so it is not limited to blood relatives."
+],
+"trick": "Eight names — and note that both parents-in-law are included, but no uncles, aunts or cousins.",
+"takeaway": "NRI POWER OF ATTORNEY restricted to CLOSE RELATIVES: SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW and MOTHER-IN-LAW. CLOSE RELATIVES OF THE BORROWER IN INDIA can repay the instalment of loans, interest and other charges through their bank account DIRECTLY TO THE BORROWER'S NRI HOME LOAN ACCOUNT.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q013",
+"ch": 27,
+"topic": "SBI Maxgain",
+"subtopic": "Nature and limits",
+"level": 5,
+"type": "exception",
+"q": "SBI Maxgain is available only for which properties, and at what interest premium?",
+"options": [
+"Under-construction properties; same rate as a term loan",
+"READY TO MOVE-IN / RE-SALE PROPERTIES ONLY (not under construction); 50 BPS MORE than the Term Loan variant",
+"Any property; 25 bps more",
+"Plots only; 100 bps more"
+],
+"answer": 1,
+"explain": "Maxgain is given ONLY FOR READY TO MOVE-IN PROPERTIES AND RE-SALE PROPERTIES — NOT FOR UNDER-CONSTRUCTION PROPERTY. The rate of interest is 50 BPS MORE than the Term Loan variant of the Home Loan. It is an OVERDRAFT FACILITY ONLY, minimum RS. 20 LAC and maximum RS. 4 CRORE, and applicants must MAINTAIN A DEPOSIT ACCOUNT with the Bank.",
+"why": [
+"Under-construction property is expressly excluded.",
+"Correct — ready/re-sale only, 50 bps above the term loan rate.",
+"Under-construction property is excluded, and the premium is 50 bps.",
+"It is not a plot product."
+],
+"trick": "Maxgain needs a finished house and costs half a percent more.",
+"takeaway": "SBI MAXGAIN: applicants must MAINTAIN A DEPOSIT ACCOUNT with us; given ONLY FOR READY TO MOVE-IN / RE-SALE PROPERTIES, NOT FOR UNDER-CONSTRUCTION PROPERTY. TERM up to 30 YEARS, liquidated before age 70. AMOUNT MIN Rs. 20 LAC, MAX Rs. 4 CRORE. OVERDRAFT FACILITY ONLY. LTV as per the Home Loan Scheme. RATE OF INTEREST 50 BPS MORE than the Term Loan variant. INB AND CHEQUE BOOK TO BE ISSUED AFTER FULL DISBURSEMENT. DRAWING POWER on the Overdraft is REDUCED MONTHLY to the extent of the PRINCIPAL COMPONENT OF THE EMI, so the Overdraft is liquidated at the end of the loan tenure.",
+"src": "pp. 457-473",
+"retest": {
+"q": "In SBI Maxgain, how is the Drawing Power managed?",
+"options": [
+"It stays constant for the whole tenure",
+"It is REDUCED MONTHLY to the extent of the PRINCIPAL COMPONENT OF THE EMI, so the Overdraft is liquidated at the end of the loan tenure",
+"It is reduced annually",
+"The borrower chooses the reduction"
+],
+"answer": 1,
+"explain": "Drawing Power on the Overdraft is reduced on a MONTHLY basis to the extent of the PRINCIPAL COMPONENT OF THE EMI, so that the Overdraft is liquidated at the end of the loan tenure."
+}
+},
+{
+"id": "c27-q014",
+"ch": 27,
+"topic": "Maxgain Hybrid",
+"subtopic": "Ratio and amount",
+"level": 5,
+"type": "numerical",
+"q": "The Maxgain Hybrid product combines Term Loan and Overdraft in what ratio, and for what loan range?",
+"options": [
+"40:60; Rs. 20 lac to Rs. 4 crore",
+"60:40 — Term Loan MINIMUM 60% and Overdraft MAXIMUM 40%; MINIMUM RS. 1 CRORE to MAXIMUM RS. 10 CRORE",
+"50:50; Rs. 1 crore to Rs. 5 crore",
+"70:30; Rs. 2 crore to Rs. 10 crore"
+],
+"answer": 1,
+"explain": "Maxgain Hybrid offers a combination of TERM LOAN AND OVERDRAFT IN THE RATIO 60:40 — TERM LOAN MINIMUM 60% and OVERDRAFT MAXIMUM UP TO 40%. The eligible loan amount is MINIMUM RS. 1.00 CRORE and MAXIMUM RS. 10.00 CRORE. The eligible property is READY TO OCCUPY, and the facility is currently NOT AVAILABLE FOR UNDER-CONSTRUCTION PROPERTY.",
+"why": [
+"The ratio is 60:40 in favour of the term loan, and the range is far higher.",
+"Correct — 60:40, Rs. 1 crore to Rs. 10 crore.",
+"The ratio is 60:40 and the maximum is Rs. 10 crore.",
+"The ratio is 60:40."
+],
+"trick": "At least sixty percent must be a plain term loan; the overdraft tail is capped at forty.",
+"takeaway": "MAXGAIN HYBRID: TERM LOAN + OVERDRAFT in the ratio 60:40 (TERM LOAN MINIMUM 60%, OVERDRAFT MAXIMUM 40%). Eligibility as for regular Home Loan; ELIGIBLE PROPERTY READY TO OCCUPY; NOT AVAILABLE FOR UNDER-CONSTRUCTION PROPERTY. TERM up to 30 YEARS, liquidated before age 70. AMOUNT MINIMUM Rs. 1.00 CRORE, MAXIMUM Rs. 10.00 CRORE. CHEQUE BOOK AND INB FACILITY FOR THE OD COMPONENT ONLY. ATM CUM DEBIT CARD WILL NOT BE ISSUED in a Maxgain Account. NO ANNUAL MAINTENANCE CHARGES OR FOLIO CHARGES on overdraft accounts opened under 'Hybrid Maxgain'.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q015",
+"ch": 27,
+"topic": "Flexipay",
+"subtopic": "Age and moratorium",
+"level": 5,
+"type": "numerical",
+"q": "SBI Flexipay Home Loan has what age range, and what moratorium for under-construction properties?",
+"options": [
+"21–60 years; 36 months",
+"MIN AGE 21, MAX AGE 45; up to 36 MONTHS PLUS THE REMAINING CONSTRUCTION PERIOD, MAX 60 MONTHS",
+"25–45 years; 48 months",
+"21–45 years; 36 months flat"
+],
+"answer": 1,
+"explain": "SBI Flexipay is for ALL SALARIED APPLICANTS with a MINIMUM OF 2 YEARS' EXPERIENCE, MINIMUM AGE 21 and MAXIMUM AGE 45. It is a TERM LOAN ONLY (NO OVERDRAFT FACILITY), with a term of MIN 25 YEARS and MAX 30 YEARS, and a minimum amount of Rs. 20 L up to 1.2 TIMES the loan quantum calculated by the normal EMI/NMI ratio method. Moratorium: for READY TO MOVE IN properties UP TO 36 MONTHS; for UNDER CONSTRUCTION properties UP TO 36 MONTHS PLUS THE REMAINING CONSTRUCTION PERIOD, MAX 60 MONTHS.",
+"why": [
+"The maximum age is 45, and the under-construction moratorium can reach 60 months.",
+"Correct — 21 to 45 years; 36 months plus remaining construction, capped at 60.",
+"The minimum age is 21.",
+"Under-construction properties get the additional construction period, up to 60 months."
+],
+"trick": "Flexipay is for the young — max age 45 — and is the only scheme whose moratorium can reach 60 months.",
+"takeaway": "SBI FLEXIPAY HOME LOAN: ALL SALARIED APPLICANTS with MINIMUM 2 YEARS' EXPERIENCE; MIN AGE 21, MAX AGE 45. TERM LOAN ONLY (NO OVERDRAFT). TERM MIN 25 YEARS, MAX 30 YEARS. AMOUNT MIN Rs. 20 L, MAX 1.2 TIMES the loan quantum calculated as per the normal EMI/NMI Ratio method. MORATORIUM: READY TO MOVE IN up to 36 MONTHS; UNDER CONSTRUCTION up to 36 MONTHS PLUS REMAINING CONSTRUCTION PERIOD (MAX 60 MONTHS).",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q016",
+"ch": 27,
+"topic": "Scheme list",
+"subtopic": "Coverage",
+"level": 3,
+"type": "direct",
+"q": "Which of these is one of the twenty-one Home Loan and related products listed in this unit?",
+"options": [
+"SBI Xpress Credit",
+"SBI REALTY",
+"SBI Rishtey",
+"Jai Jawan Pension Loan"
+],
+"answer": 1,
+"explain": "SBI REALTY is listed. The full list runs: General Instructions · NRI Home Loan · SBI REALTY · SBI Maxgain · CRE Home Loan · SBI Flexi Pay Home Loan · Privilege and Shaurya Home Loan · Shaurya Flexi Home Loan (and Vishista) · Home Loan to Non-Salaried · SBI Tribal Plus · Apon Ghar · Home Loan to Employees of Govt of Kerala · Combo Home Loan · SBI Home Loan Top-Up Loan · Loan Against Property (LAP) · YONO Insta Home Top-Up Loan · Earnest Money Deposit Scheme · SBI Suraksha · Reverse Mortgage Loan · Ashray Home Loan · PMAY-U 2.0 Home Loans.",
+"why": [
+"Xpress Credit is a personal loan product (Unit 28).",
+"Correct — SBI Realty is in the Home Loan list.",
+"SBI Rishtey is a family savings account (Unit 24).",
+"Jai Jawan Pension Loan belongs to Unit 28."
+],
+"trick": "Realty finances the plot; the rest finance what stands on it.",
+"takeaway": "UNIT 27 PRODUCTS: General Instructions · NRI HOME LOAN · SBI REALTY · SBI MAXGAIN · CRE HOME LOAN · SBI FLEXI PAY HOME LOAN · PRIVILEGE AND SHAURYA HOME LOAN · SHAURYA FLEXI HOME LOAN (+ VISHISTA) · HOME LOAN TO NON-SALARIED · SBI TRIBAL PLUS · APON GHAR · HOME LOAN TO EMPLOYEES OF GOVT OF KERALA · COMBO HOME LOAN · SBI HOME LOAN TOP-UP LOAN · LOAN AGAINST PROPERTY (LAP) · YONO INSTA HOME TOP-UP LOAN · EARNEST MONEY DEPOSIT SCHEME · SBI SURAKSHA · REVERSE MORTGAGE LOAN · ASHRAY HOME LOAN · PMAY-U 2.0 HOME LOANS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q101",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Take-over",
+"level": 3,
+"type": "exception",
+"q": "Take-over of Home Loans is NOT permitted from which of the following?",
+"options": [
+"Other commercial Banks",
+"Housing Finance Companies (HFCs)",
+"Co-operative Banks, Regional Rural Banks and Gramin Banks",
+"Other Financial Institutions (FIs)"
+],
+"answer": 2,
+"explain": "Purpose point 5 allows takeover of Home Loans from other Banks/HFCs/FIs. The common guidelines then carve out an exception: take-over from Co-operative Banks, Regional Rural Banks and Gramin Banks is NOT permitted.",
+"why": [
+"Take-over from other Banks is expressly one of the stated purposes of the Home Loan.",
+"HFCs are expressly listed as a permitted source for take-over.",
+"Correct - take-over from Co-operative Banks, Regional Rural Banks and Gramin Banks is NOT permitted.",
+"Financial Institutions (FIs) are expressly listed as a permitted source for take-over."
+],
+"trick": "The 'small three' are out - CO-op, RRB, GRAMIN cannot be taken over.",
+"takeaway": "TAKEOVER allowed from other BANKS / HFCs / FIs; NOT allowed from CO-OPERATIVE BANKS, REGIONAL RURAL BANKS and GRAMIN BANKS. Takeover of an SBI REALTY loan from other Banks/HFCs is also NOT permitted, and under PMAY(U) 2.0 a Balance Transfer is EXCLUDED from subsidy.",
+"src": "pp. 457-473",
+"retest": {
+"q": "Take-over of an SBI Realty loan from other Banks/HFCs is:",
+"options": [
+"Permitted up to Rs. 50 lacs",
+"Permitted with GM (Network) approval",
+"Not permitted",
+"Permitted only for salaried customers"
+],
+"answer": 2,
+"explain": "SBI Realty expressly states that takeover of a Realty Loan from other Banks/HFCs is not permitted."
+}
+},
+{
+"id": "c27-q102",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Eligibility",
+"level": 2,
+"type": "eligibility",
+"q": "Who is eligible for a Home Loan under the common guidelines?",
+"options": [
+"Individual(s) over 18 years of age with a steady source of income, including persons engaged in agriculture and allied activities",
+"Only salaried individuals over 21 years of age",
+"Only income-tax assessees over 25 years of age",
+"Individuals over 18 years of age, but persons engaged in agriculture are excluded"
+],
+"answer": 0,
+"explain": "Common guideline 6 states: Individual(s) over 18 years of age with steady source of income, including persons engaged in agriculture and allied activities, are eligible for this loan.",
+"why": [
+"Correct - over 18 years with a steady source of income, and agriculture and allied activities are specifically included.",
+"The guideline is not restricted to salaried applicants, and the entry age is 18, not 21.",
+"There is no requirement that the applicant be an income-tax assessee aged over 25 under the general Home Loan.",
+"Agriculturists are specifically INCLUDED, not excluded."
+],
+"trick": "18 + steady income + farmers welcome.",
+"takeaway": "General Home Loan entry age OVER 18 YEARS with steady income, AGRICULTURE AND ALLIED ACTIVITIES INCLUDED. Contrast entry ages: EMD scheme ABOVE 21, Flexipay 21-45, Apon Ghar 21-75, Tribal Plus above 21 to 60, Aashray 21-60, Realty 18-65, Reverse Mortgage minimum 60 (55 co-borrower).",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q103",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Maximum age for liquidation",
+"level": 3,
+"type": "direct",
+"q": "Under which products may the Home Loan run until the borrower reaches 75 years of age, instead of the usual 70?",
+"options": [
+"SBI Maxgain and SBI Flexipay",
+"Privilege, Shaurya, Apon Ghar and Shaurya Flexi Home Loan",
+"SBI Realty and Combo Home Loan",
+"Tribal Plus and Aashray Home Loan"
+],
+"answer": 1,
+"explain": "Common guideline 7: loan term up to 30 years subject to liquidation of the Home Loan before the borrower reaches the age of 70 years - 75 in case of Privilege and Shaurya HL, Apon Ghar, Shaurya Flexi HL, and 65 under Realty loan.",
+"why": [
+"Maxgain and Flexipay follow the normal rule of liquidation before 70 years.",
+"Correct - Privilege, Shaurya, Apon Ghar and Shaurya Flexi Home Loan run up to 75 years of age.",
+"SBI Realty is the opposite - its maximum age is only 65 years.",
+"Tribal Plus caps at 60 years and Aashray at an entry age of 60, not 75."
+],
+"trick": "Pension-linked schemes get 75; the plot loan (Realty) gets only 65.",
+"takeaway": "Liquidation age: NORMALLY 70 YEARS; 75 YEARS for PRIVILEGE, SHAURYA, APON GHAR and SHAURYA FLEXI; only 65 YEARS under SBI REALTY. Loan term up to 30 YEARS; the age of the YOUNGEST EARNING CO-BORROWER may be used to arrive at the maximum loan tenor.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q104",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "LTV and agreement to sale value",
+"level": 3,
+"type": "numerical",
+"q": "For a Home Loan above Rs. 30 lacs and up to Rs. 75 lacs, the maximum percentage of the Agreement to Sale value that can be financed is:",
+"options": [
+"90%",
+"85%",
+"75%",
+"80%"
+],
+"answer": 3,
+"explain": "The Home Loan amount table gives: up to Rs. 30 lacs - up to 90% of agreement to sale value and 90% of realizable value; above Rs. 30 lacs and up to Rs. 75 lacs - up to 80%; above Rs. 75 lacs - up to 75%.",
+"why": [
+"90% applies only to loans up to Rs. 30 lacs.",
+"85% does not appear in the Home Loan LTV table at all.",
+"75% applies to loans above Rs. 75 lacs, not to the Rs. 30-75 lacs slab.",
+"Correct - the Rs. 30 lacs to Rs. 75 lacs slab is financed up to 80%."
+],
+"trick": "LTV ladder 90-80-75 against slabs of 30 and 75 lacs.",
+"takeaway": "HOME LOAN LTV: up to Rs. 30 LACS - 90%; above Rs. 30 LACS and up to Rs. 75 LACS - 80%; above Rs. 75 LACS - 75%. Maximum loan is the LOWEST of four - EMI/NMI ratio, LTV ratio, application amount, and 90% OF SALE AGREEMENT VALUE.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q105",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Sanction validity",
+"level": 2,
+"type": "direct",
+"q": "The sanction of a Home Loan (including PAL) is valid for how long from the date of sanction?",
+"options": [
+"3 months",
+"4 months",
+"6 months",
+"12 months"
+],
+"answer": 0,
+"explain": "Common guidelines: the sanction of a home loan will be valid for 3 months (including PAL) from the date of sanction.",
+"why": [
+"Correct - 3 months from the date of sanction, including a Pre-Approved Loan (PAL).",
+"4 months is not the stated validity.",
+"6 months is the sanction validity under the Aashray Home Loan scheme, not the general Home Loan.",
+"12 months is not the stated validity."
+],
+"trick": "Home Loan sanction 3 months; Aashray sanction 6 months.",
+"takeaway": "HOME LOAN SANCTION VALID 3 MONTHS (including PAL) from the date of sanction. AASHRAY sanction is valid 6 MONTHS, with first disbursement to commence within that period or revalidation is needed. The YONO Insta Home Top-Up offer is valid 30 DAYS from activation on the YONO app.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q106",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Project cost components",
+"level": 3,
+"type": "direct",
+"q": "Interiors and furnishing can be considered as part of project cost to what extent?",
+"options": [
+"20% of Realizable Value or Rs. 50 lacs, whichever is lower",
+"10% of the project cost subject to Rs. 50 lacs",
+"25% of the Agreement Value, without any monetary ceiling",
+"They cannot be considered as part of project cost at all"
+],
+"answer": 2,
+"explain": "Common guidelines: interiors and furnishing can also be considered as part of project cost - 25% of Agreement Value without any monetary ceiling. This is distinct from repair and renovation, which is capped.",
+"why": [
+"20% of Realizable Value or Rs. 50 lacs is the REPAIR AND RENOVATION cap, not the interiors-as-project-cost rule.",
+"10% of project cost subject to Rs. 50 lac is the rule for interiors under the NON-SALARIED Home Loan scheme.",
+"Correct - 25% of Agreement Value, with no monetary ceiling.",
+"Interiors and furnishing ARE permitted as part of project cost; only small expenditure on furnishing/woodwork is barred from REIMBURSEMENT."
+],
+"trick": "Interiors in project cost = 25% of agreement value with NO ceiling; interiors for non-salaried = Rs. 50 lac capped at 10% of project cost.",
+"takeaway": "INTERIORS AND FURNISHING as part of project cost - 25% OF AGREEMENT VALUE with NO MONETARY CEILING. REPAIR AND RENOVATION - lowest of 20% OF REALISABLE VALUE, Rs. 50 LACS, or loan applied. NON-SALARIED scheme - interiors up to Rs. 50 LAC subject to 10% OF PROJECT COST. Small expenditure on furnishing/woodwork is NOT reimbursed, nor is investment in vacant plots.",
+"src": "pp. 457-473",
+"retest": {
+"q": "Reimbursement under a Home Loan is NOT permitted for:",
+"options": [
+"Construction of a new house",
+"Purchase of an old flat",
+"Small expenditure like furnishing and woodwork, and investment made in acquiring vacant plots",
+"Extension of an existing house"
+],
+"answer": 2,
+"explain": "The guidelines state small expenditure like furnishing and woodwork will not be considered for reimbursement, and reimbursement will also not be permitted for investment made in acquiring vacant plots."
+}
+},
+{
+"id": "c27-q107",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "EMI/NMI ratio",
+"level": 3,
+"type": "numerical",
+"q": "Under the general Home Loan EMI/NMI table, applicants with net annual income of Rs. 1.10 lakh and Rs. 2.50 lakh get maximum EMI/NMI ratios of:",
+"options": [
+"20% and 25% respectively",
+"20% and 30% respectively",
+"30% and 40% respectively",
+"25% and 30% respectively"
+],
+"answer": 1,
+"explain": "The Net Annual Income / EMI-NMI table gives 20% for income up to Rs. 1.20 L and 30% for income above Rs. 1.20 L and up to Rs. 3.00 L. So Rs. 1.10 lakh gets 20% and Rs. 2.50 lakh gets 30%.",
+"why": [
+"25% does not appear anywhere in the general Home Loan EMI/NMI table.",
+"Correct - 20% for the slab up to Rs. 1.20 L and 30% for the slab above Rs. 1.20 L and up to Rs. 3.00 L.",
+"30% belongs to the second slab, not the first; 40% is an SBI Realty figure.",
+"25% is not a slab in this table."
+],
+"trick": "Bottom of the ladder: up to 1.20 L gives 20%, then 30% up to 3 L.",
+"takeaway": "HOME LOAN EMI/NMI LADDER: up to Rs. 1.20 L - 20%; above Rs. 1.20 L to Rs. 3.00 L - 30%; above Rs. 3 L to Rs. 5 L - 55%; above Rs. 5 L to Rs. 8 L - 60%; above Rs. 8 L to Rs. 10 L - 65%; above Rs. 10 L - 70%, or 75% FOR THE SALARIED SEGMENT WITH CIBIL SCORE 750 AND ABOVE. CIRCLE AUTHORITIES HAVE NO DISCRETION to relax the EMI/NMI ratio.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q108",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Moratorium for flats",
+"level": 4,
+"type": "match",
+"q": "Match the number of floors in a residential project to the maximum moratorium permitted: (i) Up to 7 floors, (ii) more than 14 and up to 21 floors.",
+"options": [
+"(i) 24 months, (ii) 30 months",
+"(i) 12 months, (ii) 24 months",
+"(i) 18 months, (ii) 36 months",
+"(i) 18 months, (ii) 30 months"
+],
+"answer": 3,
+"explain": "The moratorium table for flats gives: up to 7 floors - 18 months (Loan Sanctioning Authority); more than 7 and up to 14 floors - 24 months; more than 14 and up to 21 floors - 30 months (GM Network); more than 21 floors - 36 months.",
+"why": [
+"24 months belongs to the more than 7 and up to 14 floors band, not to up to 7 floors.",
+"12 months does not appear in the flats moratorium table.",
+"36 months is for projects of more than 21 floors, not for 14 to 21 floors.",
+"Correct - 18 months for up to 7 floors and 30 months for more than 14 and up to 21 floors."
+],
+"trick": "Floors 7-14-21 map to months 18-24-30-36 in steps of six.",
+"takeaway": "FLATS MORATORIUM: up to 7 FLOORS - 18 MONTHS (Loan Sanctioning Authority); more than 7 to 14 FLOORS - 24 MONTHS (builder tie-up: AGM RBO/Branch; not under tie-up: GM Network); more than 14 to 21 FLOORS - 30 MONTHS (GM Network); more than 21 FLOORS - 36 MONTHS (GM Network). The overall general moratorium is a MAXIMUM 48 MONTHS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q109",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Moratorium - township exception",
+"level": 4,
+"type": "exception",
+"q": "For Mega / Integrated Township projects approved by the Bank under the Builder Tie-up arrangement, who may approve a longer moratorium and for how long?",
+"options": [
+"General Manager (Network), up to 48 months, irrespective of the number of floors in the residential project",
+"AGM (RBO), up to 36 months, irrespective of the number of floors",
+"Circle CGM, up to 60 months",
+"DGM (B&O), up to 48 months, but only for projects above 21 floors"
+],
+"answer": 0,
+"explain": "The note states that for Mega/Integrated Township projects approved by the Bank under the Builder Tie-up arrangement, General Manager (Network) is permitted to approve a longer Moratorium Period of up to 48 months irrespective of the number of floors in the residential project.",
+"why": [
+"Correct - GM (Network), up to 48 months, irrespective of the number of floors.",
+"AGM (RBO)/(Branch) authority is tied to the 24-month band for projects of 7 to 14 floors under builder tie-ups, not to township projects.",
+"60 months is not available here; the longest Home Loan moratorium is 48 months.",
+"The authority is GM (Network) and the relaxation is irrespective of floors, not restricted to above 21 floors."
+],
+"trick": "Township plus tie-up equals GM Network plus 48 months, and floors do not matter.",
+"takeaway": "MEGA/INTEGRATED TOWNSHIP under BUILDER TIE-UP: GM (NETWORK) may allow moratorium up to 48 MONTHS IRRESPECTIVE OF FLOORS. For construction, moratorium from the first instalment may run up to 48 MONTHS or TILL 2 MONTHS AFTER COMPLETION, WHICHEVER IS EARLIER. For a ready built house/flat and for a plot under SBI REALTY, repayment starts ONE MONTH from the date of disbursement.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q110",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "ITR filing",
+"level": 4,
+"type": "situation",
+"q": "A non-salaried applicant has filed the ITRs of the last two years with the IT authority on the same date. The Home Loan proposal can be considered only after administrative approval from:",
+"options": [
+"AGM (CPC)",
+"GM (Network)",
+"DGM (B&O), after duly verifying the ITRs and the reason for the delay in filing",
+"Circle CGM"
+],
+"answer": 2,
+"explain": "The guideline states that if ITRs of the last two years or more submitted by non-salaried applicants are filed on the same date or in the same financial year, proposals will be considered after obtaining administrative approval from DGM (B&O), duly verifying the ITRs and the reason for delay in filing.",
+"why": [
+"AGM (CPC) approval relates to raising the number of co-borrowers from 6 to 10, and to Risk Grades 4 to 6 in the non-salaried scheme.",
+"GM (Network) approval relates to moratorium periods and to extending the construction period under SBI Realty.",
+"Correct - DGM (B&O) gives the administrative approval after verifying the ITRs and the reason for the delay.",
+"Circle CGM discretion relates to classifying a third house as non-CRE exposure."
+],
+"trick": "Same-date ITRs need DGM (B&O) to bless them.",
+"takeaway": "ITRs OF LAST TWO YEARS FILED ON THE SAME DATE / IN THE SAME FINANCIAL YEAR (non-salaried) require administrative approval of DGM (B&O) after verifying the ITRs and the reason for delay. Other authorities: CO-BORROWERS 6 raised up to 10 with AGM (CPC); RISK GRADE 4-6 with AGM CPC/RBO/Credit Committees; THIRD HOUSE AS NON-CRE with Circle CGM.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q111",
+"ch": 27,
+"topic": "Home Loan general instructions",
+"subtopic": "Realizable value revision",
+"level": 4,
+"type": "tricky",
+"q": "For the calculation of LTV, an upward revision in the Realizable Value of the property can be considered only:",
+"options": [
+"Immediately, on production of a fresh valuation report",
+"After 1 year from the date of sanction of the Home Loan or the sale deed execution date, whichever is later",
+"After 6 months from the date of sanction of the Home Loan",
+"After 1 year from the date of sanction of the Home Loan in every case, regardless of the sale deed date"
+],
+"answer": 1,
+"explain": "The guideline reads: for calculation of LTV, upward revision in Realizable Value of the property can be considered only after 1 year from the date of sanction of the Home Loan or the sale deed execution date, whichever is later.",
+"why": [
+"A fresh valuation report alone does not permit an immediate upward revision.",
+"Correct - 1 year from the date of sanction OR the sale deed execution date, whichever is LATER.",
+"The cooling period is 1 year, not 6 months.",
+"This misses the second limb - the one year runs from sanction or sale deed execution, whichever is LATER."
+],
+"trick": "One year, counted from the LATER of sanction and sale deed - the longer wait, not the shorter.",
+"takeaway": "UPWARD REVISION IN REALIZABLE VALUE for LTV only after 1 YEAR from the DATE OF SANCTION or the SALE DEED EXECUTION DATE, WHICHEVER IS LATER. Under P-LAP the valuation report must be NOT MORE THAN 3 MONTHS OLD, and two valuation reports are needed for all loans irrespective of amount.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The one-year waiting period for an upward revision in Realizable Value is counted from:",
+"options": [
+"The date of sanction or sale deed execution, whichever is earlier",
+"The date of first disbursement only",
+"The date of sanction or sale deed execution, whichever is later",
+"The date of possession"
+],
+"answer": 2,
+"explain": "The source says whichever is later - the later of the sanction date and the sale deed execution date."
+}
+},
+{
+"id": "c27-q112",
+"ch": 27,
+"topic": "NRI Home Loan",
+"subtopic": "Loan amount",
+"level": 2,
+"type": "numerical",
+"q": "The minimum and maximum loan amounts under the NRI Home Loan are:",
+"options": [
+"Minimum Rs. 10 lac, Maximum Rs. 5 crore",
+"Minimum Rs. 20 lac, Maximum Rs. 10 crore",
+"Minimum Rs. 15 lac, Maximum Rs. 50 crore",
+"Minimum Rs. 15 lac, Maximum - no limit"
+],
+"answer": 3,
+"explain": "The NRI Home Loan table gives the loan amount as Min 15 Lac, Max No Limit, with the maximum restricted to the LTV ratio prescribed by RBI, calculated on the lower of the two stated bases.",
+"why": [
+"The minimum is Rs. 15 lac, not Rs. 10 lac, and there is no Rs. 5 crore cap.",
+"Rs. 20 lac minimum belongs to SBI Maxgain; Rs. 10 crore is the Privilege/Shaurya and P-LAP maximum.",
+"Rs. 50 crore is the maximum under the Non-Salaried Home Loan and Combo Home Loan, not NRI.",
+"Correct - minimum Rs. 15 lac with NO upper limit, subject to the RBI-prescribed LTV ratio."
+],
+"trick": "NRI floor is 15 lac and the ceiling is the sky - no limit.",
+"takeaway": "NRI HOME LOAN: MINIMUM Rs. 15 LAC, MAXIMUM NO LIMIT, restricted by the RBI-prescribed LTV on the lower of the two stated values. Repairs/renovation under NRI HL is the LOWEST of 20% OF REALIZABLE/ESTIMATED VALUE and Rs. 50 LACS. Eligible: NRI, OCI and PIO individuals over 18 years.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q113",
+"ch": 27,
+"topic": "NRI Home Loan",
+"subtopic": "Loan term",
+"level": 3,
+"type": "tricky",
+"q": "The NRI Home Loan term is a maximum of 30 years, with the loan to be liquidated by:",
+"options": [
+"The age of 70 years or the age of retirement, whichever occurs earlier",
+"The age of 70 years in every case",
+"The age of 75 years or retirement, whichever is later",
+"The age of 60 years"
+],
+"answer": 0,
+"explain": "The NRI Home Loan loan-term column reads: Max 30 Years, loan should be liquidated by the age of 70 years or by the age of retirement, whichever occurs earlier.",
+"why": [
+"Correct - by age 70 OR the age of retirement, whichever occurs EARLIER.",
+"This ignores the retirement limb - retirement can cut the tenor short.",
+"75 years applies to Privilege/Shaurya/Apon Ghar/Shaurya Flexi, and the test is earlier, not later.",
+"60 years is the Tribal Plus maximum age, not the NRI rule."
+],
+"trick": "NRI: age 70 or retirement, whichever comes FIRST.",
+"takeaway": "NRI HOME LOAN - MAX 30 YEARS, liquidation by AGE 70 OR AGE OF RETIREMENT, WHICHEVER IS EARLIER. Eligibility: NRIs with TOTAL WORK EXPERIENCE OF 2 YEARS in India or abroad; or a JOB CONTRACT FOR A MINIMUM 2 YEARS abroad after COMPLETION OF 6 MONTHS in the employment; or Indian citizens working abroad with foreign Governments/agencies. POWER OF ATTORNEY restricted to SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW and MOTHER-IN-LAW.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q114",
+"ch": 27,
+"topic": "SBI Maxgain",
+"subtopic": "Loan amount",
+"level": 3,
+"type": "numerical",
+"q": "The loan amount range under SBI Maxgain is:",
+"options": [
+"Minimum Rs. 10 lac, Maximum Rs. 2 crore",
+"Minimum Rs. 15 lac, Maximum Rs. 3 crore",
+"Minimum Rs. 20 lac, Maximum Rs. 4 crore",
+"Minimum Rs. 25 lac, Maximum Rs. 5 crore"
+],
+"answer": 2,
+"explain": "The SBI Maxgain table gives loan amount as Min 20 Lac, Max 4 Crore, with an OVERDRAFT facility only and LTV as per the Home Loan scheme.",
+"why": [
+"Rs. 10 lac is the YONO Insta Home Top-Up minimum Home Loan limit, not the Maxgain minimum.",
+"Rs. 3 crore is the Top-Up threshold above which only a term loan is given, not a Maxgain limit.",
+"Correct - minimum Rs. 20 lac and maximum Rs. 4 crore, as an overdraft only.",
+"Rs. 25 lac is the Suraksha Home Loan threshold for choosing between policies."
+],
+"trick": "Maxgain runs 20 lac to 4 crore; Maxgain Hybrid runs 1 crore to 10 crore.",
+"takeaway": "SBI MAXGAIN: Min Rs. 20 LAC, Max Rs. 4 CRORE, OVERDRAFT FACILITY ONLY, only for READY TO MOVE-IN / RE-SALE properties (NOT under construction), ROI 50 BPS MORE than the term loan variant, term up to 30 YEARS before age 70, applicant must maintain a deposit account with the Bank, and INB and cheque book are issued ONLY AFTER FULL DISBURSEMENT. The DRAWING POWER is reduced monthly by the principal component of the EMI so the overdraft is liquidated at the end of the tenure.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q115",
+"ch": 27,
+"topic": "SBI Maxgain Hybrid",
+"subtopic": "Account features and charges",
+"level": 3,
+"type": "statement",
+"q": "Which statement is TRUE of an account opened under the Hybrid Maxgain facility?",
+"options": [
+"An ATM cum Debit Card is issued on the Maxgain account",
+"No annual maintenance charges or folio charges apply on the overdraft account, and no ATM cum Debit Card is issued",
+"Cheque book and INB facility are available for both the Term Loan and the Overdraft components",
+"Folio charges apply at the normal overdraft rate"
+],
+"answer": 1,
+"explain": "Under Hybrid Maxgain, cheque book and INB facility are available for the OD component only, an ATM cum Debit Card will not be issued in the Maxgain account, and no annual maintenance charges or folio charges apply on overdraft accounts opened under the Hybrid Maxgain facility.",
+"why": [
+"An ATM cum Debit Card will NOT be issued in a Maxgain account.",
+"Correct - no annual maintenance or folio charges, and no ATM cum Debit Card.",
+"Cheque book and INB are available for the OD component ONLY.",
+"No folio charges apply at all on Hybrid Maxgain overdraft accounts."
+],
+"trick": "Hybrid Maxgain: cheque book yes (OD only), debit card no, charges nil.",
+"takeaway": "HYBRID MAXGAIN: TERM LOAN minimum 60% plus OVERDRAFT maximum 40% (60:40), loan Rs. 1.00 CRORE to Rs. 10.00 CRORE, READY TO OCCUPY property only (not under construction), tenor up to 30 YEARS before age 70, CHEQUE BOOK AND INB FOR OD COMPONENT ONLY, NO ATM CUM DEBIT CARD, NO ANNUAL MAINTENANCE OR FOLIO CHARGES.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q116",
+"ch": 27,
+"topic": "SBI Flexipay Home Loan",
+"subtopic": "Term and loan amount",
+"level": 4,
+"type": "numerical",
+"q": "Under SBI Flexipay Home Loan, the loan term and loan amount are:",
+"options": [
+"Minimum 20 years, Maximum 30 years; minimum loan Rs. 25 lac",
+"Minimum 5 years, Maximum 30 years; minimum loan Rs. 10 lac",
+"Minimum 25 years, Maximum 30 years; minimum loan Rs. 20 lac and maximum 1.2 times the quantum calculated by the normal EMI/NMI ratio method",
+"Minimum 15 years, Maximum 25 years; minimum loan Rs. 20 lac and maximum 1.5 times the normal quantum"
+],
+"answer": 2,
+"explain": "SBI Flexipay is a Term Loan only (no overdraft) with Min 25 Years and Max 30 Years, and loan amount Min 20 L, Max 1.2 times the loan quantum calculated as per the normal EMI/NMI Ratio method.",
+"why": [
+"The minimum term is 25 years, not 20, and the minimum loan is Rs. 20 lac, not Rs. 25 lac.",
+"A 5-year minimum belongs to Privilege/Shaurya, Apon Ghar and P-LAP.",
+"Correct - a 25 to 30 year term, minimum Rs. 20 lac, and up to 1.2 times the normal EMI/NMI quantum.",
+"The multiplier is 1.2 times, not 1.5 times, and the term band is 25-30 years."
+],
+"trick": "Flexipay is for the young: aged 21-45, a 25-30 year term, 1.2 times the normal quantum.",
+"takeaway": "SBI FLEXIPAY: all SALARIED applicants with minimum 2 YEARS EXPERIENCE, age 21 to 45 YEARS, TERM LOAN ONLY, term 25 to 30 YEARS, loan Rs. 20 L minimum and up to 1.2 TIMES the normal EMI/NMI quantum, moratorium UP TO 36 MONTHS for ready-to-move and 36 MONTHS PLUS THE REMAINING CONSTRUCTION PERIOD (MAX 60 MONTHS) for under-construction properties.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The age band for an SBI Flexipay Home Loan applicant is:",
+"options": [
+"18 to 60 years",
+"21 to 45 years",
+"21 to 60 years",
+"25 to 50 years"
+],
+"answer": 1,
+"explain": "SBI Flexipay sets Min Age 21 years and Max Age 45 years, for salaried applicants with at least 2 years of experience."
+}
+},
+{
+"id": "c27-q117",
+"ch": 27,
+"topic": "SBI Realty",
+"subtopic": "Term and moratorium",
+"level": 3,
+"type": "direct",
+"q": "The maximum loan term under SBI Realty, and the moratorium permitted, are:",
+"options": [
+"180 months, with no moratorium period permitted in any case",
+"360 months, with a moratorium up to 48 months",
+"240 months, with a moratorium up to 36 months",
+"180 months, with a moratorium up to 18 months"
+],
+"answer": 0,
+"explain": "The SBI Realty table gives the loan term as a maximum of 180 months, with no moratorium period permitted in any case.",
+"why": [
+"Correct - 180 months maximum, and NO moratorium is permitted in any case.",
+"360 months (30 years) is the general Home Loan term, not Realty.",
+"240 months is not a Realty figure, and no moratorium is allowed.",
+"The term is right but no moratorium at all is permitted under Realty."
+],
+"trick": "Realty is 15 years flat with zero moratorium - repayment starts one month after disbursement.",
+"takeaway": "SBI REALTY: maximum term 180 MONTHS (15 years), NO MORATORIUM IN ANY CASE, age 18 to 65 YEARS, loan Rs. 5 LACS to Rs. 15 CRORE. For a plot purchased under SBI Realty, repayment starts ONE MONTH from the date of disbursement. CONSTRUCTION must be completed within 3 YEARS of the first disbursement, extendable by 2 YEARS with GM (NW) approval.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q118",
+"ch": 27,
+"topic": "SBI Realty",
+"subtopic": "LTV",
+"level": 3,
+"type": "numerical",
+"q": "The LTV ratios under SBI Realty are:",
+"options": [
+"90% up to Rs. 30 L, 80% above Rs. 30 L and up to Rs. 75 L, 75% above Rs. 75 L",
+"80% / 70% / 60% for the three slabs",
+"75% up to Rs. 30 L, 70% above Rs. 30 L and up to Rs. 75 L, 60% above Rs. 75 L",
+"70% / 65% / 55% for the three slabs"
+],
+"answer": 2,
+"explain": "The SBI Realty features column gives LTV as 75% up to 30 L, 70% above 30 L and up to 75 L, and 60% above 75 L - lower than the general Home Loan ladder because it finances a plot.",
+"why": [
+"90/80/75 is the general HOME LOAN LTV ladder, not the Realty ladder.",
+"80/70/60 misstates the first slab - Realty starts at 75%, not 80%.",
+"Correct - 75% up to Rs. 30 L, 70% above Rs. 30 L to Rs. 75 L, and 60% above Rs. 75 L.",
+"70/65/55 does not appear anywhere in the unit."
+],
+"trick": "Realty LTV 75-70-60 sits below the Home Loan 90-80-75.",
+"takeaway": "SBI REALTY LTV: 75% up to Rs. 30 L, 70% above Rs. 30 L and up to Rs. 75 L, 60% above Rs. 75 L. Realty EMI/NMI: above Rs. 3 L to Rs. 5 L - 40%; above Rs. 5 L to Rs. 8 L - 50%; above Rs. 8 L to Rs. 10 L - 55%; above Rs. 10 L - 60%. For loans above Rs. 50 LACS two TIR and two valuations are required, and TWO VALUATIONS ARE MANDATORY above Rs. 1 CRORE.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q119",
+"ch": 27,
+"topic": "SBI Realty",
+"subtopic": "Centre-based cap",
+"level": 4,
+"type": "direct",
+"q": "Under SBI Realty, the maximum loan amount for areas with a population group of 10,000 to 1,00,000 is:",
+"options": [
+"Rs. 30 lacs",
+"Rs. 50 lacs",
+"Rs. 75 lacs",
+"Rs. 1 crore"
+],
+"answer": 1,
+"explain": "The SBI Realty features column states a Maximum Loan Amount of Rs. 50 Lacs for areas with a population group of 10000 to 100000, against the scheme maximum of Rs. 15 crore elsewhere.",
+"why": [
+"Rs. 30 lacs is the Tribal Plus maximum for employees with check-off, not the Realty population cap.",
+"Correct - Rs. 50 lacs for areas with a population group of 10,000 to 1,00,000.",
+"Rs. 75 lacs is an LTV slab boundary, not a centre cap.",
+"Rs. 1 crore is the threshold above which two valuations are mandatory under Realty."
+],
+"trick": "Small town of 10k to 1 lakh population gets the small cap of Rs. 50 lacs.",
+"takeaway": "SBI REALTY centre cap: Rs. 50 LACS maximum for areas with POPULATION GROUP 10,000 TO 1,00,000, against the general scheme maximum of Rs. 15 CRORE. The borrower must give an UNDERTAKING not to avail any loan elsewhere against the property financed under SBI Realty, and Circle Authorities have NO DISCRETION to relax the EMI/NMI ratio.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q120",
+"ch": 27,
+"topic": "Earnest Money Deposit Scheme",
+"subtopic": "Loan amount",
+"level": 3,
+"type": "numerical",
+"q": "The loan amount under the Earnest Money Deposit (EMD) Scheme is:",
+"options": [
+"90% of the application money, subject to a maximum of Rs. 10 lacs",
+"100% of the application money, subject to a maximum of Rs. 5 lacs for all applicants",
+"100% of the application money, subject to Rs. 10 lacs for CSP/DSP accounts and Rs. 15 lacs for others",
+"100% of the application money, subject to a maximum of Rs. 15.00 lacs for CSP/DSP accounts and Rs. 10 lacs for others"
+],
+"answer": 3,
+"explain": "The EMD Scheme table reads: 100% of application money, subject to maximum of Rs. 15.00 lacs for CSP/DSP account, and Rs. 10 lacs for others.",
+"why": [
+"The scheme funds 100% of the application money, not 90%.",
+"Rs. 5 lacs is not an EMD limit; it is the Realty/Tribal minimum or the Top-Up EM-extension threshold.",
+"The figures are reversed - CSP/DSP accounts get the HIGHER Rs. 15 lacs limit.",
+"Correct - 100% of the application money, up to Rs. 15.00 lacs for CSP/DSP and Rs. 10 lacs for others."
+],
+"trick": "CSP/DSP salary customers get the bigger bucket of 15 lacs; everyone else 10 lacs.",
+"takeaway": "EMD SCHEME: loan for earnest money for allotment of a house, to individuals ABOVE 21 YEARS with steady income; DEMAND LOAN; 100% OF APPLICATION MONEY, maximum Rs. 15.00 LACS for CSP/DSP accounts and Rs. 10 LACS for others; ONE PERSON FINANCED FOR ONLY ONE APPLICATION at any point of time; NO MINIMUM INCOME criterion; NO PENALTY FOR PREPAYMENT; a successful allottee can avail a Home Loan.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q121",
+"ch": 27,
+"topic": "Privilege and Shaurya Home Loan",
+"subtopic": "Amount and term",
+"level": 3,
+"type": "numerical",
+"q": "Under SBI Privilege and Shaurya Home Loan, the loan amount and term are:",
+"options": [
+"Minimum Rs. 10 lacs and maximum Rs. 10 crore; term minimum 5 years and maximum 30 years",
+"Minimum Rs. 5 lacs and maximum Rs. 5 crore; term maximum 30 years",
+"Minimum Rs. 20 lacs and maximum Rs. 15 crore; term maximum 25 years",
+"Minimum Rs. 10 lacs and maximum Rs. 5 crore; term minimum 3 years"
+],
+"answer": 0,
+"explain": "The Privilege and Shaurya table gives loan amount Min 10 Lacs, Max 10 Crore, and a Term Loan Only with Min 5 Years and Max 30 Years, subject to the borrower liquidating the loan before 75 years of age.",
+"why": [
+"Correct - Rs. 10 lacs to Rs. 10 crore, with a 5 to 30 year term.",
+"Rs. 5 crore maximum belongs to Apon Ghar, not Privilege/Shaurya.",
+"Rs. 15 crore is the SBI Realty maximum, and the Privilege term runs to 30 years.",
+"The maximum is Rs. 10 crore and the minimum term is 5 years, not 3."
+],
+"trick": "Privilege/Shaurya: 10 lacs to 10 crore, 5 to 30 years, age 75.",
+"takeaway": "PRIVILEGE (Central/State Government, PSB, PSU and other pensionable-service employees, NPS EMPLOYEES ALSO ELIGIBLE) and SHAURYA (ARMY, NAVY, AIR FORCE): TERM LOAN ONLY, Rs. 10 LACS to Rs. 10 CRORE, term 5 to 30 YEARS, liquidation before 75 YEARS of age. EMI/NMI: above Rs. 3 L to 5 L - 55%; above 5 L to 8 L - 65%; above 8 L to 10 L - 70%; above Rs. 10 L - 75%.",
+"src": "pp. 457-473",
+"retest": {
+"q": "Whose age is reckoned for the maximum tenor under Privilege / Shaurya Home Loan?",
+"options": [
+"The youngest earning co-borrower",
+"The eldest borrower with pensionable service",
+"The applicant only",
+"The guarantor"
+],
+"answer": 1,
+"explain": "The scheme states that the age of the eldest borrower with pensionable service will be reckoned."
+}
+},
+{
+"id": "c27-q122",
+"ch": 27,
+"topic": "Privilege and Shaurya Home Loan",
+"subtopic": "Post-retirement servicing",
+"level": 4,
+"type": "conceptual",
+"q": "Under Privilege / Shaurya Home Loan, the post-retirement EMI/NMI ratio is _____ and revision in the scheduled EMIs is permitted _____.",
+"options": [
+"75%; once a year",
+"60%; once in two years",
+"50%; once in every three years",
+"65%; twice during the loan tenure"
+],
+"answer": 2,
+"explain": "The features column states the EMI/NMI Ratio Post Retirement is 50%, and upward/downward revision in the scheduled EMIs will be permitted once in every three years.",
+"why": [
+"75% is the pre-retirement EMI/NMI for income above Rs. 10 lacs, not the post-retirement ratio.",
+"Neither 60% nor a two-year revision cycle appears in this scheme.",
+"Correct - post-retirement EMI/NMI is 50% and EMIs may be revised once in every three years.",
+"65% is the pre-retirement slab for income above Rs. 5 L and up to Rs. 8 L."
+],
+"trick": "After retirement the belt tightens to half - 50% - and the EMI can be re-set every third year.",
+"takeaway": "PRIVILEGE/SHAURYA: EMI/NMI POST RETIREMENT 50%; upward/downward revision in scheduled EMIs ONCE IN EVERY THREE YEARS; TERMINAL EMI (the EMI that fully amortizes the outstanding balance as on the month of retirement over the remaining loan term) is to be paid by the borrower post retirement. Income of CO-BORROWERS who are NOT Central/State/PSB/PSU is restricted to only 50% OF TOTAL ELIGIBLE NMI.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q123",
+"ch": 27,
+"topic": "Home Loan to Non-Salaried Segment",
+"subtopic": "Risk Grade",
+"level": 4,
+"type": "eligibility",
+"q": "The Home Loan to the Non-Salaried Segment requires:",
+"options": [
+"A minimum Risk Grade of 3 on a scale of 1 to 10, with Risk Grades 1 to 2 getting clear sanction",
+"A minimum Risk Grade of 6 on a scale of 1 to 10 under the Bank's Risk Scoring Model, with Risk Grades 1 to 3 eligible for clear sanctions and Risk Grades 4 to 6 requiring approval from AGM CPC / RBO / Credit Committees",
+"A minimum Risk Grade of 5 on a scale of 1 to 7",
+"A minimum Risk Grade of 6 on a scale of 1 to 10, with every grade eligible for a clear sanction"
+],
+"answer": 1,
+"explain": "Eligibility reads: Professionals/Self Employed/Businessmen who are over 18 years of age with a minimum Risk Grade of 6 on a scale of 1 to 10 under the Bank's Risk Scoring Model; and proposals falling in Risk Grade 1 to 3 are eligible for clear sanctions whereas proposals falling in Risk Grade 4 to 6 require approvals from AGM CPC / RBO / Credit Committees.",
+"why": [
+"The minimum grade is 6, and clear sanction extends to Risk Grades 1 to 3.",
+"Correct - minimum Risk Grade 6 on a 1 to 10 scale, with 1-3 clear and 4-6 needing higher approval.",
+"The scale is 1 to 10, not 1 to 7.",
+"Risk Grades 4 to 6 are NOT clear sanctions; they need AGM CPC/RBO/Credit Committee approval."
+],
+"trick": "Grades 1-3 sail through, 4-6 need a committee, worse than 6 is out.",
+"takeaway": "NON-SALARIED HOME LOAN: Professionals/Self Employed/Businessmen OVER 18 YEARS with MINIMUM RISK GRADE 6 ON A SCALE OF 1 TO 10; RISK GRADE 1-3 clear sanctions, RISK GRADE 4-6 need AGM CPC / RBO / CREDIT COMMITTEE approval; maximum tenor 30 YEARS or up to AGE 70 of the eldest applicant; differential pricing by Risk Grade. The Bank signed a MASTER GUARANTEE AGREEMENT with IMGC, the ONLY provider of mortgage default guarantee for Home Loans in India, to grow this segment.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q124",
+"ch": 27,
+"topic": "Home Loan to Non-Salaried Segment",
+"subtopic": "Amount, interiors and audit",
+"level": 4,
+"type": "numerical",
+"q": "Under the Non-Salaried Home Loan scheme, the loan amount range and the interiors limit are:",
+"options": [
+"Minimum Rs. 1 lac and maximum Rs. 10 crore; interiors up to Rs. 25 lac",
+"Minimum Rs. 50,000 and maximum Rs. 10 crore; interiors up to Rs. 50 lac subject to 25% of project cost",
+"Minimum Rs. 5 lacs and maximum Rs. 50 crore; interiors up to Rs. 50 lac with no project-cost condition",
+"Minimum Rs. 50,000 and maximum Rs. 50 crore; interiors up to Rs. 50 lac subject to 10% of project cost"
+],
+"answer": 3,
+"explain": "The table gives Min 50000 and Max 50 crore, and the feature that interiors up to Rs. 50 lac may be financed subject to 10% of project cost.",
+"why": [
+"The minimum is Rs. 50,000 and the maximum Rs. 50 crore, and the interiors cap is Rs. 50 lac.",
+"The maximum is Rs. 50 crore, and the interiors condition is 10% of project cost, not 25%.",
+"The minimum is Rs. 50,000, and the Rs. 50 lac interiors limit IS subject to 10% of project cost.",
+"Correct - Rs. 50,000 to Rs. 50 crore, interiors up to Rs. 50 lac subject to 10% of project cost."
+],
+"trick": "Non-salaried has the smallest floor (fifty thousand) and the biggest ceiling (fifty crore) in the unit.",
+"takeaway": "NON-SALARIED HOME LOAN: Rs. 50,000 MINIMUM to Rs. 50 CRORE MAXIMUM; INTERIORS up to Rs. 50 LAC subject to 10% OF PROJECT COST; AUDITED BALANCE SHEET required from borrowers classified as needing one under SECTION 44AB OF THE INCOME TAX ACT.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q125",
+"ch": 27,
+"topic": "Apon Ghar",
+"subtopic": "Mortgage waiver",
+"level": 4,
+"type": "exception",
+"q": "Under Apon Ghar (for employees of the Government of Assam), mortgage of the property is waived for a Home Loan limit up to:",
+"options": [
+"Rs. 15 lacs, in lieu of which a State Government Guarantee for the full tenure of the loan must be obtained",
+"Rs. 10 lacs, in lieu of which a third party guarantee must be obtained",
+"Rs. 25 lacs, in lieu of which only a check-off facility is needed",
+"Rs. 5 lacs, with no substitute security required"
+],
+"answer": 0,
+"explain": "The Apon Ghar features state that mortgage of the property is waived for a Home Loan limit up to Rs. 15 lacs, and in lieu of mortgage a State Government Guarantee for the full tenure of the loan has to be obtained.",
+"why": [
+"Correct - waiver up to Rs. 15 lacs against a State Government Guarantee for the full tenure.",
+"The limit is Rs. 15 lacs and the substitute is a State Government Guarantee, not a third party guarantee.",
+"Rs. 25 lacs is not the waiver limit, and check-off alone does not replace the mortgage.",
+"A substitute security - the State Government Guarantee - is mandatory."
+],
+"trick": "Assam scheme: no mortgage up to 15 lacs, but the State stands guarantee instead.",
+"takeaway": "APON GHAR: permanent employees of the GOVERNMENT OF ASSAM (both pensionable and non-pensionable) with CHECK-OFF; age 21 to 75 YEARS; TERM LOAN ONLY, 5 to 30 YEARS; Rs. 1 LAC to Rs. 5 CRORE; LTV as per Home Loan and EMI/NMI as per Privilege and Shaurya; MORTGAGE WAIVED UP TO Rs. 15 LACS against a STATE GOVERNMENT GUARANTEE for the full tenure; AGREEMENT TO MORTGAGE and CHECK-OFF are MANDATORY in all cases; if the Government Guarantee covers only the service period, the tenor must coincide with the retirement date.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q126",
+"ch": 27,
+"topic": "Personal Loan Against Property (P-LAP)",
+"subtopic": "LTV and valuation",
+"level": 4,
+"type": "numerical",
+"q": "Under Personal Loan Against Property (P-LAP), the LTV ratio and the valuation requirement are:",
+"options": [
+"75% of realizable value, with one valuation report",
+"65% of realizable value for loans above Rs. 1 crore only, with one valuation report",
+"65% of realizable value for any loan amount, with two valuation reports from the Bank's approved valuers for all loans irrespective of amount, based on a valuation report not more than 3 months old",
+"80% of agreement value, with two valuation reports only above Rs. 5 crore"
+],
+"answer": 2,
+"explain": "P-LAP states the LTV Ratio as 65% of realisable value for any loan amount, calculated on the Realizable value as per a Valuation Report not more than 3 months old, and for all loans irrespective of amount two valuation reports from the Bank's approved Valuers should be obtained.",
+"why": [
+"75% is a Home Loan / Realty figure, and P-LAP needs two valuation reports, not one.",
+"The 65% LTV applies to ANY loan amount, not only above Rs. 1 crore, and two reports are needed.",
+"Correct - 65% of realisable value for any loan amount, two valuation reports for all loans, valuation not more than 3 months old.",
+"P-LAP is computed on realizable value at 65%, and two reports are required for every loan."
+],
+"trick": "P-LAP is a flat 65% with two valuers, always - no slabs.",
+"takeaway": "P-LAP: LTV 65% OF REALISABLE VALUE FOR ANY LOAN AMOUNT; valuation report NOT MORE THAN 3 MONTHS OLD; TWO VALUATION REPORTS from the Bank's approved Valuers FOR ALL LOANS IRRESPECTIVE OF AMOUNT; NO SECOND OR PARIPASSU CHARGE will be extended to other lenders; the loan is sanctioned AT THE CENTRE WHERE THE PROPERTY IS LOCATED.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The loan term under P-LAP is:",
+"options": [
+"Minimum 3 years, maximum 10 years",
+"Minimum 5 years, maximum 15 years, liquidated before the eldest borrower attains 70 years",
+"Minimum 5 years, maximum 30 years",
+"Up to 180 months with a moratorium"
+],
+"answer": 1,
+"explain": "P-LAP is a Term Loan only (no OD), minimum 5 years and maximum 15 years, to be liquidated before the eldest borrower attains the age of 70 years."
+}
+},
+{
+"id": "c27-q127",
+"ch": 27,
+"topic": "Personal Loan Against Property (P-LAP)",
+"subtopic": "Centre-wise maximum",
+"level": 4,
+"type": "match",
+"q": "Match the centre to the maximum P-LAP loan amount: Major Centre / BPR Centre / Non-BPR Centre.",
+"options": [
+"Rs. 5 crore / Rs. 3 crore / Rs. 1 crore",
+"Rs. 10 crore / Rs. 3 crore / Rs. 1 crore",
+"Rs. 10 crore / Rs. 5 crore / Rs. 2 crore",
+"Rs. 3 crore / Rs. 1 crore / Rs. 50 lacs"
+],
+"answer": 1,
+"explain": "P-LAP centre-wise limits are: Major Centre - Rs. 10 crore; BPR Centre (all state capitals and other urban centres) - Rs. 3 crore; Non-BPR Centre (semi urban and rural) - Rs. 1 crore. Major Centres are the Municipal Corporation areas of NCR, Mumbai, Pune, Chennai, Ahmedabad, Bangalore and Hyderabad.",
+"why": [
+"The Major Centre cap is Rs. 10 crore, which is also the scheme maximum, not Rs. 5 crore.",
+"Correct - Rs. 10 crore at Major Centres, Rs. 3 crore at BPR Centres and Rs. 1 crore at Non-BPR Centres.",
+"BPR Centres are capped at Rs. 3 crore and Non-BPR at Rs. 1 crore.",
+"These figures are each one step too low."
+],
+"trick": "Ten, three, one crore - metro, city, small town.",
+"takeaway": "P-LAP: loan Rs. 5 LACS to Rs. 10 CRORE; MAJOR CENTRE Rs. 10 CRORE (Municipal Corporation areas of NCR, MUMBAI, PUNE, CHENNAI, AHMEDABAD, BANGALORE, HYDERABAD); BPR CENTRE (all state capitals and other urban centres) Rs. 3 CRORE; NON-BPR CENTRE (semi urban and rural) Rs. 1 CRORE. Minimum NMI Rs. 25,000 (or Rs. 3.00 lacs per annum). EMI/NMI: above Rs. 3 L to 5 L - 50%; above 5 L to 10 L - 55%; above Rs. 10 L - 60%.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q128",
+"ch": 27,
+"topic": "SBI Home Top-Up Loan",
+"subtopic": "Category 1 eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "Category 1 eligibility for the SBI Home Top-Up Loan covers existing Home Loan customers with:",
+"options": [
+"A satisfactory repayment record of at least one year, with possession taken and a valid mortgage created",
+"Any Home Loan limit, with no condition on market value",
+"A Home Loan limit of more than Rs. 20 lacs and a market value 5% more than the agreement value",
+"Less than 12 months satisfactory repayment track record, a Home Loan limit of more than Rs. 30 lacs, and a market value of the property minimum 10% more than the value mentioned in the Agreement to Sale"
+],
+"answer": 3,
+"explain": "Category 1 covers all existing Home Loan customers having less than 12 months satisfactory repayment track record, where the Home Loan limit is more than Rs. 30 lacs and the Market Value of the property is minimum 10% more than the value mentioned in the Agreement to Sale or Sale Agreement.",
+"why": [
+"That describes CATEGORY 2, not Category 1.",
+"Category 1 has strict conditions on both the limit and the market value.",
+"The limit threshold is more than Rs. 30 lacs and the market value cushion is 10%, not 5%.",
+"Correct - less than 12 months track record, Home Loan limit above Rs. 30 lacs, and market value at least 10% above the Agreement to Sale value."
+],
+"trick": "Short track record (under a year) is allowed only if the loan is over 30 lacs AND the property is worth 10% more than the agreement.",
+"takeaway": "TOP-UP CATEGORY 1: less than 12 MONTHS satisfactory track record, Home Loan limit MORE THAN Rs. 30 LACS, market value MINIMUM 10% MORE than the Agreement to Sale value. CATEGORY 2: satisfactory repayment record of AT LEAST ONE YEAR, POSSESSION TAKEN and VALID MORTGAGE CREATED. Net annual income must be Rs. 3 LACS OR MORE. EMI/NMI: above Rs. 3 L to 5 L - 55%; above 5 L to 10 L - 60%; above Rs. 10 L - 70%.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q129",
+"ch": 27,
+"topic": "SBI Home Top-Up Loan",
+"subtopic": "LTV and mortgage",
+"level": 4,
+"type": "direct",
+"q": "In the case of a takeover with Top-up the LTV is _____, and extension of Equitable Mortgage is not required for a top-up loan up to _____.",
+"options": [
+"75%; Rs. 5 lacs",
+"90%; Rs. 10 lacs",
+"80%; Rs. 5 lacs",
+"75%; Rs. 20 lacs"
+],
+"answer": 0,
+"explain": "The Top-Up Loan states: in case of takeover with Top-up, LTV is 75%; and no extension of EM is required for a loan up to Rs. 5 lacs, the term being co-terminus with the actual home loan.",
+"why": [
+"Correct - takeover with Top-up carries an LTV of 75%, and no EM extension is needed up to Rs. 5 lacs.",
+"90% is the ordinary Top-Up LTV for loans up to Rs. 30 lacs, and the EM threshold is Rs. 5 lacs.",
+"80% is the Top-Up LTV for loans above Rs. 30 lacs and up to Rs. 75 lacs.",
+"The EM threshold is Rs. 5 lacs, not Rs. 20 lacs; Rs. 20 lacs is the term-loan-only threshold."
+],
+"trick": "Takeover plus top-up is always 75%; a top-up of 5 lacs or less skips the EM extension.",
+"takeaway": "TOP-UP LTV: up to Rs. 30 LACS - 90%; above Rs. 30 LACS to Rs. 75 LACS - 80%; above Rs. 75 LACS - 75%; TAKEOVER WITH TOP-UP - 75%. NO EXTENSION OF EM for a top-up up to Rs. 5 LACS (term co-terminus with the home loan). Facility type: up to Rs. 20 LACS TERM LOAN ONLY; above Rs. 20 LACS and up to Rs. 2 CRORE both TL and OD; ABOVE Rs. 2 CRORE TERM LOAN ONLY; above Rs. 3 CRORES term loan only. Maximum tenor is the residual tenure of the underlying Home Loan or 15 YEARS, WHICHEVER IS HIGHER, before age 70.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q130",
+"ch": 27,
+"topic": "YONO Insta Home Top-Up Loan",
+"subtopic": "CIBIL-linked quantum",
+"level": 4,
+"type": "numerical",
+"q": "Under the YONO Insta Home Top-Up Loan, the loan amount linked to the CIBIL score is:",
+"options": [
+"CIBIL 680-700: 15% of the limit or Rs. 8 lacs; above 700: 20% or Rs. 10 lacs",
+"CIBIL 680-700: 10% of the limit or Rs. 5 lacs; above 700: 15% or Rs. 8 lacs",
+"CIBIL score from 680 up to 700: 8% of the Home Loan limit or Rs. 8.00 lacs, whichever is lower; CIBIL score more than 700: 15% of the Home Loan limit or Rs. 8.00 lacs, whichever is lower",
+"A flat Rs. 8.00 lacs for every eligible customer irrespective of score"
+],
+"answer": 2,
+"explain": "The scheme gives: CIBIL score from 680 up to 700 - 8% of Home Loan Limit or Rs. 8.00 lacs, whichever is lower; CIBIL score more than 700 - 15% of home loan limit or Rs. 8.00 lacs, whichever is lower.",
+"why": [
+"The 680-700 band gets 8%, not 15%, and the absolute cap is Rs. 8.00 lacs in both bands.",
+"The percentages are 8% and 15%, and the cap is Rs. 8.00 lacs in both bands.",
+"Correct - 8% of the limit for CIBIL 680 to 700 and 15% for CIBIL above 700, each capped at Rs. 8.00 lacs, whichever is lower.",
+"The quantum is a percentage of the Home Loan limit capped at Rs. 8.00 lacs, not a flat amount."
+],
+"trick": "Score 680-700 gets 8% (match the 8s), above 700 gets 15% - both capped at Rs. 8 lacs.",
+"takeaway": "YONO INSTA HOME TOP-UP: CIBIL 680 UP TO 700 - 8% OF HOME LOAN LIMIT or Rs. 8.00 LACS, WHICHEVER IS LOWER; CIBIL MORE THAN 700 - 15% OF HOME LOAN LIMIT or Rs. 8.00 LACS, WHICHEVER IS LOWER. MINIMUM CIBIL SCORE 680, no instance of the Home Loan account slipping to RG-2 or further in the past.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q131",
+"ch": 27,
+"topic": "YONO Insta Home Top-Up Loan",
+"subtopic": "Eligibility and facility",
+"level": 4,
+"type": "eligibility",
+"q": "Which of the following is a condition for the YONO Insta Home Top-Up Loan?",
+"options": [
+"A minimum Home Loan limit of Rs. 25 lacs and up to 4 borrowers",
+"A minimum Home Loan limit of Rs. 10 lacs with INB facility (up to 2 borrowers), a fully disbursed Home Loan with a satisfactory track record of 1 year or more, and a minimum residual tenor of 3 years",
+"Partly disbursed Home Loans are also eligible if the track record is good",
+"A minimum CIBIL score of 750"
+],
+"answer": 1,
+"explain": "Eligibility: existing Home Loan customers pre-selected for the product, with a Minimum Home Loan Limit of Rs. 10 lacs with INB facility (with up to 2 borrowers), a fully disbursed home loan with a satisfactory track record of 1 year or more, and a minimum residual tenor of 3 years.",
+"why": [
+"The minimum Home Loan limit is Rs. 10 lacs and the borrower cap is 2, not 4.",
+"Correct - Rs. 10 lacs minimum limit with INB, up to 2 borrowers, fully disbursed with 1 year track record and 3 years minimum residual tenor.",
+"The Home Loan must be FULLY DISBURSED - a partly disbursed loan is not eligible.",
+"The minimum CIBIL score is 680, not 750."
+],
+"trick": "Pre-selected, fully disbursed, INB enabled, 10 lacs minimum, 2 borrowers, 3 years left to run.",
+"takeaway": "YONO INSTA HOME TOP-UP: DROPLINE OD FACILITY ONLY; pre-selected existing HL customers; MINIMUM HOME LOAN LIMIT Rs. 10 LACS with INB (UP TO 2 BORROWERS); FULLY DISBURSED with 1 YEAR or more satisfactory track record; MINIMUM RESIDUAL TENOR 3 YEARS. Term: residual maturity 120 MONTHS - minimum term 36 MONTHS; more than 120 MONTHS - maximum term 120 MONTHS. Home loan and repayment account must be under the SAME CIF. The offer is VALID FOR 30 DAYS from activation on the YONO app.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q132",
+"ch": 27,
+"topic": "SBI Tribal Plus",
+"subtopic": "Loan quantum",
+"level": 4,
+"type": "numerical",
+"q": "Under SBI Tribal Plus, a permanent employee of a Central/State Government or PSU WITH a check-off facility is eligible for:",
+"options": [
+"24 times NMI, maximum Rs. 20 lacs",
+"36 times NMI, maximum Rs. 20 lacs",
+"48 times NMI, maximum Rs. 30 lacs",
+"36 times NMI, maximum Rs. 30 lacs (Rs. 20 lacs without check-off and for Corporates)"
+],
+"answer": 3,
+"explain": "Tribal Plus loan amount: permanent employee of Central/State/PSU with check-off - 36 times NMI (Max Rs. 30 L); permanent employee of Central/State/PSU without check-off and Corporates - 36 times NMI (Max Rs. 20 L).",
+"why": [
+"The multiple is 36 times NMI, not 24, and with check-off the cap is Rs. 30 lacs.",
+"36 times NMI is right but Rs. 20 lacs is the WITHOUT check-off / Corporates cap.",
+"The multiple is 36 times, not 48.",
+"Correct - 36 times NMI with a maximum of Rs. 30 lacs with check-off, and Rs. 20 lacs without check-off or for Corporates."
+],
+"trick": "Thirty-six times NMI either way; check-off lifts the cap from 20 to 30 lacs.",
+"takeaway": "TRIBAL PLUS QUANTUM: Central/State/PSU employee WITH CHECK-OFF - 36 TIMES NMI, MAX Rs. 30 L; WITHOUT CHECK-OFF and CORPORATES - 36 TIMES NMI, MAX Rs. 20 L; PROFESSIONALS, BUSINESSMEN and SELF-EMPLOYED - 2 TIMES the average Net Annual Income of the last 3 years as per ITR; AGRICULTURISTS - 2 TIMES the average NAI of the last 3 years on the basis of their activity.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The margin under SBI Tribal Plus is:",
+"options": [
+"20% for construction/purchase of a new or existing house or flat and 25% for repairs, renovation or addition",
+"10% for all purposes",
+"25% for construction and 20% for repairs",
+"No margin is stipulated"
+],
+"answer": 0,
+"explain": "Tribal Plus margin is 20% for construction/purchase of new or existing house/flat and 25% for repairs, renovation or addition."
+}
+},
+{
+"id": "c27-q133",
+"ch": 27,
+"topic": "SBI Tribal Plus",
+"subtopic": "Liquid security",
+"level": 4,
+"type": "direct",
+"q": "The liquid security required under SBI Tribal Plus is:",
+"options": [
+"30% for Central/State/PSU employees with check-off and 50% for others",
+"50% for all borrowers",
+"25% for salaried and 40% for others",
+"No liquid security is required under the scheme"
+],
+"answer": 0,
+"explain": "The Tribal Plus table gives Liquid Security as: for Central/State/PSU employees with check-off - 30%; for others - 50%.",
+"why": [
+"Correct - 30% for Central/State/PSU employees with check-off and 50% for others.",
+"50% applies only to the 'others' category, not to everyone.",
+"25% and 40% are not Tribal Plus liquid security figures.",
+"Liquid security IS stipulated under Tribal Plus, because no mortgage of land is possible in tribal areas."
+],
+"trick": "Check-off halves the burden - 30% against 50%.",
+"takeaway": "TRIBAL PLUS LIQUID SECURITY: 30% for CENTRAL/STATE/PSU EMPLOYEES WITH CHECK-OFF, 50% FOR OTHERS. Where check-off is not available, and for Corporates even if check-off IS available, and for Businessmen and Agriculturists, MINIMUM CIBIL SCORE 700. Professionals, self-employed, businessmen and agriculturists also need MINIMUM 5 YEARS EXPERIENCE, deposit accounts with an AVERAGE BALANCE OF Rs. 10,000 FOR THE LAST TWO YEARS, and either NO borrowing with other banks/FIs or SBI loan accounts satisfactorily conducted for MINIMUM 2 YEARS without slippage to RG 2 or below. Corporates must have MINIMUM 1000 EMPLOYEES, EXTERNAL RATING BBB and salary accounts with SBI FOR THE LAST 5 YEARS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q134",
+"ch": 27,
+"topic": "Combo Home Loan",
+"subtopic": "Construction timeline and moratorium",
+"level": 4,
+"type": "direct",
+"q": "Under the Combo Home Loan, construction must be completed within _____ and the maximum moratorium is _____.",
+"options": [
+"36 months from the first disbursement; 24 months",
+"12 months from the approved plan; 36 months",
+"24 months from the date of the approved plan; 36 months",
+"24 months from the first disbursement; 48 months"
+],
+"answer": 2,
+"explain": "Combo Home Loan requires completion of construction within 24 months only from the date of the approved plan, and the Moratorium is a maximum of 36 months.",
+"why": [
+"The construction window runs from the approved plan date, and the moratorium is 36 months.",
+"The construction window is 24 months, not 12 months.",
+"Correct - completion within 24 months from the date of the approved plan, with a maximum moratorium of 36 months.",
+"The 24 months runs from the date of the approved plan, and the moratorium is 36 months, not 48."
+],
+"trick": "Combo: build in 24 months from the plan, moratorium 36 months; Realty gives 3 years to build but no moratorium.",
+"takeaway": "COMBO HOME LOAN (composite plot purchase plus construction): completion of construction within 24 MONTHS FROM THE DATE OF THE APPROVED PLAN; MORATORIUM MAXIMUM 36 MONTHS; borrower Net Annual Income MORE THAN Rs. 4 LAC; loan Rs. 20.00 LACS to Rs. 50.00 CRORE; TERM LOAN ONLY - NO MAXGAIN/OVERDRAFT; tenor up to 30 YEARS INCLUDING MORATORIUM, before age 70; FIXED MINIMUM MARGIN FOR LAND 25%; plot must be NON-AGRICULTURAL, SARFAESI COMPLIANT, with CLEAR AND MARKETABLE TITLE; purchase from individuals is NOT ALLOWED IN A RURAL AREA; a COMPLETION CERTIFICATE must be submitted and the SIO must inspect the property to confirm end use.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q135",
+"ch": 27,
+"topic": "CRE Home Loan",
+"subtopic": "Number of units",
+"level": 4,
+"type": "conceptual",
+"q": "Under CRE Home Loan, the maximum number of houses/flats/residential plots is restricted to _____, and the overall maximum number of Home Loans is _____.",
+"options": [
+"2; 4 (2 CRE and 2 dwelling units)",
+"3; 5 (3 CRE and 2 dwelling units)",
+"3; 3",
+"5; 5 with no CRE sub-limit"
+],
+"answer": 1,
+"explain": "CRE Home Loan is for individuals who own two houses from all the banking system or more and seek funding for their next home; the maximum number of houses/flats/residential plots is restricted to 3 under CRE Home Loans, and the maximum Home Loans one can avail is 5 (3 CRE and 2 dwelling units).",
+"why": [
+"The CRE cap is 3 units and the overall cap is 5 Home Loans.",
+"Correct - a maximum of 3 units under CRE, within an overall maximum of 5 Home Loans (3 CRE plus 2 dwelling units).",
+"The overall limit was increased from 3 to 5, so 3 is the old figure.",
+"There IS a CRE sub-limit - only 3 of the 5 may be CRE."
+],
+"trick": "Five in all: three CRE plus two dwelling units. The maximum was raised from 3 to 5.",
+"takeaway": "CRE HOME LOAN: for individuals who OWN TWO OR MORE HOUSES FROM ALL THE BANKING SYSTEM and seek funding for the next home; maximum 3 UNDER CRE; MAXIMUM HOME LOANS NOW 5 (3 CRE AND 2 DWELLING UNITS), INCREASED FROM 3; tenure 30 YEARS. A loan for EXTENSION of the present house is treated as CRE if MORE THAN 50% of the monthly instalment is expected to be raised from the RENT RECEIVABLE from the extended portion. If funding of a third house merits non-CRE classification, the CIRCLE CGM has the discretion to permit it.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q136",
+"ch": 27,
+"topic": "CRE Home Loan",
+"subtopic": "Interest premium",
+"level": 4,
+"type": "numerical",
+"q": "The additional interest premium under CRE Home Loan is:",
+"options": [
+"50 bps for salaried and 75 bps for non-salaried",
+"100 bps for all borrowers",
+"75 bps for salaried and 100 bps for non-salaried, with no extra loading for an overdraft",
+"75 bps for salaried and 100 bps for non-salaried, and an additional 50 bps for the overdraft facility over and above that premium"
+],
+"answer": 3,
+"explain": "CRE Home Loan ROI: Salaried 75 bps, Non-Salaried 100 bps, and the Overdraft facility will attract an additional 50 bps over the above-mentioned additional premium.",
+"why": [
+"The salaried premium is 75 bps and the non-salaried 100 bps.",
+"The premium differs by segment - 75 bps salaried against 100 bps non-salaried.",
+"The percentages are right but an overdraft attracts a further 50 bps.",
+"Correct - 75 bps salaried, 100 bps non-salaried, plus an additional 50 bps for the overdraft facility."
+],
+"trick": "CRE loading 75 / 100, and an OD adds another 50 bps on top.",
+"takeaway": "CRE HOME LOAN ROI PREMIUM: SALARIED 75 BPS, NON-SALARIED 100 BPS, and an OVERDRAFT FACILITY attracts an ADDITIONAL 50 BPS over and above that premium. Compare SBI MAXGAIN, which is priced 50 BPS MORE than the term loan variant of the Home Loan.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q137",
+"ch": 27,
+"topic": "Reverse Mortgage Loan",
+"subtopic": "Eligibility and property",
+"level": 3,
+"type": "eligibility",
+"q": "Which set of conditions is correct for the Reverse Mortgage Loan?",
+"options": [
+"Minimum age 60 years (55 years for a co-borrower if the loan is availed jointly), the expected longevity of the house property certified by an empanelled Engineer at 25 years or more, and two TIRs irrespective of loan amount",
+"Minimum age 55 years for the borrower and 50 years for the co-borrower",
+"Minimum age 60 years, longevity of 15 years, and one TIR",
+"Minimum age 65 years and longevity of 20 years"
+],
+"answer": 0,
+"explain": "Reverse Mortgage Loan is for Senior Citizens owning self-acquired and self-occupied house property in India: Minimum Age 60 Years (55 Years for a co-borrower if the loan is availed jointly); the expected longevity of the house property, as certified by an empanelled Engineer, should be at least 25 years or more; and two TIR are required irrespective of loan amount.",
+"why": [
+"Correct - age 60 (55 for a joint co-borrower), 25 years longevity certified by an empanelled Engineer, and two TIRs irrespective of amount.",
+"The borrower minimum is 60 and the co-borrower minimum is 55.",
+"The longevity requirement is at least 25 years and two TIRs are required.",
+"The minimum age is 60, not 65, and longevity must be 25 years or more."
+],
+"trick": "Sixty and fifty-five for the people; twenty-five years for the house.",
+"takeaway": "REVERSE MORTGAGE LOAN: SENIOR CITIZENS with SELF-ACQUIRED and SELF-OCCUPIED house property in India; MINIMUM AGE 60 YEARS (55 YEARS for a co-borrower if availed jointly); expected LONGEVITY OF THE HOUSE at least 25 YEARS, certified by an EMPANELLED ENGINEER; TWO TIR REQUIRED IRRESPECTIVE OF LOAN AMOUNT. The Bank makes payments TO the borrower against mortgage of the property.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q138",
+"ch": 27,
+"topic": "Reverse Mortgage Loan",
+"subtopic": "Lump sum and limits",
+"level": 4,
+"type": "numerical",
+"q": "Under the Reverse Mortgage Loan, the lump sum payable and the loan limits are:",
+"options": [
+"100% of the limit as a lump sum; maximum Rs. 1 crore",
+"50% of the loan limit or Rs. 25 lakhs, whichever is higher; Rs. 2 crore everywhere",
+"50% of the loan limit or Rs. 15 lakhs, whichever is lower; minimum Rs. 3 lac and maximum Rs. 1.5 crore (Rs. 2 crore if the property is within the municipal corporation areas of NCR, Mumbai, Pune, Chennai, Ahmedabad, Bangalore and Hyderabad)",
+"25% of the limit or Rs. 15 lakhs, whichever is lower; maximum Rs. 1 crore"
+],
+"answer": 2,
+"explain": "The lump sum amount will be 50% of the loan limit or Rs. 15 lakhs whichever is lower, the rest being given in monthly/quarterly payments or annuities (term allowed 10/15/20 years). Minimum loan Rs. 3 lac, maximum Rs. 1.5 crore, or Rs. 2 crore if the property is within the municipal corporation areas of NCR, Mumbai, Pune, Chennai, Ahmedabad, Bangalore and Hyderabad.",
+"why": [
+"Only part of the limit may be taken as a lump sum, and the maximum loan is Rs. 1.5 crore or Rs. 2 crore.",
+"The test is 'whichever is LOWER' at Rs. 15 lakhs, and Rs. 2 crore applies only in the seven listed centres.",
+"Correct - lump sum of 50% of the limit or Rs. 15 lakhs whichever is lower, loan Rs. 3 lac to Rs. 1.5 crore, or Rs. 2 crore in the seven listed municipal corporation areas.",
+"The lump sum is 50%, not 25%, and the ceiling is Rs. 1.5 crore or Rs. 2 crore."
+],
+"trick": "Half the limit or 15 lakh, whichever is LOWER, as a lump sum; the rest trickles in over 10, 15 or 20 years.",
+"takeaway": "REVERSE MORTGAGE: LUMP SUM 50% OF LOAN LIMIT OR Rs. 15 LAKHS, WHICHEVER IS LOWER; the rest in MONTHLY/QUARTERLY PAYMENTS or ANNUITIES; TERM ALLOWED 10/15/20 YEARS; loan MINIMUM Rs. 3 LAC, MAXIMUM Rs. 1.5 CRORE (Rs. 2 CRORE within the municipal corporation areas of NCR, MUMBAI, PUNE, CHENNAI, AHMEDABAD, BANGALORE and HYDERABAD).",
+"src": "pp. 457-473",
+"retest": {
+"q": "The revised processing fee for a Reverse Mortgage Loan is:",
+"options": [
+"0.25% of the loan amount, minimum Rs. 1,000 and maximum Rs. 5,000 plus taxes",
+"0.50% of the loan amount plus applicable taxes, minimum Rs. 2,000 and maximum Rs. 10,000 plus taxes",
+"A flat Rs. 10,000 plus taxes",
+"Nil"
+],
+"answer": 1,
+"explain": "The revised processing fee is 0.50% of the loan amount plus applicable taxes, with a minimum of Rs. 2,000 and a maximum of Rs. 10,000 plus taxes."
+}
+},
+{
+"id": "c27-q139",
+"ch": 27,
+"topic": "SBI Exclusif Home Loan",
+"subtopic": "Wealth criteria",
+"level": 4,
+"type": "eligibility",
+"q": "Which description of SBI Exclusif Home Loan eligibility is correct?",
+"options": [
+"A Total Relationship Value of more than Rs. 10 lacs is the only criterion",
+"Any one of: Total Relationship Value (Deposit plus MF plus Demat) of more than Rs. 30 lacs (Rs. 50 lacs for family), net salary credit of more than Rs. 2 lacs per month (Rs. 3 lacs for family), or a Home Loan of more than Rs. 1 crore (Rs. 1.5 crore for family)",
+"All three of TRV above Rs. 30 lacs, salary above Rs. 2 lacs per month and a Home Loan above Rs. 1 crore must be satisfied together",
+"A Home Loan of more than Rs. 50 lacs only"
+],
+"answer": 1,
+"explain": "SBI Exclusif Home Loan is for Wealth customers fulfilling ANY ONE of: Total Relationship Value (Deposit + MF + Demat) of more than Rs. 30 lacs (Rs. 50 lacs for family); net salary credit of more than Rs. 2 lacs per month (Rs. 3 lacs for family); or a Home Loan of more than Rs. 1 crore (Rs. 1.5 crore for family).",
+"why": [
+"The TRV threshold is Rs. 30 lacs individually, and there are three alternative criteria.",
+"Correct - any ONE of the three criteria, with the stated individual and family thresholds.",
+"The source says 'Any one' - the criteria are alternatives, not cumulative.",
+"The Home Loan criterion is more than Rs. 1 crore (Rs. 1.5 crore for family)."
+],
+"trick": "Any ONE of 30 lacs TRV / 2 lacs salary / 1 crore home loan - and the family figure is always higher.",
+"takeaway": "SBI EXCLUSIF HOME LOAN - Wealth customers fulfilling ANY ONE of: TRV (DEPOSIT + MF + DEMAT) MORE THAN Rs. 30 LACS (Rs. 50 LACS FOR FAMILY); NET SALARY CREDIT MORE THAN Rs. 2 LACS PER MONTH (Rs. 3 LACS FOR FAMILY); HOME LOAN OF MORE THAN Rs. 1 CRORE (Rs. 1.5 CRORE FOR FAMILY). For a NEW ACQUISITION - Rs. 10 LACS of initial deposit with potential to scale up to Rs. 30 LACS.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q140",
+"ch": 27,
+"topic": "Suraksha Home Loan",
+"subtopic": "Quantum and policy choice",
+"level": 3,
+"type": "direct",
+"q": "Under Suraksha Home Loan, the quantum of loan is _____ and borrowers with a loan limit of Rs. 25 lacs and above may choose _____.",
+"options": [
+"10% of the Home Loan; only RiNnRaksha",
+"A flat Rs. 1 lac; only Smart Shield",
+"Equivalent to the SBI Life premium; only the group policy",
+"Equivalent to the amount of the SBI Life premium for applicants opting for the credit-linked group policy; between RiNnRaksha (Group Policy) and Smart Shield (Individual Policy)"
+],
+"answer": 3,
+"explain": "Suraksha Home Loan is for all Home Loan applicants opting for SBI Life cover under a credit linked group policy; the quantum of loan is equivalent to the amount of the SBI Life premium; and Home Loan borrowers with a loan limit of Rs. 25 Lacs and above can choose between RiNnRaksha (Group Policy) and Smart Shield (Individual Policy).",
+"why": [
+"The quantum equals the premium, not 10% of the Home Loan, and a choice of policy exists above Rs. 25 lacs.",
+"The quantum is the premium amount, not a flat sum, and both policies are on offer above Rs. 25 lacs.",
+"The quantum is right but above Rs. 25 lacs the borrower may choose the individual policy too.",
+"Correct - the loan equals the SBI Life premium, and borrowers of Rs. 25 lacs and above choose between RiNnRaksha (Group) and Smart Shield (Individual)."
+],
+"trick": "Suraksha funds just the premium; 25 lacs and above unlocks the choice of Group or Individual cover.",
+"takeaway": "SURAKSHA HOME LOAN: for ALL HOME LOAN APPLICANTS opting for SBI LIFE cover under a CREDIT LINKED GROUP POLICY, available to NEW AS WELL AS EXISTING customers; QUANTUM EQUIVALENT TO THE SBI LIFE PREMIUM; borrowers with a loan limit of Rs. 25 LACS AND ABOVE can choose between RiNnRAKSHA (GROUP POLICY) and SMART SHIELD (INDIVIDUAL POLICY).",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q141",
+"ch": 27,
+"topic": "CRGFTLIH",
+"subtopic": "Guarantee coverage and fee",
+"level": 4,
+"type": "numerical",
+"q": "Under the Credit Risk Guarantee Fund Trust for Low Income Housing in Urban Areas (CRGFTLIH), the guarantee coverage and fee are:",
+"options": [
+"90% of the default for limits up to Rs. 2 lacs and 85% for limits above Rs. 2 lacs and up to Rs. 5 lacs, with a guarantee fee of 1% shared equally by the Bank and the borrower",
+"100% of the default for loans up to Rs. 5 lacs, with the fee borne entirely by the Bank",
+"75% of the default for all limits, with the fee borne by the Bank",
+"85% of the default up to Rs. 2 lacs and 90% above Rs. 2 lacs"
+],
+"answer": 0,
+"explain": "CRGFTLIH coverage: limit up to Rs. 2 lacs - 90% of the default; limit above Rs. 2 L and up to Rs. 5 L - 85% of the default. The guarantee fee of 1% will be equally shared by the Bank and the borrower.",
+"why": [
+"Correct - 90% up to Rs. 2 lacs and 85% from above Rs. 2 lacs to Rs. 5 lacs, with a 1% fee shared equally.",
+"Coverage is 90%/85%, not 100%, and the 1% fee is shared with the borrower.",
+"75% is not a CRGFTLIH figure, and the fee is shared.",
+"The percentages are the wrong way round - the smaller loan gets the higher 90% cover."
+],
+"trick": "Smaller loan, bigger cover: 2 lacs gets 90%, up to 5 lacs gets 85%; the 1% fee is split down the middle.",
+"takeaway": "CRGFTLIH, set up by the GOVERNMENT OF INDIA and the NATIONAL HOUSING BANK: default guarantee for Home Loans UP TO Rs. 5 LACS to EWS/LIG borrowers in URBAN AREAS; COVERAGE 90% OF DEFAULT up to Rs. 2 LACS and 85% above Rs. 2 L to Rs. 5 L; GUARANTEE FEE 1%, SHARED EQUALLY by Bank and borrower; carpet area of the housing unit UP TO 430 SQFT (40 SQ M); NO collateral security and/or third party guarantee obtained; MAXIMUM TENOR 25 YEARS; a Home Loan already covered by any other guarantee or default-risk insurance is NOT ELIGIBLE.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q142",
+"ch": 27,
+"topic": "Aashray Home Loan (EWS/LIG)",
+"subtopic": "Maximum loan and project cost",
+"level": 4,
+"type": "numerical",
+"q": "The maximum Home Loan under Aashray Home Loan for EWS/LIG individuals in urban areas is:",
+"options": [
+"Rs. 15 lakh for Metro Centres and Rs. 10 lakh for Other Centres",
+"Rs. 20 lakh everywhere, with no cap on project cost",
+"Rs. 20.00 lakh at Metro Centres subject to a maximum project cost of Rs. 45.00 lakh, and Rs. 20.00 lakh at Other Centres subject to a maximum project cost of Rs. 30.00 lakh",
+"Rs. 25 lakh at Metro Centres subject to a project cost of Rs. 45 lakh"
+],
+"answer": 2,
+"explain": "Aashray maximum loan amount for Home Loan: Metro Centres - Rs. 20.00 lakh, subject to a Max Project Cost of Rs. 45.00 lakh; Other Centres - Rs. 20.00 lakh, subject to a Max Project Cost of Rs. 30.00 lakh.",
+"why": [
+"The loan cap is Rs. 20.00 lakh at both Metro and Other Centres.",
+"There IS a project cost cap - Rs. 45 lakh at Metro and Rs. 30 lakh at Other Centres.",
+"Correct - Rs. 20.00 lakh at both, with project cost capped at Rs. 45.00 lakh (Metro) and Rs. 30.00 lakh (Other Centres).",
+"The maximum loan is Rs. 20 lakh, not Rs. 25 lakh."
+],
+"trick": "Loan is 20 lakh everywhere; only the house price cap moves - 45 lakh metro, 30 lakh elsewhere.",
+"takeaway": "AASHRAY HOME LOAN: maximum loan Rs. 20.00 LAKH, subject to MAX PROJECT COST Rs. 45.00 LAKH at METRO CENTRES and Rs. 30.00 LAKH at OTHER CENTRES. The loan is the LOWEST of the EMI/NMI permissible amount, the LTV permissible amount, the loan applied for, and the scheme maximum. LTV is AS PER THE EXISTING HOME LOAN scheme. EMI/NMI: up to Rs. 3.00 LAKH - MAXIMUM 30%; above Rs. 3.00 LAKH and up to Rs. 6.00 LAKH - MAXIMUM 55%.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q143",
+"ch": 27,
+"topic": "Aashray Home Loan (EWS/LIG)",
+"subtopic": "Income assessment",
+"level": 4,
+"type": "application",
+"q": "For a self-employed Aashray applicant whose business transactions are routed through a UPI/POS-linked account, the annual income is taken as:",
+"options": [
+"8% of annual credit summations",
+"20% of the total credit summations of digital transactions, averaged over the last 12 months",
+"50% of the credit summations",
+"8% of the GST sales turnover only"
+],
+"answer": 1,
+"explain": "For self-employed customers with UPI/POS linked to an SB/CA/CC account in the name of the firm or in their personal name through which business transactions are routed, 20% of total credit summations of digital transactions will be taken as annual income (average for last 12 months).",
+"why": [
+"8% of annual credit summations applies where the account is NOT linked to UPI/POS.",
+"Correct - 20% of the total credit summations of digital transactions, averaged over the last 12 months.",
+"50% does not appear in the Aashray income assessment rules.",
+"8% of GST sales turnover is the separate route for applicants assessed under GST."
+],
+"trick": "No UPI gives 8%, UPI/POS gives 20%, GST route gives 8% of turnover - and the Bank takes the HIGHER of the first two.",
+"takeaway": "AASHRAY INCOME ASSESSMENT: SALARIED - average annual salary credit of the last 12 months. SELF-EMPLOYED NOT LINKED TO UPI/POS - 8% OF ANNUAL CREDIT SUMMATIONS (12-month average). SELF-EMPLOYED WITH UPI/POS LINKED - 20% OF TOTAL CREDIT SUMMATIONS OF DIGITAL TRANSACTIONS (12-month average). Income considered is the HIGHER OF THE TWO. If assessed under GST - 8% OF SALES TURNOVER declared in GST returns (presumptive basis under SECTION 44AD). ONE-OFF CREDITS not regular in nature are REMOVED from credit summations. Assessment is to be automated with the support of PERFIOS, integrated with RLMS.",
+"src": "pp. 457-473",
+"retest": {
+"q": "If an Aashray applicant is assessed under GST, annual income is computed as:",
+"options": [
+"20% of GST turnover",
+"100% of the declared profit",
+"8% of the sales turnover declared in the GST returns, on a presumptive basis under section 44AD",
+"50% of GST turnover"
+],
+"answer": 2,
+"explain": "Where the applicant is assessed under GST, 8% of the sales turnover declared in the GST returns is considered as annual income, income being computed on a presumptive basis at 8% under section 44AD."
+}
+},
+{
+"id": "c27-q144",
+"ch": 27,
+"topic": "Aashray Home Loan (EWS/LIG)",
+"subtopic": "Eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "Which set of eligibility conditions is correct for the Aashray Home Loan?",
+"options": [
+"Total annual income up to Rs. 3.00 lakh and 12 months of banking history",
+"Annual income up to Rs. 6.00 lakh, with no requirement of banking history",
+"Annual income up to Rs. 10.00 lakh and entry age 18 to 65 years",
+"Total annual income of the applicants (maximum 4) not exceeding Rs. 6.00 lakh, no home owned, a satisfactorily maintained Bank Account or UPI transaction history for a minimum period of 24 months, and entry age 21 to 60 years"
+],
+"answer": 3,
+"explain": "Aashray eligibility: individual/applicants with total annual income up to Rs. 6.00 lakh and having no home; a satisfactorily maintained running Bank Account / UPI transaction history for a minimum period of 24 months; total annual income of applicants (maximum 4) should not exceed Rs. 6.00 lakh; entry age minimum 21 years and maximum 60 years.",
+"why": [
+"Rs. 3.00 lakh is the EWS household income definition, and the banking history requirement is 24 months.",
+"The 24-month Bank Account / UPI transaction history IS a requirement.",
+"The income ceiling is Rs. 6.00 lakh and the age band 21 to 60 years.",
+"Correct - up to 4 applicants with combined income not exceeding Rs. 6.00 lakh, no home owned, 24 months of account/UPI history, and entry age 21 to 60 years."
+],
+"trick": "Six lakh income, four earners, twenty-four months of digital footprint, age 21 to 60.",
+"takeaway": "AASHRAY: for individuals with MINIMAL OR NO DOCUMENTED INCOME but DIGITAL FOOTPRINTS - small traders, shopkeepers, skilled and semi-skilled workers and artisans in the unorganized sector, members of SHGs, beneficiaries of PM SVANidhi, PM VISHWAKARMA, PMMY and SUI, and all beneficiary groups under PMAY (U) 2.0. TOTAL ANNUAL INCOME UP TO Rs. 6.00 LAKH, combining up to 4 MEMBERS of the household (spouse and earning children); NO HOME OWNED; BANK ACCOUNT / UPI TRANSACTION HISTORY FOR A MINIMUM 24 MONTHS; ENTRY AGE 21 TO 60 YEARS; purpose is CONSTRUCTION OR PURCHASE OF THE FIRST HOUSE.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q145",
+"ch": 27,
+"topic": "Aashray Home Loan (EWS/LIG)",
+"subtopic": "NCGTC guarantee cover",
+"level": 4,
+"type": "direct",
+"q": "The NCGTC credit guarantee cover under the Aashray Home Loan is:",
+"options": [
+"70% of the loan amount in default for Home Loans not exceeding Rs. 20.00 lakh, invocable after 24 months from the first disbursement, and paid in two instalments of 75% and 25%",
+"90% of the loan amount in default, invocable immediately on the account turning NPA",
+"70% of the loan amount for loans up to Rs. 10 lakh, paid in a single instalment",
+"85% of the default, invocable after 12 months from the first disbursement"
+],
+"answer": 0,
+"explain": "NCGTC Credit Guarantee Cover is available for 70% of the loan amount in default for Home Loans not exceeding Rs. 20.00 lakh. The guarantee cover can be invoked after 24 months from the first disbursement of the loan. The guarantee amount is paid in two instalments - the first instalment of 75% of the eligible claim after initiation of legal proceedings on the account becoming NPA, and the remaining 25% after conclusion of legal proceedings.",
+"why": [
+"Correct - 70% of the loan in default up to Rs. 20.00 lakh, invocable after 24 months from first disbursement, paid 75% then 25%.",
+"The cover is 70%, and invocation needs 24 months from the first disbursement.",
+"The loan ceiling is Rs. 20.00 lakh and the claim is paid in two instalments.",
+"The cover is 70% and the invocation period is 24 months, not 12."
+],
+"trick": "Seventy percent cover, twenty lakh ceiling, twenty-four month lock, paid 75 then 25.",
+"takeaway": "AASHRAY NCGTC COVER: 70% OF THE LOAN AMOUNT IN DEFAULT for HLs NOT EXCEEDING Rs. 20.00 LAKH, for EWS (household income up to Rs. 3.00 LAKH) and LIG (up to Rs. 6.00 LAKH) borrowers on property in an urban area as defined under PMAY (U) 2.0. INVOCABLE AFTER 24 MONTHS from first disbursement; where the loan becomes NPA the Bank must INVOKE WITHIN 1 YEAR of the account turning NPA (within 1 year after the end of the lock-in period if it turns NPA inside the lock-in); claim paid 75% after initiation of legal proceedings and 25% after conclusion. RERA COMPLIANCE is required or the guarantee becomes VOID; CERSAI REGISTRATION under SARFAESI ACT 2002 is MANDATORY. GUARANTEE FEE, BORNE BY THE BANK: up to Rs. 5 lakh - 1% (max Rs. 5,000); above Rs. 5 lakh to Rs. 10 lakh - 0.50%; above Rs. 10 lakh to Rs. 20 lakh - 0.25%.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q146",
+"ch": 27,
+"topic": "Aashray Home Loan (EWS/LIG)",
+"subtopic": "Carpet area and repayment",
+"level": 4,
+"type": "numerical",
+"q": "Under the Aashray Home Loan, the maximum carpet area and the maximum repayment period are:",
+"options": [
+"40 sq mtr and 20 years",
+"120 sq mtr and 30 years",
+"60 sq mtr and 25 years (300 months), subject to full repayment before the youngest earning borrower attains the age of 70 years",
+"90 sq mtr and 25 years"
+],
+"answer": 2,
+"explain": "Aashray allows only houses with a carpet area up to 60 sq mtr, and the repayment period is a maximum of 25 years (300 months), subject to full repayment before the youngest earning borrower attains the age of 70 years.",
+"why": [
+"40 sq m (430 sqft) is the CRGFTLIH carpet area limit, not the Aashray limit.",
+"120 sq m is the PMAY(U) 2.0 maximum carpet area, and the Aashray term is 25 years.",
+"Correct - carpet area up to 60 sq mtr and repayment up to 25 years (300 months) before the youngest earning borrower turns 70.",
+"90 sq mtr is not a figure in this unit."
+],
+"trick": "Three carpet areas to keep apart: CRGFTLIH 40 sq m, Aashray 60 sq m, PMAY(U) 2.0 120 sq m.",
+"takeaway": "AASHRAY: CARPET AREA UP TO 60 SQ MTR only; REPAYMENT MAXIMUM 25 YEARS (300 MONTHS) before the YOUNGEST EARNING BORROWER attains 70 YEARS. MORATORIUM - SELF-CONSTRUCTION up to 12 MONTHS, BUILDER FLATS linked to project completion but NOT MORE THAN 36 MONTHS, READY TO MOVE house/flat NO MORATORIUM (interest to be serviced during the moratorium). PROCESSING FEE NIL, with legal and valuation out-of-pocket expenses CAPPED AT Rs. 5,000 PLUS GST; SANCTION VALID 6 MONTHS; NO PRE-PAYMENT CHARGES; property insurance COMPULSORY at the applicant's cost; a UTILISATION CERTIFICATE from the empanelled Valuer is needed before the LAST TRANCHE (30%) is disbursed; customers are also eligible for PMAY 2.0 interest subsidy.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q147",
+"ch": 27,
+"topic": "PMAY(U) 2.0 Interest Subsidy Scheme",
+"subtopic": "Income categories",
+"level": 3,
+"type": "numerical",
+"q": "Under PMAY(U) 2.0 - ISS, the annual household income criteria for EWS, LIG and MIG are:",
+"options": [
+"EWS up to Rs. 2 lakh, LIG Rs. 2 to 5 lakh, MIG Rs. 5 to 8 lakh",
+"EWS up to Rs. 3 lakh, LIG Rs. 3 to Rs. 6 lakh, MIG Rs. 6 to Rs. 9 lakh",
+"EWS up to Rs. 6 lakh, LIG Rs. 6 to 9 lakh, MIG Rs. 9 to 12 lakh",
+"EWS up to Rs. 3 lakh, LIG Rs. 3 to 9 lakh, MIG above Rs. 9 lakh"
+],
+"answer": 1,
+"explain": "The PMAY(U) 2.0 ISS table gives the Annual Household Income Criteria as: EWS up to Rs. 3 lakh; LIG Rs. 3 to Rs. 6 lakh; MIG Rs. 6 to Rs. 9 lakh.",
+"why": [
+"The bands are 3, 6 and 9 lakh, not 2, 5 and 8.",
+"Correct - EWS up to Rs. 3 lakh, LIG Rs. 3 to Rs. 6 lakh and MIG Rs. 6 to Rs. 9 lakh.",
+"Rs. 6 lakh is the top of the LIG band, not the top of EWS.",
+"LIG stops at Rs. 6 lakh and MIG runs from Rs. 6 to Rs. 9 lakh."
+],
+"trick": "Income ladder 3-6-9: EWS up to 3, LIG 3 to 6, MIG 6 to 9.",
+"takeaway": "PMAY(U) 2.0 ISS INCOME BANDS: EWS UP TO Rs. 3 LAKH; LIG Rs. 3 TO Rs. 6 LAKH; MIG Rs. 6 TO Rs. 9 LAKH. The same Rs. 3 lakh / Rs. 6 lakh definitions are used for the NCGTC cover under AASHRAY (EWS up to Rs. 3.00 lakh, LIG up to Rs. 6.00 lakh).",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q148",
+"ch": 27,
+"topic": "PMAY(U) 2.0 Interest Subsidy Scheme",
+"subtopic": "Subsidy limits",
+"level": 4,
+"type": "numerical",
+"q": "Under PMAY(U) 2.0, the maximum loan eligible for subsidy, the maximum house value and the subsidy amount are:",
+"options": [
+"Loan Rs. 20 lakh, house value Rs. 30 lakh, subsidy Rs. 2.67 lakh",
+"Loan Rs. 25 lakh, house value Rs. 45 lakh, subsidy Rs. 1.80 lakh in 3 instalments",
+"Loan Rs. 35 lakh, house value Rs. 25 lakh, subsidy Rs. 1.80 lakh",
+"Maximum loan eligible for subsidy Rs. 25 lakh, maximum house value Rs. 35 lakh, and a maximum subsidy of Rs. 1.80 lakh paid in 5 equal annual instalments"
+],
+"answer": 3,
+"explain": "The PMAY(U) 2.0 table gives: Maximum Loan amount eligible for Subsidy Rs. 25 lakh; Maximum House value eligible for subsidy Rs. 35 lakh; Amount of Max Subsidy Rs. 1.80 lakh in 5 equal annual instalments.",
+"why": [
+"These figures belong to the earlier scheme, not PMAY(U) 2.0.",
+"The house value cap is Rs. 35 lakh, not Rs. 45 lakh, and the subsidy is paid in 5 instalments, not 3.",
+"The loan and house value figures are swapped - the loan cap is Rs. 25 lakh and the house value cap Rs. 35 lakh.",
+"Correct - loan up to Rs. 25 lakh, house value up to Rs. 35 lakh, and a maximum subsidy of Rs. 1.80 lakh in 5 equal annual instalments."
+],
+"trick": "Subsidy ladder 25-35-1.80-5: loan 25 lakh, house 35 lakh, subsidy 1.80 lakh, over 5 instalments.",
+"takeaway": "PMAY(U) 2.0 SUBSIDY: MAXIMUM LOAN ELIGIBLE FOR SUBSIDY Rs. 25 LAKH; MAXIMUM HOUSE VALUE Rs. 35 LAKH; MAXIMUM SUBSIDY Rs. 1.80 LAKH IN 5 EQUAL ANNUAL INSTALMENTS; LOCK-IN 5 YEARS FROM THE DATE OF FIRST DISBURSEMENT of the Home Loan; MAXIMUM LOAN TENURE 30 YEARS OR 70 YEARS OF AGE, WHICHEVER IS EARLIER. Reference: E-Circular No NBG/RE, HD&HD-HL/26/2024-25 dated 10.12.2024.",
+"src": "pp. 457-473",
+"retest": {
+"q": "The PMAY(U) 2.0 lock-in period of 5 years runs from:",
+"options": [
+"The date of sanction of the Home Loan",
+"The date of possession of the house",
+"The date of first disbursement of the Home Loan",
+"The date of registration of the sale deed"
+],
+"answer": 2,
+"explain": "The lock-in period is 5 years from the date of FIRST DISBURSEMENT of the Home Loan - not from sanction and not from possession."
+}
+},
+{
+"id": "c27-q149",
+"ch": 27,
+"topic": "PMAY(U) 2.0 Interest Subsidy Scheme",
+"subtopic": "Period, carpet area and prior benefit",
+"level": 4,
+"type": "eligibility",
+"q": "To be eligible for the PMAY(U) 2.0 interest subsidy, the Home Loan and the beneficiary must satisfy which of the following?",
+"options": [
+"The Home Loan must be sanctioned and disbursed on or after 1.9.2024, the house must have a carpet area of up to 120 sq meters, and the family must not have availed any benefit under any other housing scheme of the GOI or State Government in the last 20 years",
+"The Home Loan must be sanctioned on or after 1.4.2024, with a carpet area up to 60 sq m and no prior benefit in the last 10 years",
+"The Home Loan must be sanctioned on or after 1.9.2024, with a carpet area up to 90 sq m and no prior benefit in the last 15 years",
+"The Home Loan may be sanctioned at any time, provided the carpet area is up to 120 sq m"
+],
+"answer": 0,
+"explain": "PMAY(U) 2.0 ISS: Period - HL sanctioned and disbursed on or after 1.9.2024; Max Carpet Area of the House - up to 120 sq meters; and the beneficiary family must not have availed any benefit under any other housing scheme of the GOI/State Govt in the last 20 years, and must not own a pucca house in any part of India.",
+"why": [
+"Correct - sanctioned and disbursed on or after 1.9.2024, carpet area up to 120 sq meters, and no benefit under any other GOI/State housing scheme in the last 20 years.",
+"The cut-off date is 1.9.2024, the carpet area limit is 120 sq m, and the look-back is 20 years.",
+"The carpet area limit is 120 sq m and the look-back period is 20 years, not 15.",
+"The cut-off date of 1.9.2024 is an essential condition."
+],
+"trick": "1.9.2024 cut-off, 120 sq m carpet area, 20-year clean record, no pucca house anywhere in India.",
+"takeaway": "PMAY(U) 2.0 ISS: HL SANCTIONED AND DISBURSED ON OR AFTER 1.9.2024; MAX CARPET AREA 120 SQ METERS; the beneficiary FAMILY (husband, wife, unmarried sons and/or unmarried daughters) must NOT OWN A PUCCA HOUSE - an all-weather dwelling unit - in his/her name or any family member's name IN ANY PART OF INDIA, and must NOT HAVE AVAILED ANY BENEFIT UNDER ANY OTHER HOUSING SCHEME OF GOI/STATE GOVT IN THE LAST 20 YEARS. MANDATORY DOCUMENTS: AADHAR CARD of all beneficiaries, PAN CARD, CASTE CERTIFICATE where applicable, and INCOME CERTIFICATE.",
+"src": "pp. 457-473"
+},
+{
+"id": "c27-q150",
+"ch": 27,
+"topic": "PMAY(U) 2.0 Interest Subsidy Scheme",
+"subtopic": "Ownership and exclusions",
+"level": 4,
+"type": "tricky",
+"q": "Under PMAY(U) 2.0, in whose name should ownership of the house be?",
+"options": [
+"Always in the name of the male head of the household",
+"In the name of any family member of the applicant's choice",
+"In the name of the female head of the household, or in the joint name of the male head of the household and his wife; only where there is no adult female member in the family may it be in the name of a male member, while a widower, unmarried or separated person or a transgender applicant gets it in the individual's name",
+"Compulsorily in the joint names of all adult members of the family"
+],
+"answer": 2,
+"explain": "PMAY(U) 2.0 ownership: should be in the name of the female head of the household, OR in the joint name of the male head of the household and his wife; only in cases where there is no adult female member in the family can the house be in the name of a male member; and where the applicant is a widower, unmarried, separated person or transgender, the house will be made in the individual's name.",
+"why": [
+"A male-only title is allowed only where there is NO adult female member in the family.",
+"The scheme prescribes the ownership pattern - it is not a free choice.",
+"Correct - female head, or joint with the male head and his wife, with the male-only and individual-name exceptions as stated.",
+"Joint ownership by all adult members is not required."
+],
+"trick": "Woman first: female head, or joint with the wife. Male-only title needs 'no adult female member'.",
+"takeaway": "PMAY(U) 2.0 OWNERSHIP: in the name of the FEMALE HEAD OF THE HOUSEHOLD, or JOINTLY in the name of the MALE HEAD AND HIS WIFE; where there is NO ADULT FEMALE MEMBER, in the name of a male member; a WIDOWER, UNMARRIED, SEPARATED PERSON or TRANSGENDER applicant gets it in the INDIVIDUAL'S NAME. EXCLUSIONS from subsidy: TAKEOVER FROM OTHER BANKS/HFCs (BALANCE TRANSFER) and PURCHASE OF LAND. LOCK-IN 5 YEARS from first disbursement.",
+"src": "pp. 457-473"
+}
 ]

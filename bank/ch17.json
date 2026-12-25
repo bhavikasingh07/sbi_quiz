@@ -1,14 +1,1669 @@
 [
-{"id":"c17-q001","ch":17,"topic":"Wealth eligibility","subtopic":"Criteria","level":3,"type":"numerical","q":"The Total Relationship Value threshold for the WEALTH segment, and the Home Loan criterion, are:","options":["TRV Rs. 30 lakh and above; Home Loan Rs. 1 crore and above","TRV Rs. 50 lakh and above; Home Loan Rs. 2 crore and above","TRV Rs. 1 crore and above; Home Loan Rs. 2 crore and above","TRV Rs. 50 lakh and above; Home Loan Rs. 1 crore and above"],"answer":1,"explain":"Wealth eligibility is TRV Rs. 50 lakh and above, Salary Package Customer RHODIUM, Home Loan Rs. 2 crore and above, Auto Loan Rs. 30 lakh and above, and Education Loan Rs. 30 lakh and above.","why":["TRV Rs. 30 lakh to under Rs. 50 lakh and Home Loan Rs. 1 crore to under Rs. 2 crore are the PREMIER criteria.","Correct — TRV Rs. 50 lakh+, Home Loan Rs. 2 crore+.","TRV above Rs. 1 crore routes to VP/AVP, but Wealth eligibility starts at Rs. 50 lakh.","The Home Loan criterion for Wealth is Rs. 2 crore, not Rs. 1 crore."],"trick":"Wealth starts at 50 lakh TRV; Premier sits below at 30–50 lakh.","takeaway":"WEALTH: TRV Rs. 50 lakh+ · Salary RHODIUM · HL Rs. 2 cr+ · AL Rs. 30 lakh+ · EL Rs. 30 lakh+. PREMIER: TRV Rs. 30 lakh to <Rs. 50 lakh · Platinum salary · HL Rs. 1 cr to <Rs. 2 cr · AL Rs. 20 lakh to <Rs. 30 lakh · EL Rs. 20 lakh to <Rs. 30 lakh · RETIRED SBI STAFF TRV Rs. 50 lakh to <Rs. 1 cr.","src":"pp. 471-490","retest":{"q":"For RETIRED SBI STAFF, the Premier eligibility is TRV of:","options":["Rs. 30 lakh to <Rs. 50 lakh","Rs. 50 lakh to <Rs. 1 crore","Rs. 1 crore and above","Rs. 20 lakh and above"],"answer":1,"explain":"Retired SBI staff qualify for PREMIER at TRV Rs. 50 lakh to under Rs. 1 crore — a higher bar than the public's Rs. 30–50 lakh."}},
-{"id":"c17-q002","ch":17,"topic":"Relationship Managers","subtopic":"Product shelf","level":4,"type":"difference","q":"Which Relationship Manager may offer an OPEN investment platform including Mutual Funds, Bonds, PMS and AIF?","options":["RM (Wealth)","VP (Wealth)","VRM/VRA (Premier)","Relationship Associate"],"answer":1,"explain":"VP (Wealth) offers an OPEN investment platform — Mutual Funds, Bonds, PMS and AIF across asset classes. RM (Wealth) is restricted to SBI MUTUAL FUND SCHEMES ONLY. VRM/VRA (Premier) operates under CLOSED architecture.","why":["RM (Wealth) is limited to SBI Mutual Fund schemes only.","Correct — VP (Wealth) has the open platform.","Premier VRM/VRA operate under closed architecture.","Relationship Associates serve the Premier segment under closed architecture."],"trick":"VP = open shelf. RM = SBI Mutual Fund only. Premier = closed architecture.","takeaway":"VP (Wealth): OPEN platform — MF, Bonds, PMS, AIF. RM (Wealth): SBI MUTUAL FUND SCHEMES ONLY. VRM/VRA (Premier): CLOSED architecture. All clients also get direct equity, fixed income, Life & General Insurance, Credit Card, WILL services and estate planning through THIRD PARTY PARTNERS.","src":"pp. 471-490"},
-{"id":"c17-q003","ch":17,"topic":"Wealth servicing map","subtopic":"Allocation","level":4,"type":"application","q":"A customer has TRV of Rs. 70 lakh with Investment AUM of Rs. 15 lakh. Who services this customer?","options":["VRM (Virtual Relationship Associate)","RM (Wealth) only","AVP / VP (Wealth)","Relationship Associate"],"answer":2,"explain":"TRV Rs. 50 lakh to under Rs. 1 crore normally goes to RM (Wealth), but WITH Investment AUM ABOVE Rs. 10 lakh it is serviced by AVP/VP (Wealth). This customer has Rs. 15 lakh AUM, so AVP/VP applies.","why":["VRM serves TRV Rs. 30 lakh to under Rs. 50 lakh, or Platinum salary tie-ups of Rs. 1–2 lakh.","RM (Wealth) alone applies where investment AUM is Rs. 10 lakh or below.","Correct — AUM above Rs. 10 lakh in the Rs. 50 lakh–1 crore band moves the client to AVP/VP.","Relationship Associates serve the Premier segment."],"trick":"In the 50 lakh–1 crore band, Rs. 10 lakh of investment AUM is the switch from RM to AVP/VP.","takeaway":"TRV Rs. 30–<50 lakh or Platinum tie-up salary Rs. 1–2 lakh → VRM (closed). TRV Rs. 50 lakh–<1 cr → RM (Wealth); same band WITH AUM >Rs. 10 lakh → AVP/VP. TRV >Rs. 1 cr → VP/AVP. Salary variants checked on the LAST THREE SALARY CREDITS. NO onboarding under WEALTH FAMILY on the salary criterion.","src":"pp. 471-490"},
-{"id":"c17-q004","ch":17,"topic":"TRV components","subtopic":"What counts","level":4,"type":"conceptual","q":"Which of the following counts towards Total Relationship Value?","options":["Any mutual fund the customer holds, wherever purchased","Mutual Funds acquired through SBI ACTING AS DISTRIBUTOR","Insurance policies from any insurer","Demat balances at any depository participant"],"answer":1,"explain":"TRV counts only business routed through the Bank: CASA; TD/STD; Mutual Funds acquired through SBI ACTING AS DISTRIBUTOR; PMS/AIF acquired through SBI as distributor; Bonds purchased VIA SBI; Demat balance held with SBI Securities Ltd; and SBI Life total premium paid for policies SOURCED THROUGH THE BANK.","why":["Only funds acquired through SBI as distributor count.","Correct — acquired through SBI acting as distributor.","Only SBI Life policies sourced through the Bank count.","Only demat balances with SBI Securities Ltd count."],"trick":"If SBI did not sell it or does not hold it, it does not count towards TRV.","takeaway":"TRV: CASA · TD/STD · MF through SBI AS DISTRIBUTOR · PMS/AIF through SBI as distributor · Bonds VIA SBI · Demat with SBI Securities Ltd · SBI Life premium for policies SOURCED THROUGH THE BANK.","src":"pp. 471-490"},
-{"id":"c17-q005","ch":17,"topic":"Premier onboarding","subtopic":"Joint accounts","level":4,"type":"exception","q":"Which statement about Premier onboarding of joint accounts is correct?","options":["All joint holders are converted to Premier","In an E or S / F or S / Anyone or Survivor account only the PRIMARY holder is converted; JOINTLY OPERATED accounts are NOT onboarded","Jointly operated accounts are onboarded but E or S accounts are not","Joint accounts cannot be onboarded at all"],"answer":1,"explain":"In a joint account operated on E or S, F or S, or Anyone or Survivor basis, only the PRIMARY holder is converted. JOINTLY OPERATED accounts are NOT considered for onboarding. A single-operated Premier account later converted to jointly operated is DEBOARDED, with the customer's CONSENT.","why":["Only the primary holder is converted.","Correct — primary holder only; jointly operated accounts excluded.","This reverses the rule.","Survivorship-type joint accounts can be onboarded for the primary holder."],"trick":"Survivorship joint accounts: primary holder only. Jointly OPERATED: not at all.","takeaway":"Premier: ONLY ONE savings account designated Premier. Survivorship joint accounts — primary holder only. JOINTLY OPERATED — not onboarded. Conversion to jointly operated triggers DEBOARDING with consent. Platinum salary customers flagged 'Y' at CIF LEVEL. Pension account product codes NOT changed — only the CIF flagged. Tagged CATEGORY 1 (onboarded) / CATEGORY 8 (deboarded) in the PBMA table.","src":"pp. 471-490"},
-{"id":"c17-q006","ch":17,"topic":"Premier Debit Card","subtopic":"Limits","level":3,"type":"numerical","q":"The SBI Premier Debit Card daily ATM cash withdrawal and daily PoS/e-commerce limits are:","options":["Rs. 1 lakh and Rs. 5 lakh","Rs. 50,000 and Rs. 2 lakh","Rs. 2 lakh and Rs. 5 lakh","Rs. 1 lakh and Rs. 2 lakh"],"answer":0,"explain":"The card allows Rs. 1 lakh daily ATM cash withdrawal and Rs. 5 lakh daily PoS or e-commerce spend. It is a RuPay Platinum contactless card, valid for a MAXIMUM of 5 YEARS, with issuance, annual maintenance and replacement charges all NIL.","why":["Correct — Rs. 1 lakh ATM, Rs. 5 lakh PoS/e-com.","These figures understate the limits.","The ATM limit is Rs. 1 lakh, not Rs. 2 lakh.","The PoS limit is Rs. 5 lakh, not Rs. 2 lakh."],"trick":"One lakh in cash, five lakh on the card. Five times more for spending than for withdrawing.","takeaway":"SBI Premier Debit Card: RuPay PLATINUM, contactless, ATM Rs. 1 lakh/day, PoS/e-com Rs. 5 lakh/day, validity max 5 years, all charges NIL. INTERNATIONAL USAGE DISABLED FROM THE BACKEND per RBI — enabled by the customer via SWITCH ON/OFF. SBI Rewardz: 2 points per Rs. 200 on PoS/e-com, 500 points on CARD ACTIVATION.","src":"pp. 471-490"},
-{"id":"c17-q007","ch":17,"topic":"Comparison matrix","subtopic":"Insurance peaks","level":4,"type":"tricky","q":"Across Premier, Rhodium, Platinum and Diamond variants, the Personal Accident (Death) and Air Accident (Death) covers PEAK at which variant?","options":["Premier","RHODIUM","Platinum","Diamond"],"answer":1,"explain":"BOTH insurance covers peak at RHODIUM, not at Premier. Personal Accident (Death): Premier Rs. 30 lakh, Rhodium Rs. 40 lakh, Platinum Rs. 30 lakh, Diamond Rs. 20 lakh. Air Accident (Death) for CSP: Premier Rs. 60 lakh, Rhodium Rs. 100 lakh, Platinum Rs. 60 lakh, Diamond Rs. 30 lakh.","why":["Premier is Rs. 30 lakh / Rs. 60 lakh — below Rhodium.","Correct — Rhodium carries Rs. 40 lakh and Rs. 100 lakh, the highest of the four.","Platinum matches Premier at Rs. 30 lakh / Rs. 60 lakh.","Diamond is the lowest at Rs. 20 lakh / Rs. 30 lakh."],"trick":"The table is NON-MONOTONIC — Premier is not the top on everything. Insurance peaks at RHODIUM.","takeaway":"Insurance peaks at RHODIUM: PA (Death) Rs. 40 lakh, Air Accident Rs. 100 lakh. Premier and Platinum: Rs. 30 lakh / Rs. 60 lakh. Diamond: Rs. 20 lakh / Rs. 30 lakh. But ATM access peaks at PREMIER — unlimited free at State Bank AND other bank ATMs; the other three are capped at 10 at other bank ATMs.","src":"pp. 471-490"},
-{"id":"c17-q008","ch":17,"topic":"Comparison matrix","subtopic":"Locker concession","level":4,"type":"numerical","q":"The locker rental concession for Premier, Rhodium, Platinum and Diamond respectively is:","options":["25%, 50%, 50%, 25%","50%, 50%, 25%, 25%","25%, 25%, 50%, 50%","50%, 25%, 25%, 50%"],"answer":0,"explain":"Premier 25%, Rhodium 50%, Platinum 50%, Diamond 25%. The Premier concession is restricted to ONE LOCKER PER CUSTOMER. Minimum balance is NIL for all four variants.","why":["Correct — 25% / 50% / 50% / 25%.","This does not match the matrix.","This reverses the pattern.","This does not match the matrix."],"trick":"The middle two (Rhodium and Platinum) get 50%; the outer two get 25%. Another non-monotonic row.","takeaway":"Locker concession: Premier 25% (ONE locker only) · Rhodium 50% · Platinum 50% · Diamond 25%. Minimum balance NIL for all four. Debit card: Premier RuPay PLATINUM · Rhodium SELECT · Platinum SELECT · Diamond PLATINUM.","src":"pp. 471-490"},
-{"id":"c17-q009","ch":17,"topic":"Central Research Team","subtopic":"Dual responsibility","level":3,"type":"direct","q":"The Central Research Team carries a dual responsibility for:","options":["Sales and marketing","PRODUCT MANAGEMENT and PRODUCT RESEARCH","Audit and compliance","Training and certification"],"answer":1,"explain":"The CRT carries a DUAL RESPONSIBILITY for PRODUCT MANAGEMENT and PRODUCT RESEARCH. It designs the policy framework for Product Programs, conducts due diligence on third-party AMCs, PMS and AIF providers, bond dealers, JV partners for demat and trading services, insurance, estate planning and WILL services, and obtains approvals from the WEALTH MANAGEMENT PRODUCT COMMITTEE to launch products.","why":["Sales is not a CRT responsibility.","Correct — product management and product research.","Audit and compliance sit elsewhere.","Training and certification sit with CVE."],"trick":"CRT both researches products and manages them — research informs the shelf it owns.","takeaway":"CRT: dual responsibility for PRODUCT MANAGEMENT and PRODUCT RESEARCH. Research across Macro/Global Economics (ERD, SBI Global Markets), Mutual Funds (CRISIL, ICRA, in-house), Equity Research, and Fixed Income (SBI Cap Securities, Bloomberg, Reuters, Global Markets). Approvals from the WEALTH MANAGEMENT PRODUCT COMMITTEE.","src":"pp. 471-490"},
-{"id":"c17-q010","ch":17,"topic":"Digital platforms","subtopic":"IWMS","level":3,"type":"difference","q":"Which customers get the client portal for investments through IWMS?","options":["Both Wealth and Premier customers","WEALTH customers only, via YONO and the Internet Banking Portal","Premier customers only","Neither — IWMS is for staff use"],"answer":1,"explain":"WEALTH customers get the client portal for investments through IWMS, available via YONO and the Internet Banking Portal, to review portfolio, track investments and access the one-pager report, gain/loss report and holding report. PREMIER customers continue on the existing platforms — YONO and the Internet Banking Portal — without IWMS.","why":["Premier customers do not get IWMS.","Correct — Wealth customers only, via YONO and Internet Banking.","It is the Wealth segment, not Premier.","IWMS is a customer-facing portal."],"trick":"IWMS is a Wealth privilege. Premier stays on the standard platforms.","takeaway":"WEALTH: IWMS client portal via YONO and Internet Banking — one-pager report, gain/loss report, holding report. PREMIER: existing platforms only (YONO and Internet Banking Portal).","src":"pp. 471-490"},
-{"id":"c17-q011","ch":17,"topic":"Premier pilot","subtopic":"Locations","level":3,"type":"direct","q":"Premier customers are currently served by designated Virtual Relationship Associates on a pilot basis in which circles?","options":["Delhi and Chennai","BENGALURU and MUMBAI METRO","Kolkata and Hyderabad","All circles"],"answer":1,"explain":"The Premier VRA model is running on a PILOT BASIS in the BENGALURU and MUMBAI METRO circles, to deepen relationships, enhance PPC and grow investment AUM.","why":["The pilot is in Bengaluru and Mumbai Metro.","Correct — Bengaluru and Mumbai Metro circles.","The pilot is in Bengaluru and Mumbai Metro.","It is a pilot, not a nationwide rollout."],"trick":"Two metros for the pilot: Bengaluru and Mumbai Metro.","takeaway":"Premier VRA pilot: BENGALURU and MUMBAI METRO circles — deepen relationships, enhance PPC, grow investment AUM.","src":"pp. 471-490"},
-{"id":"c17-q012","ch":17,"topic":"Segment objectives","subtopic":"Premier purpose","level":3,"type":"conceptual","q":"A distinguishing objective of the PREMIER segment, as against Wealth, is to:","options":["Offer an open investment platform","Capture mind space of 'FUTURE HNIs' and GRADUATE customers to the Wealth platform over time","Maximise fee income from PMS and AIF","Serve only NRI customers"],"answer":1,"explain":"Premier aims to capture mind space and engage 'FUTURE HNIs', reduce attrition through increased engagement, deepen relationships to raise PPC and customer stickiness, and drive the customer lifecycle to GRADUATE customers to the Wealth platform over time.","why":["The open platform belongs to Wealth, through VP (Wealth).","Correct — engage future HNIs and graduate them to Wealth.","PMS and AIF sit on the Wealth shelf.","NRI Wealth is a separate extension, not the Premier objective."],"trick":"Premier is the feeder: catch them early, grow them into Wealth clients.","takeaway":"PREMIER: capture mind space of FUTURE HNIs, acquire NTB and retain ETB Premier, premium servicing, reduce attrition, raise PPC and stickiness, GRADUATE customers to Wealth over time, deepen family account penetration. NRI Wealth: same eligibility criteria as domestic; needs an NRI Savings Bank Account; OFFLINE investment facility for now.","src":"pp. 471-490"}
+{
+"id": "c17-q001",
+"ch": 17,
+"topic": "Wealth eligibility",
+"subtopic": "Criteria",
+"level": 3,
+"type": "numerical",
+"q": "The Total Relationship Value threshold for the WEALTH segment, and the Home Loan criterion, are:",
+"options": [
+"TRV Rs. 30 lakh and above; Home Loan Rs. 1 crore and above",
+"TRV Rs. 50 lakh and above; Home Loan Rs. 2 crore and above",
+"TRV Rs. 1 crore and above; Home Loan Rs. 2 crore and above",
+"TRV Rs. 50 lakh and above; Home Loan Rs. 1 crore and above"
+],
+"answer": 1,
+"explain": "Wealth eligibility is TRV Rs. 50 lakh and above, Salary Package Customer RHODIUM, Home Loan Rs. 2 crore and above, Auto Loan Rs. 30 lakh and above, and Education Loan Rs. 30 lakh and above.",
+"why": [
+"TRV Rs. 30 lakh to under Rs. 50 lakh and Home Loan Rs. 1 crore to under Rs. 2 crore are the PREMIER criteria.",
+"Correct — TRV Rs. 50 lakh+, Home Loan Rs. 2 crore+.",
+"TRV above Rs. 1 crore routes to VP/AVP, but Wealth eligibility starts at Rs. 50 lakh.",
+"The Home Loan criterion for Wealth is Rs. 2 crore, not Rs. 1 crore."
+],
+"trick": "Wealth starts at 50 lakh TRV; Premier sits below at 30–50 lakh.",
+"takeaway": "WEALTH: TRV Rs. 50 lakh+ · Salary RHODIUM · HL Rs. 2 cr+ · AL Rs. 30 lakh+ · EL Rs. 30 lakh+. PREMIER: TRV Rs. 30 lakh to <Rs. 50 lakh · Platinum salary · HL Rs. 1 cr to <Rs. 2 cr · AL Rs. 20 lakh to <Rs. 30 lakh · EL Rs. 20 lakh to <Rs. 30 lakh · RETIRED SBI STAFF TRV Rs. 50 lakh to <Rs. 1 cr.",
+"src": "pp. 471-490",
+"retest": {
+"q": "For RETIRED SBI STAFF, the Premier eligibility is TRV of:",
+"options": [
+"Rs. 30 lakh to <Rs. 50 lakh",
+"Rs. 50 lakh to <Rs. 1 crore",
+"Rs. 1 crore and above",
+"Rs. 20 lakh and above"
+],
+"answer": 1,
+"explain": "Retired SBI staff qualify for PREMIER at TRV Rs. 50 lakh to under Rs. 1 crore — a higher bar than the public's Rs. 30–50 lakh."
+}
+},
+{
+"id": "c17-q002",
+"ch": 17,
+"topic": "Relationship Managers",
+"subtopic": "Product shelf",
+"level": 4,
+"type": "difference",
+"q": "Which Relationship Manager may offer an OPEN investment platform including Mutual Funds, Bonds, PMS and AIF?",
+"options": [
+"RM (Wealth)",
+"VP (Wealth)",
+"VRM/VRA (Premier)",
+"Relationship Associate"
+],
+"answer": 1,
+"explain": "VP (Wealth) offers an OPEN investment platform — Mutual Funds, Bonds, PMS and AIF across asset classes. RM (Wealth) is restricted to SBI MUTUAL FUND SCHEMES ONLY. VRM/VRA (Premier) operates under CLOSED architecture.",
+"why": [
+"RM (Wealth) is limited to SBI Mutual Fund schemes only.",
+"Correct — VP (Wealth) has the open platform.",
+"Premier VRM/VRA operate under closed architecture.",
+"Relationship Associates serve the Premier segment under closed architecture."
+],
+"trick": "VP = open shelf. RM = SBI Mutual Fund only. Premier = closed architecture.",
+"takeaway": "VP (Wealth): OPEN platform — MF, Bonds, PMS, AIF. RM (Wealth): SBI MUTUAL FUND SCHEMES ONLY. VRM/VRA (Premier): CLOSED architecture. All clients also get direct equity, fixed income, Life & General Insurance, Credit Card, WILL services and estate planning through THIRD PARTY PARTNERS.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q003",
+"ch": 17,
+"topic": "Wealth servicing map",
+"subtopic": "Allocation",
+"level": 4,
+"type": "application",
+"q": "A customer has TRV of Rs. 70 lakh with Investment AUM of Rs. 15 lakh. Who services this customer?",
+"options": [
+"VRM (Virtual Relationship Associate)",
+"RM (Wealth) only",
+"AVP / VP (Wealth)",
+"Relationship Associate"
+],
+"answer": 2,
+"explain": "TRV Rs. 50 lakh to under Rs. 1 crore normally goes to RM (Wealth), but WITH Investment AUM ABOVE Rs. 10 lakh it is serviced by AVP/VP (Wealth). This customer has Rs. 15 lakh AUM, so AVP/VP applies.",
+"why": [
+"VRM serves TRV Rs. 30 lakh to under Rs. 50 lakh, or Platinum salary tie-ups of Rs. 1–2 lakh.",
+"RM (Wealth) alone applies where investment AUM is Rs. 10 lakh or below.",
+"Correct — AUM above Rs. 10 lakh in the Rs. 50 lakh–1 crore band moves the client to AVP/VP.",
+"Relationship Associates serve the Premier segment."
+],
+"trick": "In the 50 lakh–1 crore band, Rs. 10 lakh of investment AUM is the switch from RM to AVP/VP.",
+"takeaway": "TRV Rs. 30–<50 lakh or Platinum tie-up salary Rs. 1–2 lakh → VRM (closed). TRV Rs. 50 lakh–<1 cr → RM (Wealth); same band WITH AUM >Rs. 10 lakh → AVP/VP. TRV >Rs. 1 cr → VP/AVP. Salary variants checked on the LAST THREE SALARY CREDITS. NO onboarding under WEALTH FAMILY on the salary criterion.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q004",
+"ch": 17,
+"topic": "TRV components",
+"subtopic": "What counts",
+"level": 4,
+"type": "conceptual",
+"q": "Which of the following counts towards Total Relationship Value?",
+"options": [
+"Any mutual fund the customer holds, wherever purchased",
+"Mutual Funds acquired through SBI ACTING AS DISTRIBUTOR",
+"Insurance policies from any insurer",
+"Demat balances at any depository participant"
+],
+"answer": 1,
+"explain": "TRV counts only business routed through the Bank: CASA; TD/STD; Mutual Funds acquired through SBI ACTING AS DISTRIBUTOR; PMS/AIF acquired through SBI as distributor; Bonds purchased VIA SBI; Demat balance held with SBI Securities Ltd; and SBI Life total premium paid for policies SOURCED THROUGH THE BANK.",
+"why": [
+"Only funds acquired through SBI as distributor count.",
+"Correct — acquired through SBI acting as distributor.",
+"Only SBI Life policies sourced through the Bank count.",
+"Only demat balances with SBI Securities Ltd count."
+],
+"trick": "If SBI did not sell it or does not hold it, it does not count towards TRV.",
+"takeaway": "TRV: CASA · TD/STD · MF through SBI AS DISTRIBUTOR · PMS/AIF through SBI as distributor · Bonds VIA SBI · Demat with SBI Securities Ltd · SBI Life premium for policies SOURCED THROUGH THE BANK.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q005",
+"ch": 17,
+"topic": "Premier onboarding",
+"subtopic": "Joint accounts",
+"level": 4,
+"type": "exception",
+"q": "Which statement about Premier onboarding of joint accounts is correct?",
+"options": [
+"All joint holders are converted to Premier",
+"In an E or S / F or S / Anyone or Survivor account only the PRIMARY holder is converted; JOINTLY OPERATED accounts are NOT onboarded",
+"Jointly operated accounts are onboarded but E or S accounts are not",
+"Joint accounts cannot be onboarded at all"
+],
+"answer": 1,
+"explain": "In a joint account operated on E or S, F or S, or Anyone or Survivor basis, only the PRIMARY holder is converted. JOINTLY OPERATED accounts are NOT considered for onboarding. A single-operated Premier account later converted to jointly operated is DEBOARDED, with the customer's CONSENT.",
+"why": [
+"Only the primary holder is converted.",
+"Correct — primary holder only; jointly operated accounts excluded.",
+"This reverses the rule.",
+"Survivorship-type joint accounts can be onboarded for the primary holder."
+],
+"trick": "Survivorship joint accounts: primary holder only. Jointly OPERATED: not at all.",
+"takeaway": "Premier: ONLY ONE savings account designated Premier. Survivorship joint accounts — primary holder only. JOINTLY OPERATED — not onboarded. Conversion to jointly operated triggers DEBOARDING with consent. Platinum salary customers flagged 'Y' at CIF LEVEL. Pension account product codes NOT changed — only the CIF flagged. Tagged CATEGORY 1 (onboarded) / CATEGORY 8 (deboarded) in the PBMA table.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q006",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Limits",
+"level": 3,
+"type": "numerical",
+"q": "The SBI Premier Debit Card daily ATM cash withdrawal and daily PoS/e-commerce limits are:",
+"options": [
+"Rs. 1 lakh and Rs. 5 lakh",
+"Rs. 50,000 and Rs. 2 lakh",
+"Rs. 2 lakh and Rs. 5 lakh",
+"Rs. 1 lakh and Rs. 2 lakh"
+],
+"answer": 0,
+"explain": "The card allows Rs. 1 lakh daily ATM cash withdrawal and Rs. 5 lakh daily PoS or e-commerce spend. It is a RuPay Platinum contactless card, valid for a MAXIMUM of 5 YEARS, with issuance, annual maintenance and replacement charges all NIL.",
+"why": [
+"Correct — Rs. 1 lakh ATM, Rs. 5 lakh PoS/e-com.",
+"These figures understate the limits.",
+"The ATM limit is Rs. 1 lakh, not Rs. 2 lakh.",
+"The PoS limit is Rs. 5 lakh, not Rs. 2 lakh."
+],
+"trick": "One lakh in cash, five lakh on the card. Five times more for spending than for withdrawing.",
+"takeaway": "SBI Premier Debit Card: RuPay PLATINUM, contactless, ATM Rs. 1 lakh/day, PoS/e-com Rs. 5 lakh/day, validity max 5 years, all charges NIL. INTERNATIONAL USAGE DISABLED FROM THE BACKEND per RBI — enabled by the customer via SWITCH ON/OFF. SBI Rewardz: 2 points per Rs. 200 on PoS/e-com, 500 points on CARD ACTIVATION.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q007",
+"ch": 17,
+"topic": "Comparison matrix",
+"subtopic": "Insurance peaks",
+"level": 4,
+"type": "tricky",
+"q": "Across Premier, Rhodium, Platinum and Diamond variants, the Personal Accident (Death) and Air Accident (Death) covers PEAK at which variant?",
+"options": [
+"Premier",
+"RHODIUM",
+"Platinum",
+"Diamond"
+],
+"answer": 1,
+"explain": "BOTH insurance covers peak at RHODIUM, not at Premier. Personal Accident (Death): Premier Rs. 30 lakh, Rhodium Rs. 40 lakh, Platinum Rs. 30 lakh, Diamond Rs. 20 lakh. Air Accident (Death) for CSP: Premier Rs. 60 lakh, Rhodium Rs. 100 lakh, Platinum Rs. 60 lakh, Diamond Rs. 30 lakh.",
+"why": [
+"Premier is Rs. 30 lakh / Rs. 60 lakh — below Rhodium.",
+"Correct — Rhodium carries Rs. 40 lakh and Rs. 100 lakh, the highest of the four.",
+"Platinum matches Premier at Rs. 30 lakh / Rs. 60 lakh.",
+"Diamond is the lowest at Rs. 20 lakh / Rs. 30 lakh."
+],
+"trick": "The table is NON-MONOTONIC — Premier is not the top on everything. Insurance peaks at RHODIUM.",
+"takeaway": "Insurance peaks at RHODIUM: PA (Death) Rs. 40 lakh, Air Accident Rs. 100 lakh. Premier and Platinum: Rs. 30 lakh / Rs. 60 lakh. Diamond: Rs. 20 lakh / Rs. 30 lakh. But ATM access peaks at PREMIER — unlimited free at State Bank AND other bank ATMs; the other three are capped at 10 at other bank ATMs.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q008",
+"ch": 17,
+"topic": "Comparison matrix",
+"subtopic": "Locker concession",
+"level": 4,
+"type": "numerical",
+"q": "The locker rental concession for Premier, Rhodium, Platinum and Diamond respectively is:",
+"options": [
+"25%, 50%, 50%, 25%",
+"50%, 50%, 25%, 25%",
+"25%, 25%, 50%, 50%",
+"50%, 25%, 25%, 50%"
+],
+"answer": 0,
+"explain": "Premier 25%, Rhodium 50%, Platinum 50%, Diamond 25%. The Premier concession is restricted to ONE LOCKER PER CUSTOMER. Minimum balance is NIL for all four variants.",
+"why": [
+"Correct — 25% / 50% / 50% / 25%.",
+"This does not match the matrix.",
+"This reverses the pattern.",
+"This does not match the matrix."
+],
+"trick": "The middle two (Rhodium and Platinum) get 50%; the outer two get 25%. Another non-monotonic row.",
+"takeaway": "Locker concession: Premier 25% (ONE locker only) · Rhodium 50% · Platinum 50% · Diamond 25%. Minimum balance NIL for all four. Debit card: Premier RuPay PLATINUM · Rhodium SELECT · Platinum SELECT · Diamond PLATINUM.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q009",
+"ch": 17,
+"topic": "Central Research Team",
+"subtopic": "Dual responsibility",
+"level": 3,
+"type": "direct",
+"q": "The Central Research Team carries a dual responsibility for:",
+"options": [
+"Sales and marketing",
+"PRODUCT MANAGEMENT and PRODUCT RESEARCH",
+"Audit and compliance",
+"Training and certification"
+],
+"answer": 1,
+"explain": "The CRT carries a DUAL RESPONSIBILITY for PRODUCT MANAGEMENT and PRODUCT RESEARCH. It designs the policy framework for Product Programs, conducts due diligence on third-party AMCs, PMS and AIF providers, bond dealers, JV partners for demat and trading services, insurance, estate planning and WILL services, and obtains approvals from the WEALTH MANAGEMENT PRODUCT COMMITTEE to launch products.",
+"why": [
+"Sales is not a CRT responsibility.",
+"Correct — product management and product research.",
+"Audit and compliance sit elsewhere.",
+"Training and certification sit with CVE."
+],
+"trick": "CRT both researches products and manages them — research informs the shelf it owns.",
+"takeaway": "CRT: dual responsibility for PRODUCT MANAGEMENT and PRODUCT RESEARCH. Research across Macro/Global Economics (ERD, SBI Global Markets), Mutual Funds (CRISIL, ICRA, in-house), Equity Research, and Fixed Income (SBI Cap Securities, Bloomberg, Reuters, Global Markets). Approvals from the WEALTH MANAGEMENT PRODUCT COMMITTEE.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q010",
+"ch": 17,
+"topic": "Digital platforms",
+"subtopic": "IWMS",
+"level": 3,
+"type": "difference",
+"q": "Which customers get the client portal for investments through IWMS?",
+"options": [
+"Both Wealth and Premier customers",
+"WEALTH customers only, via YONO and the Internet Banking Portal",
+"Premier customers only",
+"Neither — IWMS is for staff use"
+],
+"answer": 1,
+"explain": "WEALTH customers get the client portal for investments through IWMS, available via YONO and the Internet Banking Portal, to review portfolio, track investments and access the one-pager report, gain/loss report and holding report. PREMIER customers continue on the existing platforms — YONO and the Internet Banking Portal — without IWMS.",
+"why": [
+"Premier customers do not get IWMS.",
+"Correct — Wealth customers only, via YONO and Internet Banking.",
+"It is the Wealth segment, not Premier.",
+"IWMS is a customer-facing portal."
+],
+"trick": "IWMS is a Wealth privilege. Premier stays on the standard platforms.",
+"takeaway": "WEALTH: IWMS client portal via YONO and Internet Banking — one-pager report, gain/loss report, holding report. PREMIER: existing platforms only (YONO and Internet Banking Portal).",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q011",
+"ch": 17,
+"topic": "Premier pilot",
+"subtopic": "Locations",
+"level": 3,
+"type": "direct",
+"q": "Premier customers are currently served by designated Virtual Relationship Associates on a pilot basis in which circles?",
+"options": [
+"Delhi and Chennai",
+"BENGALURU and MUMBAI METRO",
+"Kolkata and Hyderabad",
+"All circles"
+],
+"answer": 1,
+"explain": "The Premier VRA model is running on a PILOT BASIS in the BENGALURU and MUMBAI METRO circles, to deepen relationships, enhance PPC and grow investment AUM.",
+"why": [
+"The pilot is in Bengaluru and Mumbai Metro.",
+"Correct — Bengaluru and Mumbai Metro circles.",
+"The pilot is in Bengaluru and Mumbai Metro.",
+"It is a pilot, not a nationwide rollout."
+],
+"trick": "Two metros for the pilot: Bengaluru and Mumbai Metro.",
+"takeaway": "Premier VRA pilot: BENGALURU and MUMBAI METRO circles — deepen relationships, enhance PPC, grow investment AUM.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q012",
+"ch": 17,
+"topic": "Segment objectives",
+"subtopic": "Premier purpose",
+"level": 3,
+"type": "conceptual",
+"q": "A distinguishing objective of the PREMIER segment, as against Wealth, is to:",
+"options": [
+"Offer an open investment platform",
+"Capture mind space of 'FUTURE HNIs' and GRADUATE customers to the Wealth platform over time",
+"Maximise fee income from PMS and AIF",
+"Serve only NRI customers"
+],
+"answer": 1,
+"explain": "Premier aims to capture mind space and engage 'FUTURE HNIs', reduce attrition through increased engagement, deepen relationships to raise PPC and customer stickiness, and drive the customer lifecycle to GRADUATE customers to the Wealth platform over time.",
+"why": [
+"The open platform belongs to Wealth, through VP (Wealth).",
+"Correct — engage future HNIs and graduate them to Wealth.",
+"PMS and AIF sit on the Wealth shelf.",
+"NRI Wealth is a separate extension, not the Premier objective."
+],
+"trick": "Premier is the feeder: catch them early, grow them into Wealth clients.",
+"takeaway": "PREMIER: capture mind space of FUTURE HNIs, acquire NTB and retain ETB Premier, premium servicing, reduce attrition, raise PPC and stickiness, GRADUATE customers to Wealth over time, deepen family account penetration. NRI Wealth: same eligibility criteria as domestic; needs an NRI Savings Bank Account; OFFLINE investment facility for now.",
+"src": "pp. 471-490"
+},
+{
+"id": "c17-q101",
+"ch": 17,
+"topic": "Wealth eligibility",
+"subtopic": "Auto Loan criterion",
+"level": 3,
+"type": "numerical",
+"q": "For on-boarding a customer to the WEALTH segment, the Auto Loan criterion is a sanctioned amount of:",
+"options": [
+"Rs. 20 lakhs and above",
+"Rs. 25 lakhs and above",
+"Rs. 30 lakhs and above",
+"Rs. 50 lakhs and above"
+],
+"answer": 2,
+"explain": "The Wealth on-boarding table gives Auto Loan as Rs. 30 lakhs and above, alongside TRV Rs. 50 lakhs and above, Home Loan Rs. 2 Cr and above and Education Loan Rs. 30 lakhs and above.",
+"why": [
+"Rs. 20 lakh to < Rs. 30 lakh is the PREMIER auto loan band, not Wealth.",
+"Rs. 25 lakhs appears nowhere in the Wealth or Premier criteria.",
+"Correct - the Wealth key criteria table states Auto Loan Rs. 30 lakhs and above.",
+"Rs. 50 lakhs and above is the Wealth TRV threshold, not the auto loan figure."
+],
+"trick": "Wealth loans: HOME 2 Cr, AUTO 30 lakh, EDUCATION 30 lakh - auto and education are twins at 30.",
+"takeaway": "WEALTH on-boarding: TRV RS. 50 LAKH and above; Salary Package = RHODIUM; Home Loan RS. 2 CR and above; Auto Loan RS. 30 LAKH and above; Education Loan RS. 30 LAKH and above.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q102",
+"ch": 17,
+"topic": "Wealth eligibility",
+"subtopic": "Salary package variant",
+"level": 2,
+"type": "direct",
+"q": "Which Salary Package variant is listed as the salary criterion for the WEALTH segment?",
+"options": [
+"Rhodium",
+"Platinum",
+"Diamond",
+"Gold"
+],
+"answer": 0,
+"explain": "In the Wealth key criteria table the entry against 'Salary Package Customer' is Rhodium. Platinum Salary Package is the salary criterion for the Premier segment.",
+"why": [
+"Correct - the Wealth table names Rhodium as the Salary Package Customer criterion.",
+"Platinum Salary Package Customer is the PREMIER salary criterion.",
+"Diamond is a salary package variant in the comparison matrix but is not the Wealth criterion.",
+"Gold is not a variant discussed in this unit."
+],
+"trick": "RHODIUM is costlier than platinum in real life too - so Rhodium buys you WEALTH, Platinum only PREMIER.",
+"takeaway": "SALARY criteria: WEALTH = RHODIUM package; PREMIER = PLATINUM package. Salary bands: Rhodium ABOVE RS. 2,00,000; Platinum RS. 1,00,001 to 2,00,000; Diamond RS. 50,001 to 1,00,000.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q103",
+"ch": 17,
+"topic": "Premier eligibility",
+"subtopic": "Home Loan band",
+"level": 3,
+"type": "eligibility",
+"q": "The Home Loan aggregate sanction limit that qualifies a customer for the PREMIER segment is:",
+"options": [
+"Rs. 50 lakh to < Rs. 1 crore",
+"Rs. 1 crore to < Rs. 2 crore",
+"Rs. 2 crore and above",
+"Rs. 20 lakh to < Rs. 30 lakh"
+],
+"answer": 1,
+"explain": "The Premier criteria table and the comparison matrix both show Home Loan aggregate sanction limit between Rs. 1 crore to < Rs. 2 crore for Premier. Rs. 2 crore and above takes the customer into Wealth.",
+"why": [
+"Rs. 50 lakh to < Rs. 1 crore is the Retired SBI Staff TRV band for Premier, not a home loan band.",
+"Correct - Premier home loan band is Rs. 1 crore to less than Rs. 2 crore (aggregate sanction limit).",
+"Rs. 2 crore and above is the WEALTH home loan criterion.",
+"Rs. 20 lakh to < Rs. 30 lakh is the Premier AUTO and EDUCATION loan band."
+],
+"trick": "Premier home loan stops exactly where Wealth begins: 1 Cr to <2 Cr, then 2 Cr+ = Wealth.",
+"takeaway": "PREMIER: TRV RS. 30 LAKH to < RS. 50 LAKH; Platinum Salary Package; Home Loan RS. 1 CR to < RS. 2 CR; Auto Loan RS. 20-<30 LAKH; Education Loan RS. 20-<30 LAKH; SBI Retired Staff TRV RS. 50 LAKH to < RS. 1 CR. Loan (HL, AL & EL) criteria apply to PUBLIC ONLY.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q104",
+"ch": 17,
+"topic": "Premier eligibility",
+"subtopic": "Retired SBI staff",
+"level": 4,
+"type": "exception",
+"q": "A retired SBI staff member can be on-boarded to PREMIER if the Total Relationship Value is:",
+"options": [
+"Rs. 30 lakh to < Rs. 50 lakh",
+"Rs. 50 lakh to < Rs. 1 crore",
+"Rs. 1 crore and above",
+"Rs. 20 lakh to < Rs. 30 lakh"
+],
+"answer": 1,
+"explain": "The comparison matrix gives a separate Premier qualifier - 'SBI Retired Staff: TRV Rs. 50 lakh to < Rs. 1 crore' - which is a higher TRV band than the Rs. 30 lakh to < Rs. 50 lakh applied to the public.",
+"why": [
+"Rs. 30 lakh to < Rs. 50 lakh is the general public TRV band for Premier.",
+"Correct - SBI Retired Staff qualify for Premier at TRV Rs. 50 lakh to less than Rs. 1 crore.",
+"Rs. 1 crore and above maps the individual or family to VP / AVP (Wealth).",
+"Rs. 20 lakh to < Rs. 30 lakh is the auto/education loan band, not a TRV band."
+],
+"trick": "Retired staff need DOUBLE the public TRV floor for Premier - 50 lakh, not 30 lakh.",
+"takeaway": "PREMIER TRV: public RS. 30 LAKH to < RS. 50 LAKH, but SBI RETIRED STAFF RS. 50 LAKH to < RS. 1 CRORE. Loan criteria (HL/AL/EL) are for PUBLIC ONLY.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q105",
+"ch": 17,
+"topic": "Servicing model",
+"subtopic": "VRM mapping",
+"level": 4,
+"type": "situation",
+"q": "A customer has an Individual TRV of Rs. 38 lakh. Under the revised on-boarding criteria the customer is mapped to:",
+"options": [
+"VP / AVP (Wealth)",
+"RM (Wealth)",
+"VRM - Virtual Relationship Associates offering investments under closed architecture",
+"Relationship Associates Team Lead at a Wealth Hub"
+],
+"answer": 2,
+"explain": "Point 1 of the revised criteria: all customers whose Individual TRV falls between Rs. 30 lakhs to less than Rs. 50 lakhs, or who hold Platinum salary accounts under tie-up with salary between Rs. 1 lakh to Rs. 2 lakhs, are mapped to VRM - Virtual Relationship Associates offering Investments under closed architecture.",
+"why": [
+"VP / AVP (Wealth) take TRV above Rs. 1 Cr, or Rs. 50 lakh to < 1 Cr with investment AUM above Rs. 10 lakh.",
+"RM (Wealth) takes Individual TRV of Rs. 50 lakhs to less than Rs. 1 Cr.",
+"Correct - TRV Rs. 30 lakh to < Rs. 50 lakh goes to the VRM, under CLOSED architecture.",
+"RATL is a Premier-segment clerical team lead role, not a mapping destination in this rule."
+],
+"trick": "30-50 lakh = VIRTUAL and CLOSED; 50 lakh-1 Cr = RM; above 1 Cr = VP/AVP and OPEN.",
+"takeaway": "MAPPING LADDER: TRV RS. 30-<50 LAKH or Platinum salary RS. 1-2 LAKH -> VRM (closed architecture); RS. 50 LAKH-<1 CR -> RM (Wealth); RS. 50 LAKH-<1 CR with Investment AUM ABOVE RS. 10 LAKH -> AVP/VP (Wealth); ABOVE RS. 1 CR (individual/family) -> VP/AVP (Wealth).",
+"src": "pp. 264-271",
+"retest": {
+"q": "Which single extra condition lifts a TRV Rs. 50 lakh to < Rs. 1 Cr customer from RM (Wealth) to AVP / VP (Wealth)?",
+"options": [
+"A Platinum salary package",
+"Investment AUM above Rs. 10 lakh",
+"A home loan of Rs. 1 crore",
+"Holding an NRI savings bank account"
+],
+"answer": 1,
+"explain": "Point 3 of the revised criteria: TRV between Rs. 50 lakhs to less than Rs. 1 Cr WITH Investment AUM above Rs. 10 lakhs shall be on-boarded by AVP / VP (Wealth)."
+}
+},
+{
+"id": "c17-q106",
+"ch": 17,
+"topic": "Servicing model",
+"subtopic": "Salary variant on-boarding",
+"level": 4,
+"type": "tricky",
+"q": "Which Salary Package variant customers are to be on-boarded by RM Wealth ONLY?",
+"options": [
+"SBI Royale",
+"SBI Rhodium",
+"SBI Platinum",
+"SBI Diamond"
+],
+"answer": 2,
+"explain": "The revised criteria state that SBI Royale and Rhodium Salary Package Variant customers will be on-boarded by AVP/VP Wealth OR RM Wealth, whereas SBI Platinum Salary Package Variant customers will be on-boarded by RM Wealth only.",
+"why": [
+"Royale customers may be on-boarded by AVP/VP Wealth or RM Wealth - not restricted to RM.",
+"Rhodium customers may also be on-boarded by AVP/VP Wealth or RM Wealth.",
+"Correct - SBI Platinum Salary Package Variant customers are on-boarded by RM Wealth only.",
+"Diamond is not named in the salary-variant on-boarding rule."
+],
+"trick": "ROYALE and RHODIUM get a choice of officer; PLATINUM gets RM Wealth ONLY.",
+"takeaway": "SALARY VARIANT ON-BOARDING: ROYALE & RHODIUM -> AVP/VP Wealth OR RM Wealth; PLATINUM -> RM WEALTH ONLY. Check the LAST THREE salary credits. NO on-boarding under Wealth FAMILY on salary criterion basis.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q107",
+"ch": 17,
+"topic": "Servicing model",
+"subtopic": "Salary credit verification",
+"level": 3,
+"type": "direct",
+"q": "While on-boarding customers on the Salary Package criterion, how many salary credits must be checked?",
+"options": [
+"The last one salary credit",
+"The last two salary credits",
+"The last three salary credits",
+"The last six salary credits"
+],
+"answer": 2,
+"explain": "Point 5 of the revised eligibility criteria reads: 'Customers having SBI Royale, Rhodium & Platinum Salary Package Variants. (Check the last three Salary credits)'.",
+"why": [
+"One credit is not enough under the rule.",
+"Two credits is not what the source prescribes.",
+"Correct - the source instructs to check the LAST THREE salary credits.",
+"Six months of credits is not mentioned in this unit."
+],
+"trick": "THREE salary credits - as many as the THREE types of Relationship Manager.",
+"takeaway": "SALARY CRITERION: check the LAST THREE SALARY CREDITS. Variants that qualify are SBI ROYALE, RHODIUM and PLATINUM. NO Wealth FAMILY on-boarding on the salary criterion.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q108",
+"ch": 17,
+"topic": "Servicing model",
+"subtopic": "Family on-boarding bar",
+"level": 4,
+"type": "statement",
+"q": "Which statement about Wealth FAMILY on-boarding is correct as per the revised criteria?",
+"options": [
+"Family on-boarding is allowed on the salary criterion if the net salary exceeds Rs. 2 lakh",
+"There is NO on-boarding under Wealth Family on the salary criterion basis",
+"Family on-boarding is allowed only for Platinum Salary Package holders",
+"Family on-boarding requires the family TRV to be below Rs. 1 crore"
+],
+"answer": 1,
+"explain": "The revised criteria state twice - at points 9 and 12 - 'No onboarding under Wealth Family on Salary criterion basis.' Family on-boarding works on TRV: if the Individual / family TRV is above Rs. 1 Cr, the individual / family is mapped to VP / AVP (Wealth).",
+"why": [
+"No salary figure opens family on-boarding - the bar is absolute.",
+"Correct - the source expressly bars on-boarding under Wealth Family on the salary criterion basis.",
+"Platinum holders are on-boarded by RM Wealth only, and still not as a family on salary basis.",
+"Family TRV ABOVE Rs. 1 Cr is what maps a family to VP / AVP (Wealth) - not below."
+],
+"trick": "FAMILY follows MONEY (TRV above 1 Cr), never SALARY.",
+"takeaway": "NO on-boarding under WEALTH FAMILY on SALARY criterion basis (stated twice). Family route is TRV: INDIVIDUAL/FAMILY TRV ABOVE RS. 1 CR -> VP / AVP (Wealth).",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q109",
+"ch": 17,
+"topic": "Servicing model",
+"subtopic": "Home loan on-boarding authority",
+"level": 3,
+"type": "direct",
+"q": "Customers with Home Loans of Rs. 2 crores and above shall be on-boarded by:",
+"options": [
+"VRM / Virtual Relationship Associate only",
+"RM Wealth or AVP / VP Wealth",
+"Relationship Associate (clerical) at the home branch",
+"The Service Manager of the exclusive customer lounge"
+],
+"answer": 1,
+"explain": "The revised criteria state that customers with Home Loans of Rs. 2 crores and above shall be on-boarded by RM Wealth or AVP / VP Wealth.",
+"why": [
+"VRM handles TRV Rs. 30-<50 lakh and Platinum tie-up salary of Rs. 1-2 lakh, not Rs. 2 Cr home loans.",
+"Correct - Rs. 2 crore and above home loans are on-boarded by RM Wealth or AVP / VP Wealth.",
+"The Relationship Associate is a clerical role for the Premier segment.",
+"Service Managers fulfil service requests in lounges; they do not on-board Wealth customers."
+],
+"trick": "A 2-CRORE home loan is a WEALTH-grade asset - so a WEALTH officer (RM or AVP/VP) must on-board it.",
+"takeaway": "HOME LOAN RS. 2 CRORE AND ABOVE = Wealth criterion, on-boarded by RM WEALTH or AVP/VP WEALTH. Home loan RS. 1 CR to < RS. 2 CR = Premier (served by VRA).",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q110",
+"ch": 17,
+"topic": "Relationship model",
+"subtopic": "Three RM types",
+"level": 3,
+"type": "match",
+"q": "Under Project Wealth the relationship model consists of three types of Relationship Managers. Which option correctly pairs the role with its cadre?",
+"options": [
+"VP/AVP Wealth - internal officer; RM Wealth - lateral officer; RA - clerical",
+"VP/AVP Wealth - lateral officer; RM Wealth / Senior RM - internal officer; RA / RATL - clerical",
+"VP/AVP Wealth - clerical; RM Wealth - lateral officer; RA - internal officer",
+"All three categories are laterally hired officers"
+],
+"answer": 1,
+"explain": "The three types are (i) VP Wealth / AVP Wealth (lateral officer), (ii) RM Wealth / Senior RM (internal officer), and (iii) Relationship Associate (RA: clerical) and Relationship Associates Team Lead (RATL) for the Premier segment.",
+"why": [
+"The cadres of VP/AVP and RM are swapped here.",
+"Correct - VP/AVP Wealth are LATERAL, RM Wealth / Senior RM are INTERNAL officers, and RA / RATL are CLERICAL (Premier segment).",
+"RA is clerical, but VP/AVP are not clerical and RM is not lateral.",
+"Only the VP/AVP Wealth tier is laterally hired."
+],
+"trick": "Top is bought (LATERAL VP/AVP), middle is grown (INTERNAL RM), bottom is clerical (RA/RATL for Premier).",
+"takeaway": "RELATIONSHIP MODEL - THREE TYPES: (1) VP/AVP WEALTH = LATERAL officer; (2) RM WEALTH / SENIOR RM = INTERNAL officer; (3) RELATIONSHIP ASSOCIATE (RA, CLERICAL) and RATL = PREMIER segment.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q111",
+"ch": 17,
+"topic": "Project Wealth",
+"subtopic": "Segmentation basis",
+"level": 3,
+"type": "direct",
+"q": "Customers are on-boarded into the 'Wealth' or 'Premier' segment based on defined criteria which include:",
+"options": [
+"Total Relationship Value, Net salary and Loan sanction amount",
+"Credit score, age and city of residence",
+"Number of years of banking relationship and PPC",
+"Deposit tenure and branch category"
+],
+"answer": 0,
+"explain": "Under Project Wealth, segmentation of customers places them in either 'Wealth' or 'Premier' based on defined criteria which include Total Relationship Value (TRV), Net salary (Salary account type) and Loan sanction amount.",
+"why": [
+"Correct - the three defined bases are TRV, Net salary (salary account type) and Loan sanction amount.",
+"Credit score, age and city are not segmentation criteria in this unit.",
+"PPC is an engagement objective, not a segmentation criterion.",
+"Deposit tenure and branch category are not used for segmentation."
+],
+"trick": "Segmentation rests on three legs: TRV, SALARY, LOAN.",
+"takeaway": "PROJECT WEALTH SEGMENTATION: two segments - WEALTH and PREMIER - on TOTAL RELATIONSHIP VALUE (TRV), NET SALARY (salary account type) and LOAN SANCTION AMOUNT.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q112",
+"ch": 17,
+"topic": "Central Research Team",
+"subtopic": "Product approvals",
+"level": 4,
+"type": "conceptual",
+"q": "The Central Research Team obtains the approvals needed to launch products for Wealth and Premier customers from:",
+"options": [
+"The Wealth Management Product Committee",
+"The Premier Banking Management (PBMA) table",
+"SBI Cap Securities Ltd",
+"The Economic Research Department (ERD)"
+],
+"answer": 0,
+"explain": "CRT undertakes due diligence on third party AMCs, PMS & AIF providers, bond dealers, JVs/partners for Demat/Trading account services, insurance, estate planning and WILL services, and obtains necessary approvals from the Wealth Management Product Committee to launch products.",
+"why": [
+"Correct - approvals come from the Wealth Management Product Committee.",
+"PBMA is the Premier Banking Management TABLE used for tagging on-boarded and de-boarded customers, not an approving committee.",
+"SBI Cap Securities Ltd is a research source for fixed income products.",
+"ERD supports macro and global economics research; it does not approve product launches."
+],
+"trick": "Due diligence by CRT -> approval by the WEALTH MANAGEMENT PRODUCT COMMITTEE -> launch.",
+"takeaway": "CRT has DUAL responsibility - PRODUCT MANAGEMENT and PRODUCT RESEARCH - designs the POLICY FRAMEWORK for Product Programs, does DUE DILIGENCE on AMCs, PMS & AIF providers, BOND DEALERS, JV partners for DEMAT/TRADING, INSURANCE, ESTATE PLANNING and WILL services, and takes approvals from the WEALTH MANAGEMENT PRODUCT COMMITTEE.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q113",
+"ch": 17,
+"topic": "Central Research Team",
+"subtopic": "Research sources",
+"level": 4,
+"type": "match",
+"q": "Mutual Fund research for the Wealth business is drawn through:",
+"options": [
+"SBI Cap Securities Ltd, Bloomberg and Reuters",
+"CRISIL, ICRA and in-house research",
+"ERD and SBI Global Markets",
+"SBI Securities Ltd and the Demat partner"
+],
+"answer": 1,
+"explain": "CRT researches Macro and Global Economics through ERD and SBI Global Markets, Mutual Funds through CRISIL, ICRA and inhouse research, Equity Research, and Fixed Income Products through SBI Cap Securities Ltd, Bloomberg, Reuters and Global Markets.",
+"why": [
+"SBI Cap Securities Ltd, Bloomberg and Reuters are the FIXED INCOME research sources.",
+"Correct - Mutual Fund research is through CRISIL, ICRA and in-house research.",
+"ERD and SBI Global Markets support MACRO and GLOBAL ECONOMICS research.",
+"SBI Securities Ltd holds the Demat balance counted in TRV; it is not the MF research source."
+],
+"trick": "Rating agencies rate FUNDS: CRISIL + ICRA = MUTUAL FUNDS. Broking house + terminals = FIXED INCOME.",
+"takeaway": "CRT RESEARCH SOURCES: MACRO/GLOBAL ECONOMICS -> ERD and SBI GLOBAL MARKETS; MUTUAL FUNDS -> CRISIL, ICRA and IN-HOUSE; FIXED INCOME -> SBI CAP SECURITIES LTD, BLOOMBERG, REUTERS and GLOBAL MARKETS; plus EQUITY RESEARCH.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q114",
+"ch": 17,
+"topic": "Product architecture",
+"subtopic": "Open vs closed platform",
+"level": 5,
+"type": "difference",
+"q": "What is the key product difference between customers served by VP (Wealth) and those served by RM (Wealth)?",
+"options": [
+"VP (Wealth) customers get only SBI Mutual Fund schemes while RM (Wealth) customers get an open platform",
+"VP (Wealth) customers get an open investment platform across asset classes, while RM (Wealth) customers are offered appropriate SBI Mutual Fund schemes as per risk profile",
+"Both are offered an identical open platform",
+"Neither is offered PMS or AIF products"
+],
+"answer": 1,
+"explain": "Best-in-class investment products across asset classes (Mutual Funds, Bonds, PMS, AIF, etc.) are provided through an OPEN investment platform for customers being served by VP (Wealth). For customers served by RM (Wealth), appropriate schemes of SBI Mutual Fund are offered depending on the customer's risk profile and investment objectives.",
+"why": [
+"This reverses the rule - the open platform belongs to VP (Wealth) customers.",
+"Correct - VP (Wealth) = OPEN platform across asset classes; RM (Wealth) = SBI Mutual Fund schemes matched to risk profile and investment objectives.",
+"The platforms are deliberately different, not identical.",
+"PMS and AIF are expressly part of the open platform offered to VP (Wealth) customers."
+],
+"trick": "Higher the officer, wider the shelf: VP = OPEN shelf, RM = SBI MF shelf, VRM = CLOSED architecture.",
+"takeaway": "PLATFORM BY OFFICER: VP (WEALTH) -> OPEN investment platform (MUTUAL FUNDS, BONDS, PMS, AIF); RM (WEALTH) -> appropriate SBI MUTUAL FUND schemes per risk profile; VRM -> CLOSED ARCHITECTURE. All Wealth & Premier clients also get DIRECT EQUITY, FIXED INCOME, LIFE & GENERAL INSURANCE, CREDIT CARD, WILL SERVICES and ESTATE PLANNING through third party partners.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q115",
+"ch": 17,
+"topic": "Digital convenience",
+"subtopic": "IWMS",
+"level": 3,
+"type": "direct",
+"q": "The client portal for making investments through IWMS, available via YONO and the Internet Banking Portal, is available to:",
+"options": [
+"All savings bank customers",
+"Wealth customers",
+"Premier customers only",
+"NRI customers only"
+],
+"answer": 1,
+"explain": "The client portal for making investments through IWMS (available via YONO and Internet Banking Portal) is available to the Wealth customers. Premier Banking customers continue to use the existing platforms (YONO and Internet Banking Portal) for making investments.",
+"why": [
+"IWMS is not a general savings bank facility.",
+"Correct - the IWMS client portal is for Wealth customers; it lets them review portfolio, track investments and access reports.",
+"Premier customers continue on the EXISTING platforms (YONO and INB), not IWMS.",
+"NRI customers are served with an offline investment facility, with online to follow in compliance with regulatory guidelines."
+],
+"trick": "IWMS is the WEALTH portal; PREMIER stays on the ordinary YONO / INB rails.",
+"takeaway": "IWMS client portal (via YONO and INTERNET BANKING PORTAL) is for WEALTH customers: review portfolio, track investments, access ONE PAGER, GAIN/LOSS and HOLDING reports. PREMIER customers use the EXISTING YONO and INB platforms.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q116",
+"ch": 17,
+"topic": "Digital convenience",
+"subtopic": "IWMS reports",
+"level": 3,
+"type": "rapidfire",
+"q": "Which of the following reports is NOT listed among those accessible on the IWMS client portal?",
+"options": [
+"One pager report",
+"Gain/loss report",
+"Holding report",
+"Credit score report"
+],
+"answer": 3,
+"explain": "The IWMS portal enables clients to review their portfolio, track their investments and access various reports e.g. one pager report, gain/loss report and holding report. A credit score report is not mentioned.",
+"why": [
+"The one pager report is expressly listed.",
+"The gain/loss report is expressly listed.",
+"The holding report is expressly listed.",
+"Correct - a credit score report is NOT among the IWMS reports named in the source."
+],
+"trick": "IWMS reports: ONE PAGER, GAIN/LOSS, HOLDING - three reports, all about the portfolio, none about credit.",
+"takeaway": "IWMS REPORTS: ONE PAGER, GAIN/LOSS and HOLDING - for reviewing portfolio and tracking investments. Available via YONO and INTERNET BANKING PORTAL to WEALTH customers.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q117",
+"ch": 17,
+"topic": "Value proposition",
+"subtopic": "Premier servicing",
+"level": 4,
+"type": "conceptual",
+"q": "For PREMIER banking customers, the dedicated associate allocated to support their banking and investment needs acts as:",
+"options": [
+"A laterally hired VP (Wealth)",
+"A virtual SPOC representing the entire bank ecosystem to the customer",
+"A branch Service Manager inside the exclusive lounge",
+"A Customer Relationship Executive for doorstep banking"
+],
+"answer": 1,
+"explain": "For Premier banking customers a dedicated associate is allocated to support their Banking & Investment service needs; the associate acts as a virtual SPOC representing the entire bank ecosystem to the customer. Wealth customers instead get a dedicated, experienced Relationship Manager.",
+"why": [
+"VP (Wealth) is the laterally hired RM designation for WEALTH customers.",
+"Correct - the Premier associate is a VIRTUAL SPOC representing the entire bank ecosystem.",
+"Service Managers staff the exclusive customer lounges to clear service requests without any queue.",
+"Customer Relationship Executives, with third party tie-ups, deliver doorstep banking."
+],
+"trick": "PREMIER = VIRTUAL single point of contact; WEALTH = dedicated experienced RM.",
+"takeaway": "WEALTH gets a dedicated experienced RM (lateral VP (WEALTH) or internally posted RM (WEALTH)) allotted on TOTAL RELATIONSHIP VALUE and INVESTMENT PROPENSITY; PREMIER gets a dedicated associate acting as a VIRTUAL SPOC for the whole bank ecosystem.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q118",
+"ch": 17,
+"topic": "Value proposition",
+"subtopic": "Branch ambience and doorstep",
+"level": 3,
+"type": "statement",
+"q": "Which statement about the physical service proposition for Wealth and Premier customers is correct?",
+"options": [
+"Exclusive customer lounges are created in the identified branches with Service Managers to fulfil service requests without any queue",
+"Doorstep banking is offered only through branch officials and never through third parties",
+"Existing branches cannot be upgraded; only new HNI branches will be opened",
+"Wealth customers must transact at their home branch only"
+],
+"answer": 0,
+"explain": "Identified branches are being upgraded to have a distinct ambience; exclusive customer lounges are created in the identified branches with Service Managers to fulfil service requests without any queue; new branches with more / exclusive focus on HNI customers are being planned; and doorstep banking is to be offered through Customer Relationship Executives AND third party tie-ups.",
+"why": [
+"Correct - exclusive lounges in identified branches, staffed by Service Managers, clear service requests without any queue.",
+"Doorstep banking is offered through Customer Relationship Executives AND third party tie-ups.",
+"Identified branches ARE being upgraded to a distinct ambience, in addition to new HNI-focused branches being planned.",
+"No such home-branch restriction exists; Premier accounts get unlimited free home and non-home ATM charges."
+],
+"trick": "Three physical levers: UPGRADED branches, EXCLUSIVE lounges with Service Managers, DOORSTEP banking.",
+"takeaway": "PHYSICAL PROPOSITION: identified branches UPGRADED to a distinct ambience; EXCLUSIVE CUSTOMER LOUNGES with SERVICE MANAGERS, NO QUEUE; NEW branches with exclusive HNI focus planned; DOORSTEP BANKING via CUSTOMER RELATIONSHIP EXECUTIVES and THIRD PARTY TIE-UPS.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q119",
+"ch": 17,
+"topic": "NRI Wealth",
+"subtopic": "Eligibility parity",
+"level": 4,
+"type": "statement",
+"q": "Which statement about the NRI Wealth Management Business is correct?",
+"options": [
+"NRIs need a higher TRV than domestic customers for on-boarding",
+"The eligibility criteria for on-boarding on the Wealth and Premier platform is the SAME for domestic and NRI/OCI/PIO customers",
+"Only NRIs, and not PIOs or OCIs, are eligible",
+"An NRO account is the stated prerequisite for on-boarding"
+],
+"answer": 1,
+"explain": "Wealth Management and Premier Banking services are extended to all eligible NRIs/PIOs/OCIs residing in different countries. An NRI/OCI/PIO having an NRI Savings Bank Account and fulfilling the on-boarding criteria is eligible, and the eligibility criteria for on-boarding on the Wealth & Premier Banking platform is the same for both domestic as well as NRI/OCI/PIO customers.",
+"why": [
+"There is no higher TRV for NRIs - the criteria are identical.",
+"Correct - the on-boarding eligibility criteria are the SAME for domestic and NRI/OCI/PIO customers.",
+"NRIs, PIOs and OCIs are all covered.",
+"The stated prerequisite is an NRI SAVINGS BANK ACCOUNT."
+],
+"trick": "SAME criteria, DIFFERENT channel: NRIs start OFFLINE for investments.",
+"takeaway": "NRI WEALTH: open to all eligible NRIs/PIOs/OCIs with an NRI SAVINGS BANK ACCOUNT; ELIGIBILITY CRITERIA SAME as domestic; served by a DEDICATED RELATIONSHIP MANAGER; business approach is OFFLINE INVESTMENT FACILITY, with ONLINE investment to be extended in compliance with REGULATORY GUIDELINES.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q120",
+"ch": 17,
+"topic": "NRI Wealth",
+"subtopic": "Investment channel",
+"level": 3,
+"type": "direct",
+"q": "The business approach adopted for NRI customers is to expand Wealth Management Services with:",
+"options": [
+"Online investment facility from day one",
+"Offline investment facility, with online to be extended in compliance with regulatory guidelines",
+"Investments only through the IWMS portal",
+"Investments only through third party distributors abroad"
+],
+"answer": 1,
+"explain": "The source states that the business approach adopted for NRI Customers is to expand Wealth Management Services with offline investment facility, and that the facility of online investment will also be extended in compliance with the regulatory guidelines.",
+"why": [
+"Online is not available from the outset for NRIs; it is to be extended later.",
+"Correct - the approach is an OFFLINE investment facility, with ONLINE to follow subject to regulatory guidelines.",
+"IWMS is the Wealth client portal; the NRI approach is specifically described as offline for now.",
+"No such restriction to overseas third party distributors is stated."
+],
+"trick": "NRI = OFFLINE first; ONLINE waits on the REGULATOR.",
+"takeaway": "NRI WEALTH MANAGEMENT objective is to EXPAND the NRI client base and RETAIN existing NRI clients through PROMPT, PERSONALISED service and a DEDICATED RM; investments are OFFLINE now, ONLINE to be extended per REGULATORY GUIDELINES.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q121",
+"ch": 17,
+"topic": "Premier Savings Bank",
+"subtopic": "Pilot circles",
+"level": 4,
+"type": "direct",
+"q": "Premier Segment customers are at present served by designated Virtual Relationship Associates on a pilot basis in which Circles?",
+"options": [
+"Delhi and Kolkata Metro Circles",
+"Bengaluru and Mumbai Metro Circles",
+"Chennai and Hyderabad Circles",
+"Ahmedabad and Pune Circles"
+],
+"answer": 1,
+"explain": "At present Premier Segment customers are served by the designated Virtual Relationship Associates (VRAs) on a pilot basis in Bengaluru & Mumbai Metro Circles, with the objective of deepening customer relationship, enhancing Product Per Customer (PPC) and growing investment AUM.",
+"why": [
+"Delhi and Kolkata are not the pilot circles named.",
+"Correct - the pilot runs in BENGALURU and MUMBAI METRO Circles.",
+"Chennai and Hyderabad are not named in the source.",
+"Ahmedabad and Pune are not named in the source."
+],
+"trick": "Pilot in the two big metro circles: BENGALURU + MUMBAI.",
+"takeaway": "PREMIER PILOT: designated VRAs serve Premier customers in BENGALURU and MUMBAI METRO CIRCLES; objectives - DEEPEN relationship, enhance PRODUCT PER CUSTOMER (PPC), grow INVESTMENT AUM. Premier is served through the VIRTUAL RELATIONSHIP MODULE (VRM) manned by VRAs.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q122",
+"ch": 17,
+"topic": "Total Relationship Value",
+"subtopic": "TRV components",
+"level": 4,
+"type": "incorrect",
+"q": "Which of the following is NOT listed as a component of Total Relationship Value for on-boarding a customer on the Premier platform?",
+"options": [
+"Demat balance held with SBI Securities Ltd",
+"Bonds purchased via SBI",
+"Home loan outstanding balance",
+"SBI Life total premium paid for policies sourced through the bank"
+],
+"answer": 2,
+"explain": "The TRV components listed are CASA, TD/STD, Mutual Funds acquired through SBI acting as distributor, PMS/AIF acquired through SBI acting as distributor, Bonds purchased via SBI, Demat balance held with SBI Securities Ltd, and SBI Life total premium paid for policies sourced through the bank. Loan outstandings are a separate eligibility route, not a TRV component.",
+"why": [
+"Demat balance with SBI Securities Ltd is expressly a TRV component.",
+"Bonds purchased via SBI is expressly a TRV component.",
+"Correct - home loan outstanding is NOT a TRV component; loan SANCTIONED amounts form a separate eligibility criterion.",
+"SBI Life premium paid on bank-sourced policies is expressly a TRV component."
+],
+"trick": "TRV counts what the customer PLACES with SBI (deposits and investments), not what SBI LENDS him.",
+"takeaway": "TRV COMPONENTS: CASA; TD/STD; MUTUAL FUNDS via SBI as DISTRIBUTOR; PMS/AIF via SBI as DISTRIBUTOR; BONDS purchased via SBI; DEMAT balance with SBI SECURITIES LTD; SBI LIFE TOTAL PREMIUM PAID on bank-sourced policies. Loans are a SEPARATE criterion based on SANCTIONED AMOUNT.",
+"src": "pp. 264-271",
+"retest": {
+"q": "Mutual Funds and PMS/AIF count towards TRV only when:",
+"options": [
+"They are held in physical form",
+"They are acquired through SBI acting as distributor",
+"They are rated by CRISIL or ICRA",
+"They are held in a demat account with any depository participant"
+],
+"answer": 1,
+"explain": "The TRV list specifies 'Mutual Funds acquired through SBI acting as distributor' and 'PMS/AIF acquired through SBI acting as distributor'. Demat balances count only when held with SBI Securities Ltd."
+}
+},
+{
+"id": "c17-q123",
+"ch": 17,
+"topic": "Premier Savings Bank",
+"subtopic": "Cheque book and locker",
+"level": 3,
+"type": "numerical",
+"q": "The Premier Savings Account offers how many free cheque leaves per month, and what concession in locker rent?",
+"options": [
+"20 leaves per month and 50% locker concession",
+"25 leaves per month and 25% locker concession restricted to one locker per customer",
+"25 leaves per month and 50% locker concession for any number of lockers",
+"50 leaves per month and 25% locker concession"
+],
+"answer": 1,
+"explain": "The Premier Savings Account product offerings list 25 cheque leaves free per month and a 25% concession in locker rent restricted to one locker per customer. The comparison matrix confirms Premier locker concession at 25% of the applicable rate.",
+"why": [
+"Premier's locker concession is 25%, not 50% - 50% belongs to Rhodium and Platinum.",
+"Correct - 25 cheque leaves free per month and 25% locker rent concession, restricted to ONE LOCKER PER CUSTOMER.",
+"The 25% concession is capped at one locker per customer, and Premier's rate is 25% not 50%.",
+"The free cheque leaves figure is 25 per month, not 50."
+],
+"trick": "Premier is a 25-25 account: 25 LEAVES, 25% LOCKER. But Rhodium and Platinum beat it with 50% locker.",
+"takeaway": "PREMIER SB: CHEQUE BOOK 25 LEAVES FREE PER MONTH; LOCKER RENT CONCESSION 25%, ONE LOCKER PER CUSTOMER; NEFT, IMPS, RTGS, DD and ATM (home & non-home) UNLIMITED FREE; FOREIGN TRAVEL CARD - waiver of ISSUANCE, RELOAD and ENCASHMENT charges; Debit card ISSUANCE/ANNUAL charges NIL.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q124",
+"ch": 17,
+"topic": "Premier Savings Bank",
+"subtopic": "Foreign Travel Card",
+"level": 4,
+"type": "direct",
+"q": "On the Premier Savings Account, the Foreign Travel Card carries a waiver of charges for:",
+"options": [
+"Issuance only",
+"Issuance and reload only",
+"Issuance, reload and encashment",
+"Reload and encashment only"
+],
+"answer": 2,
+"explain": "The Premier Savings Account offerings table states, against Foreign Travel Card, 'Waiver of charges for issuance, reload and encashment'.",
+"why": [
+"The waiver is wider than issuance alone.",
+"Encashment is also covered by the waiver.",
+"Correct - charges are waived for ISSUANCE, RELOAD and ENCASHMENT.",
+"Issuance is covered too, so this is incomplete."
+],
+"trick": "Foreign Travel Card waiver covers the full life cycle: ISSUE it, RELOAD it, ENCASH it.",
+"takeaway": "PREMIER SB FOREIGN TRAVEL CARD: WAIVER of ISSUANCE, RELOAD and ENCASHMENT charges. Non-home branch cash withdrawal by cheque, non-home third party transfer by cheque, and both-legs-non-home transfers are AS PER THE BANK'S EXTANT INSTRUCTIONS.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q125",
+"ch": 17,
+"topic": "Premier Savings Bank",
+"subtopic": "Non-home transactions",
+"level": 4,
+"type": "tricky",
+"q": "How are non-home branch cash withdrawal by cheque and non-home branch third party transfer by cheque treated for a Premier Savings Account?",
+"options": [
+"Unlimited free, like NEFT and RTGS",
+"Free up to 25 transactions a month",
+"As per the Bank's extant instructions",
+"Charged at double the normal rate"
+],
+"answer": 2,
+"explain": "While NEFT, IMPS, RTGS, DD and ATM (home and non-home) charges are Unlimited Free, the table expressly marks non-home branch cash withdrawal (cheque), non-home branch third party transfer via cheque, and transfer transactions where both legs are non-home, as 'As per the Bank's extant instruction'.",
+"why": [
+"Unlimited free applies to NEFT, IMPS, RTGS, DD and ATM charges - not to these cheque-based non-home transactions.",
+"No 25-transaction free cap is given for these; 25 is the free cheque leaves figure.",
+"Correct - these three items are governed by the Bank's EXTANT INSTRUCTIONS.",
+"No doubling of rates is prescribed anywhere in the unit."
+],
+"trick": "ELECTRONIC = UNLIMITED FREE; CHEQUE-based non-home = EXTANT INSTRUCTIONS.",
+"takeaway": "PREMIER SB: UNLIMITED FREE for NEFT, IMPS, RTGS, DD and ATM (HOME & NON-HOME). But THREE items follow EXTANT INSTRUCTIONS - (1) NON-HOME branch cash withdrawal by CHEQUE, (2) NON-HOME branch THIRD PARTY transfer via CHEQUE, (3) transfer transactions where BOTH LEGS are NON-HOME.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q126",
+"ch": 17,
+"topic": "Premier on-boarding",
+"subtopic": "Prerequisites",
+"level": 2,
+"type": "direct",
+"q": "The prerequisites for on-boarding a customer on the Premier platform are:",
+"options": [
+"Meeting the eligibility criteria for Premier and a fully KYC compliant CIF/account",
+"A minimum balance of Rs. 1 lakh and a Rupay Platinum card",
+"A joint account with the spouse and an active demat account",
+"An NRI savings bank account and three salary credits"
+],
+"answer": 0,
+"explain": "The on-boarding section lists two prerequisites: (i) meets eligibility criteria for Premier, and (ii) fully KYC compliant CIF/account.",
+"why": [
+"Correct - the two prerequisites are eligibility for Premier plus a fully KYC compliant CIF/account.",
+"Minimum balance for all four variants is NIL; the debit card follows on-boarding, it is not a prerequisite.",
+"Jointly operated accounts are in fact NOT considered for on-boarding.",
+"The NRI account is the NRI route; three salary credits is the salary-criterion check, not a universal prerequisite."
+],
+"trick": "Two gates only: ELIGIBLE + FULLY KYC COMPLIANT.",
+"takeaway": "PREMIER ON-BOARDING PREREQUISITES: (i) MEETS ELIGIBILITY CRITERIA for Premier; (ii) FULLY KYC COMPLIANT CIF/ACCOUNT. ONLY ONE savings account of the client is designated as the Premier savings account.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q127",
+"ch": 17,
+"topic": "Premier on-boarding",
+"subtopic": "Joint accounts",
+"level": 4,
+"type": "case",
+"q": "An account is operated under 'Either or Survivor'. On Premier on-boarding:",
+"options": [
+"Both account holders are converted as Premier customers",
+"Only the primary account holder will be converted as a Premier customer",
+"The account is not eligible at all",
+"The account is converted only if both holders are KYC compliant and consent"
+],
+"answer": 1,
+"explain": "In case of a joint account ('Either or Survivor, Former or Survivor, Anyone or Survivor'), only the primary account holder will be converted as a Premier customer. Separately, accounts which are operated JOINTLY will not be considered for on-boarding at all.",
+"why": [
+"Both holders are not converted - only the primary.",
+"Correct - in Either or Survivor / Former or Survivor / Anyone or Survivor accounts, only the PRIMARY account holder is converted.",
+"These survivorship mandates are eligible; it is JOINTLY OPERATED accounts that are excluded.",
+"No such dual-consent rule is prescribed for on-boarding; consent is needed only at DE-BOARDING when a single operated account turns jointly operated."
+],
+"trick": "SURVIVORSHIP mandate = PRIMARY holder only. JOINTLY OPERATED = not considered at all.",
+"takeaway": "PREMIER JOINT ACCOUNTS: EITHER OR SURVIVOR / FORMER OR SURVIVOR / ANYONE OR SURVIVOR -> only the PRIMARY ACCOUNT HOLDER converted. JOINTLY OPERATED accounts -> NOT CONSIDERED for on-boarding. A SINGLE operated Premier account that becomes JOINTLY operated is DE-BOARDED WITH HIS/HER CONSENT.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q128",
+"ch": 17,
+"topic": "Premier on-boarding",
+"subtopic": "De-boarding on conversion",
+"level": 4,
+"type": "situation",
+"q": "A single operated Premier savings account is converted into a jointly operated account. What follows?",
+"options": [
+"It continues as a Premier account with both holders tagged",
+"It will be de-boarded from the Premier savings account with his/her consent",
+"The product code is changed but the CIF flag stays 'Premier'",
+"It is upgraded to the Wealth platform"
+],
+"answer": 1,
+"explain": "The on-boarding rules state that a single operated Premier savings account converted into a jointly operated account will be de-boarded from Premier savings account with his/her consent - consistent with the rule that jointly operated accounts are not considered for on-boarding.",
+"why": [
+"It cannot continue, because jointly operated accounts are not eligible for the Premier platform.",
+"Correct - the account is DE-BOARDED from Premier WITH HIS/HER CONSENT.",
+"The product code rule relates to PENSION accounts, where the code is not changed and only the CIF is flagged Premier.",
+"Nothing in the rule upgrades such an account to Wealth."
+],
+"trick": "Go JOINT, go OUT - but only WITH CONSENT.",
+"takeaway": "PREMIER DE-BOARDING: a SINGLE operated Premier SB account turned JOINTLY OPERATED is DE-BOARDED WITH CONSENT. De-boarded customers are mapped under CATEGORY 8 in the PBMA table; on-boarded customers are tagged 'Premier' under CATEGORY 1.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q129",
+"ch": 17,
+"topic": "Premier on-boarding",
+"subtopic": "PBMA categories",
+"level": 5,
+"type": "numerical",
+"q": "In the PBMA (Premier Banking Management) table, on-boarded customers are tagged under which category, and de-boarded customers under which?",
+"options": [
+"Category 1 for on-boarding and category 8 for de-boarding",
+"Category 8 for on-boarding and category 1 for de-boarding",
+"Category 1 for both",
+"Category 2 for on-boarding and category 9 for de-boarding"
+],
+"answer": 0,
+"explain": "Eligible customers being on-boarded to the Premier platform are to be tagged as 'Premier' under category 1, and customers being de-boarded are to be mapped under category 8 in the PBMA (Premier Banking Management) table.",
+"why": [
+"Correct - on-boarding = CATEGORY 1, de-boarding = CATEGORY 8, in the PBMA table.",
+"The categories are the other way round.",
+"The two events use different categories.",
+"Categories 2 and 9 do not appear in the source."
+],
+"trick": "IN at 1, OUT at 8 - PBMA table.",
+"takeaway": "PBMA (PREMIER BANKING MANAGEMENT) TABLE: ON-BOARDED tagged 'Premier' under CATEGORY 1; DE-BOARDED mapped under CATEGORY 8.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q130",
+"ch": 17,
+"topic": "Premier on-boarding",
+"subtopic": "Flagging level",
+"level": 4,
+"type": "tricky",
+"q": "Customers eligible under the Platinum salary package are on-boarded to Premier by amending the flag 'Y' at:",
+"options": [
+"Account level",
+"CIF level",
+"Branch level",
+"Circle level"
+],
+"answer": 1,
+"explain": "The rule states that customers who are eligible under the Platinum salary package are to be on-boarded by amending flag 'Y' at CIF level and not at the account level. Likewise, for pension accounts the product code is not changed and only the CIF is flagged as 'Premier'.",
+"why": [
+"The source expressly says NOT at the account level.",
+"Correct - the flag 'Y' is amended at CIF LEVEL, not at account level.",
+"There is no branch level flag in this rule.",
+"There is no circle level flag in this rule."
+],
+"trick": "Salary and pension cases are flagged at the CIF, never at the ACCOUNT.",
+"takeaway": "FLAGGING: PLATINUM salary package customers -> amend flag 'Y' at CIF LEVEL, NOT at account level. PENSION accounts (including STAFF PENSION) -> PRODUCT CODE NOT CHANGED, only the CIF is flagged as 'PREMIER'. Only ONE savings account is designated as the Premier savings account.",
+"src": "pp. 264-271",
+"retest": {
+"q": "For a pension account (including a staff pension account) being on-boarded to Premier:",
+"options": [
+"The product code is changed to the Premier savings product code",
+"The product code is not changed; only the CIF is flagged as 'Premier'",
+"The account must first be closed and reopened",
+"Pension accounts cannot be on-boarded to Premier"
+],
+"answer": 1,
+"explain": "The source states the product code of pension accounts, including staff pension accounts, will not be changed - only the CIF will be flagged as 'Premier'."
+}
+},
+{
+"id": "c17-q131",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Card type and network",
+"level": 2,
+"type": "direct",
+"q": "The SBI Premier Debit Card is issued on which network and in which variant?",
+"options": [
+"Visa, Signature variant",
+"Mastercard, World variant",
+"RuPay, Platinum variant",
+"RuPay, Select variant"
+],
+"answer": 2,
+"explain": "The card features table gives Network: RuPay and Type of Card: Rupay Platinum variant for the 'SBI Premier Debit Card', issued as a contactless debit card on the Premier savings account.",
+"why": [
+"The card is not on the Visa network.",
+"The card is not on the Mastercard network.",
+"Correct - RuPay network, Rupay PLATINUM variant, issued as a CONTACTLESS debit card on the Premier savings account.",
+"RuPay SELECT is the card given to the Rhodium and Platinum salary package variants in the comparison matrix, not to Premier."
+],
+"trick": "Card trap: the PREMIER tier and the DIAMOND tier get a PLATINUM card; the PLATINUM and RHODIUM tiers get a SELECT card.",
+"takeaway": "SBI PREMIER DEBIT CARD: network RUPAY, type RUPAY PLATINUM VARIANT, CONTACTLESS, on the PREMIER SAVINGS ACCOUNT; validity MAXIMUM 5 YEARS; ISSUANCE FEE, ANNUAL MAINTENANCE and REPLACEMENT CHARGES all NIL.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q132",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Validity and charges",
+"level": 3,
+"type": "numerical",
+"q": "The maximum validity of the SBI Premier Debit Card, and its proposed issuance / annual maintenance / replacement charges, are:",
+"options": [
+"3 years and Rs. 200 per annum",
+"5 years and NIL",
+"5 years and Rs. 100 issuance only",
+"7 years and NIL"
+],
+"answer": 1,
+"explain": "The card table states Validity - Maximum: 5 years, and Proposed Issuance Fee / Proposed Annual Maintenance Charges / Proposed Replacement Charges - NIL.",
+"why": [
+"Validity is 5 years and there is no annual charge.",
+"Correct - MAXIMUM 5 YEARS validity, and issuance, annual maintenance and replacement charges are all NIL.",
+"There is no issuance fee - it is NIL.",
+"Validity is capped at 5 years, not 7."
+],
+"trick": "FIVE years, ZERO rupees - all three charges NIL.",
+"takeaway": "PREMIER DEBIT CARD: VALIDITY MAXIMUM 5 YEARS; ISSUANCE FEE, ANNUAL MAINTENANCE CHARGES and REPLACEMENT CHARGES all NIL; Premier SB debit card issuance/annual charges also NIL.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q133",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "International usage",
+"level": 5,
+"type": "conceptual",
+"q": "Regarding usage of the SBI Premier Debit Card, which statement is correct?",
+"options": [
+"It is valid for domestic usage only",
+"Domestic and international usage are both enabled by default",
+"It allows domestic and international usage, but international usage is disabled from the backend as per RBI guidelines and the customer can enable it using the Switch On/Off facility",
+"International usage can only be enabled by a written branch request"
+],
+"answer": 2,
+"explain": "The card table reads: 'Domestic & International usage (International usage is disabled from backend as per RBI guidelines, customer can enable it using Switch On/ Off facility)'.",
+"why": [
+"The card does support international usage - it is only disabled from the backend by default.",
+"International usage is NOT enabled by default; it is disabled from the backend as per RBI guidelines.",
+"Correct - domestic and international usage, with international disabled from backend per RBI guidelines and re-enabled by the customer through Switch On/Off.",
+"The customer can do it himself through the Switch On/Off facility; no written branch request is stipulated."
+],
+"trick": "RBI says OFF by default; the customer flips the SWITCH ON.",
+"takeaway": "PREMIER DEBIT CARD USAGE: DOMESTIC & INTERNATIONAL, but INTERNATIONAL is DISABLED FROM BACKEND as per RBI GUIDELINES - customer enables it via the SWITCH ON/OFF facility. Contactless transaction limit is as per EXTANT RBI INSTRUCTIONS.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q134",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Daily limits",
+"level": 3,
+"type": "numerical",
+"q": "The daily cash withdrawal limit at ATMs and the daily purchase limit at PoS/e-commerce on the Premier Debit Card are respectively:",
+"options": [
+"Rs. 50,000 and Rs. 2 lakh",
+"Rs. 1 lakh and Rs. 5 lakh",
+"Rs. 2 lakh and Rs. 5 lakh",
+"Rs. 1 lakh and Rs. 2 lakh"
+],
+"answer": 1,
+"explain": "Both the Premier Savings Account offerings table and the card features table give Daily cash withdrawal (Debit Card) at ATMs as Rs. 1 lakh and the Daily POS / e-commerce purchase limit as Rs. 5 lakh.",
+"why": [
+"These figures are lower than those prescribed.",
+"Correct - Rs. 1 LAKH daily ATM cash withdrawal and Rs. 5 LAKH daily PoS/e-com purchase limit.",
+"The ATM limit is Rs. 1 lakh, not Rs. 2 lakh.",
+"The PoS limit is Rs. 5 lakh, not Rs. 2 lakh."
+],
+"trick": "1 and 5: CASH 1 lakh, SPEND 5 lakh. (Rs. 2 lakh is the purchase PROTECTION, not a limit.)",
+"takeaway": "PREMIER DEBIT CARD LIMITS: DAILY ATM CASH RS. 1 LAKH; DAILY PoS / E-COM PURCHASE RS. 5 LAKH; contactless transaction limit as per EXTANT RBI INSTRUCTIONS.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q135",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "SBI Rewardz",
+"level": 4,
+"type": "numerical",
+"q": "Under SBI Rewardz, State Bank Debit Cardholders are awarded:",
+"options": [
+"1 point for every Rs. 100 spent and 250 points on activation",
+"2 points for every Rs. 200 spent on PoS/e-Commerce and 500 points on card activation",
+"5 points for every Rs. 500 spent and 1,000 points on activation",
+"2 points for every Rs. 100 spent and 500 points on activation"
+],
+"answer": 1,
+"explain": "The card table states that State Bank Debit Cardholders are awarded (i) 2 points for every Rs. 200/- spent on Point of Sale / e-Commerce, and (ii) 500 points on card activation; reward points apply as per the bank's extant instructions.",
+"why": [
+"The source gives 2 points per Rs. 200, and 500 activation points.",
+"Correct - 2 POINTS per RS. 200 on PoS/e-Commerce plus 500 POINTS on card activation.",
+"Neither 5 points per Rs. 500 nor 1,000 activation points appears in the source.",
+"The spend slab is Rs. 200, not Rs. 100."
+],
+"trick": "Two-two-five: 2 points per Rs. 200, 500 on activation.",
+"takeaway": "SBI REWARDZ on State Bank Debit Cards: 2 POINTS for every RS. 200 spent on POINT OF SALE / E-COMMERCE and 500 POINTS on CARD ACTIVATION, as per the bank's EXTANT INSTRUCTIONS.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q136",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Lounge access",
+"level": 3,
+"type": "numerical",
+"q": "Domestic lounge access on the Premier Debit Card variant is available:",
+"options": [
+"Once per quarter",
+"2 per quarter",
+"4 per year with a cap of 1 per quarter",
+"Unlimited"
+],
+"answer": 1,
+"explain": "Feature 1 in the list of features on the Premier Debit Card variant is 'Domestic lounge access 2 per quarter'.",
+"why": [
+"BookMyShow and MakeMyTrip offers are once in a quarter - lounge access is twice.",
+"Correct - DOMESTIC LOUNGE ACCESS is 2 PER QUARTER.",
+"The source states it per quarter as 2, not as an annual cap of 4.",
+"Lounge access is not unlimited."
+],
+"trick": "Lounge TWICE a quarter; the movie and travel offers ONCE a quarter.",
+"takeaway": "PREMIER DEBIT CARD FEATURES: DOMESTIC LOUNGE ACCESS 2 PER QUARTER; BOOKMYSHOW RS. 250 OFF on min 2 tickets ONCE IN A QUARTER; MAKEMYTRIP FLAT 10% instant discount UP TO RS. 1500 ONCE A QUARTER; SWIGGY ONE 3-MONTH membership ONCE IN A YEAR; AMAZON PRIME FULL YEAR subscription.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q137",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "MakeMyTrip offer",
+"level": 4,
+"type": "numerical",
+"q": "The MakeMyTrip benefit on the Premier Debit Card variant is:",
+"options": [
+"Flat 10% instant discount up to Rs. 1,500, once in a quarter",
+"Flat 15% instant discount up to Rs. 2,000, once in a quarter",
+"Flat 10% instant discount up to Rs. 1,000, once in a month",
+"Flat 5% cashback with no cap, once in a year"
+],
+"answer": 0,
+"explain": "Feature 4 of the Premier Debit Card variant reads: 'MakeMy Trip - Flat 10% Instant Discount (up to Rs. 1500); once in a Quarter'.",
+"why": [
+"Correct - FLAT 10% instant discount, capped at RS. 1,500, ONCE IN A QUARTER.",
+"The rate is 10% and the cap is Rs. 1,500, not 15% / Rs. 2,000.",
+"The cap is Rs. 1,500 and the frequency is quarterly, not monthly.",
+"It is a discount, not a cashback, and it is capped."
+],
+"trick": "MakeMyTrip: TEN percent, FIFTEEN hundred cap, ONE per quarter.",
+"takeaway": "PREMIER CARD OFFERS: MAKEMYTRIP FLAT 10% up to RS. 1500 ONCE A QUARTER; BOOKMYSHOW RS. 250 OFF on minimum 2 TICKETS once a quarter; SWIGGY RS. 100 EVERY FRIDAY once in a month; AMAZON RS. 100 EVERY FRIDAY once in a month; customers must REGISTER on the RUPAY PLATFORM with their card credentials to avail benefits.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q138",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "BookMyShow and Swiggy",
+"level": 4,
+"type": "match",
+"q": "Match the Premier Debit Card variant offers correctly:",
+"options": [
+"BookMyShow Rs. 250 off on minimum 2 tickets once in a quarter; Swiggy One 3 month membership once in a year",
+"BookMyShow Rs. 500 off on minimum 2 tickets once in a month; Swiggy One 6 month membership",
+"BookMyShow Rs. 250 off on any single ticket every month; Swiggy One 1 year membership",
+"BookMyShow Rs. 100 every Friday; Swiggy One 3 month membership once in a quarter"
+],
+"answer": 0,
+"explain": "The features list gives BookMyShow - Rs. 250 off on purchase of min 2 tickets, once in a quarter; Swiggy One - 3 month membership once in a year; and separately Swiggy Offer Rs. 100 every Friday - once in month, plus Amazon Offer Rs. 100 every Friday - once in month.",
+"why": [
+"Correct - BOOKMYSHOW RS. 250 off on MIN 2 TICKETS ONCE IN A QUARTER; SWIGGY ONE 3 MONTH membership ONCE IN A YEAR.",
+"The amount, minimum tickets condition and membership period are all wrong.",
+"The minimum of 2 tickets and the quarterly frequency are missed, and Swiggy One is a 3 month membership.",
+"Rs. 100 every Friday is the separate SWIGGY OFFER and AMAZON OFFER, once in a month; Swiggy One membership is annual in frequency."
+],
+"trick": "Two tickets for Rs. 250 off (quarterly); Swiggy ONE = 3 months, ONCE A YEAR; Rs. 100 FRIDAYS once a month.",
+"takeaway": "PREMIER CARD: BOOKMYSHOW RS. 250 OFF on MIN 2 TICKETS, ONCE A QUARTER; SWIGGY ONE 3-MONTH membership ONCE A YEAR; AMAZON PRIME FULL YEAR subscription; SWIGGY and AMAZON RS. 100 EVERY FRIDAY, ONCE IN A MONTH each; CONCIERGE 24x7.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q139",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Insurance cover on card",
+"level": 4,
+"type": "numerical",
+"q": "On the Premier Debit Card variant, the Personal Accident & Permanent Disability Insurance, Air Accident Insurance and Purchase Protection are respectively:",
+"options": [
+"Rs. 10 lakh, Rs. 50 lakh and Rs. 2 lakh",
+"Rs. 20 lakh, Rs. 30 lakh and Rs. 1 lakh",
+"Rs. 30 lakh, Rs. 60 lakh and Rs. 2 lakh",
+"Rs. 10 lakh, Rs. 1 crore and Rs. 5 lakh"
+],
+"answer": 0,
+"explain": "Features 8, 9 and 10 of the Premier Debit Card variant read: Rs. 10 lakh Personal Accident & Permanent Disability Insurance; Rs. 50 lakh Air Accident Insurance; Purchase Protection - Rs. 2 lakh.",
+"why": [
+"Correct - RS. 10 LAKH Personal Accident & Permanent Disability, RS. 50 LAKH Air Accident, RS. 2 LAKH Purchase Protection on the CARD.",
+"These figures do not match the card features list.",
+"Rs. 30 lakh PAI and Rs. 60 lakh air accident are the PREMIER VARIANT covers in the comparison matrix, not the card feature figures.",
+"Rs. 1 crore air accident belongs to RHODIUM in the comparison matrix."
+],
+"trick": "CARD covers: 10 - 50 - 2 (PA & disability, air accident, purchase protection). Do not mix with the matrix covers 30 / 60.",
+"takeaway": "PREMIER DEBIT CARD COVERS: PERSONAL ACCIDENT & PERMANENT DISABILITY RS. 10 LAKH; AIR ACCIDENT RS. 50 LAKH; PURCHASE PROTECTION RS. 2 LAKH; CONCIERGE 24x7. Separately, the VARIANT matrix gives PREMIER PAI RS. 30 LAC and AIR ACCIDENT (CSP) RS. 60 LAKH.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q140",
+"ch": 17,
+"topic": "Premier Debit Card",
+"subtopic": "Availing offers",
+"level": 3,
+"type": "application",
+"q": "To avail the benefits listed on the Premier Debit Card variant, customers have to:",
+"options": [
+"Visit the home branch and submit a written request",
+"Register on the Rupay platform by signing up with their card credentials",
+"Call the 24x7 concierge service",
+"Enable the Switch On/Off facility in YONO"
+],
+"answer": 1,
+"explain": "The footnote to the features list states that customers have to register on the Rupay platform to avail benefits by signing up with their card credentials, and that offers can be availed by clicking on the Rupay platinum booking link.",
+"why": [
+"No branch visit or written request is prescribed for availing the card offers.",
+"Correct - customers must REGISTER on the RUPAY platform, signing up with their card credentials.",
+"The 24x7 concierge is itself one of the features, not the route for registering for offers.",
+"Switch On/Off is the facility for enabling INTERNATIONAL usage, not for availing offers."
+],
+"trick": "No registration on RUPAY, no offers - sign up with your card credentials first.",
+"takeaway": "PREMIER CARD OFFERS: customers must REGISTER ON THE RUPAY PLATFORM with their CARD CREDENTIALS; offers are availed via the RUPAY PLATINUM BOOKING page. Grievance redressal follows all guidelines on DIGITAL TRANSACTIONS and LIMITING CUSTOMER LIABILITY.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q141",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Salary bands",
+"level": 4,
+"type": "sequence",
+"q": "The net monthly salary bands for Diamond, Platinum and Rhodium salary packages respectively are:",
+"options": [
+"Rs. 25,001-50,000; Rs. 50,001-1,00,000; above Rs. 1,00,000",
+"Rs. 50,001-1,00,000; Rs. 1,00,001-2,00,000; above Rs. 2,00,000",
+"Rs. 1,00,001-2,00,000; above Rs. 2,00,000; above Rs. 5,00,000",
+"Rs. 50,000-1,00,000; Rs. 1,00,000-2,00,000; Rs. 2,00,000-5,00,000"
+],
+"answer": 1,
+"explain": "The comparison matrix gives eligibility by net monthly salary credit: Diamond Rs. 50,001 and up to Rs. 1,00,000; Platinum Rs. 1,00,001 and up to Rs. 2,00,000; Rhodium above Rs. 2,00,000.",
+"why": [
+"These bands are each one step too low.",
+"Correct - DIAMOND Rs. 50,001-1,00,000; PLATINUM Rs. 1,00,001-2,00,000; RHODIUM ABOVE Rs. 2,00,000.",
+"These shift Diamond and Platinum up a band and invent a Rs. 5 lakh ceiling.",
+"The bands use 'and up to' with the next band starting at the following rupee - 50,001 / 1,00,001 - not round overlapping figures."
+],
+"trick": "Bands are CONTIGUOUS and start at the odd rupee: 50,001 -> 1,00,000 (Diamond), 1,00,001 -> 2,00,000 (Platinum), ABOVE 2,00,000 (Rhodium).",
+"takeaway": "SALARY PACKAGE BANDS (NET MONTHLY SALARY CREDIT): DIAMOND RS. 50,001 to 1,00,000; PLATINUM RS. 1,00,001 to 2,00,000; RHODIUM ABOVE RS. 2,00,000. MINIMUM BALANCE is NIL for all four variants including Premier.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q142",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Locker concession",
+"level": 5,
+"type": "tricky",
+"q": "Which pair of variants enjoys the BETTER concession in annual locker rental - 50% of the applicable rate?",
+"options": [
+"Premier and Diamond",
+"Rhodium and Platinum",
+"Premier and Rhodium",
+"Platinum and Diamond"
+],
+"answer": 1,
+"explain": "The matrix shows locker rental concession as Premier 25%, Rhodium 50%, Platinum 50% and Diamond 25% - so the concession is not monotonic with tier, and Rhodium and Platinum get the better 50% concession.",
+"why": [
+"Premier and Diamond both get only 25% of the applicable rate.",
+"Correct - RHODIUM and PLATINUM get 50% of the applicable rate, the better concession.",
+"Premier gets 25%; only Rhodium gets 50% in this pair.",
+"Platinum gets 50% but Diamond only 25%."
+],
+"trick": "Locker concession is NOT monotonic: the MIDDLE two (Rhodium, Platinum) get 50%, the OUTER two (Premier, Diamond) get 25%.",
+"takeaway": "ANNUAL LOCKER RENTAL CONCESSION: PREMIER 25%, RHODIUM 50%, PLATINUM 50%, DIAMOND 25%. For the Premier SB account the 25% is RESTRICTED TO ONE LOCKER PER CUSTOMER.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q143",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Debit card by variant",
+"level": 5,
+"type": "match",
+"q": "Across Premier, Rhodium, Platinum and Diamond, the free ATM cum Debit Card provided is respectively:",
+"options": [
+"Rupay Select, Rupay Platinum, Rupay Platinum, Rupay Select",
+"Rupay Platinum, Rupay Select, Rupay Select, Rupay Platinum",
+"Rupay Platinum for all four",
+"Rupay Select for all four"
+],
+"answer": 1,
+"explain": "The matrix gives Free Rupay Platinum Debit Card for Premier, Free Rupay Select Debit Card for Rhodium, Free Rupay Select Debit Card for Platinum, and Free Rupay Platinum Debit Card for Diamond - so the 'Platinum' tier actually gets a 'Select' card.",
+"why": [
+"This is the exact reverse of the matrix.",
+"Correct - PREMIER = Rupay PLATINUM, RHODIUM = Rupay SELECT, PLATINUM = Rupay SELECT, DIAMOND = Rupay PLATINUM.",
+"Rhodium and Platinum get Select cards, not Platinum cards.",
+"Premier and Diamond get Platinum cards, not Select cards."
+],
+"trick": "Trap: the PLATINUM tier gets a SELECT card, while the DIAMOND and PREMIER tiers get a PLATINUM card.",
+"takeaway": "ATM CUM DEBIT CARD (all FREE): PREMIER - RUPAY PLATINUM; RHODIUM - RUPAY SELECT; PLATINUM - RUPAY SELECT; DIAMOND - RUPAY PLATINUM.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q144",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "ATM transactions",
+"level": 5,
+"type": "exception",
+"q": "Which variant alone gets unlimited free transactions at BOTH State Bank and other bank ATMs?",
+"options": [
+"Rhodium",
+"Platinum",
+"Diamond",
+"Premier"
+],
+"answer": 3,
+"explain": "The matrix shows Premier with 'State Bank & Other Bank ATMs: Unlimited Free', while Rhodium, Platinum and Diamond get unlimited free at State Bank ATMs but a maximum of 10 transactions (financial / non financial) at other bank ATMs.",
+"why": [
+"Rhodium is capped at a maximum of 10 transactions at other bank ATMs.",
+"Platinum is capped at a maximum of 10 transactions at other bank ATMs.",
+"Diamond is capped at a maximum of 10 transactions at other bank ATMs.",
+"Correct - only PREMIER gets UNLIMITED FREE at State Bank AND other bank ATMs."
+],
+"trick": "Only PREMIER is unlimited everywhere; the other three stop at 10 other-bank transactions.",
+"takeaway": "ATM TRANSACTIONS: PREMIER - STATE BANK & OTHER BANK ATMs UNLIMITED FREE. RHODIUM / PLATINUM / DIAMOND - State Bank ATMs UNLIMITED FREE, other bank ATMs MAXIMUM 10 transactions (FINANCIAL or NON-FINANCIAL).",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q145",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Personal Accident cover",
+"level": 5,
+"type": "numerical",
+"q": "The Personal Accident Insurance (Death) cover for Premier, Rhodium, Platinum and Diamond respectively is:",
+"options": [
+"Rs. 30 lac, Rs. 40 lac, Rs. 30 lac, Rs. 20 lac",
+"Rs. 20 lac, Rs. 30 lac, Rs. 40 lac, Rs. 50 lac",
+"Rs. 40 lac, Rs. 30 lac, Rs. 20 lac, Rs. 10 lac",
+"Rs. 30 lac for all four variants"
+],
+"answer": 0,
+"explain": "The matrix gives Personal Accident Insurance (Death) cover of Rs. 30 lac for Premier, Rs. 40 lac for Rhodium, Rs. 30 lac for Platinum and Rs. 20 lac for Diamond - subject to the terms and conditions of the insurance policy.",
+"why": [
+"Correct - PREMIER Rs. 30 lac, RHODIUM Rs. 40 lac, PLATINUM Rs. 30 lac, DIAMOND Rs. 20 lac.",
+"This is an ascending series that does not match the matrix.",
+"This is a descending series that does not match the matrix.",
+"The covers differ between variants, with Rhodium highest at Rs. 40 lac."
+],
+"trick": "PAI peaks at RHODIUM (Rs. 40 lac); Premier and Platinum tie at Rs. 30 lac; Diamond lowest at Rs. 20 lac.",
+"takeaway": "PERSONAL ACCIDENT INSURANCE (DEATH): PREMIER RS. 30 LAC, RHODIUM RS. 40 LAC, PLATINUM RS. 30 LAC, DIAMOND RS. 20 LAC - as per the terms and conditions of the insurance policy.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q146",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Air Accident cover",
+"level": 5,
+"type": "numerical",
+"q": "The Air Accident Insurance (Death) cover for CSP, across Premier, Rhodium, Platinum and Diamond, is:",
+"options": [
+"Rs. 30 lakh, Rs. 60 lakh, Rs. 100 lakh, Rs. 60 lakh",
+"Rs. 60 lakh, Rs. 100 lakh, Rs. 60 lakh, Rs. 30 lakh",
+"Rs. 50 lakh for all four",
+"Rs. 100 lakh, Rs. 60 lakh, Rs. 30 lakh, Rs. 20 lakh"
+],
+"answer": 1,
+"explain": "The matrix gives Air Accident Insurance (Death) cover for CSP of Rs. 60 lakh for Premier, Rs. 100 lakh for Rhodium, Rs. 60 lakh for Platinum and Rs. 30 lakh for Diamond.",
+"why": [
+"The series is shifted - Premier is Rs. 60 lakh, not Rs. 30 lakh.",
+"Correct - PREMIER Rs. 60 lakh, RHODIUM Rs. 100 lakh, PLATINUM Rs. 60 lakh, DIAMOND Rs. 30 lakh.",
+"Rs. 50 lakh is the AIR ACCIDENT cover on the Premier DEBIT CARD feature list, not the variant matrix figure.",
+"This reverses the order; Rhodium, not Premier, carries the Rs. 100 lakh cover."
+],
+"trick": "Air accident doubles the PAI figure in each case: 30/40/30/20 PAI becomes 60/100/60/30 air - peaking at RHODIUM.",
+"takeaway": "AIR ACCIDENT INSURANCE (DEATH) FOR CSP: PREMIER RS. 60 LAKH, RHODIUM RS. 100 LAKH, PLATINUM RS. 60 LAKH, DIAMOND RS. 30 LAKH - as per policy terms. Both PAI and Air Accident cover PEAK at RHODIUM.",
+"src": "pp. 264-271",
+"retest": {
+"q": "Both the Personal Accident and the Air Accident (CSP) covers are highest for which variant?",
+"options": [
+"Premier",
+"Rhodium",
+"Platinum",
+"Diamond"
+],
+"answer": 1,
+"explain": "PAI peaks at Rhodium with Rs. 40 lac (against Rs. 30 lac for Premier and Platinum, Rs. 20 lac for Diamond) and Air Accident peaks at Rhodium with Rs. 100 lakh (against Rs. 60 lakh for Premier and Platinum, Rs. 30 lakh for Diamond)."
+}
+},
+{
+"id": "c17-q147",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Common free features",
+"level": 3,
+"type": "statement",
+"q": "Which set of features is common to ALL FOUR of Premier, Rhodium, Platinum and Diamond?",
+"options": [
+"NIL minimum balance, unlimited free draft charges, waived NEFT/RTGS charges, free standing instructions within SBI and 25 free multi city cheque leaves per month",
+"50% locker concession and a Rupay Select debit card",
+"Unlimited free other bank ATM transactions and a Wealth Relationship Manager",
+"Air accident cover of Rs. 100 lakh and PAI of Rs. 40 lac"
+],
+"answer": 0,
+"explain": "The matrix shows these as uniform across all four variants: Minimum Balance NIL, Draft charges Unlimited Free, NEFT/RTGS charges Waived, Setting up Standing Instructions (within SBI) Free, and Multi City Cheques issuance 25 cheque leaves per month free.",
+"why": [
+"Correct - NIL minimum balance, UNLIMITED FREE drafts, WAIVED NEFT/RTGS, FREE standing instructions within SBI and 25 FREE MCC leaves per month apply to all four.",
+"Locker concession is 50% only for Rhodium and Platinum, and the Select card only for Rhodium and Platinum.",
+"Unlimited free other bank ATM transactions belong to Premier alone, and the WRM is Available only for Rhodium (Premier gets a VRA).",
+"Rs. 100 lakh air accident and Rs. 40 lac PAI are Rhodium-only figures."
+],
+"trick": "Four things are FREE for everyone: DRAFTS, NEFT/RTGS, STANDING INSTRUCTIONS, 25 MCC LEAVES - plus NIL minimum balance.",
+"takeaway": "COMMON TO ALL FOUR VARIANTS: MINIMUM BALANCE NIL; DRAFT CHARGES UNLIMITED FREE; NEFT/RTGS WAIVED; STANDING INSTRUCTIONS WITHIN SBI FREE; MULTI CITY CHEQUES 25 LEAVES PER MONTH FREE.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q148",
+"ch": 17,
+"topic": "Variant matrix",
+"subtopic": "Relationship manager availability",
+"level": 4,
+"type": "match",
+"q": "Wealth Relationship Manager (WRM) availability across Premier, Rhodium, Platinum and Diamond is:",
+"options": [
+"Available for all four",
+"Virtual Relationship Associate for Premier; Available for Rhodium; Not Available for Platinum and Diamond",
+"Available for Premier and Rhodium; Virtual for Platinum and Diamond",
+"Not Available for any of the four"
+],
+"answer": 1,
+"explain": "The matrix row for Wealth Relationship Manager reads: Premier - Virtual Relationship Associate (VRA); Rhodium - Available; Platinum - Not Available; Diamond - Not Available.",
+"why": [
+"Platinum and Diamond have no WRM at all.",
+"Correct - PREMIER gets a VIRTUAL RELATIONSHIP ASSOCIATE, RHODIUM has a WRM Available, PLATINUM and DIAMOND have NONE.",
+"Premier gets a VRA, not a full WRM, and Platinum/Diamond get nothing.",
+"Rhodium does have a WRM available, and Premier has a VRA."
+],
+"trick": "WRM: Premier = VIRTUAL, Rhodium = REAL, Platinum and Diamond = NONE.",
+"takeaway": "WEALTH RELATIONSHIP MANAGER: PREMIER - VIRTUAL RELATIONSHIP ASSOCIATE (VRA); RHODIUM - AVAILABLE; PLATINUM - NOT AVAILABLE; DIAMOND - NOT AVAILABLE. Premier is served through the VIRTUAL RELATIONSHIP MODULE (VRM) manned by VRAs.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q149",
+"ch": 17,
+"topic": "Business objectives",
+"subtopic": "Wealth objectives",
+"level": 3,
+"type": "conceptual",
+"q": "Increasing the wallet share of Wealth customers is to be achieved by increasing:",
+"options": [
+"Only the number of savings accounts opened",
+"Investment Assets, total Assets under Management (AUM), Net New Money (NNM) and revenue / fee-based income",
+"Only the branch footfall of HNI customers",
+"Only the number of lockers allotted"
+],
+"answer": 1,
+"explain": "Objective (iv) of the Wealth Management Business is to increase the wallet share by way of increasing the Investment Assets, total Assets under Management (AUM), Net New Money (NNM) and revenue / fee-based income by offering banking, JV products and other third-party products.",
+"why": [
+"Account numbers alone are not the stated measure of wallet share.",
+"Correct - INVESTMENT ASSETS, total AUM, NET NEW MONEY (NNM) and REVENUE / FEE-BASED INCOME, via banking, JV and third-party products.",
+"Branch footfall is not a wallet share measure in the objectives.",
+"Locker allotment is a benefit, not a wallet share objective."
+],
+"trick": "Wallet share = ASSETS + AUM + NNM + FEE INCOME.",
+"takeaway": "WEALTH OBJECTIVES: serve AFFLUENT / EMERGING HNI / HNI clients in a DIFFERENTIATED manner; acquire NEW TO BANK (NTB) and retain EXISTING TO BANK (ETB) clients; dedicated RM at WEALTH HUBS / identified branches; raise WALLET SHARE via INVESTMENT ASSETS, AUM, NET NEW MONEY (NNM) and FEE-BASED INCOME; LEVERAGE TECHNOLOGY; OPEN PLATFORM as DISTRIBUTOR or REFERRER; EXPEDITED core bank products; DEEPEN FAMILY ACCOUNT penetration.",
+"src": "pp. 264-271"
+},
+{
+"id": "c17-q150",
+"ch": 17,
+"topic": "Business objectives",
+"subtopic": "Premier vs Wealth",
+"level": 4,
+"type": "difference",
+"q": "Which objective is specific to the PREMIER Banking Business as distinct from the Wealth Management Business?",
+"options": [
+"Capture mind space and engage 'future HNIs' and drive the customer lifecycle to graduate customers to the Wealth platform over time",
+"Increase the total Assets under Management and Net New Money",
+"Offer an open platform for investment products as distributor or referrer",
+"Expedited offering of core bank products such as loans on attractive terms"
+],
+"answer": 0,
+"explain": "The Premier Banking Business objectives include capturing mind space and engaging 'future HNIs', providing premium servicing, increasing engagement to reduce attrition, deepening relationship to increase PPC, and driving the customer lifecycle to graduate customers to the Wealth platform over time.",
+"why": [
+"Correct - engaging FUTURE HNIs and GRADUATING customers to the Wealth platform over time are Premier-specific objectives.",
+"Increasing AUM and NNM is listed under the Wealth Management Business objectives.",
+"The open platform as distributor or referrer is a Wealth Management Business objective.",
+"Expedited offering of core bank products in a quick, hassle-free manner on attractive terms is a Wealth objective."
+],
+"trick": "PREMIER builds TOMORROW'S HNIs and feeds them up to WEALTH; WEALTH harvests AUM and fee income today.",
+"takeaway": "PREMIER OBJECTIVES: capture MIND SPACE of 'FUTURE HNIs'; differentiated value proposition; acquire NTB PREMIER and retain ETB PREMIER; PREMIUM SERVICING; increase engagement to REDUCE ATTRITION; LEVERAGE TECHNOLOGY; deepen relationship to raise PPC and STICKINESS; GRADUATE customers to the WEALTH platform over time; DEEPEN FAMILY ACCOUNT penetration (shared with Wealth).",
+"src": "pp. 264-271"
+}
 ]

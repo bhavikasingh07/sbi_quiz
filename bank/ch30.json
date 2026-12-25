@@ -1,19 +1,1854 @@
 [
-{"id":"c30-q001","ch":30,"topic":"General instructions","subtopic":"Priority sector","level":3,"type":"numerical","q":"Loans to individuals for educational purposes, including vocational courses, qualify for priority sector classification up to:","options":["Rs. 10 lakhs","RS. 25 LAKHS","Rs. 7.50 lakhs","Rs. 50 lakhs"],"answer":1,"explain":"Loans to individuals for educational purposes, INCLUDING VOCATIONAL COURSES, UP TO RS. 25 LAKHS are eligible for PRIORITY SECTOR CLASSIFICATION.","why":["Not the prescribed figure.","Correct — up to Rs. 25 lakhs.","Rs. 7.50 lakhs is the CGFSEL/collateral threshold.","Not the prescribed figure."],"trick":"Twenty-five lakh is the priority-sector line for education.","takeaway":"PRIORITY SECTOR: loans to individuals for educational purposes, INCLUDING VOCATIONAL COURSES, UP TO Rs. 25 LAKHS are eligible for priority sector classification. APPLICATIONS are submitted through the VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY cases, maintained by NSDL, and through the JAN SAMARTH PORTAL for cases ELIGIBLE FOR SUBSIDY, maintained by OPL on behalf of MoHRD and DFS.","src":"pp. 501-512"},
-{"id":"c30-q002","ch":30,"topic":"Application portals","subtopic":"VLP and Jan Samarth","level":4,"type":"difference","q":"Education Loan applications for SUBSIDY-ELIGIBLE cases are submitted through:","options":["The Vidya Lakshmi Portal, maintained by NSDL","THE JAN SAMARTH PORTAL, maintained by OPL on behalf of MoHRD and DFS","psbloansin59minutes.com","The branch only"],"answer":1,"explain":"Applications are submitted through the VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY CASES, maintained by NSDL, and through the JAN SAMARTH PORTAL for CASES ELIGIBLE FOR SUBSIDY, maintained by OPL ON BEHALF OF MoHRD AND DFS.","why":["VLP handles NON-subsidy cases.","Correct — Jan Samarth for subsidy cases, maintained by OPL for MoHRD and DFS.","That is the Contactless Lending Platform for P-Segment borrowers.","Applications go through the portals."],"trick":"Subsidy goes to Jan Samarth; everything else to Vidya Lakshmi.","takeaway":"PORTALS: VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY cases, maintained by NSDL. JAN SAMARTH PORTAL for cases ELIGIBLE FOR SUBSIDY, maintained by OPL on behalf of MoHRD and DFS.","src":"pp. 501-512"},
-{"id":"c30-q003","ch":30,"topic":"Multi-city courses","subtopic":"Classification","level":5,"type":"conceptual","q":"A multi-city course is treated as studies in India or abroad depending on:","options":["Where the student spends most time","WHICH UNIVERSITY AWARDS THE FINAL DEGREE — Indian University/College means studies in India, foreign University/College means studies abroad","The currency of the fees","The student's nationality"],"answer":1,"explain":"A multi-city course is considered a Student loan for STUDIES IN INDIA if the FINAL DEGREE IS AWARDED BY AN INDIAN UNIVERSITY/COLLEGE, and STUDIES ABROAD if the FINAL DEGREE IS AWARDED BY A FOREIGN UNIVERSITY/COLLEGE. Separately, it is a Student loan for studies abroad if the loan amount is UP TO RS. 7.50 LAKHS and GLOBAL ED-VANTAGE if the loan amount is ABOVE RS. 7.50 LAKHS.","why":["Time spent is not the test.","Correct — the awarding institution of the final degree decides.","The currency is not the test.","Nationality is not the test."],"trick":"Follow the degree certificate, not the classrooms.","takeaway":"MULTI-CITY COURSES: (a) considered a Student loan for STUDIES IN INDIA if the FINAL DEGREE is awarded by an INDIAN UNIVERSITY/COLLEGE, and STUDIES ABROAD if awarded by a FOREIGN UNIVERSITY/COLLEGE. (b) considered a Student loan for STUDIES ABROAD if the loan amount is UP TO Rs. 7.50 LAKHS, and GLOBAL ED-VANTAGE if the loan amount is ABOVE Rs. 7.50 LAKHS.","src":"pp. 501-512"},
-{"id":"c30-q004","ch":30,"topic":"General instructions","subtopic":"Books and equipment cap","level":5,"type":"numerical","q":"The cost of books, equipment, instruments, uniforms and computers is capped at what percentage of total tuition fees, and what is the higher cap?","options":["10%, raised to 20%","20% OF TOTAL TUITION FEES payable by students who get no concession/remission; 30% for GOVERNMENT INSTITUTES owned/managed/established by State/Central Govt. and institutes approved under Scholar loans — Lists AA, A & B","25%, raised to 30%","15%, raised to 25%"],"answer":1,"explain":"Purchase of books, equipment, instruments, uniforms and computers at reasonable cost, and any other expense required to complete the course such as study tours, project work and thesis, is capped at 20% OF THE TOTAL TUITION FEES PAYABLE BY THE STUDENTS WHO DO NOT GET ANY CONCESSION/REMISSIONS. For GOVERNMENT INSTITUTES owned/managed/established by State Govt./Central Govt. and institutes approved under Scholar loans — LIST AA, A & B — the cap is 30%.","why":["The caps are 20% and 30%.","Correct — 20% generally, 30% for government institutes and Scholar loan Lists AA, A & B.","The general cap is 20%.","The caps are 20% and 30%."],"trick":"Twenty percent normally, thirty for government institutes and the top Scholar lists.","takeaway":"BOOKS/EQUIPMENT/INSTRUMENTS/UNIFORMS/COMPUTER at reasonable cost, and any other expense required to complete the course (study tours, project work, thesis etc.), capped at 20% OF TOTAL TUITION FEES payable by students who do not get any concession/remissions; 30% for GOVERNMENT INSTITUTES owned/managed/established by State Govt./Central Govt. and institutes approved under Scholar loans — LIST AA, A & B. CONTINGENCY EXPENSES UP TO 5% to meet unforeseen requirements of the Student borrower UNDER GLOBAL ED-VANTAGE LOAN ONLY.","src":"pp. 501-512","retest":{"q":"Contingency expenses of up to 5% are available under which scheme only?","options":["SBI Student Loan","GLOBAL ED-VANTAGE LOAN ONLY","Skill Loan","Scholar Loan"],"answer":1,"explain":"Contingency expenses up to 5%, to meet unforeseen requirements of the Student borrower, are available under GLOBAL ED-VANTAGE LOAN ONLY."}},
-{"id":"c30-q005","ch":30,"topic":"Margins","subtopic":"Student Loans","level":5,"type":"numerical","q":"For Student Loans, the margin above Rs. 4 lakhs is:","options":["Nil for both India and abroad","5% FOR STUDIES IN INDIA and 15% FOR STUDIES ABROAD","15% for India and 5% for abroad","10% for both"],"answer":1,"explain":"Student Loan margins: UP TO RS. 4 LAKHS — NIL; ABOVE RS. 4 LAKHS — 5% FOR STUDIES IN INDIA and 15% FOR STUDIES ABROAD. Scholar Loans: up to Rs. 4 lakhs NIL, Rs. 4–7.5 lakhs 5%, ABOVE Rs. 7.5 LAKHS NIL. Global Ed-Vantage: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15%, ABOVE Rs. 20 LAKHS 10%. Shaurya Education Loan: up to Rs. 4 lakhs NIL, above Rs. 4 lakhs 5%. SKILL LOANS: NIL.","why":["Nil applies only up to Rs. 4 lakhs.","Correct — 5% India, 15% abroad.","These figures are reversed.","Neither figure matches."],"trick":"Nil to four lakh; then 5% at home, 15% abroad.","takeaway":"MARGINS — STUDENT LOANS: up to Rs. 4 lakhs NIL; above Rs. 4 lakhs 5% for STUDIES IN INDIA and 15% for STUDIES ABROAD. SCHOLAR LOANS: up to Rs. 4 lakhs NIL · Rs. 4–7.5 lakhs 5% · ABOVE Rs. 7.5 LAKHS NIL. GLOBAL ED-VANTAGE: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15% · ABOVE Rs. 20 LAKHS 10%. SHAURYA EDUCATION LOAN: up to Rs. 4 lakhs NIL · above Rs. 4 lakhs 5%. SKILL LOANS: NIL.","src":"pp. 501-512"},
-{"id":"c30-q006","ch":30,"topic":"Margins","subtopic":"Scholar and Global Ed-Vantage","level":5,"type":"tricky","q":"Which scheme has a margin that FALLS as the loan amount rises?","options":["Student Loan","SCHOLAR LOAN (nil / 5% / nil) and GLOBAL ED-VANTAGE (15% then 10% above Rs. 20 lakhs)","Shaurya Education Loan","Skill Loan"],"answer":1,"explain":"SCHOLAR LOANS run NIL up to Rs. 4 lakhs, 5% between Rs. 4 and 7.5 lakhs, and NIL AGAIN ABOVE RS. 7.5 LAKHS — the margin falls back to nil at the top. GLOBAL ED-VANTAGE runs 15% above Rs. 7.5 lakhs and up to Rs. 20 lakhs, then 10% ABOVE RS. 20 LAKHS — also falling. Student Loan and Shaurya margins only rise; Skill Loans are NIL throughout.","why":["Student Loan margins only rise.","Correct — both Scholar and Global Ed-Vantage margins fall at the top band.","Shaurya margins only rise, from nil to 5%.","Skill Loans are nil throughout, so nothing falls."],"trick":"Scholar loans reward the best institutions by dropping the margin back to nil above Rs. 7.5 lakhs.","takeaway":"SCHOLAR LOANS margin: up to Rs. 4 lakhs NIL · Rs. 4–7.5 lakhs 5% · ABOVE Rs. 7.5 LAKHS NIL. GLOBAL ED-VANTAGE margin: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15% · ABOVE Rs. 20 LAKHS 10%. SKILL LOANS: NIL throughout.","src":"pp. 501-512"},
-{"id":"c30-q007","ch":30,"topic":"Concessions","subtopic":"Girl students","level":4,"type":"exception","q":"The 50 bps concession for girl students is available on card interest rates for all loans EXCLUDING:","options":["Global Ed-Vantage","SCHOLAR & SKILL LOANS","Student Loans","Shaurya Education Loan"],"answer":1,"explain":"Concessions on card interest rates are available for ALL LOANS EXCLUDING SCHOLAR & SKILL LOANS: 50 BPS FOR GIRL STUDENTS. Note also that for loans up to Rs. 7.5 lakhs covered under the Credit Guarantee Scheme, the 50 BPS CONCESSION FOR INSURANCE COVERAGE WILL NOT BE AVAILABLE, and that there is a 1% CONCESSION for the FULL TENURE if FULL INTEREST IS SERVICED DURING MORATORIUM.","why":["Global Ed-Vantage is not excluded.","Correct — Scholar & Skill Loans are excluded.","Student Loans are not excluded.","Shaurya Education Loan is not excluded."],"trick":"Scholar and Skill loans are already concessionally priced, so no further concession applies.","takeaway":"CONCESSIONS on card interest rates available for ALL LOANS EXCLUDING SCHOLAR & SKILL LOANS: 50 BPS FOR GIRL STUDENTS (0.50% concession). For loans UP TO Rs. 7.5 LAKHS COVERED UNDER THE CREDIT GUARANTEE SCHEME, the 50 BPS CONCESSION FOR INSURANCE COVERAGE WILL NOT BE AVAILABLE. 1% CONCESSION in interest rate FOR THE FULL TENURE of the loan IF FULL INTEREST IS SERVICED DURING MORATORIUM.","src":"pp. 501-512"},
-{"id":"c30-q008","ch":30,"topic":"General instructions","subtopic":"Reimbursement and validity","level":4,"type":"numerical","q":"Fee already paid by the borrower from their own sources may be reimbursed provided the claim is made within:","options":["3 months of payment","6 MONTHS OF THE PAYMENT; and since Education Loans carry all the features of Term Loans, sanctions remain valid for 6 MONTHS","12 months of payment","The same financial year"],"answer":1,"explain":"REIMBURSEMENT of fees already paid to the Institute (the LAST INSTALMENT FOR THE SEMESTER/TERM) by the borrower FROM THEIR OWN SOURCES — including amounts arranged from friends/relatives — may be considered provided the reimbursement is CLAIMED WITHIN 6 MONTHS OF THE PAYMENT. Since Education Loans carry all the features of Term Loans, THE SANCTIONS REMAIN VALID FOR 6 MONTHS.","why":["The window is 6 months.","Correct — 6 months for reimbursement, and sanctions valid 6 months.","The window is 6 months.","The window is 6 months from payment, not a financial year."],"trick":"Six months to claim the refund, six months for the sanction to live.","takeaway":"REIMBURSEMENT: fee already paid to the Institute (LAST INSTALMENT FOR SEMESTER/TERM) by the borrower FROM THEIR OWN SOURCES (including amounts arranged from FRIENDS/RELATIVES) may be considered provided the reimbursement is CLAIMED WITHIN 6 MONTHS OF THE PAYMENT. Education Loans carry all the features of TERM LOANS, so the SANCTIONS REMAIN VALID FOR 6 MONTHS (in LOS as well). Normally, SANCTION/REJECTION will be COMMUNICATED WITHIN 15 DAYS of receipt of a duly completed application with supporting documents. REGISTRATION UNDER CERSAI within 30 DAYS in case of collateralized loans where LAND & BUILDING have been offered as security.","src":"pp. 501-512"},
-{"id":"c30-q009","ch":30,"topic":"SBI Student Loan","subtopic":"Loan limits in India","level":5,"type":"numerical","q":"For MBBS/MD/MS (Medical) studies in India at an institute ranked under the Top 100 by NIRF, the loan limit is:","options":["Up to Rs. 50.00 lakhs","UP TO RS. 75.00 LAKHS","Up to Rs. 30.00 lakhs","Up to Rs. 100.00 lakhs"],"answer":1,"explain":"For MBBS/MD/MS (Medical) in India: UP TO RS. 75.00 LAKHS at institutes RANKED UNDER THE TOP 100 BY NIRF (NATIONAL INSTITUTE RANKING FRAMEWORK), and UP TO RS. 50.00 LAKHS at all other eligible institutes. For ALL COURSES OTHER THAN MEDICAL, including engineering, management and dental: UP TO RS. 50.00 LAKHS (Top 100 NIRF) and UP TO RS. 30.00 LAKHS (other institutes).","why":["Rs. 50 lakhs applies to medical courses at non-Top-100 institutes.","Correct — Rs. 75 lakhs for medical at Top 100 NIRF institutes.","Rs. 30 lakhs applies to non-medical courses at other institutes.","Rs. 100 lakhs arises only under the CGM deviation."],"trick":"Medical gets 75/50; everything else gets 50/30.","takeaway":"SBI STUDENT LOAN — STUDIES IN INDIA: MBBS/MD/MS (MEDICAL) — up to Rs. 75.00 LAKHS at institutes RANKED UNDER TOP 100 BY NIRF, up to Rs. 50.00 LAKHS at all other eligible institutes. ALL COURSES OTHER THAN MEDICAL (engineering, management, dental etc.) — up to Rs. 50.00 LAKHS (Top 100 NIRF), up to Rs. 30.00 LAKHS (other institutes). CGM OF THE CIRCLE is empowered to approve DEVIATION case-to-case: MEDICAL — NO UPPER CAP (Top 100 NIRF) / up to Rs. 100.00 LAKHS (others); NON-MEDICAL — up to Rs. 100.00 LAKHS (Top 100 NIRF) / up to Rs. 50.00 LAKHS (others). STUDIES ABROAD — MAXIMUM Rs. 7.50 LAKHS; limits above Rs. 7.50 lakhs are covered under GLOBAL ED-VANTAGE.","src":"pp. 501-512","retest":{"q":"Under the CGM deviation for studies in India, what is the cap for MBBS/MD/MS at a Top-100 NIRF institute?","options":["Rs. 75 lakhs","Rs. 100 lakhs","NO UPPER CAP","Rs. 50 lakhs"],"answer":2,"explain":"Under the CGM deviation, MBBS/MD/MS (Medical) at a Top-100 NIRF institute carries NO UPPER CAP; at other institutes the deviation cap is Rs. 100.00 lakhs."}},
-{"id":"c30-q010","ch":30,"topic":"SBI Student Loan","subtopic":"Collateral security","level":5,"type":"numerical","q":"For a Student Loan above Rs. 7.5 lakh and up to Rs. 20 lakh, the realizable value of security should cover:","options":["75% of the loan amount","100% OF THE LOAN AMOUNT — rising to 110% above Rs. 20 lakh","110% at all levels","No security is needed"],"answer":1,"explain":"Collateral security: UP TO RS. 4 LAKH — NIL. UP TO RS. 7.50 LAKH — ONLY CO-OBLIGATION OF PARENT(S), as the loans are covered under the CREDIT GUARANTEE SCHEME CGFSEL. ABOVE RS. 7.50 LAKH — TANGIBLE SECURITY PLUS GUARANTEE OF CO-BORROWER, with the REALIZABLE VALUE COVERING 100% of the loan amount ABOVE RS. 7.5 LAKH AND UP TO RS. 20 LAKH, and 110% ABOVE RS. 20 LAKH.","why":["75% is not a prescribed coverage.","Correct — 100% up to Rs. 20 lakh, 110% beyond.","110% applies only above Rs. 20 lakh.","Security is required above Rs. 7.50 lakh."],"trick":"Nothing to Rs. 4 lakh, parents' co-obligation to Rs. 7.5 lakh, 100% to Rs. 20 lakh, 110% beyond.","takeaway":"COLLATERAL SECURITY: UP TO Rs. 4 LAKH — NIL · UP TO Rs. 7.50 LAKH — ONLY CO-OBLIGATION OF PARENT(S), the loans being covered under the CREDIT GUARANTEE SCHEME CGFSEL · ABOVE Rs. 7.50 LAKH — TANGIBLE SECURITY + GUARANTEE OF CO-BORROWER · ABOVE Rs. 7.5 LAKH AND UP TO Rs. 20 LAKH — REALIZABLE VALUE SHOULD COVER 100% OF THE LOAN AMOUNT · ABOVE Rs. 20 LAKH — REALIZABLE VALUE SHOULD COVER 110% OF THE LOAN AMOUNT.","src":"pp. 501-512"},
-{"id":"c30-q011","ch":30,"topic":"SBI Student Loan","subtopic":"Moratorium and repayment","level":4,"type":"numerical","q":"The Student Loan moratorium and repayment period are:","options":["6 months after course completion; 10 years","12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING EMPLOYMENT; repayment 15 YEARS AFTER MORATORIUM","24 months; 20 years","No moratorium; 15 years"],"answer":1,"explain":"The MORATORIUM is 12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING EMPLOYMENT. The REPAYMENT PERIOD is 15 YEARS AFTER MORATORIUM. The REPAYMENT START DATE is COURSE COMPLETION MONTH + 6/12 MONTHS, and the repayment schedule is generated for 180 EMIs.","why":["The moratorium runs to 12 months after course completion and repayment is 15 years.","Correct — 12 months after course or 6 after employment; 15 years' repayment.","Neither figure matches.","There is a moratorium."],"trick":"15 years is 180 EMIs — the schedule is generated for exactly that many.","takeaway":"MORATORIUM: 12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING THE EMPLOYMENT. LOAN TYPE: TERM LOAN. REPAYMENT PERIOD: 15 YEARS AFTER MORATORIUM. REPAYMENT START DATE is COURSE COMPLETION MONTH + 6/12 MONTHS, and the REPAYMENT SCHEDULE IS GENERATED FOR 180 EMIs. TAT: 15 DAYS.","src":"pp. 501-512"},
-{"id":"c30-q012","ch":30,"topic":"SBI Student Loan","subtopic":"Processing fee","level":5,"type":"numerical","q":"For student loans for studies in India, the processing fee is:","options":["Rs. 10,000 + GST for all","NIL UP TO RS. 20 LAKH; ABOVE RS. 20 LAKH, RS. 10,000 + GST (applicable for Medical courses)","1.5% of the loan amount","Rs. 5,000 flat"],"answer":1,"explain":"Student loans for studies IN INDIA: (a) UP TO RS. 20 LAKH — NIL; (b) ABOVE RS. 20 LAKH — RS. 10,000 + GST (applicable for MEDICAL COURSES). For studies ABROAD, students approaching for a loan ABOVE RS. 4 LAKH AND UP TO RS. 7.5 LAKH must make a DEPOSIT OF RS. 5,000 in the form of a BANKERS CHEQUE payable to 'SBI A/c ... (name of the borrower)'.","why":["It is nil up to Rs. 20 lakh.","Correct — nil up to Rs. 20 lakh, Rs. 10,000 + GST above (medical courses).","1.5% is the Personal Loan processing fee.","Rs. 5,000 is the studies-abroad deposit, not a processing fee."],"trick":"Free to twenty lakh; beyond that only medical courses pay, and only Rs. 10,000.","takeaway":"PROCESSING FEE — STUDIES IN INDIA: (a) UP TO Rs. 20 LAKH NIL · (b) ABOVE Rs. 20 LAKH Rs. 10,000 + GST (applicable for MEDICAL COURSES). STUDIES ABROAD: students approaching for a loan ABOVE Rs. 4 LAKH AND UP TO Rs. 7.5 LAKH must make a DEPOSIT OF Rs. 5,000, maintained as a BANKERS CHEQUE payable to 'SBI A/c ... (name of the borrower)'. If the applicant AVAILS the loan, the Rs. 5,000 is ADJUSTED AGAINST THE CONTRIBUTION OF MARGIN MONEY; if NO MARGIN is payable, it is ADJUSTED AGAINST THE INTEREST PAYABLE. If the applicant DOES NOT AVAIL the loan WITHIN 4 MONTHS of sanction, the amount is APPROPRIATED AND CREDITED TO COMMISSION A/C.","src":"pp. 501-512"},
-{"id":"c30-q013","ch":30,"topic":"CIBIL","subtopic":"Score thresholds","level":5,"type":"numerical","q":"For UNSECURED Education Loans, the minimum CIBIL score required is:","options":[">591","101-200 for New To Credit (NTC), or >685","101-200 for NTC, or >591","Above 750"],"answer":1,"explain":"Students and Co-borrowers must have a minimum CIBIL Score of between 101-200 FOR NEW TO CREDIT (NTC) or MORE THAN 591 (>591) FOR SECURED loans, and between 101-200 FOR NTC or >685 FOR UNSECURED Education Loans.","why":[">591 is the SECURED threshold.","Correct — 101-200 NTC, or >685 for unsecured.","That combination is the SECURED threshold.","Not the prescribed figure."],"trick":"Secured 591, unsecured 685 — no collateral means a higher bar.","takeaway":"CIBIL: Students and Co-borrowers should have a minimum CIBIL Score between 101-200 for NEW TO CREDIT (NTC) or MORE THAN 591 (>591) for SECURED, and between 101-200 for NTC or >685 for UNSECURED Education Loans. CIC REPORT from 2 PREFERRED CICs (presently TU CIBIL — PRIMARY and CRIF HIGH MARK — SECONDARY) to be obtained for SECURED loans with limits >Rs. 5 LAKHS and UNSECURED loans with limits >Rs. 4 LAKHS. IN CASE OF NO HIT, the preferred CICs are SUBSTITUTED WITH EXPERIAN AND EQUIFAX RESPECTIVELY.","src":"pp. 501-512"},
-{"id":"c30-q014","ch":30,"topic":"Co-borrower","subtopic":"Who may be co-obligor","level":5,"type":"sequence","q":"Where the parent, natural guardian, spouse and grandparent are all not alive, the Operating Units may consider as co-borrower:","options":["No one — the loan cannot be given","A 'MAJOR' SIBLING / RELATIVE / THIRD PARTY ACCEPTABLE TO THE BANK","Only another student","The institution"],"answer":1,"explain":"The co-borrower should be the PARENT/NATURAL GUARDIAN of the student borrower. For a MARRIED PERSON, the co-obligator can be the SPOUSE or the PARENT(S)/PARENTS-IN-LAW. Where parents/guardians are not there, branches may consider a GRANDPARENT as co-borrower, taking into account their net worth. Where the parent/natural guardian/spouse/grandparent are NOT ALIVE, the Operating Units may consider a 'MAJOR' SIBLING/RELATIVE/THIRD PARTY ACCEPTABLE TO THE BANK.","why":["There is a defined fallback.","Correct — a major sibling, relative or third party acceptable to the Bank.","Not a prescribed option.","Not a prescribed option."],"trick":"Parent → spouse/parents-in-law → grandparent → major sibling/relative/third party.","takeaway":"CO-BORROWER: should be the PARENT/NATURAL GUARDIAN of the student borrower. For a MARRIED PERSON, the co-obligator can be the SPOUSE or the PARENT(S)/PARENTS-IN-LAW. Where PARENTS/GUARDIANS ARE NOT THERE, branches may consider a GRANDPARENT as co-borrower, taking into account their NET WORTH. Where the parent/natural guardian/spouse/grandparent are NOT ALIVE, the Operating Units may consider a 'MAJOR' SIBLING/RELATIVE/THIRD PARTY ACCEPTABLE TO THE BANK. The CO-BORROWER CAN EXECUTE DOCUMENTS THROUGH POA where unavailable due to EXIGENCY OF SERVICES (DEFENCE and CENTRAL ARMED POLICE FORCE / PARAMILITARY) or STAYING ABROAD (NRIs). EDUCATION LOAN TO STAFF & WARD OF STAFF — NOT RETIRED STAFF.","src":"pp. 501-512"},
-{"id":"c30-q015","ch":30,"topic":"Pre-Sanction Survey","subtopic":"Scholar loans and waivers","level":5,"type":"exception","q":"Pre-Sanction Survey is invariably to be done for all Education Loans, but:","options":["It is waived for everyone with CIBIL above 700","For SCHOLAR LOANS it may be done SUBSEQUENTLY WITHIN 3 MONTHS of sanction, and it is WAIVED FOR WARDS OF DSP/CAPSP/ICGSP","It is waived for all loans up to Rs. 7.5 lakhs","It is never required"],"answer":1,"explain":"PSS is INVARIABLY TO BE DONE FOR ALL EDUCATION LOANS. In the case of SCHOLAR LOANS, PSS CAN BE DONE SUBSEQUENTLY WITHIN 3 MONTHS OF SANCTION. PSS IS WAIVED FOR WARDS OF DSP/CAPSP/ICGSP.","why":["CIBIL does not waive PSS here.","Correct — Scholar loans may do it within 3 months; wards of DSP/CAPSP/ICGSP are waived.","The Rs. 7.5 lakh threshold waives the Asset-Liability Statement and Opinion Report, not PSS.","PSS is the rule."],"trick":"Scholar loans may do the survey late; defence wards need none at all.","takeaway":"PRE-SANCTION SURVEY (PSS) INVARIABLY TO BE DONE FOR ALL EDUCATION LOANS. In case of SCHOLAR LOANS, PSS can be done SUBSEQUENTLY WITHIN 3 MONTHS of sanction. PSS WAIVED FOR WARDS OF DSP/CAPSP/ICGSP. OBTAINING OF ASSET-LIABILITY STATEMENT and COMPILATION OF OPINION REPORT has been WAIVED for loans UP TO Rs. 7.50 LAKHS; for loans ABOVE Rs. 7.50 LAKHS under various schemes, obtention of the Asset Liability Statement and compilation of the Opinion Report OF THE CO-BORROWER IS MANDATORY.","src":"pp. 501-512"},
-{"id":"c30-q016","ch":30,"topic":"Takeover and penal interest","subtopic":"Conditions","level":5,"type":"numerical","q":"Takeover of collateralised Education Loans is permissible for outstandings above Rs. 10 lakhs, provided the loan has:","options":["Been sanctioned within the last year","Been FULLY DISBURSED and has AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT","A CIBIL score above 750","No collateral"],"answer":1,"explain":"Takeover of COLLATERALISED Education Loans with outstanding MORE THAN RS. 10 LAKHS, both for STUDIES IN INDIA AND ABROAD, is permissible. The loan MUST HAVE BEEN FULLY DISBURSED and have AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT. Separately, PENAL INTEREST @2% is charged for loans above Rs. 4 LAKH on the OVERDUE AMOUNT AND OVERDUE PERIOD.","why":["A year of repayment after moratorium is required, which implies more than a year since sanction.","Correct — fully disbursed, with one year's clean repayment after moratorium.","CIBIL is not the stated takeover test.","Takeover applies to COLLATERALISED loans."],"trick":"Fully drawn, a full year of clean repayment after the moratorium, and more than Rs. 10 lakh outstanding.","takeaway":"TAKEOVER of COLLATERALISED Education Loans with outstanding MORE THAN Rs. 10 LAKHS, both for STUDIES IN INDIA AND ABROAD, is PERMISSIBLE. The loan MUST HAVE BEEN FULLY DISBURSED and have AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT. PENAL INTEREST @2% for loans ABOVE Rs. 4 LAKH, on the OVERDUE AMOUNT and the OVERDUE PERIOD. All loans sanctioned ON AND AFTER 22.06.2021 are linked to EBLR (FLOATING) EXCEPT the WEST BENGAL STUDENT CREDIT CARD (WBSCC), which is linked to EBLR (FIXED).","src":"pp. 501-512"},
-{"id":"c30-q017","ch":30,"topic":"Scheme list","subtopic":"Coverage","level":3,"type":"direct","q":"Which of these is one of the Education Loan schemes covered in this unit?","options":["SBI Flexipay","PM VIDYALAXMI and GURUJI STUDENT CREDIT CARD","SBI Maxgain","Apun Bahan"],"answer":1,"explain":"The unit covers SBI STUDENT LOAN SCHEME · SBI SCHOLAR LOAN SCHEME · SBI SKILL LOAN SCHEME · SBI GLOBAL ED-VANTAGE SCHEME · SHAURYA EDUCATION LOAN · EDUCATION LOAN SCHEMES FOR STAFF & WARDS OF STAFF · EDUCATION LOANS TO OVERSEAS CITIZENS OF INDIA (OCI)/PERSONS OF INDIAN ORIGIN (PIO) · PM VIDYALAXMI · GURUJI STUDENT CREDIT CARD.","why":["SBI Flexipay is a Home Loan product (Unit 27).","Correct — both are Education Loan schemes in this unit.","SBI Maxgain is a Home Loan product (Unit 27).","Apun Bahan is an Auto Loan scheme (Unit 29)."],"trick":"PM Vidyalaxmi and the Guruji Student Credit Card are the newest additions to the education list.","takeaway":"UNIT 30 SCHEMES: SBI STUDENT LOAN SCHEME · SBI SCHOLAR LOAN SCHEME · SBI SKILL LOAN SCHEME · SBI GLOBAL ED-VANTAGE SCHEME · SHAURYA EDUCATION LOAN · EDUCATION LOAN SCHEMES FOR STAFF & WARDS OF STAFF · EDUCATION LOANS TO OVERSEAS CITIZENS OF INDIA (OCI)/PERSONS OF INDIAN ORIGIN (PIO) · PM VIDYALAXMI · GURUJI STUDENT CREDIT CARD. As a measure of DE-RISKING the Education Loan portfolio, every effort must be made that students availing Education Loans ABOVE Rs. 7.5 LAKHS are SUITABLY COVERED BY A LIFE INSURANCE POLICY. Loan proposals from students who FAILED IN THE LAST QUALIFYING EXAMINATION INCLUDING CLASS XII and SUBSEQUENTLY CLEARED may be considered after satisfying the reasons; in case of any TIME LAG/DISCONTINUATION OF STUDIES, a suitable GAP CERTIFICATE is to be obtained.","src":"pp. 501-512"}
+{
+"id": "c30-q001",
+"ch": 30,
+"topic": "General instructions",
+"subtopic": "Priority sector",
+"level": 3,
+"type": "numerical",
+"q": "Loans to individuals for educational purposes, including vocational courses, qualify for priority sector classification up to:",
+"options": [
+"Rs. 10 lakhs",
+"RS. 25 LAKHS",
+"Rs. 7.50 lakhs",
+"Rs. 50 lakhs"
+],
+"answer": 1,
+"explain": "Loans to individuals for educational purposes, INCLUDING VOCATIONAL COURSES, UP TO RS. 25 LAKHS are eligible for PRIORITY SECTOR CLASSIFICATION.",
+"why": [
+"Not the prescribed figure.",
+"Correct — up to Rs. 25 lakhs.",
+"Rs. 7.50 lakhs is the CGFSEL/collateral threshold.",
+"Not the prescribed figure."
+],
+"trick": "Twenty-five lakh is the priority-sector line for education.",
+"takeaway": "PRIORITY SECTOR: loans to individuals for educational purposes, INCLUDING VOCATIONAL COURSES, UP TO Rs. 25 LAKHS are eligible for priority sector classification. APPLICATIONS are submitted through the VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY cases, maintained by NSDL, and through the JAN SAMARTH PORTAL for cases ELIGIBLE FOR SUBSIDY, maintained by OPL on behalf of MoHRD and DFS.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q002",
+"ch": 30,
+"topic": "Application portals",
+"subtopic": "VLP and Jan Samarth",
+"level": 4,
+"type": "difference",
+"q": "Education Loan applications for SUBSIDY-ELIGIBLE cases are submitted through:",
+"options": [
+"The Vidya Lakshmi Portal, maintained by NSDL",
+"THE JAN SAMARTH PORTAL, maintained by OPL on behalf of MoHRD and DFS",
+"psbloansin59minutes.com",
+"The branch only"
+],
+"answer": 1,
+"explain": "Applications are submitted through the VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY CASES, maintained by NSDL, and through the JAN SAMARTH PORTAL for CASES ELIGIBLE FOR SUBSIDY, maintained by OPL ON BEHALF OF MoHRD AND DFS.",
+"why": [
+"VLP handles NON-subsidy cases.",
+"Correct — Jan Samarth for subsidy cases, maintained by OPL for MoHRD and DFS.",
+"That is the Contactless Lending Platform for P-Segment borrowers.",
+"Applications go through the portals."
+],
+"trick": "Subsidy goes to Jan Samarth; everything else to Vidya Lakshmi.",
+"takeaway": "PORTALS: VIDYA LAKSHMI PORTAL (VLP) for NON-SUBSIDY cases, maintained by NSDL. JAN SAMARTH PORTAL for cases ELIGIBLE FOR SUBSIDY, maintained by OPL on behalf of MoHRD and DFS.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q003",
+"ch": 30,
+"topic": "Multi-city courses",
+"subtopic": "Classification",
+"level": 5,
+"type": "conceptual",
+"q": "A multi-city course is treated as studies in India or abroad depending on:",
+"options": [
+"Where the student spends most time",
+"WHICH UNIVERSITY AWARDS THE FINAL DEGREE — Indian University/College means studies in India, foreign University/College means studies abroad",
+"The currency of the fees",
+"The student's nationality"
+],
+"answer": 1,
+"explain": "A multi-city course is considered a Student loan for STUDIES IN INDIA if the FINAL DEGREE IS AWARDED BY AN INDIAN UNIVERSITY/COLLEGE, and STUDIES ABROAD if the FINAL DEGREE IS AWARDED BY A FOREIGN UNIVERSITY/COLLEGE. Separately, it is a Student loan for studies abroad if the loan amount is UP TO RS. 7.50 LAKHS and GLOBAL ED-VANTAGE if the loan amount is ABOVE RS. 7.50 LAKHS.",
+"why": [
+"Time spent is not the test.",
+"Correct — the awarding institution of the final degree decides.",
+"The currency is not the test.",
+"Nationality is not the test."
+],
+"trick": "Follow the degree certificate, not the classrooms.",
+"takeaway": "MULTI-CITY COURSES: (a) considered a Student loan for STUDIES IN INDIA if the FINAL DEGREE is awarded by an INDIAN UNIVERSITY/COLLEGE, and STUDIES ABROAD if awarded by a FOREIGN UNIVERSITY/COLLEGE. (b) considered a Student loan for STUDIES ABROAD if the loan amount is UP TO Rs. 7.50 LAKHS, and GLOBAL ED-VANTAGE if the loan amount is ABOVE Rs. 7.50 LAKHS.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q004",
+"ch": 30,
+"topic": "General instructions",
+"subtopic": "Books and equipment cap",
+"level": 5,
+"type": "numerical",
+"q": "The cost of books, equipment, instruments, uniforms and computers is capped at what percentage of total tuition fees, and what is the higher cap?",
+"options": [
+"10%, raised to 20%",
+"20% OF TOTAL TUITION FEES payable by students who get no concession/remission; 30% for GOVERNMENT INSTITUTES owned/managed/established by State/Central Govt. and institutes approved under Scholar loans — Lists AA, A & B",
+"25%, raised to 30%",
+"15%, raised to 25%"
+],
+"answer": 1,
+"explain": "Purchase of books, equipment, instruments, uniforms and computers at reasonable cost, and any other expense required to complete the course such as study tours, project work and thesis, is capped at 20% OF THE TOTAL TUITION FEES PAYABLE BY THE STUDENTS WHO DO NOT GET ANY CONCESSION/REMISSIONS. For GOVERNMENT INSTITUTES owned/managed/established by State Govt./Central Govt. and institutes approved under Scholar loans — LIST AA, A & B — the cap is 30%.",
+"why": [
+"The caps are 20% and 30%.",
+"Correct — 20% generally, 30% for government institutes and Scholar loan Lists AA, A & B.",
+"The general cap is 20%.",
+"The caps are 20% and 30%."
+],
+"trick": "Twenty percent normally, thirty for government institutes and the top Scholar lists.",
+"takeaway": "BOOKS/EQUIPMENT/INSTRUMENTS/UNIFORMS/COMPUTER at reasonable cost, and any other expense required to complete the course (study tours, project work, thesis etc.), capped at 20% OF TOTAL TUITION FEES payable by students who do not get any concession/remissions; 30% for GOVERNMENT INSTITUTES owned/managed/established by State Govt./Central Govt. and institutes approved under Scholar loans — LIST AA, A & B. CONTINGENCY EXPENSES UP TO 5% to meet unforeseen requirements of the Student borrower UNDER GLOBAL ED-VANTAGE LOAN ONLY.",
+"src": "pp. 501-512",
+"retest": {
+"q": "Contingency expenses of up to 5% are available under which scheme only?",
+"options": [
+"SBI Student Loan",
+"GLOBAL ED-VANTAGE LOAN ONLY",
+"Skill Loan",
+"Scholar Loan"
+],
+"answer": 1,
+"explain": "Contingency expenses up to 5%, to meet unforeseen requirements of the Student borrower, are available under GLOBAL ED-VANTAGE LOAN ONLY."
+}
+},
+{
+"id": "c30-q005",
+"ch": 30,
+"topic": "Margins",
+"subtopic": "Student Loans",
+"level": 5,
+"type": "numerical",
+"q": "For Student Loans, the margin above Rs. 4 lakhs is:",
+"options": [
+"Nil for both India and abroad",
+"5% FOR STUDIES IN INDIA and 15% FOR STUDIES ABROAD",
+"15% for India and 5% for abroad",
+"10% for both"
+],
+"answer": 1,
+"explain": "Student Loan margins: UP TO RS. 4 LAKHS — NIL; ABOVE RS. 4 LAKHS — 5% FOR STUDIES IN INDIA and 15% FOR STUDIES ABROAD. Scholar Loans: up to Rs. 4 lakhs NIL, Rs. 4–7.5 lakhs 5%, ABOVE Rs. 7.5 LAKHS NIL. Global Ed-Vantage: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15%, ABOVE Rs. 20 LAKHS 10%. Shaurya Education Loan: up to Rs. 4 lakhs NIL, above Rs. 4 lakhs 5%. SKILL LOANS: NIL.",
+"why": [
+"Nil applies only up to Rs. 4 lakhs.",
+"Correct — 5% India, 15% abroad.",
+"These figures are reversed.",
+"Neither figure matches."
+],
+"trick": "Nil to four lakh; then 5% at home, 15% abroad.",
+"takeaway": "MARGINS — STUDENT LOANS: up to Rs. 4 lakhs NIL; above Rs. 4 lakhs 5% for STUDIES IN INDIA and 15% for STUDIES ABROAD. SCHOLAR LOANS: up to Rs. 4 lakhs NIL · Rs. 4–7.5 lakhs 5% · ABOVE Rs. 7.5 LAKHS NIL. GLOBAL ED-VANTAGE: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15% · ABOVE Rs. 20 LAKHS 10%. SHAURYA EDUCATION LOAN: up to Rs. 4 lakhs NIL · above Rs. 4 lakhs 5%. SKILL LOANS: NIL.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q006",
+"ch": 30,
+"topic": "Margins",
+"subtopic": "Scholar and Global Ed-Vantage",
+"level": 5,
+"type": "tricky",
+"q": "Which scheme has a margin that FALLS as the loan amount rises?",
+"options": [
+"Student Loan",
+"SCHOLAR LOAN (nil / 5% / nil) and GLOBAL ED-VANTAGE (15% then 10% above Rs. 20 lakhs)",
+"Shaurya Education Loan",
+"Skill Loan"
+],
+"answer": 1,
+"explain": "SCHOLAR LOANS run NIL up to Rs. 4 lakhs, 5% between Rs. 4 and 7.5 lakhs, and NIL AGAIN ABOVE RS. 7.5 LAKHS — the margin falls back to nil at the top. GLOBAL ED-VANTAGE runs 15% above Rs. 7.5 lakhs and up to Rs. 20 lakhs, then 10% ABOVE RS. 20 LAKHS — also falling. Student Loan and Shaurya margins only rise; Skill Loans are NIL throughout.",
+"why": [
+"Student Loan margins only rise.",
+"Correct — both Scholar and Global Ed-Vantage margins fall at the top band.",
+"Shaurya margins only rise, from nil to 5%.",
+"Skill Loans are nil throughout, so nothing falls."
+],
+"trick": "Scholar loans reward the best institutions by dropping the margin back to nil above Rs. 7.5 lakhs.",
+"takeaway": "SCHOLAR LOANS margin: up to Rs. 4 lakhs NIL · Rs. 4–7.5 lakhs 5% · ABOVE Rs. 7.5 LAKHS NIL. GLOBAL ED-VANTAGE margin: above Rs. 7.5 lakhs and up to Rs. 20 lakhs 15% · ABOVE Rs. 20 LAKHS 10%. SKILL LOANS: NIL throughout.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q007",
+"ch": 30,
+"topic": "Concessions",
+"subtopic": "Girl students",
+"level": 4,
+"type": "exception",
+"q": "The 50 bps concession for girl students is available on card interest rates for all loans EXCLUDING:",
+"options": [
+"Global Ed-Vantage",
+"SCHOLAR & SKILL LOANS",
+"Student Loans",
+"Shaurya Education Loan"
+],
+"answer": 1,
+"explain": "Concessions on card interest rates are available for ALL LOANS EXCLUDING SCHOLAR & SKILL LOANS: 50 BPS FOR GIRL STUDENTS. Note also that for loans up to Rs. 7.5 lakhs covered under the Credit Guarantee Scheme, the 50 BPS CONCESSION FOR INSURANCE COVERAGE WILL NOT BE AVAILABLE, and that there is a 1% CONCESSION for the FULL TENURE if FULL INTEREST IS SERVICED DURING MORATORIUM.",
+"why": [
+"Global Ed-Vantage is not excluded.",
+"Correct — Scholar & Skill Loans are excluded.",
+"Student Loans are not excluded.",
+"Shaurya Education Loan is not excluded."
+],
+"trick": "Scholar and Skill loans are already concessionally priced, so no further concession applies.",
+"takeaway": "CONCESSIONS on card interest rates available for ALL LOANS EXCLUDING SCHOLAR & SKILL LOANS: 50 BPS FOR GIRL STUDENTS (0.50% concession). For loans UP TO Rs. 7.5 LAKHS COVERED UNDER THE CREDIT GUARANTEE SCHEME, the 50 BPS CONCESSION FOR INSURANCE COVERAGE WILL NOT BE AVAILABLE. 1% CONCESSION in interest rate FOR THE FULL TENURE of the loan IF FULL INTEREST IS SERVICED DURING MORATORIUM.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q008",
+"ch": 30,
+"topic": "General instructions",
+"subtopic": "Reimbursement and validity",
+"level": 4,
+"type": "numerical",
+"q": "Fee already paid by the borrower from their own sources may be reimbursed provided the claim is made within:",
+"options": [
+"3 months of payment",
+"6 MONTHS OF THE PAYMENT; and since Education Loans carry all the features of Term Loans, sanctions remain valid for 6 MONTHS",
+"12 months of payment",
+"The same financial year"
+],
+"answer": 1,
+"explain": "REIMBURSEMENT of fees already paid to the Institute (the LAST INSTALMENT FOR THE SEMESTER/TERM) by the borrower FROM THEIR OWN SOURCES — including amounts arranged from friends/relatives — may be considered provided the reimbursement is CLAIMED WITHIN 6 MONTHS OF THE PAYMENT. Since Education Loans carry all the features of Term Loans, THE SANCTIONS REMAIN VALID FOR 6 MONTHS.",
+"why": [
+"The window is 6 months.",
+"Correct — 6 months for reimbursement, and sanctions valid 6 months.",
+"The window is 6 months.",
+"The window is 6 months from payment, not a financial year."
+],
+"trick": "Six months to claim the refund, six months for the sanction to live.",
+"takeaway": "REIMBURSEMENT: fee already paid to the Institute (LAST INSTALMENT FOR SEMESTER/TERM) by the borrower FROM THEIR OWN SOURCES (including amounts arranged from FRIENDS/RELATIVES) may be considered provided the reimbursement is CLAIMED WITHIN 6 MONTHS OF THE PAYMENT. Education Loans carry all the features of TERM LOANS, so the SANCTIONS REMAIN VALID FOR 6 MONTHS (in LOS as well). Normally, SANCTION/REJECTION will be COMMUNICATED WITHIN 15 DAYS of receipt of a duly completed application with supporting documents. REGISTRATION UNDER CERSAI within 30 DAYS in case of collateralized loans where LAND & BUILDING have been offered as security.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q009",
+"ch": 30,
+"topic": "SBI Student Loan",
+"subtopic": "Loan limits in India",
+"level": 5,
+"type": "numerical",
+"q": "For MBBS/MD/MS (Medical) studies in India at an institute ranked under the Top 100 by NIRF, the loan limit is:",
+"options": [
+"Up to Rs. 50.00 lakhs",
+"UP TO RS. 75.00 LAKHS",
+"Up to Rs. 30.00 lakhs",
+"Up to Rs. 100.00 lakhs"
+],
+"answer": 1,
+"explain": "For MBBS/MD/MS (Medical) in India: UP TO RS. 75.00 LAKHS at institutes RANKED UNDER THE TOP 100 BY NIRF (NATIONAL INSTITUTE RANKING FRAMEWORK), and UP TO RS. 50.00 LAKHS at all other eligible institutes. For ALL COURSES OTHER THAN MEDICAL, including engineering, management and dental: UP TO RS. 50.00 LAKHS (Top 100 NIRF) and UP TO RS. 30.00 LAKHS (other institutes).",
+"why": [
+"Rs. 50 lakhs applies to medical courses at non-Top-100 institutes.",
+"Correct — Rs. 75 lakhs for medical at Top 100 NIRF institutes.",
+"Rs. 30 lakhs applies to non-medical courses at other institutes.",
+"Rs. 100 lakhs arises only under the CGM deviation."
+],
+"trick": "Medical gets 75/50; everything else gets 50/30.",
+"takeaway": "SBI STUDENT LOAN — STUDIES IN INDIA: MBBS/MD/MS (MEDICAL) — up to Rs. 75.00 LAKHS at institutes RANKED UNDER TOP 100 BY NIRF, up to Rs. 50.00 LAKHS at all other eligible institutes. ALL COURSES OTHER THAN MEDICAL (engineering, management, dental etc.) — up to Rs. 50.00 LAKHS (Top 100 NIRF), up to Rs. 30.00 LAKHS (other institutes). CGM OF THE CIRCLE is empowered to approve DEVIATION case-to-case: MEDICAL — NO UPPER CAP (Top 100 NIRF) / up to Rs. 100.00 LAKHS (others); NON-MEDICAL — up to Rs. 100.00 LAKHS (Top 100 NIRF) / up to Rs. 50.00 LAKHS (others). STUDIES ABROAD — MAXIMUM Rs. 7.50 LAKHS; limits above Rs. 7.50 lakhs are covered under GLOBAL ED-VANTAGE.",
+"src": "pp. 501-512",
+"retest": {
+"q": "Under the CGM deviation for studies in India, what is the cap for MBBS/MD/MS at a Top-100 NIRF institute?",
+"options": [
+"Rs. 75 lakhs",
+"Rs. 100 lakhs",
+"NO UPPER CAP",
+"Rs. 50 lakhs"
+],
+"answer": 2,
+"explain": "Under the CGM deviation, MBBS/MD/MS (Medical) at a Top-100 NIRF institute carries NO UPPER CAP; at other institutes the deviation cap is Rs. 100.00 lakhs."
+}
+},
+{
+"id": "c30-q010",
+"ch": 30,
+"topic": "SBI Student Loan",
+"subtopic": "Collateral security",
+"level": 5,
+"type": "numerical",
+"q": "For a Student Loan above Rs. 7.5 lakh and up to Rs. 20 lakh, the realizable value of security should cover:",
+"options": [
+"75% of the loan amount",
+"100% OF THE LOAN AMOUNT — rising to 110% above Rs. 20 lakh",
+"110% at all levels",
+"No security is needed"
+],
+"answer": 1,
+"explain": "Collateral security: UP TO RS. 4 LAKH — NIL. UP TO RS. 7.50 LAKH — ONLY CO-OBLIGATION OF PARENT(S), as the loans are covered under the CREDIT GUARANTEE SCHEME CGFSEL. ABOVE RS. 7.50 LAKH — TANGIBLE SECURITY PLUS GUARANTEE OF CO-BORROWER, with the REALIZABLE VALUE COVERING 100% of the loan amount ABOVE RS. 7.5 LAKH AND UP TO RS. 20 LAKH, and 110% ABOVE RS. 20 LAKH.",
+"why": [
+"75% is not a prescribed coverage.",
+"Correct — 100% up to Rs. 20 lakh, 110% beyond.",
+"110% applies only above Rs. 20 lakh.",
+"Security is required above Rs. 7.50 lakh."
+],
+"trick": "Nothing to Rs. 4 lakh, parents' co-obligation to Rs. 7.5 lakh, 100% to Rs. 20 lakh, 110% beyond.",
+"takeaway": "COLLATERAL SECURITY: UP TO Rs. 4 LAKH — NIL · UP TO Rs. 7.50 LAKH — ONLY CO-OBLIGATION OF PARENT(S), the loans being covered under the CREDIT GUARANTEE SCHEME CGFSEL · ABOVE Rs. 7.50 LAKH — TANGIBLE SECURITY + GUARANTEE OF CO-BORROWER · ABOVE Rs. 7.5 LAKH AND UP TO Rs. 20 LAKH — REALIZABLE VALUE SHOULD COVER 100% OF THE LOAN AMOUNT · ABOVE Rs. 20 LAKH — REALIZABLE VALUE SHOULD COVER 110% OF THE LOAN AMOUNT.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q011",
+"ch": 30,
+"topic": "SBI Student Loan",
+"subtopic": "Moratorium and repayment",
+"level": 4,
+"type": "numerical",
+"q": "The Student Loan moratorium and repayment period are:",
+"options": [
+"6 months after course completion; 10 years",
+"12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING EMPLOYMENT; repayment 15 YEARS AFTER MORATORIUM",
+"24 months; 20 years",
+"No moratorium; 15 years"
+],
+"answer": 1,
+"explain": "The MORATORIUM is 12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING EMPLOYMENT. The REPAYMENT PERIOD is 15 YEARS AFTER MORATORIUM. The REPAYMENT START DATE is COURSE COMPLETION MONTH + 6/12 MONTHS, and the repayment schedule is generated for 180 EMIs.",
+"why": [
+"The moratorium runs to 12 months after course completion and repayment is 15 years.",
+"Correct — 12 months after course or 6 after employment; 15 years' repayment.",
+"Neither figure matches.",
+"There is a moratorium."
+],
+"trick": "15 years is 180 EMIs — the schedule is generated for exactly that many.",
+"takeaway": "MORATORIUM: 12 MONTHS AFTER COMPLETION OF COURSE or 06 MONTHS AFTER GETTING THE EMPLOYMENT. LOAN TYPE: TERM LOAN. REPAYMENT PERIOD: 15 YEARS AFTER MORATORIUM. REPAYMENT START DATE is COURSE COMPLETION MONTH + 6/12 MONTHS, and the REPAYMENT SCHEDULE IS GENERATED FOR 180 EMIs. TAT: 15 DAYS.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q012",
+"ch": 30,
+"topic": "SBI Student Loan",
+"subtopic": "Processing fee",
+"level": 5,
+"type": "numerical",
+"q": "For student loans for studies in India, the processing fee is:",
+"options": [
+"Rs. 10,000 + GST for all",
+"NIL UP TO RS. 20 LAKH; ABOVE RS. 20 LAKH, RS. 10,000 + GST (applicable for Medical courses)",
+"1.5% of the loan amount",
+"Rs. 5,000 flat"
+],
+"answer": 1,
+"explain": "Student loans for studies IN INDIA: (a) UP TO RS. 20 LAKH — NIL; (b) ABOVE RS. 20 LAKH — RS. 10,000 + GST (applicable for MEDICAL COURSES). For studies ABROAD, students approaching for a loan ABOVE RS. 4 LAKH AND UP TO RS. 7.5 LAKH must make a DEPOSIT OF RS. 5,000 in the form of a BANKERS CHEQUE payable to 'SBI A/c ... (name of the borrower)'.",
+"why": [
+"It is nil up to Rs. 20 lakh.",
+"Correct — nil up to Rs. 20 lakh, Rs. 10,000 + GST above (medical courses).",
+"1.5% is the Personal Loan processing fee.",
+"Rs. 5,000 is the studies-abroad deposit, not a processing fee."
+],
+"trick": "Free to twenty lakh; beyond that only medical courses pay, and only Rs. 10,000.",
+"takeaway": "PROCESSING FEE — STUDIES IN INDIA: (a) UP TO Rs. 20 LAKH NIL · (b) ABOVE Rs. 20 LAKH Rs. 10,000 + GST (applicable for MEDICAL COURSES). STUDIES ABROAD: students approaching for a loan ABOVE Rs. 4 LAKH AND UP TO Rs. 7.5 LAKH must make a DEPOSIT OF Rs. 5,000, maintained as a BANKERS CHEQUE payable to 'SBI A/c ... (name of the borrower)'. If the applicant AVAILS the loan, the Rs. 5,000 is ADJUSTED AGAINST THE CONTRIBUTION OF MARGIN MONEY; if NO MARGIN is payable, it is ADJUSTED AGAINST THE INTEREST PAYABLE. If the applicant DOES NOT AVAIL the loan WITHIN 4 MONTHS of sanction, the amount is APPROPRIATED AND CREDITED TO COMMISSION A/C.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q013",
+"ch": 30,
+"topic": "CIBIL",
+"subtopic": "Score thresholds",
+"level": 5,
+"type": "numerical",
+"q": "For UNSECURED Education Loans, the minimum CIBIL score required is:",
+"options": [
+">591",
+"101-200 for New To Credit (NTC), or >685",
+"101-200 for NTC, or >591",
+"Above 750"
+],
+"answer": 1,
+"explain": "Students and Co-borrowers must have a minimum CIBIL Score of between 101-200 FOR NEW TO CREDIT (NTC) or MORE THAN 591 (>591) FOR SECURED loans, and between 101-200 FOR NTC or >685 FOR UNSECURED Education Loans.",
+"why": [
+">591 is the SECURED threshold.",
+"Correct — 101-200 NTC, or >685 for unsecured.",
+"That combination is the SECURED threshold.",
+"Not the prescribed figure."
+],
+"trick": "Secured 591, unsecured 685 — no collateral means a higher bar.",
+"takeaway": "CIBIL: Students and Co-borrowers should have a minimum CIBIL Score between 101-200 for NEW TO CREDIT (NTC) or MORE THAN 591 (>591) for SECURED, and between 101-200 for NTC or >685 for UNSECURED Education Loans. CIC REPORT from 2 PREFERRED CICs (presently TU CIBIL — PRIMARY and CRIF HIGH MARK — SECONDARY) to be obtained for SECURED loans with limits >Rs. 5 LAKHS and UNSECURED loans with limits >Rs. 4 LAKHS. IN CASE OF NO HIT, the preferred CICs are SUBSTITUTED WITH EXPERIAN AND EQUIFAX RESPECTIVELY.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q014",
+"ch": 30,
+"topic": "Co-borrower",
+"subtopic": "Who may be co-obligor",
+"level": 5,
+"type": "sequence",
+"q": "Where the parent, natural guardian, spouse and grandparent are all not alive, the Operating Units may consider as co-borrower:",
+"options": [
+"No one — the loan cannot be given",
+"A 'MAJOR' SIBLING / RELATIVE / THIRD PARTY ACCEPTABLE TO THE BANK",
+"Only another student",
+"The institution"
+],
+"answer": 1,
+"explain": "The co-borrower should be the PARENT/NATURAL GUARDIAN of the student borrower. For a MARRIED PERSON, the co-obligator can be the SPOUSE or the PARENT(S)/PARENTS-IN-LAW. Where parents/guardians are not there, branches may consider a GRANDPARENT as co-borrower, taking into account their net worth. Where the parent/natural guardian/spouse/grandparent are NOT ALIVE, the Operating Units may consider a 'MAJOR' SIBLING/RELATIVE/THIRD PARTY ACCEPTABLE TO THE BANK.",
+"why": [
+"There is a defined fallback.",
+"Correct — a major sibling, relative or third party acceptable to the Bank.",
+"Not a prescribed option.",
+"Not a prescribed option."
+],
+"trick": "Parent → spouse/parents-in-law → grandparent → major sibling/relative/third party.",
+"takeaway": "CO-BORROWER: should be the PARENT/NATURAL GUARDIAN of the student borrower. For a MARRIED PERSON, the co-obligator can be the SPOUSE or the PARENT(S)/PARENTS-IN-LAW. Where PARENTS/GUARDIANS ARE NOT THERE, branches may consider a GRANDPARENT as co-borrower, taking into account their NET WORTH. Where the parent/natural guardian/spouse/grandparent are NOT ALIVE, the Operating Units may consider a 'MAJOR' SIBLING/RELATIVE/THIRD PARTY ACCEPTABLE TO THE BANK. The CO-BORROWER CAN EXECUTE DOCUMENTS THROUGH POA where unavailable due to EXIGENCY OF SERVICES (DEFENCE and CENTRAL ARMED POLICE FORCE / PARAMILITARY) or STAYING ABROAD (NRIs). EDUCATION LOAN TO STAFF & WARD OF STAFF — NOT RETIRED STAFF.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q015",
+"ch": 30,
+"topic": "Pre-Sanction Survey",
+"subtopic": "Scholar loans and waivers",
+"level": 5,
+"type": "exception",
+"q": "Pre-Sanction Survey is invariably to be done for all Education Loans, but:",
+"options": [
+"It is waived for everyone with CIBIL above 700",
+"For SCHOLAR LOANS it may be done SUBSEQUENTLY WITHIN 3 MONTHS of sanction, and it is WAIVED FOR WARDS OF DSP/CAPSP/ICGSP",
+"It is waived for all loans up to Rs. 7.5 lakhs",
+"It is never required"
+],
+"answer": 1,
+"explain": "PSS is INVARIABLY TO BE DONE FOR ALL EDUCATION LOANS. In the case of SCHOLAR LOANS, PSS CAN BE DONE SUBSEQUENTLY WITHIN 3 MONTHS OF SANCTION. PSS IS WAIVED FOR WARDS OF DSP/CAPSP/ICGSP.",
+"why": [
+"CIBIL does not waive PSS here.",
+"Correct — Scholar loans may do it within 3 months; wards of DSP/CAPSP/ICGSP are waived.",
+"The Rs. 7.5 lakh threshold waives the Asset-Liability Statement and Opinion Report, not PSS.",
+"PSS is the rule."
+],
+"trick": "Scholar loans may do the survey late; defence wards need none at all.",
+"takeaway": "PRE-SANCTION SURVEY (PSS) INVARIABLY TO BE DONE FOR ALL EDUCATION LOANS. In case of SCHOLAR LOANS, PSS can be done SUBSEQUENTLY WITHIN 3 MONTHS of sanction. PSS WAIVED FOR WARDS OF DSP/CAPSP/ICGSP. OBTAINING OF ASSET-LIABILITY STATEMENT and COMPILATION OF OPINION REPORT has been WAIVED for loans UP TO Rs. 7.50 LAKHS; for loans ABOVE Rs. 7.50 LAKHS under various schemes, obtention of the Asset Liability Statement and compilation of the Opinion Report OF THE CO-BORROWER IS MANDATORY.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q016",
+"ch": 30,
+"topic": "Takeover and penal interest",
+"subtopic": "Conditions",
+"level": 5,
+"type": "numerical",
+"q": "Takeover of collateralised Education Loans is permissible for outstandings above Rs. 10 lakhs, provided the loan has:",
+"options": [
+"Been sanctioned within the last year",
+"Been FULLY DISBURSED and has AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT",
+"A CIBIL score above 750",
+"No collateral"
+],
+"answer": 1,
+"explain": "Takeover of COLLATERALISED Education Loans with outstanding MORE THAN RS. 10 LAKHS, both for STUDIES IN INDIA AND ABROAD, is permissible. The loan MUST HAVE BEEN FULLY DISBURSED and have AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT. Separately, PENAL INTEREST @2% is charged for loans above Rs. 4 LAKH on the OVERDUE AMOUNT AND OVERDUE PERIOD.",
+"why": [
+"A year of repayment after moratorium is required, which implies more than a year since sanction.",
+"Correct — fully disbursed, with one year's clean repayment after moratorium.",
+"CIBIL is not the stated takeover test.",
+"Takeover applies to COLLATERALISED loans."
+],
+"trick": "Fully drawn, a full year of clean repayment after the moratorium, and more than Rs. 10 lakh outstanding.",
+"takeaway": "TAKEOVER of COLLATERALISED Education Loans with outstanding MORE THAN Rs. 10 LAKHS, both for STUDIES IN INDIA AND ABROAD, is PERMISSIBLE. The loan MUST HAVE BEEN FULLY DISBURSED and have AT LEAST 1-YEAR REPAYMENT TRACK RECORD AFTER MORATORIUM WITHOUT ANY DEFAULT. PENAL INTEREST @2% for loans ABOVE Rs. 4 LAKH, on the OVERDUE AMOUNT and the OVERDUE PERIOD. All loans sanctioned ON AND AFTER 22.06.2021 are linked to EBLR (FLOATING) EXCEPT the WEST BENGAL STUDENT CREDIT CARD (WBSCC), which is linked to EBLR (FIXED).",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q017",
+"ch": 30,
+"topic": "Scheme list",
+"subtopic": "Coverage",
+"level": 3,
+"type": "direct",
+"q": "Which of these is one of the Education Loan schemes covered in this unit?",
+"options": [
+"SBI Flexipay",
+"PM VIDYALAXMI and GURUJI STUDENT CREDIT CARD",
+"SBI Maxgain",
+"Apun Bahan"
+],
+"answer": 1,
+"explain": "The unit covers SBI STUDENT LOAN SCHEME · SBI SCHOLAR LOAN SCHEME · SBI SKILL LOAN SCHEME · SBI GLOBAL ED-VANTAGE SCHEME · SHAURYA EDUCATION LOAN · EDUCATION LOAN SCHEMES FOR STAFF & WARDS OF STAFF · EDUCATION LOANS TO OVERSEAS CITIZENS OF INDIA (OCI)/PERSONS OF INDIAN ORIGIN (PIO) · PM VIDYALAXMI · GURUJI STUDENT CREDIT CARD.",
+"why": [
+"SBI Flexipay is a Home Loan product (Unit 27).",
+"Correct — both are Education Loan schemes in this unit.",
+"SBI Maxgain is a Home Loan product (Unit 27).",
+"Apun Bahan is an Auto Loan scheme (Unit 29)."
+],
+"trick": "PM Vidyalaxmi and the Guruji Student Credit Card are the newest additions to the education list.",
+"takeaway": "UNIT 30 SCHEMES: SBI STUDENT LOAN SCHEME · SBI SCHOLAR LOAN SCHEME · SBI SKILL LOAN SCHEME · SBI GLOBAL ED-VANTAGE SCHEME · SHAURYA EDUCATION LOAN · EDUCATION LOAN SCHEMES FOR STAFF & WARDS OF STAFF · EDUCATION LOANS TO OVERSEAS CITIZENS OF INDIA (OCI)/PERSONS OF INDIAN ORIGIN (PIO) · PM VIDYALAXMI · GURUJI STUDENT CREDIT CARD. As a measure of DE-RISKING the Education Loan portfolio, every effort must be made that students availing Education Loans ABOVE Rs. 7.5 LAKHS are SUITABLY COVERED BY A LIFE INSURANCE POLICY. Loan proposals from students who FAILED IN THE LAST QUALIFYING EXAMINATION INCLUDING CLASS XII and SUBSEQUENTLY CLEARED may be considered after satisfying the reasons; in case of any TIME LAG/DISCONTINUATION OF STUDIES, a suitable GAP CERTIFICATE is to be obtained.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q101",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Application portals",
+"level": 3,
+"type": "direct",
+"q": "Applications for Education Loans in NON-SUBSIDY cases are submitted through the Vidya Lakshmi Portal (VLP), which is maintained by:",
+"options": [
+"NSDL",
+"Canara Bank",
+"Indian Banks Association directly",
+"OPL on behalf of MoHRD and DFS"
+],
+"answer": 0,
+"explain": "General Instruction 2 states that applications are to be submitted through Vidya Lakshmi Portal (VLP) for non-subsidy cases maintained by NSDL, and through Jan Samarth Portal for cases eligible for subsidy, maintained by OPL on behalf of MoHRD and DFS.",
+"why": [
+"Correct - VLP for non-subsidy cases is maintained by NSDL.",
+"Wrong - Canara Bank is the nodal bank for CSIS and manages the PM-Vidyalaxmi portal, not VLP.",
+"Wrong - IBA engaged the services of NSDL e-governance to develop the portal; NSDL maintains it.",
+"Wrong - OPL maintains the Jan Samarth Portal for subsidy cases, not VLP."
+],
+"trick": "No-Subsidy -> NSDL; Subsidy -> Samarth (OPL).",
+"takeaway": "PORTALS: Non-subsidy -> VIDYA LAKSHMI PORTAL maintained by NSDL; Subsidy-eligible -> JAN SAMARTH PORTAL maintained by OPL on behalf of MoHRD and DFS. VLP launched 15 AUGUST 2015, developed by NSDL e-governance engaged by IBA, Rs. 100 levy on approved/disbursed applications.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q102",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Multi-city courses",
+"level": 4,
+"type": "tricky",
+"q": "A multi-city course student applies for a loan for studies abroad of Rs. 9 lakhs. Under which scheme will it be considered?",
+"options": [
+"SBI Scholar Loan",
+"SBI Global Ed-Vantage",
+"SBI Skill Loan",
+"SBI Student Loan for studies abroad"
+],
+"answer": 1,
+"explain": "General Instruction 3(b) states a multi-city course will be considered as Student loan for studies abroad if the loan amount is up to Rs 7.50 lakhs and as Global Ed-Vantage if the loan amount is ABOVE Rs 7.50 lakhs. Rs. 9 lakhs is above Rs. 7.50 lakhs -> Global Ed-Vantage.",
+"why": [
+"Wrong - Scholar Loan is a separate institute-list based scheme, not the multi-city abroad rule.",
+"Correct - above Rs. 7.50 lakhs a multi-city abroad case goes to Global Ed-Vantage.",
+"Wrong - Skill Loan is for skill development courses, maximum Rs. 7,50,000.",
+"Wrong - Student Loan for studies abroad applies only up to Rs. 7.50 lakhs."
+],
+"trick": "Multi-city abroad: 7.50 lakh is the switch - at or below = Student, above = Global Ed-Vantage.",
+"takeaway": "MULTI-CITY COURSES: final degree by Indian University/College -> studies in INDIA; foreign University/College -> studies ABROAD. Loan UP TO Rs. 7.50 LAKHS -> Student loan abroad; ABOVE Rs. 7.50 LAKHS -> GLOBAL ED-VANTAGE.",
+"src": "pp. 501-512",
+"retest": {
+"q": "A multi-city course where the final degree is awarded by an Indian University is treated as:",
+"options": [
+"Studies abroad",
+"Studies in India",
+"Skill loan",
+"Not eligible"
+],
+"answer": 1,
+"explain": "It is considered a Student loan for studies in India if the final degree is awarded by an Indian University/College."
+}
+},
+{
+"id": "c30-q103",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Credit Information Companies",
+"level": 4,
+"type": "numerical",
+"q": "CIC reports from 2 preferred CICs must be obtained for secured loans with limits above which amount, and unsecured loans above which amount?",
+"options": [
+"Both above Rs. 5 lakhs",
+"Secured > Rs. 4 lakhs; Unsecured > Rs. 5 lakhs",
+"Secured > Rs. 5 lakhs; Unsecured > Rs. 4 lakhs",
+"Secured > Rs. 7.50 lakhs; Unsecured > Rs. 4 lakhs"
+],
+"answer": 2,
+"explain": "The source states: CIC Report from 2 preferred CICs (Presently, TU CIBIL-Primary and CRIF High Mark-Secondary) to be obtained for secured loans with limits > Rs.5 lakhs and Unsecured loan with limits > Rs.4 lakhs.",
+"why": [
+"Wrong - unsecured has the lower threshold of Rs. 4 lakhs.",
+"Wrong - the figures are reversed; secured is the higher threshold at Rs. 5 lakhs.",
+"Correct - secured above Rs. 5 lakhs, unsecured above Rs. 4 lakhs.",
+"Wrong - Rs. 7.50 lakhs is the collateral-free/CGFSEL threshold, not the CIC threshold."
+],
+"trick": "Secured gets the bigger cushion: 5; Unsecured the smaller: 4.",
+"takeaway": "CIC REPORTS from 2 preferred CICs: TU CIBIL (PRIMARY) + CRIF HIGH MARK (SECONDARY); SECURED > Rs. 5 LAKHS, UNSECURED > Rs. 4 LAKHS. On NO HIT, substitute with EXPERIAN and EQUIFAX respectively.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q104",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi ROI",
+"level": 5,
+"type": "match",
+"q": "Match the PM-Vidyalaxmi effective rates of interest to the categories:",
+"options": [
+"Utkarsh 8.65%, Uttam 8.15%, Uday 7.90%",
+"Utkarsh 9.15%, Uttam 7.95%, Uday 7.65%",
+"Utkarsh 7.95%, Uttam 7.65%, Uday 9.15%",
+"Utkarsh 7.65%, Uttam 7.95%, Uday 9.15%"
+],
+"answer": 3,
+"explain": "The PM-Vidyalaxmi rate table shows EBR 8.65 plus CRP 0.35 for all three, with the business strategy discount/premium differing: PMVL-Utkarsh (-)1.35 -> effective 7.65; PMVL-Uttam (-)1.05 -> effective 7.95; PMVL-Uday (+)0.15 -> effective 9.15. There is NO concession for a girl child under PM-Vidyalaxmi.",
+"why": [
+"Wrong - 8.65% and 8.15% are Shaurya effective rates.",
+"Wrong - Uday is the costliest at 9.15%, not Utkarsh.",
+"Wrong - the Utkarsh and Uttam rates are swapped.",
+"Correct - Utkarsh 7.65%, Uttam 7.95%, Uday 9.15%."
+],
+"trick": "Best institutions, best rate: Utkarsh 7.65 < Uttam 7.95 < Uday 9.15.",
+"takeaway": "PM-VIDYALAXMI ROI: EBR 8.65 + CRP 0.35 for all; UTKARSH (-)1.35 BSD -> 7.65%; UTTAM (-)1.05 -> 7.95%; UDAY (+)0.15 BSP -> 9.15%. NO CONCESSION FOR GIRL CHILD. Terms for serving staff and their spouse/ward under the scheme follow extant instructions.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q105",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Eligible expenses",
+"level": 4,
+"type": "difference",
+"q": "For Government institutes owned/managed/established by State or Central Govt. and institutes approved under Scholar loans List AA, A and B, the cap on books, equipment, instruments, uniforms, computer and other course expenses is:",
+"options": [
+"30% of total tuition fees",
+"10% of total tuition fees",
+"20% of total tuition fees",
+"25% of total tuition fees"
+],
+"answer": 0,
+"explain": "The general cap is 20% of the total tuition fees payable by students who do not get any concession/remissions, but in the case of Government institutes owned/managed/established by State/Central Govt. and institutes approved under Scholar loans List AA, A and B, the cap is 30% of such total tuition fees.",
+"why": [
+"Correct - 30% applies for Govt. institutes and Scholar List AA, A and B institutes.",
+"Wrong - 10% is the cap on caution deposit/building fund/refundable deposit.",
+"Wrong - 20% is the general cap for other institutes.",
+"Wrong - 25% is not a cap used here; Rs. 25 lakhs is the priority sector limit."
+],
+"trick": "Government and top Scholar lists get the better deal: 30% not 20%.",
+"takeaway": "EXPENSE CAPS: books/equipment/instruments/uniforms/computer/study tours/project/thesis -> 20% OF TOTAL TUITION FEES generally; 30% for GOVT. institutes (State/Central) and SCHOLAR LIST AA, A & B. CAUTION DEPOSIT/building fund/refundable deposit -> max 10% OF TUITION FEES FOR ENTIRE COURSE. CONTINGENCY 5% only under GLOBAL ED-VANTAGE.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q106",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Contingency expenses",
+"level": 3,
+"type": "exception",
+"q": "Contingency expenses of up to 5% to meet unforeseen requirements of the student borrower are available under:",
+"options": [
+"SBI Scholar Loan only",
+"SBI Global Ed-Vantage loan only",
+"All education loan schemes",
+"SBI Student Loan only"
+],
+"answer": 1,
+"explain": "The source states: Contingency expenses upto 5% to meet unforeseen requirement of Student borrower under Global Ed-Vantage loan only. The Global Ed-Vantage scheme details repeat that Contingency Expenses amounting to a maximum of 5% of the loan amount are to be considered.",
+"why": [
+"Wrong - Scholar Loan does not carry the contingency expense allowance.",
+"Correct - contingency expenses up to 5% are for Global Ed-Vantage loans only.",
+"Wrong - the word 'only' in the source restricts it to one scheme.",
+"Wrong - Student Loan does not carry the contingency expense allowance."
+],
+"trick": "Contingency = going abroad big - only Global Ed-Vantage.",
+"takeaway": "CONTINGENCY EXPENSES: max 5% OF LOAN AMOUNT, GLOBAL ED-VANTAGE ONLY, in addition to tuition fee, boarding, lodging, books & equipment and one-way travel expense.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q107",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "De-risking / insurance",
+"level": 3,
+"type": "direct",
+"q": "As a measure of de-risking the Education Loan portfolio, students availing Education Loans above which amount should suitably be covered by a Life Insurance Policy?",
+"options": [
+"Above Rs. 20 lakhs",
+"Above Rs. 4 lakhs",
+"Above Rs. 7.5 lakhs",
+"Above Rs. 10 lakhs"
+],
+"answer": 2,
+"explain": "The source states that as a measure of de-risking the Education Loan portfolio, every effort must be made that students availing Education Loans above Rs. 7.5 Lakhs from the Bank should be suitably covered by a Life Insurance Policy.",
+"why": [
+"Wrong - Rs. 20 lakhs is a processing fee and security-cover threshold.",
+"Wrong - Rs. 4 lakhs is the margin/penal interest threshold.",
+"Correct - above Rs. 7.5 lakhs life insurance cover should be arranged.",
+"Wrong - Rs. 10 lakhs is the takeover threshold for collateralised education loans."
+],
+"trick": "7.5 lakh is where the collateral starts and so does the insurance.",
+"takeaway": "ABOVE Rs. 7.5 LAKHS: life insurance cover to be arranged as de-risking; under SHAURYA, for loans above Rs. 7.50 lakh the student must MANDATORILY obtain and assign a life insurance policy EQUIVALENT TO THE LOAN AMOUNT in favour of the Bank.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q108",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Margins",
+"level": 4,
+"type": "match",
+"q": "Match the margin correctly for Global Ed-Vantage loans as per the margins table:",
+"options": [
+"Flat 5% at all levels",
+"Nil at all levels",
+"Above Rs. 7.5 lakh and up to Rs. 20 lakh - 10%; above Rs. 20 lakh - 15%",
+"Above Rs. 7.5 lakh and up to Rs. 20 lakh - 15%; above Rs. 20 lakh - 10%"
+],
+"answer": 3,
+"explain": "The margins table gives Global Ed-Vantage loans: Above Rs. 7.5 Lakhs and up to Rs. 20 Lakhs - 15%; Above Rs. 20 Lakhs - 10%. The margin therefore FALLS as the loan size rises.",
+"why": [
+"Wrong - 5% is the Student/Shaurya margin above Rs. 4 lakh for studies in India.",
+"Wrong - Nil is the Skill Loan margin and the Scholar margin above Rs. 7.5 lakh.",
+"Wrong - the percentages are reversed.",
+"Correct - 15% in the Rs. 7.5-20 lakh band and 10% above Rs. 20 lakh."
+],
+"trick": "Global Ed-Vantage margin goes DOWN with size: 15 then 10.",
+"takeaway": "MARGINS: STUDENT - up to 4 lakh NIL, above 4 lakh 5% INDIA / 15% ABROAD. SCHOLAR - up to 4 lakh NIL, 4-7.5 lakh 5%, above 7.5 lakh NIL. GLOBAL ED-VANTAGE - 7.5-20 lakh 15%, above 20 lakh 10%. SHAURYA - up to 4 lakh NIL, above 4 lakh 5%. SKILL - NIL.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q109",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi subvention",
+"level": 5,
+"type": "case",
+"q": "Under PM-Vidyalaxmi, a student with annual family income of Rs. 4 lakh taking a TECHNICAL/PROFESSIONAL course gets:",
+"options": [
+"Full interest subvention as per the existing PM-USP CSIS scheme",
+"No subvention as income is below the floor",
+"50% interest subvention",
+"3% interest subvention under PM-Vidyalaxmi"
+],
+"answer": 0,
+"explain": "The interest subvention table gives: annual family income up to Rs. 4.50 lakh - Technical/Professional courses get FULL interest subvention as per the existing PM-USP CSIS scheme, while Other courses get 3% interest subvention (PM-Vidyalaxmi); income above Rs. 4.50 lakh to Rs. 8 lakh gets 3% interest subvention for both technical/professional and other courses. Subvention is applicable for a loan up to a maximum of Rs. 10 lakhs irrespective of the sanctioned amount.",
+"why": [
+"Correct - full interest subvention as per the existing PM-USP CSIS scheme.",
+"Wrong - income up to Rs. 4.50 lakh is the most favoured band, not excluded.",
+"Wrong - 50% subsidy for girls is the Dr. Ambedkar scheme feature.",
+"Wrong - 3% applies to other courses at this income, and to both streams in the Rs. 4.50-8 lakh band."
+],
+"trick": "Up to 4.5 lakh + technical = FULL (CSIS); everything else in the table = 3%.",
+"takeaway": "PM-VIDYALAXMI SUBVENTION (moratorium period): income UP TO Rs. 4.50 LAKH - technical/professional FULL (PM-USP CSIS), other courses 3%; income Rs. 4.50-8 LAKH - 3% for BOTH. Max loan for subvention Rs. 10 LAKHS irrespective of sanctioned amount; 3% subvention to 1 LAKH STUDENTS via e-VOUCHER and CBDC WALLETS; FAMILY = student + father & mother + spouse; available ONLY ONCE (UG/PG/integrated); NOT available with any other scholarship or interest subvention scheme.",
+"src": "pp. 501-512",
+"retest": {
+"q": "PM-Vidyalaxmi interest subvention is applicable for a loan up to a maximum of:",
+"options": [
+"Rs. 7.50 lakhs",
+"Rs. 10 lakhs irrespective of the sanctioned amount",
+"Rs. 20 lakhs",
+"Rs. 3 crore"
+],
+"answer": 1,
+"explain": "Interest subvention is applicable for a loan up to a maximum of Rs. 10 lakhs irrespective of the sanctioned amount."
+}
+},
+{
+"id": "c30-q110",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Student Loan limits",
+"level": 4,
+"type": "numerical",
+"q": "For courses OTHER THAN MBBS/MD/MS in India (engineering, management, dental etc.), the Student Loan limits for a Top 100 NIRF institute and all other eligible institutes respectively are:",
+"options": [
+"Rs. 75 lakhs and Rs. 50 lakhs",
+"Rs. 50 lakhs and Rs. 30 lakhs",
+"Rs. 50 lakhs and Rs. 50 lakhs",
+"Rs. 30 lakhs and Rs. 20 lakhs"
+],
+"answer": 1,
+"explain": "The Student Loan table gives, for all courses other than MBBS/MD/MS (Medical) in India including engineering, management and dental courses: up to Rs. 50.00 Lakhs for institutes ranked under Top 100 by NIRF and up to Rs. 30.00 Lakhs for all other institutes eligible as per extant norms.",
+"why": [
+"Wrong - Rs. 75 lakhs / Rs. 50 lakhs is the MEDICAL (MBBS/MD/MS) pair.",
+"Correct - Rs. 50 lakhs for Top 100 NIRF, Rs. 30 lakhs for other institutes.",
+"Wrong - the two figures are different; other institutes get Rs. 30 lakhs.",
+"Wrong - these are not the figures given."
+],
+"trick": "Medical 75/50, non-medical 50/30 - medical is one notch higher.",
+"takeaway": "STUDENT LOAN - STUDIES IN INDIA: MEDICAL (MBBS/MD/MS) Top 100 NIRF Rs. 75 LAKHS, others Rs. 50 LAKHS. NON-MEDICAL Top 100 NIRF Rs. 50 LAKHS, others Rs. 30 LAKHS. STUDIES ABROAD max Rs. 7.50 LAKHS (above that -> GLOBAL ED-VANTAGE).",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q111",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "CGM deviation powers",
+"level": 5,
+"type": "direct",
+"q": "Under the CGM of the Circle's power to approve a higher Student Loan limit for studies in India, the deviation for MBBS/MD/MS at a Top 100 NIRF institute is:",
+"options": [
+"Up to Rs. 100 lakhs",
+"Up to Rs. 50 lakhs",
+"No Upper Cap",
+"Up to Rs. 75 lakhs"
+],
+"answer": 2,
+"explain": "The deviation table shows that for Studies of MBBS/MD/MS (Medical) in India the CGM of the Circle may approve No Upper Cap for Top 100 NIRF institutes and up to Rs. 100.00 lakhs for all other institutes; for non-medical courses it is up to Rs. 100.00 Lakhs (Top 100 NIRF) and up to Rs. 50.00 lakhs (other institutes).",
+"why": [
+"Wrong - Rs. 100 lakhs is the deviation for medical at OTHER institutes and for non-medical at Top 100 NIRF.",
+"Wrong - Rs. 50 lakhs is the deviation for non-medical courses at other institutes.",
+"Correct - medical at a Top 100 NIRF institute carries No Upper Cap under CGM deviation.",
+"Wrong - Rs. 75 lakhs is the normal (non-deviation) medical Top 100 limit."
+],
+"trick": "Only medical + Top 100 gets the open cheque - NO UPPER CAP.",
+"takeaway": "CGM (CIRCLE) DEVIATION, studies in India, case-to-case: MEDICAL Top 100 NIRF - NO UPPER CAP, other institutes Rs. 100 LAKHS; NON-MEDICAL Top 100 NIRF Rs. 100 LAKHS, other institutes Rs. 50 LAKHS.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q112",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Student Loan collateral",
+"level": 4,
+"type": "eligibility",
+"q": "For a Student Loan of exactly Rs. 7.50 lakhs, the collateral requirement is:",
+"options": [
+"Realizable value to cover 110% of the loan",
+"Tangible security plus guarantee of co-borrower",
+"Realizable value to cover 100% of the loan",
+"Only co-obligation of parent(s), as the loan is covered under CGFSEL"
+],
+"answer": 3,
+"explain": "The Student Loan collateral table states: Upto 4 Lakh = Nil; Upto 7.50 lakh = Only Co-obligation of parent(s) as the loans are covered under Credit Guarantee Scheme-CGFSEL; Above 7.50 lakh = tangible security + guarantee of co-borrower.",
+"why": [
+"Wrong - 110% realizable value cover applies above Rs. 20 lakh.",
+"Wrong - tangible security plus co-borrower guarantee applies only ABOVE Rs. 7.50 lakh.",
+"Wrong - 100% realizable value cover applies above Rs. 7.5 lakh and up to Rs. 20 lakh.",
+"Correct - up to Rs. 7.50 lakh only co-obligation of parent(s) is taken, the loan being CGFSEL covered."
+],
+"trick": "Up to 7.5 = parents only (CGFSEL); 7.5-20 = 100%; above 20 = 110%.",
+"takeaway": "STUDENT LOAN COLLATERAL: up to Rs. 4 LAKH NIL; up to Rs. 7.50 LAKH only CO-OBLIGATION OF PARENT(S) under CGFSEL; above Rs. 7.50 LAKH tangible security + co-borrower guarantee; Rs. 7.5-20 LAKH realizable value 100%; ABOVE Rs. 20 LAKH realizable value 110%.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q113",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Studies abroad deposit",
+"level": 5,
+"type": "case",
+"q": "A student seeking an education loan of Rs. 6 lakhs for studies abroad must make a deposit of Rs. 5,000. If the applicant does not avail the loan within 4 months of sanction, the amount is:",
+"options": [
+"Appropriated and credited to Commission A/c",
+"Adjusted against the processing fee",
+"Held in a no-lien account indefinitely",
+"Refunded to the applicant with interest"
+],
+"answer": 0,
+"explain": "For students approaching for an education loan above Rs. 4 Lakh and up to Rs. 7.5 Lakh for studies abroad, a deposit of Rs. 5,000 by Bankers Cheque payable to 'SBI A/c...(name of the borrower)' is required. If the loan is availed the Rs. 5,000 is adjusted against the margin money, or against interest payable if no margin is due. If the applicant does not avail the loan within 4 months of sanction, the amount is appropriated and credited to Commission A/c.",
+"why": [
+"Correct - after 4 months of non-availment it is credited to Commission A/c.",
+"Wrong - adjustment is against margin money, or against interest where no margin is payable.",
+"Wrong - there is a fixed 4-month limit after which it is appropriated.",
+"Wrong - the source does not provide for refund with interest; it is appropriated."
+],
+"trick": "Rs. 5,000 abroad deposit: 4 months to use it or the Bank keeps it as commission.",
+"takeaway": "STUDIES ABROAD DEPOSIT: Rs. 5,000 for loans ABOVE Rs. 4 LAKH and UP TO Rs. 7.5 LAKH, by BANKERS CHEQUE payable to 'SBI A/c...(borrower name)'; adjusted against MARGIN MONEY (or interest if no margin); not availed within 4 MONTHS of sanction -> appropriated to COMMISSION A/c.",
+"src": "pp. 501-512",
+"retest": {
+"q": "The Rs. 5,000 studies-abroad deposit is to be maintained in the form of:",
+"options": [
+"Cash in the branch",
+"A Bankers Cheque payable to SBI A/c (name of the borrower)",
+"A term deposit in the student's name",
+"A demand draft favouring the institute"
+],
+"answer": 1,
+"explain": "The source specifies a Bankers Cheque payable to 'SBI A/c......(name of the borrower)'."
+}
+},
+{
+"id": "c30-q114",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Interest concessions",
+"level": 4,
+"type": "conceptual",
+"q": "What interest concession is available if the full interest is serviced during the moratorium period of a Student Loan?",
+"options": [
+"0.50% for the moratorium period only",
+"1% concession in interest rate for the full tenure of the loan",
+"2% concession for the first year",
+"No concession - only girl students get a concession"
+],
+"answer": 1,
+"explain": "Note 4 under SBI Student Loan states: 1% concession in interest rate for full tenure of loan if full interest serviced during moratorium. This is separate from the 0.50% (50 bps) concession for girl students.",
+"why": [
+"Wrong - 0.50% is the girl student concession, and the 1% concession runs for the full tenure.",
+"Correct - 1% for the FULL TENURE of the loan if full interest is serviced during moratorium.",
+"Wrong - 2% is the PENAL interest rate for loans above Rs. 4 lakh, not a concession.",
+"Wrong - the interest-servicing concession exists in addition to the girl student concession."
+],
+"trick": "Service the interest during moratorium -> 1% off for the WHOLE life of the loan.",
+"takeaway": "STUDENT LOAN CONCESSIONS: 0.50% (50 bps) for GIRL STUDENTS; 1% FOR FULL TENURE if FULL INTEREST SERVICED DURING MORATORIUM; for loans up to Rs. 7.5 lakh covered under Credit Guarantee Scheme the 50 bps concession for INSURANCE COVERAGE is NOT available; PENAL INTEREST 2% above Rs. 4 lakh on overdue amount and period.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q115",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi terms",
+"level": 4,
+"type": "direct",
+"q": "Under PM-Vidyalaxmi, a co-borrower is mandatory for all loans above which amount, and a co-applicant is mandatory in which case?",
+"options": [
+"Above Rs. 7.50 lakh; for all loans above Rs. 20 lakh",
+"Above Rs. 50.00 lakh; for students studying abroad",
+"Above Rs. 75.00 lakh; in case of minor students irrespective of the loan amount",
+"Above Rs. 1 crore; where the family income exceeds Rs. 8 lakh"
+],
+"answer": 2,
+"explain": "The PM-Vidyalaxmi co-borrower clause states: Co-borrower is mandatory for all loans above Rs. 75.00 Lakh in all variants of PM-Vidyalaxmi schemes like Utkarsh, Uttam and Uday; and a Co-applicant is mandatory in case of minor students, irrespective of the loan amount. Quantum of loan is need based up to Rs. 3.00 Crore.",
+"why": [
+"Wrong - Rs. 7.50 lakh is the credit guarantee limit under the scheme, not the co-borrower threshold.",
+"Wrong - Rs. 50 lakh relates to Global Ed-Vantage collateral-free loans and Scholar List AA.",
+"Correct - co-borrower above Rs. 75.00 lakh; co-applicant for minor students regardless of amount.",
+"Wrong - these figures do not appear as the co-borrower trigger."
+],
+"trick": "PM-VL: 75 lakh for a co-borrower, a minor always needs a co-applicant.",
+"takeaway": "PM-VIDYALAXMI: QUANTUM need based UP TO Rs. 3 CRORE; CO-BORROWER mandatory ABOVE Rs. 75 LAKH in Utkarsh/Uttam/Uday; CO-APPLICANT mandatory for MINOR students irrespective of amount; MARGIN up to Rs. 4 lakh NIL, Rs. 4-7.50 lakh 5%, above Rs. 7.50 lakh NIL; SECURITY NIL; PROCESSING FEE NIL; APPLICATION FEE Rs. 200 + GST per disbursed application; PREPAYMENT CHARGES NIL; CREDIT GUARANTEE 75% for limits up to Rs. 7.50 LAKH.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q116",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Benchmark rate",
+"level": 4,
+"type": "tricky",
+"q": "All Education Loans sanctioned on and after 22.06.2021 are linked to EBLR (floating), with which single exception?",
+"options": [
+"SBI Scholar Loan, which is linked to MCLR",
+"Shaurya Education Loan, which is linked to base rate",
+"Guruji Student Credit Card",
+"West Bengal Student Credit Card (WBSCC), which is linked to EBLR (fixed)"
+],
+"answer": 3,
+"explain": "Note 7 under SBI Student Loan states: All the Loans sanctioned on and after 22.06.2021 are linked to EBLR (floating) except West Bengal Student Credit Card (WBSCC) which is linked to EBLR (fixed).",
+"why": [
+"Wrong - Scholar Loan is not stated as an MCLR exception here.",
+"Wrong - Shaurya is priced off EBR 7.90% plus spread.",
+"Wrong - the Guruji Student Credit Card is priced at EBLR + 150 bps, not named as the exception.",
+"Correct - WBSCC alone is linked to EBLR (fixed)."
+],
+"trick": "West Bengal = fixed, the rest float.",
+"takeaway": "LOANS SANCTIONED ON/AFTER 22.06.2021 -> EBLR (FLOATING); EXCEPTION: WEST BENGAL STUDENT CREDIT CARD (WBSCC) -> EBLR (FIXED).",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q117",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Takeover norms",
+"level": 4,
+"type": "eligibility",
+"q": "Takeover of collateralised Education Loans with outstanding above Rs. 10 lakhs requires that the loan be fully disbursed and have a repayment track record after moratorium of at least:",
+"options": [
+"1 year without any default",
+"2 years without any default",
+"3 years without any default",
+"6 months without default"
+],
+"answer": 0,
+"explain": "Note 9 under SBI Student Loan states that takeover of collateralised Education Loans with outstanding more than Rs.10 lakhs, both for studies in India and abroad, is permissible; the loan must have been fully disbursed and have at least 1-year repayment track record after moratorium without any default.",
+"why": [
+"Correct - at least 1 year of repayment track record after moratorium without any default.",
+"Wrong - 2 years is the maximum extension for course completion.",
+"Wrong - 3 years is the Skill Loan repayment period for loans up to Rs. 50,000.",
+"Wrong - 6 months is a moratorium period, not the track record requirement."
+],
+"trick": "Takeover: above 10 lakh + fully disbursed + 1 clean year.",
+"takeaway": "TAKEOVER of collateralised Education Loans: outstanding MORE THAN Rs. 10 LAKHS (India and abroad), FULLY DISBURSED, at least 1-YEAR repayment track record after moratorium WITHOUT DEFAULT. Under SHAURYA takeover is allowed ANYTIME during the currency of the loan and the loan may NOT be fully disbursed.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q118",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Documentation waivers",
+"level": 3,
+"type": "direct",
+"q": "Obtaining an Asset-Liability Statement and compiling an Opinion Report of the co-borrower has been waived for education loans up to:",
+"options": [
+"Rs. 5 lakhs",
+"Rs. 7.50 lakhs",
+"Rs. 10 lakhs",
+"Rs. 4 lakhs"
+],
+"answer": 1,
+"explain": "Note 10 states that obtaining of Asset-Liability Statement and compilation of Opinion Report has been waived for loans upto the limit of Rs.7.50 lakhs; however, for loans above Rs.7.50 lakhs under various Schemes, obtention of the Asset Liability Statement and compilation of the Opinion report of the Co-Borrower is mandatory.",
+"why": [
+"Wrong - Rs. 5 lakhs is the secured-loan CIC report threshold.",
+"Correct - the waiver applies up to Rs. 7.50 lakhs; above that both are mandatory.",
+"Wrong - Rs. 10 lakhs is the takeover threshold.",
+"Wrong - Rs. 4 lakhs is the margin and penal interest threshold."
+],
+"trick": "Below 7.5 lakh the Bank asks no questions about net worth.",
+"takeaway": "ALS + OPINION REPORT of co-borrower: WAIVED up to Rs. 7.50 LAKHS; MANDATORY ABOVE Rs. 7.50 LAKHS under all schemes.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q119",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi expenses and tenure",
+"level": 4,
+"type": "numerical",
+"q": "Under PM-Vidyalaxmi, travel expenses, purchase of computer/laptop and other course expenses are self-certified with no voucher up to what limit?",
+"options": [
+"5% of the loan amount",
+"20% of the loan amount up to Rs. 50,000",
+"30% of the loan amount up to a lumpsum maximum of Rs. 1 lakh",
+"10% of tuition fees for the entire course"
+],
+"answer": 2,
+"explain": "The PM-Vidyalaxmi eligible expenses list marks travel expenses/exchange programme, purchase of computer/laptop and any other expense required to complete the course with an asterisk and provides that such expenditure is not to exceed 30% of the loan amount (upto a lumpsum amount of max Rs.1 Lac) with no voucher/receipt required and end use self-certified; expenditure beyond 30% or above Rs. 1 lakh is permitted subject to production of voucher/receipt.",
+"why": [
+"Wrong - 5% is the Global Ed-Vantage contingency expense cap.",
+"Wrong - 20% is the general education loan cap on books/equipment and Rs. 50,000 is the two-wheeler cap.",
+"Correct - 30% of the loan amount up to a maximum lumpsum of Rs. 1 lakh, self-certified.",
+"Wrong - 10% of tuition fees for the entire course is the caution deposit/building fund cap."
+],
+"trick": "PM-VL self-certification stops at 30% or Rs. 1 lakh, whichever bites first.",
+"takeaway": "PM-VIDYALAXMI EXPENSES: travel/exchange, computer/laptop and other course expenses - NO VOUCHER, SELF-CERTIFIED up to 30% OF LOAN AMOUNT (max lumpsum Rs. 1 LAKH); BEYOND 30% or ABOVE Rs. 1 LAKH needs VOUCHER/RECEIPT; caution deposit/building fund capped at 10% OF TUITION FEES for the entire course. MORATORIUM = COURSE PERIOD + 1 YEAR; TENURE UP TO 15 YEARS EXCLUDING moratorium. COURSES: all Graduation/PG degree and diploma courses of QHEIs; Indian campuses of foreign institutions, foreign campuses of Indian institutions and foreign institutions NOT COVERED.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q120",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Repayment schedule",
+"level": 4,
+"type": "numerical",
+"q": "The repayment start date for an Education Loan is the course completion month plus 6 or 12 months, and the repayment schedule is to be generated for:",
+"options": [
+"240 EMIs",
+"120 EMIs",
+"150 EMIs",
+"180 EMIs"
+],
+"answer": 3,
+"explain": "Note 14 states that the repayment start date is course completion month + 6/12 months and the repayment schedule is to be generated for 180 EMIs, which corresponds to the 15-year repayment period after moratorium.",
+"why": [
+"Wrong - 240 EMIs would be 20 years.",
+"Wrong - 120 EMIs would be 10 years.",
+"Wrong - 150 EMIs would be 12.5 years.",
+"Correct - 180 EMIs = 15 years after moratorium."
+],
+"trick": "15 years x 12 = 180 EMIs.",
+"takeaway": "REPAYMENT START = course completion month + 6/12 MONTHS; schedule generated for 180 EMIs (15 YEARS after moratorium).",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q121",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Moratorium extension",
+"level": 5,
+"type": "numerical",
+"q": "The total moratorium can be extended beyond 12 months to a maximum of how many months (all inclusive), and in extensions of what length at a time?",
+"options": [
+"30 months; 6 months at a time",
+"36 months; 12 months at a time",
+"30 months; 12 months at a time",
+"24 months; 3 months at a time"
+],
+"answer": 0,
+"explain": "Note 19 states that the total moratorium can be extended beyond 12 months to a maximum of 30 months (all inclusive) by giving extensions of 6 months at a time, considering employability of the student or as recommended by SLBC/RBI to defer repayment on account of national disasters. A request letter from the student and co-borrower must be obtained first.",
+"why": [
+"Correct - maximum 30 months all inclusive, in 6-month slices.",
+"Wrong - 36 months is not the stated ceiling.",
+"Wrong - the ceiling is right but the extensions are 6 months at a time, not 12.",
+"Wrong - the ceiling is 30 months and extensions are 6 months each."
+],
+"trick": "12 -> 30 months max, six at a time, with a written request.",
+"takeaway": "MORATORIUM EXTENSION: beyond 12 months to MAX 30 MONTHS (ALL INCLUSIVE), in 6-MONTH extensions, for employability or on SLBC/RBI recommendation after national disasters; REQUEST LETTER from student AND co-borrower required. COURSE COMPLETION extension: max 2 YEARS inclusive of initial and extended moratorium.",
+"src": "pp. 501-512",
+"retest": {
+"q": "If a student cannot complete the course in scheduled time, extension of time for course completion may be permitted for a maximum period of:",
+"options": [
+"6 months",
+"1 year",
+"2 years inclusive of initial moratorium and extended period",
+"3 years"
+],
+"answer": 2,
+"explain": "Note 20 permits a maximum extension of 2 years, inclusive of the initial moratorium and extended period; beyond that the sanctioning authority may use discretion where reasons are beyond the student's control."
+}
+},
+{
+"id": "c30-q122",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Rejection authority",
+"level": 3,
+"type": "statement",
+"q": "Which statement about rejecting an Education Loan application is correct as per the source?",
+"options": [
+"The branch head can reject any application independently",
+"No application should be rejected without the concurrence of the next higher authority",
+"Rejection requires the concurrence of the Circle CGM in every case",
+"Applications can only be rejected through the Vidya Lakshmi Portal"
+],
+"answer": 1,
+"explain": "Note 22 states: No application for Educational Loan received should be rejected without the concurrence of the next higher authority. Note 25 additionally bars publishing photographs of students under any circumstances.",
+"why": [
+"Wrong - independent rejection is specifically barred.",
+"Correct - concurrence of the NEXT HIGHER AUTHORITY is required for rejection.",
+"Wrong - the requirement is the next higher authority, not the CGM in every case.",
+"Wrong - the source does not restrict rejection to a portal route."
+],
+"trick": "You may say no only with your boss's yes.",
+"takeaway": "NO rejection of an Education Loan application WITHOUT CONCURRENCE OF THE NEXT HIGHER AUTHORITY. Under NO circumstances will PHOTOGRAPHS OF STUDENTS be published. PAN CARD of student AND parent/guardian is MANDATORY for all education loans.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q123",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Nodal officer",
+"level": 3,
+"type": "direct",
+"q": "A Nodal Officer for education loans is to be identified from existing officials in branches having more than how many Education Loans?",
+"options": [
+"100 Education Loans",
+"150 Education Loans",
+"200 Education Loans",
+"250 Education Loans"
+],
+"answer": 2,
+"explain": "Note 24 states the Nodal Officer is to be identified from among the existing officials who are handling the job of education loans in Branches with more than 200 Education Loans.",
+"why": [
+"Wrong - the threshold is 200, not 100.",
+"Wrong - 150 is not the stated threshold.",
+"Correct - branches with more than 200 Education Loans.",
+"Wrong - 250 is not the stated threshold."
+],
+"trick": "200 loans and the branch gets its own Nodal Officer.",
+"takeaway": "NODAL OFFICER for education loans in branches with MORE THAN 200 EDUCATION LOANS, chosen from existing officials already handling education loans.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q124",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Foreign Travel Card",
+"level": 4,
+"type": "application",
+"q": "For studies abroad, purchase of a Foreign Travel Card (FTC) is mandatory and what minimum portion of living expenses must be disbursed through the FTC?",
+"options": [
+"50%",
+"100%",
+"10%",
+"25%"
+],
+"answer": 3,
+"explain": "Note 26 states that purchase of a Foreign Travel Card (FTC) by students availing education loans for studies abroad is mandatory and a minimum 25% of living expenses should be disbursed through FTC; Note 27 allows the remaining portion to be remitted through FTC or any other mode as per the customer's demand and convenience.",
+"why": [
+"Wrong - 50% is not the stated minimum; the balance is at the customer's convenience.",
+"Wrong - only a minimum of 25% is compulsory through FTC.",
+"Wrong - 10% is not the stated minimum.",
+"Correct - minimum 25% of living expenses through FTC."
+],
+"trick": "A quarter of living expenses must travel on the card.",
+"takeaway": "STUDIES ABROAD: FTC purchase MANDATORY; MINIMUM 25% OF LIVING EXPENSES disbursed through FTC; the REMAINING portion through FTC or ANY OTHER MODE at the customer's convenience.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q125",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Scholar Loan",
+"level": 4,
+"type": "direct",
+"q": "An SBI Scholar Loan is to be sanctioned jointly in the name of the student and his parent/guardian, by an official of which grade and above?",
+"options": [
+"MMGS-III and above",
+"SMGS-IV and above",
+"JMGS-I and above",
+"MMGS-II and above"
+],
+"answer": 0,
+"explain": "The SBI Scholar Loan table states it is to be sanctioned jointly in the name of the Student and his Parent/Guardian, with sanction by MMGS-III and above.",
+"why": [
+"Correct - sanction is by MMGS-III and above.",
+"Wrong - SMGS-IV is higher than the stated minimum.",
+"Wrong - JMGS-I is not the stated sanctioning grade.",
+"Wrong - MMGS-II is not the stated sanctioning grade."
+],
+"trick": "Scholar loans need a Scale III signature.",
+"takeaway": "SCHOLAR LOAN: sanctioned JOINTLY in the name of STUDENT + PARENT/GUARDIAN; sanctioning grade MMGS-III AND ABOVE; PROCESSING FEE NIL; moratorium 12 MONTHS after course or 6 MONTHS after employment; repayment 15 YEARS after moratorium.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q126",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Scholar Loan limits",
+"level": 5,
+"type": "match",
+"q": "Match the WITHOUT-COLLATERAL Scholar Loan limits to the institute lists:",
+"options": [
+"AA - 40 lakh, A - 30 lakh, B - 20 lakh, C - 7.5 lakh",
+"AA - 50 lakh, A - 40 lakh, B - 30 lakh, C - 7.5 lakh",
+"AA - 50 lakh, A - 30 lakh, B - 20 lakh, C - 10 lakh",
+"AA - 100 lakh, A - 50 lakh, B - 40 lakh, C - 30 lakh"
+],
+"answer": 1,
+"explain": "The Scholar Loan table gives, without collateral: AA - 50 Lakh, A - 40 Lakh, B - 30 Lakh, C - 7.5 Lakh; with collateral the limit is need based for AA, A and B and up to Rs. 100 Lakh for List C.",
+"why": [
+"Wrong - these are the OCI/PIO Scheme II maximums (AA 40, A 30, B 20) mixed in.",
+"Correct - 50/40/30/7.5 lakh for lists AA/A/B/C without collateral.",
+"Wrong - List C without collateral is Rs. 7.5 lakh, not Rs. 10 lakh.",
+"Wrong - Rs. 100 lakh is the WITH-collateral ceiling for List C."
+],
+"trick": "Scholar without collateral: 50-40-30 and then C drops to 7.5.",
+"takeaway": "SCHOLAR LOAN WITHOUT COLLATERAL: AA Rs. 50 LAKH, A Rs. 40 LAKH, B Rs. 30 LAKH, C Rs. 7.5 LAKH. WITH COLLATERAL: AA/A/B NEED BASED, List C UP TO Rs. 100 LAKH. Security cover: above those list limits RV 110%; List C Rs. 7.50-20 lakh RV 100%, Rs. 20-30 lakh RV 110%.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q127",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Global Ed-Vantage",
+"level": 3,
+"type": "numerical",
+"q": "The minimum and maximum loan amounts under the SBI Global Ed-Vantage scheme are:",
+"options": [
+"Rs. 4,00,001 and Rs. 2 crore",
+"Rs. 7,50,000 and Rs. 1.5 crore",
+"Rs. 7,50,001 and Rs. 3 crore",
+"Rs. 10,00,000 and Rs. 3 crore"
+],
+"answer": 2,
+"explain": "The Global Ed-Vantage table gives Min Loan: Rs. 7,50,001/- and Max Loan: Rs. 3 Cr, for pursuing full time regular courses in foreign colleges/universities.",
+"why": [
+"Wrong - these figures are not in the scheme.",
+"Wrong - the minimum is one rupee above Rs. 7.50 lakh and the maximum is Rs. 3 crore.",
+"Correct - minimum Rs. 7,50,001 and maximum Rs. 3 crore.",
+"Wrong - Rs. 10 lakh is the OCI/PIO minimum."
+],
+"trick": "Starts one rupee above the Student Loan abroad ceiling: 7,50,001.",
+"takeaway": "GLOBAL ED-VANTAGE: full time regular courses in FOREIGN colleges/universities; MIN Rs. 7,50,001, MAX Rs. 3 CRORE; MORATORIUM 6 MONTHS after course completion; repayment 15 YEARS after moratorium; PROCESSING FEE Rs. 10,000 + taxes IRRESPECTIVE OF LOAN AMOUNT.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q128",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Global Ed-Vantage",
+"level": 4,
+"type": "difference",
+"q": "How does the Global Ed-Vantage processing fee differ from the Student Loan processing fee for studies in India?",
+"options": [
+"Both are Rs. 10,000 flat",
+"Global Ed-Vantage is 1% of the loan; Student Loan is Nil",
+"Global Ed-Vantage is Nil; Student Loan is Rs. 10,000 + GST above Rs. 20 lakh",
+"Global Ed-Vantage is Rs. 10,000 + taxes irrespective of loan amount; Student Loan is Nil up to Rs. 20 lakh and Rs. 10,000 + GST above Rs. 20 lakh"
+],
+"answer": 3,
+"explain": "Global Ed-Vantage carries a processing fee of Rs. 10,000 plus applicable taxes irrespective of loan amount. For Student Loans for studies in India the fee is NIL up to Rs. 20 lakh and Rs. 10,000 + GST above Rs. 20 lakh (applicable for Medical courses). Scholar Loan processing fee is Nil.",
+"why": [
+"Wrong - the Student Loan fee is Nil up to Rs. 20 lakh.",
+"Wrong - no percentage-based fee is prescribed.",
+"Wrong - Global Ed-Vantage is not Nil; it is Rs. 10,000 + taxes always.",
+"Correct - Rs. 10,000 + taxes irrespective of amount versus a Rs. 20 lakh slab for Student Loans in India."
+],
+"trick": "Go abroad big and you pay 10,000 whatever the size; in India it is free up to 20 lakh.",
+"takeaway": "PROCESSING FEES: STUDENT LOAN (India) NIL up to Rs. 20 LAKH, Rs. 10,000 + GST above Rs. 20 LAKH (medical courses); GLOBAL ED-VANTAGE Rs. 10,000 + taxes IRRESPECTIVE of amount; SCHOLAR NIL; SKILL NIL; SHAURYA NIL up to Rs. 20 lakh, Rs. 10,000 + GST above; PM-VIDYALAXMI NIL (application fee Rs. 200 + GST). 50% of original processing fee recovered upfront on REVALIDATION of sanction.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q129",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Global Ed-Vantage",
+"level": 4,
+"type": "direct",
+"q": "Under the Global Ed-Vantage scheme's collateral-free facility for select institutions, the maximum loan limits without security and with security respectively are:",
+"options": [
+"Rs. 50 lakhs (Top 100 institutes) and Rs. 3 crore",
+"Rs. 7.5 lakhs and Rs. 50 lakhs",
+"Rs. 40 lakhs and Rs. 2 crore",
+"Rs. 20 lakhs and Rs. 1 crore"
+],
+"answer": 0,
+"explain": "The Global Ed-Vantage entry on the introduction of collateral free loans to select institutions states: Maximum loan limit: Without security Upto Rs. 50 lakhs for the List of Top 100 institutes; With Security Upto Rs. 3.00 crore. Its ROI is 2% above the 3 years MCLR with a 0.50% concession for girl students.",
+"why": [
+"Correct - Rs. 50 lakhs without security for Top 100 institutes, Rs. 3 crore with security.",
+"Wrong - Rs. 7.5 lakhs is the Student Loan abroad ceiling.",
+"Wrong - Rs. 40 lakhs is the Scholar List A / OCI-PIO Scheme I ceiling.",
+"Wrong - these are not the stated limits."
+],
+"trick": "Top 100 abroad: 50 lakh on trust, 3 crore on security.",
+"takeaway": "GLOBAL ED-VANTAGE collateral-free for SELECT (TOP 100) INSTITUTIONS: WITHOUT SECURITY up to Rs. 50 LAKHS; WITH SECURITY up to Rs. 3 CRORE. ROI 2% ABOVE 3-YEAR MCLR, 0.50% concession for GIRL STUDENTS. Security cover: Rs. 7.5-20 lakh RV 100%, above Rs. 20 lakh RV 110%, liquid security 100%.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q130",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Skill Loan",
+"level": 3,
+"type": "numerical",
+"q": "The minimum and maximum loan amounts under the SBI Skill Loan Scheme are:",
+"options": [
+"Rs. 5,000 and Rs. 1,50,000",
+"Rs. 5,000 and Rs. 7,50,000",
+"Rs. 10,000 and Rs. 7,50,000",
+"Rs. 50,000 and Rs. 7,50,000"
+],
+"answer": 1,
+"explain": "The SBI Skill Loan Scheme table gives Min - Rs. 5,000/- and Max - Rs. 7,50,000/-, with Margin, Collateral and Processing Fee all Nil.",
+"why": [
+"Wrong - Rs. 5,000 to Rs. 1,50,000 are the CGFSSD guarantee scheme limits, not the Skill Loan scheme limits.",
+"Correct - Rs. 5,000 minimum and Rs. 7,50,000 maximum.",
+"Wrong - the minimum is Rs. 5,000.",
+"Wrong - Rs. 50,000 is a repayment slab boundary, not the minimum loan."
+],
+"trick": "Skill Loan: 5 thousand to 7.5 lakh, nothing to pay up front.",
+"takeaway": "SKILL LOAN: MIN Rs. 5,000, MAX Rs. 7,50,000; MARGIN, COLLATERAL and PROCESSING FEE all NIL; NO minimum course duration; NO age limit; minimum qualification as required by the enrolling institution per NSQF.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q131",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Skill Loan",
+"level": 4,
+"type": "match",
+"q": "Match the Skill Loan repayment periods to the loan slabs:",
+"options": [
+"Up to Rs. 1 lakh - 3 years; above Rs. 1 lakh - 5 years; above Rs. 5 lakh - 7 years",
+"15 years after moratorium for all slabs",
+"Up to Rs. 50,000 - 3 years; above Rs. 50,000 up to Rs. 1 lakh - 5 years; above Rs. 1 lakh - 7 years",
+"Up to Rs. 50,000 - 5 years; above Rs. 50,000 up to Rs. 1 lakh - 7 years; above Rs. 1 lakh - 10 years"
+],
+"answer": 2,
+"explain": "The Skill Loan table gives repayment as: Loans upto Rs.50,000 - 3 years; Above Rs.50,000 and upto Rs.1 lakh - 5 years; Above Rs.1 lakh - 7 years.",
+"why": [
+"Wrong - the slab boundaries are Rs. 50,000 and Rs. 1 lakh.",
+"Wrong - 15 years after moratorium applies to Student, Scholar, Global Ed-Vantage and Shaurya loans, not Skill Loans.",
+"Correct - 3 / 5 / 7 years for the three slabs.",
+"Wrong - the tenures are inflated; the maximum under Skill Loan is 7 years."
+],
+"trick": "Skill Loan tenure ladder: 3-5-7 at 50,000 and 1 lakh.",
+"takeaway": "SKILL LOAN REPAYMENT: up to Rs. 50,000 -> 3 YEARS; above Rs. 50,000 to Rs. 1 LAKH -> 5 YEARS; above Rs. 1 LAKH -> 7 YEARS. MORATORIUM: course up to 1 year -> 6 MONTHS from completion; course above 1 year -> 12 MONTHS from completion.",
+"src": "pp. 501-512",
+"retest": {
+"q": "For a skill development course of 18 months, the Skill Loan moratorium is:",
+"options": [
+"6 months from completion of the course",
+"12 months from completion of the course",
+"12 months from disbursement",
+"No moratorium"
+],
+"answer": 1,
+"explain": "Courses of duration above 1 year carry a moratorium of 12 months from the completion of the course; courses up to 1 year carry 6 months."
+}
+},
+{
+"id": "c30-q132",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Guruji Student Credit Card",
+"level": 5,
+"type": "numerical",
+"q": "Under the Jharkhand Government supported scheme, the quantum of finance is up to Rs. 15 lakh and the rate of interest is:",
+"options": [
+"EBR 7.90% + 0.75% spread",
+"2% above the 3 year MCLR",
+"EBR 8.65% + CRP 0.35%",
+"EBLR + 150 bps i.e. 8.90% + 1.50%"
+],
+"answer": 3,
+"explain": "The scheme provides financial support by the Jharkhand Government at a nominal interest rate with suitable guarantees to the bank. The Quantum of Finance is Upto 15 lakh and the Rate of Interest is loan EBLR + 150 Bps i.e., 8.90% + 1.50%, with a 50 bps concession for girl students and a 100 bps concession if interest is serviced every month during the course period and moratorium; the 1% interest concession during the study period is borne by the Bank.",
+"why": [
+"Wrong - 7.90% EBR + 0.75% spread is the Shaurya pricing.",
+"Wrong - 2% above the 3-year MCLR is the Global Ed-Vantage ROI.",
+"Wrong - EBR 8.65 + CRP 0.35 is the PM-Vidyalaxmi build-up.",
+"Correct - EBLR + 150 bps, i.e. 8.90% + 1.50%."
+],
+"trick": "Jharkhand scheme: EBLR plus 150 bps, and the Bank itself bears the 1% study-period concession.",
+"takeaway": "JHARKHAND (GURUJI STUDENT CREDIT CARD): QUANTUM UP TO Rs. 15 LAKH; ROI EBLR + 150 BPS (8.90% + 1.50%); 50 BPS girl student concession; 100 BPS if interest serviced EVERY MONTH during course period and moratorium, the 1% study-period concession BORNE BY THE BANK; MARGIN up to Rs. 4 lakh NIL, above Rs. 4 lakh 5% (scholarship/assistance-ship included in margin, brought in PRO-RATA with disbursements); SECURITY NIL; PRE-PAYMENT CHARGES NIL.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q133",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Shaurya Education Loan",
+"level": 4,
+"type": "eligibility",
+"q": "Under the Shaurya Education Loan, when is a co-borrower NOT required?",
+"options": [
+"When the applicant is himself a serving or retired Defence/ICG/CAPF person maintaining a DSP/ICGSP/CAPSP or pension account with the Bank",
+"When the applicant is a ward of a serving Defence person",
+"Never - a co-borrower is always mandatory",
+"When the loan is up to Rs. 7.5 lakhs"
+],
+"answer": 0,
+"explain": "The Shaurya eligibility clause states that where the applicant is the ward or spouse of serving/retired Defence/ICG/CAPF personnel maintaining a DSP/ICGSP/CAPSP salary or pension account, a co-borrower is Mandatory; but where the applicant is himself/herself the serving or retired Defence/ICG/CAPF personnel maintaining such an account, a co-borrower is not required.",
+"why": [
+"Correct - the serving/retired personnel applying in their own name needs no co-borrower.",
+"Wrong - for a ward the co-borrower is mandatory.",
+"Wrong - a co-borrower is not required where the personnel is the applicant.",
+"Wrong - the co-borrower requirement turns on who the applicant is, not on the loan amount."
+],
+"trick": "The uniform itself needs no guarantor; the ward or spouse does.",
+"takeaway": "SHAURYA ELIGIBILITY: WARD or SPOUSE of serving/retired Defence/ICG/CAPF with DSP/ICGSP/CAPSP salary or pension a/c -> CO-BORROWER MANDATORY; the PERSONNEL themselves -> CO-BORROWER NOT REQUIRED. The DSP/ICGSP/CAPSP salary or pension account must remain WITH SBI FOR THE LOAN TENURE.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q134",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Shaurya Education Loan",
+"level": 4,
+"type": "direct",
+"q": "Under Shaurya Education Loan, security is NIL up to Rs. 7.5 lakhs and optional with the borrower/co-borrower in which band?",
+"options": [
+"Above Rs. 7.50 lakhs and up to Rs. 30 lakhs",
+"Above Rs. 7.50 lakhs and up to Rs. 40 lakhs",
+"Above Rs. 7.50 lakhs and up to Rs. 50 lakhs",
+"Above Rs. 7.50 lakhs and up to Rs. 20 lakhs"
+],
+"answer": 1,
+"explain": "The Shaurya Securities row states: Upto Rs. 7.5 lakhs NIL; Above Rs. 7.50 lakhs and Upto Rs. 40 lakhs - optional with the borrower/co-borrower. In the case of secured loans, liquid collateral must be 100% of the loan amount or property as collateral 110% of the loan amount.",
+"why": [
+"Wrong - Rs. 30 lakhs is the Scholar List B / List C with-collateral boundary.",
+"Correct - optional security applies above Rs. 7.50 lakhs and up to Rs. 40 lakhs.",
+"Wrong - Rs. 50 lakhs is the Scholar List AA / Global Ed-Vantage collateral-free ceiling.",
+"Wrong - Rs. 20 lakhs is a security-cover boundary in other schemes."
+],
+"trick": "Shaurya: security optional all the way up to 40 lakh.",
+"takeaway": "SHAURYA SECURITIES: up to Rs. 7.5 LAKHS NIL; above Rs. 7.50 LAKHS to Rs. 40 LAKHS OPTIONAL with borrower/co-borrower; if secured - LIQUID COLLATERAL 100% or PROPERTY 110% of loan amount; above Rs. 7.50 lakh LIFE INSURANCE POLICY equivalent to loan amount mandatory; loans covered under CGFSEL up to Rs. 7.50 LAKH.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q135",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Shaurya Education Loan",
+"level": 5,
+"type": "numerical",
+"q": "Under Shaurya Education Loan for study abroad in SELECT institutions (limit above Rs. 7.50 lakh) WITH security, the effective rate of interest is:",
+"options": [
+"9.15% p.a.",
+"8.65% p.a. (7.90% EBR + 0.75% spread)",
+"8.15% p.a. (7.90% EBR + 0.25% spread)",
+"7.90% p.a. with no spread"
+],
+"answer": 2,
+"explain": "The Shaurya ROI clause (b) states that for study abroad in select institutions with a loan limit above Rs. 7.50 lakh: Without security - 7.90% EBR + 0.75% spread i.e. effective rate 8.65% p.a.; With security - 7.90% EBR + 0.25% spread i.e. effective rate 8.15% p.a., and there is NO concession in interest for a girl student in this category.",
+"why": [
+"Wrong - 9.15% is the PM-Vidyalaxmi Uday effective rate.",
+"Wrong - 8.65% is the rate for study in India/abroad generally and for select institutions WITHOUT security.",
+"Correct - with security the spread falls to 0.25%, giving 8.15% p.a.",
+"Wrong - a spread is always added over the 7.90% EBR."
+],
+"trick": "Shaurya select institutions: security cuts the spread from 0.75 to 0.25 (8.65 -> 8.15).",
+"takeaway": "SHAURYA ROI: India and abroad, any limit - 7.90% EBR + 0.75% SPREAD = 8.65% p.a., with 0.50% GIRL STUDENT concession. SELECT INSTITUTIONS abroad above Rs. 7.50 lakh: WITHOUT security 8.65%, WITH security 7.90% + 0.25% = 8.15%, NO GIRL CONCESSION.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q136",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Guruji Student Credit Card",
+"level": 5,
+"type": "eligibility",
+"q": "Under the Jharkhand Government education loan arrangement, the State Government provides interest subvention to the extent that the student bears an interest burden of only:",
+"options": [
+"6% p.a. compounded annually",
+"Nil during the entire tenure",
+"2% p.a. simple interest",
+"4% p.a. at simple interest during the full tenure of the loan"
+],
+"answer": 3,
+"explain": "The scheme states: Interest Subvention - The State Government to provide interest subvention to the extent that the students have to bear interest burden of only 4% p.a. at simple interest rate during the full tenure of the education loan. The guarantee cover is 100% of the amount in default subject to a maximum ceiling of Rs. 15 lakh, the Annual Guarantee Fee of 0.50% of the outstanding is borne by the bank, and the loan tenure is a maximum of 15 years INCLUDING the course and moratorium/repayment holiday period.",
+"why": [
+"Wrong - the rate is 4% p.a. simple, not 6% compounded.",
+"Wrong - the student still bears 4% p.a.",
+"Wrong - the figure is 4% p.a., not 2%.",
+"Correct - the student bears only 4% p.a. at simple interest for the full tenure."
+],
+"trick": "Jharkhand student pays a flat 4% simple, the State pays the rest.",
+"takeaway": "JHARKHAND SCHEME: STATE GOVT INTEREST SUBVENTION so the student bears only 4% p.a. SIMPLE INTEREST for the FULL TENURE; GUARANTEE COVER 100% of amount in default, MAX CEILING Rs. 15 LAKH; ANNUAL GUARANTEE FEE 0.50% of outstanding BORNE BY THE BANK; TENURE MAX 15 YEARS INCLUDING course and moratorium/repayment holiday. ELIGIBILITY: Class 10th from a recognised Jharkhand school for diploma, Class 10th AND Class 12th/Diploma for UG and above, OR local resident with a valid LOCAL RESIDENCE CERTIFICATE; must NOT be a PRIOR BENEFICIARY and must CLOSE any existing education loan and obtain an NOC; all other terms at par with the STUDENT LOAN SCHEME.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q137",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "OCI / PIO loans",
+"level": 4,
+"type": "numerical",
+"q": "Under Scheme I of Education Loans to OCI/PIO for studies in India, the minimum and maximum loan amounts are, and loans above the maximum are sanctioned by:",
+"options": [
+"Rs. 10 lakh / Rs. 40 lakh; the CGM of the Circle",
+"Rs. 10 lakh / Rs. 30 lakh; the DGM",
+"Rs. 7.5 lakh / Rs. 40 lakh; the CGM of the Circle",
+"Rs. 5 lakh / Rs. 30 lakh; the Regional Manager"
+],
+"answer": 0,
+"explain": "For Education Loans to PIO/OCI for studies in India, Scheme I gives Min = Rs. 10.00 Lakh, Max = Rs. 40 Lakh, and above Rs. 40 Lakh the CGM of the Circle is empowered to sanction. Scheme II gives Min Rs. 10 Lakh with maximums of AA - 40 Lakh, A - 30 Lakh, B - 20 Lakh and C - 30 Lakh.",
+"why": [
+"Correct - Rs. 10 lakh to Rs. 40 lakh, and above that the Circle CGM sanctions.",
+"Wrong - the Scheme I maximum is Rs. 40 lakh and the authority is the CGM.",
+"Wrong - the minimum is Rs. 10 lakh, not Rs. 7.5 lakh.",
+"Wrong - the minimum under both OCI/PIO schemes is Rs. 10 lakh."
+],
+"trick": "OCI/PIO start at 10 lakh; past 40 lakh only the Circle CGM.",
+"takeaway": "OCI/PIO EDUCATION LOANS (studies in India): SCHEME I Min Rs. 10 LAKH, Max Rs. 40 LAKH, ABOVE Rs. 40 LAKH -> CGM OF THE CIRCLE. SCHEME II Min Rs. 10 LAKH; Max AA 40 LAKH, A 30 LAKH, B 20 LAKH, C 30 LAKH. Interest concession 0.50% for GIRL STUDENT.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q138",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "OCI / PIO loans",
+"level": 4,
+"type": "incorrect",
+"q": "Which of the following is NOT a condition for Education Loans to OCI/PIO?",
+"options": [
+"The collateral security should be in India only and the co-borrower/third party must be a Resident Indian",
+"The loan amount may be credited to the borrower's NRE/FCNR(B)/NRNR account",
+"PAN and Aadhaar are mandatory for the co-borrower(s)/third party",
+"Collateral security is mandatory for all loans irrespective of the loan amount"
+],
+"answer": 1,
+"explain": "The OCI/PIO conditions state expressly that the loan amount SHALL NOT be credited to the NRE/FCNR(B)/NRNR account of the borrower. The other three are stated conditions: collateral mandatory irrespective of amount, collateral in India only owned by co-borrower (parent/guardian) or third party who must be Resident Indian, and PAN & Aadhaar mandatory for co-borrower(s)/third party.",
+"why": [
+"Wrong - this is a stated condition.",
+"Correct - crediting the loan to an NRE/FCNR(B)/NRNR account is PROHIBITED, so this is NOT a condition of the scheme.",
+"Wrong - PAN and Aadhaar for the co-borrower/third party are mandatory.",
+"Wrong - this is a stated condition; collateral is mandatory for all loan amounts."
+],
+"trick": "OCI/PIO money never lands in an NRE/FCNR/NRNR account.",
+"takeaway": "OCI/PIO CONDITIONS: COLLATERAL MANDATORY irrespective of amount, located IN INDIA ONLY, owned by co-borrower (parent/guardian) or third party who must be RESIDENT INDIAN; quantum, margin and repayment AT PAR with resident Indian education loans; loan NOT to be credited to NRE/FCNR(B)/NRNR; KYC compliance; PAN & AADHAAR mandatory for co-borrower/third party; creditworthiness mandatorily assessed.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q139",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Staff education loans",
+"level": 4,
+"type": "numerical",
+"q": "The interest rate on education loans to staff members and wards of staff is:",
+"options": [
+"8.65% for all, with a 0.50% girl concession",
+"Same as the public rate with no concession",
+"5.45% for a girl child and 5.95% for others",
+"5.95% for a girl child and 5.45% for others"
+],
+"answer": 2,
+"explain": "The 'Education loan to staff Members' table gives an interest rate of 5.45% for Girl child and 5.95% for others, with Nil processing fee. All other terms and conditions for staff education loans are in line with the public except interest rate and processing fee.",
+"why": [
+"Wrong - 8.65% is the Shaurya effective rate.",
+"Wrong - staff rates and processing fee differ from the public; everything else is in line.",
+"Correct - 5.45% for a girl child, 5.95% for others.",
+"Wrong - the rates are reversed; the girl child gets the lower rate."
+],
+"trick": "Staff: girls 5.45, others 5.95 - a 50 paise (50 bps) gap.",
+"takeaway": "STAFF EDUCATION LOANS: staff and WARDS OF STAFF (NOT RETIRED STAFF) eligible for studies in India or abroad; ROI 5.45% GIRL CHILD / 5.95% OTHERS; PROCESSING FEE NIL; NO prior administrative clearance; the 60% DEDUCTION stipulation is NOT applicable; NO LIEN on PF balance; collateral norms SAME AS PUBLIC; sanctioned by Branches/CPCs/RACCs/RBOs per the delegation applicable to public loans.",
+"src": "pp. 501-512",
+"retest": {
+"q": "For staff education loans, the stipulation of deductions of 60% is:",
+"options": [
+"Strictly applicable",
+"Not applicable, and no prior administrative clearance is necessary",
+"Applicable only above Rs. 7.5 lakh",
+"Applicable only for studies abroad"
+],
+"answer": 1,
+"explain": "The source states no prior administrative clearance is necessary for members of staff seeking a loan under the scheme and the stipulation of deductions (60%) is not applicable."
+}
+},
+{
+"id": "c30-q140",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "CSIS 2009",
+"level": 4,
+"type": "direct",
+"q": "The Central Sector Interest Subsidy Scheme (CSIS) launched in 2009 by MHRD has which nodal bank, and what is the parental/family income ceiling for eligibility?",
+"options": [
+"Punjab National Bank; Rs. 6 lakhs",
+"Bank of Baroda; Rs. 4.5 lakhs",
+"State Bank of India; Rs. 8 lakhs",
+"Canara Bank; Rs. 4.5 lakhs"
+],
+"answer": 3,
+"explain": "The CSIS entry states it was launched by the Ministry of Human Resource Development (MHRD) in 2009, the Nodal Bank is Canara Bank, and students whose annual gross parental/family income is up to Rs.4.5 lakhs are eligible. Education loan under the scheme is provided without collateral security or third party guarantee for a maximum of Rs. 7.5 lakhs, with eligibility for studies in India up to a maximum limit of Rs. 10 Lakh.",
+"why": [
+"Wrong - neither the bank nor the income figure is correct.",
+"Wrong - the income figure is right but the nodal bank is Canara Bank.",
+"Wrong - Rs. 8 lakhs is the Dr. Ambedkar scheme income ceiling, and SBI is not the nodal bank.",
+"Correct - Canara Bank is the nodal bank and the income ceiling is Rs. 4.5 lakhs."
+],
+"trick": "Canara runs both CSIS and the PM-Vidyalaxmi portal; CSIS income gate 4.5 lakh.",
+"takeaway": "CSIS 2009: launched by MHRD, NODAL BANK CANARA BANK; family income UP TO Rs. 4.5 LAKHS; loan WITHOUT collateral or third-party guarantee up to MAX Rs. 7.5 LAKHS; interest for the MORATORIUM PERIOD (COURSE PERIOD + 1 YEAR) borne by the GOVERNMENT OF INDIA; eligible for studies in INDIA up to a maximum limit of Rs. 10 LAKH.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q141",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Vidya Lakshmi Portal",
+"level": 3,
+"type": "direct",
+"q": "The Vidya Lakshmi Electronic Platform was launched on which date, and what levy has NSDL e-Governance prescribed on approved/disbursed applications?",
+"options": [
+"15 August 2015; Rs. 100",
+"1 July 2015; Rs. 100",
+"15 August 2016; Rs. 500",
+"26 January 2015; Rs. 200"
+],
+"answer": 0,
+"explain": "The VLP entry states it was launched on 15 August 2015 for students to apply for education loans and to track and follow up the loan during its life cycle; the IBA engaged NSDL e-governance to develop the portal; and NSDL e-Governance prescribed a Rs. 100/- levy on approved/disbursed applications through the Vidya Lakshmi Portal, to be debited to the Loan account as per IBA norms. In SBI, VLP is linked with OCAS, the online application site for Retail Loans.",
+"why": [
+"Correct - launched 15 August 2015 with a Rs. 100 levy debited to the loan account.",
+"Wrong - the launch date is 15 August 2015.",
+"Wrong - the year is 2015 and the levy is Rs. 100.",
+"Wrong - the date and levy are both incorrect; Rs. 200 + GST is the PM-Vidyalaxmi application fee."
+],
+"trick": "Independence Day 2015, one hundred rupees.",
+"takeaway": "VLP: LAUNCHED 15 AUGUST 2015; developed by NSDL e-GOVERNANCE engaged by IBA; linked in SBI with OCAS (the online application site for Retail Loans) so leads are transmitted and monitored; Rs. 100 LEVY on approved/disbursed applications DEBITED TO THE LOAN ACCOUNT per IBA norms.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q142",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Top-up loans",
+"level": 5,
+"type": "case",
+"q": "A student's FIRST loan was under the Student Loan scheme and the SECOND loan required is under Scholar Loan. What collateral is to be obtained?",
+"options": [
+"Collaterals for the total loan amount",
+"No additional collaterals to be insisted",
+"Collateral for the second loan only",
+"110% realizable value for the combined exposure"
+],
+"answer": 1,
+"explain": "The TOP-UP (Second) Loan rules state: if the 1st loan was under Student Loan and the 2nd is under Student/Global Ed-vantage Loan, collaterals for the total loan amount are to be obtained; if the 1st was under Student Loan and the 2nd is under SCHOLAR Loan, no additional collaterals are to be insisted; and if the 1st was under Scholar Loan and the 2nd is under Student/Global Ed-vantage Loan, collaterals for the total loan amount are to be obtained.",
+"why": [
+"Wrong - that applies where the second loan is a Student/Global Ed-Vantage loan.",
+"Correct - a Scholar Loan as the second loan attracts no additional collateral.",
+"Wrong - the rule is stated in terms of the total amount or no additional collateral, not the second loan alone.",
+"Wrong - no such combined 110% rule is stated for top-ups."
+],
+"trick": "Only the Scholar second loan escapes collateral; any Student/Global second loan drags the whole exposure into security.",
+"takeaway": "TOP-UP (SECOND) LOANS: Student -> Student/Global Ed-vantage = COLLATERALS FOR TOTAL LOAN AMOUNT; Student -> SCHOLAR = NO ADDITIONAL COLLATERALS; Scholar -> Student/Global Ed-vantage = COLLATERALS FOR TOTAL LOAN AMOUNT.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q143",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "CIBIL NTC score",
+"level": 4,
+"type": "numerical",
+"q": "On the CIBIL New-to-Credit (NTC) score, clear sanction is permitted above which score, and no loans are to be sanctioned in which score band?",
+"options": [
+"Above 591; band 101-200",
+"Above 685; band 101-160",
+"Above 160; band 101-160",
+"Above 200; band 101-200"
+],
+"answer": 2,
+"explain": "The source states under CIBIL New-to-Credit (NTC) Score: Clear sanction if NTC >160; No loans to be sanctioned to customers having CV NTC Score = 101-160.",
+"why": [
+"Wrong - 591 is the secured-loan score threshold for non-NTC borrowers.",
+"Wrong - 685 is the unsecured-loan score threshold for non-NTC borrowers.",
+"Correct - clear sanction above 160; no sanction in the 101-160 band.",
+"Wrong - 101-200 is the NTC range quoted for the general Student Loan CIBIL requirement, not the no-sanction band."
+],
+"trick": "NTC: 160 is the pass mark; 101-160 is a flat no.",
+"takeaway": "CIBIL NTC SCORE: CLEAR SANCTION if NTC > 160; NO LOANS if CV NTC SCORE = 101-160. Student Loan CIBIL requirement: NTC 101-200 or > 591 for SECURED and NTC 101-200 or > 685 for UNSECURED education loans, for students AND co-borrowers.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q144",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "CGFSEL",
+"level": 4,
+"type": "numerical",
+"q": "Under CGFSEL, the Member Lending Institution pays an Annual Guarantee Fee of what rate, and by what date each year?",
+"options": [
+"1% p.a. of the sanctioned amount; on or before March 31 every year",
+"0.75% p.a. of the outstanding amount; within 45 days of the CGDAN",
+"0.125% per quarter; within 16 days of quarter end",
+"0.50% p.a. of the outstanding amount; on or before April 30 every year"
+],
+"answer": 3,
+"explain": "Under CGFSEL the maximum loan limit is Rs 7.5 lakhs without collateral security and third-party guarantee. The Member Lending Institution shall pay an Annual Guarantee Fee (AGF) of 0.50% p.a. of the outstanding amount as on the date of application of guarantee cover, upfront to the Fund within 30 days from the date of the Credit Guarantee Demand Advice Note (CGDAN), and AGF shall be paid by the MLI within 30 days i.e. on or before April 30 of every year.",
+"why": [
+"Wrong - the rate is 0.50% p.a. on the outstanding, not 1% on the sanctioned amount.",
+"Wrong - the rate is 0.50% and the window is 30 days from CGDAN.",
+"Wrong - 0.125% per quarter within 16 days of quarter end is the CGFSSD (Skill Development) guarantee fee.",
+"Correct - AGF of 0.50% p.a. of the outstanding, payable on or before April 30 every year."
+],
+"trick": "CGFSEL fee is annual (April 30); CGFSSD fee is quarterly.",
+"takeaway": "CGFSEL: MAX Rs. 7.5 LAKHS without collateral/third-party guarantee; AGF 0.50% p.a. OF THE OUTSTANDING as on the date of application of guarantee cover, UPFRONT within 30 DAYS of the CGDAN, i.e. ON OR BEFORE APRIL 30 every year.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q145",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "CGFSSD",
+"level": 5,
+"type": "sequence",
+"q": "Under CGFSSD, place the guarantee fee steps in the correct order of the prescribed time limits.",
+"options": [
+"Management Certificate within 10 days of quarter end -> CGDAN issued by NCGTC within 3 days of receipt -> guarantee fee payable within 3 days of CGDAN issue, overall within 16 days of quarter end",
+"CGDAN within 10 days -> Management Certificate within 3 days -> fee within 16 days",
+"Management Certificate within 16 days -> CGDAN within 10 days -> fee within 3 days",
+"Fee first within 3 days -> Management Certificate within 10 days -> CGDAN within 16 days"
+],
+"answer": 0,
+"explain": "Under CGFSSD the guarantee fee of 0.125% per calendar quarter (0.50% p.a.) on the quarter-end outstanding portfolio balance of skill loans is to be paid within 16 days from the end of the calendar quarter: the MLI furnishes a Management Certificate within 10 days of quarter end, NCGTC issues a CGDAN within 3 days of receiving it, and the guarantee fee is payable within 3 days from the issue of the CGDAN (10 + 3 + 3 = 16 days).",
+"why": [
+"Correct - Management Certificate (10 days) -> CGDAN (3 days) -> fee (3 days) = 16 days from quarter end.",
+"Wrong - the Management Certificate comes first, not the CGDAN.",
+"Wrong - the day counts are misallocated; 16 days is the overall limit.",
+"Wrong - the fee is the last step, not the first."
+],
+"trick": "CGFSSD clock: 10 + 3 + 3 = 16 days.",
+"takeaway": "CGFSSD: MIN Rs. 5,000, MAX Rs. 1,50,000; GUARANTEE FEE 0.125% PER CALENDAR QUARTER (0.50% p.a.) on QUARTER-END OUTSTANDING portfolio of skill loans; paid WITHIN 16 DAYS of quarter end = MANAGEMENT CERTIFICATE within 10 DAYS + CGDAN by NCGTC within 3 DAYS + FEE within 3 DAYS of CGDAN.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q146",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Dr. Ambedkar subsidy",
+"level": 4,
+"type": "eligibility",
+"q": "Under the Dr. Ambedkar Central Sector Schemes of Interest Subsidy, the total income ceiling and the interest subsidy for girl candidates are:",
+"options": [
+"Rs. 6 lakh per annum; 25% subsidy",
+"Rs. 8 lakh per annum; 50% subsidy",
+"Rs. 10 lakh per annum; 50% subsidy",
+"Rs. 4.5 lakh per annum; 100% subsidy"
+],
+"answer": 1,
+"explain": "The scheme states total income from all sources of the employed candidate, or of his/her parents/guardians for an unemployed candidate, shall not exceed Rs.8 lakh per annum; 50% Interest Subsidy will be given to girl candidates; the subsidy is available only once, either for Masters or Ph.D. levels; and interest payable for the moratorium period is borne by the Government of India.",
+"why": [
+"Wrong - neither figure matches the scheme.",
+"Correct - income ceiling Rs. 8 lakh per annum and 50% interest subsidy for girl candidates.",
+"Wrong - the income ceiling is Rs. 8 lakh per annum.",
+"Wrong - Rs. 4.5 lakh is the CSIS income ceiling."
+],
+"trick": "Ambedkar: 8 lakh income, half subsidy for girls, once only (Masters OR PhD).",
+"takeaway": "DR. AMBEDKAR CENTRAL SECTOR INTEREST SUBSIDY: total income NOT EXCEEDING Rs. 8 LAKH PER ANNUM (employed candidate, or parents/guardians if unemployed); available ONLY ONCE - either MASTERS or Ph.D.; 50% INTEREST SUBSIDY for GIRL CANDIDATES; interest for the MORATORIUM PERIOD borne by the GOVERNMENT OF INDIA.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q147",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "Power of Attorney",
+"level": 4,
+"type": "direct",
+"q": "Execution of education loan documents through Power of Attorney is restricted to which close relatives?",
+"options": [
+"Any blood relative or third party acceptable to the Bank",
+"Spouse and Children only",
+"Spouse, Father, Mother, Brother, Sister, Children, Father-in-Law and Mother-in-Law",
+"Only Father and Mother"
+],
+"answer": 2,
+"explain": "The source states the Power of Attorney for execution of Loan documents will be restricted to close relatives namely Spouse, Father, Mother, Brother, Sister, Children, Father-in-Law and Mother-in-Law. POA is permissible where the student has applied for studies abroad and proceeded abroad before executing documents in India, or where the co-borrower is a Defence or Para Military employee who cannot attend in person due to job demands.",
+"why": [
+"Wrong - the list is a closed one of named relatives, not any relative or third party.",
+"Wrong - the list includes parents, siblings and parents-in-law as well.",
+"Correct - the eight named relatives only.",
+"Wrong - the list is wider than parents."
+],
+"trick": "POA list: spouse, both parents, both siblings, children, both in-laws.",
+"takeaway": "POA for executing education loan documents: allowed where the STUDENT HAS PROCEEDED ABROAD before execution, or the CO-BORROWER IS DEFENCE/PARA MILITARY and cannot attend; restricted to SPOUSE, FATHER, MOTHER, BROTHER, SISTER, CHILDREN, FATHER-IN-LAW, MOTHER-IN-LAW.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q148",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "TCS on education loans",
+"level": 5,
+"type": "numerical",
+"q": "TCS must be collected on remittance under the Liberalized Remittance Scheme (LRS) for amounts in excess of which figure in a financial year?",
+"options": [
+"Rs. 7.5 lakh",
+"Rs. 10 lakh",
+"Rs. 5 lakh",
+"Rs. 7 lakh"
+],
+"answer": 3,
+"explain": "The source states TCS must be collected on remittance under the Liberalized Remittance Scheme (LRS) for an amount in excess of Rs. 7 Lakh in a financial year, whether through a single remittance or cumulatively over multiple remittances. TCS applicable on the Bank's Education Loan (studying abroad), the Borrower's Margin, and remittance other than education loan proceeds or medical treatment is stipulated at 0.50%, 5% and 20% respectively.",
+"why": [
+"Wrong - Rs. 7.5 lakh is the collateral-free education loan ceiling, not the TCS threshold.",
+"Wrong - Rs. 10 lakh is the CSIS studies-in-India eligibility ceiling and the PM-Vidyalaxmi subvention cap.",
+"Wrong - Rs. 5 lakh is not the LRS TCS threshold given.",
+"Correct - in excess of Rs. 7 lakh in a financial year, single or cumulative."
+],
+"trick": "TCS bites past 7 lakh LRS in a year - note it is 7, not 7.5.",
+"takeaway": "TCS: collected on LRS remittance IN EXCESS OF Rs. 7 LAKH IN A FINANCIAL YEAR (single or cumulative). RATES: Bank's EDUCATION LOAN (studying abroad) 0.50%; BORROWER'S MARGIN 5%; REMITTANCE OTHER THAN education loan proceeds or medical treatment 20%.",
+"src": "pp. 501-512",
+"retest": {
+"q": "The TCS rate on remittance out of the Bank's education loan proceeds for studying abroad is:",
+"options": [
+"0.50%",
+"5%",
+"20%",
+"Nil"
+],
+"answer": 0,
+"explain": "The source stipulates 0.50% on the Bank's Education Loan (studying abroad), 5% on the Borrower's Margin and 20% on remittance other than education loan proceeds or medical treatment."
+}
+},
+{
+"id": "c30-q149",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi",
+"level": 4,
+"type": "direct",
+"q": "The PM-Vidyalaxmi scheme provides collateral free, guarantor free education loans to students admitted to QHEIs identified by the Department of Higher Education, and applies to loans sanctioned from:",
+"options": [
+"6 November 2024",
+"28 February 2025",
+"15 August 2015",
+"1 April 2024"
+],
+"answer": 0,
+"explain": "The PM-Vidyalaxmi table states the scheme is applicable to all Education Loans sanctioned to students admitted to the select QHEIs from 6th Nov'2024, with 860 QHEIs identified at present by the Department of Higher Education (DoHE).",
+"why": [
+"Correct - the effective date is 6 November 2024.",
+"Wrong - 28.02.2025 is the date from which new applications are routed only through the PM-Vidyalaxmi portal.",
+"Wrong - 15 August 2015 is the Vidya Lakshmi Portal launch date.",
+"Wrong - 1 April 2024 is not the effective date."
+],
+"trick": "PM-Vidyalaxmi starts 6 Nov 2024; portal switchover 28 Feb 2025.",
+"takeaway": "PM-VIDYALAXMI: COLLATERAL FREE and GUARANTOR FREE loans for students in QHEIs (860 at present) identified by DoHE; effective for loans sanctioned FROM 6 NOV 2024; applications through PM VIDYALAXMI PORTAL (pmvidyalaxmi.co.in) MANAGED BY CANARA BANK with administrative control with DoHE; the VIDYALAKSHMI portal (Protean e-gov Technologies Ltd) and JAN SAMARTH portal were open till 27.02.2025 and FROM 28.02.2025 new applications are routed through PM-VIDYALAXMI ONLY.",
+"src": "pp. 501-512"
+},
+{
+"id": "c30-q150",
+"ch": 30,
+"topic": "Education Loan",
+"subtopic": "PM-Vidyalaxmi categories",
+"level": 5,
+"type": "match",
+"q": "Match the PM-Vidyalaxmi categories to the institutions and the number of institutions covered:",
+"options": [
+"Utkarsh - NITs/IIITs/NLUs - 199; Uttam - IIMs/IITs/AIIMS - 77; Uday - all others - 775",
+"Utkarsh - IIMs/IITs/AIIMS and Scholar List AA - 77; Uttam - NITs/IIITs/NLUs and others - 199; Uday - all other institutions - 775",
+"Utkarsh - 860; Uttam - 199; Uday - 77",
+"Utkarsh - IIMs/IITs/AIIMS - 775; Uttam - NITs/IIITs - 199; Uday - all others - 77"
+],
+"answer": 1,
+"explain": "The PM-Vidyalaxmi categorisation table gives PMVL-Utkarsh: IIMs, IITs, AIIMS and other institutions currently in the Scholar List AA - 77 institutions; PMVL-Uttam: NITs, IIITs, NLUs and other institutions - 199; PMVL-Uday: All other institutions - 775; Total 1051. Each eligible institution bears a unique All India Survey of Higher Education (AISHE) Code such as U-0319 or S-220.",
+"why": [
+"Wrong - the institution groups for Utkarsh and Uttam are swapped.",
+"Correct - Utkarsh 77 (IIMs/IITs/AIIMS/Scholar List AA), Uttam 199 (NITs/IIITs/NLUs), Uday 775 (all others).",
+"Wrong - 860 is the number of QHEIs identified for 2024-25, not the Utkarsh count.",
+"Wrong - the counts for Utkarsh and Uday are swapped."
+],
+"trick": "Utkarsh 77 (the elite few) -> Uttam 199 -> Uday 775; total 1051.",
+"takeaway": "PM-VIDYALAXMI CATEGORIES: UTKARSH - IIMs, IITs, AIIMS and Scholar LIST AA - 77; UTTAM - NITs, IIITs, NLUs and others - 199; UDAY - all other institutions - 775; TOTAL 1051. DoHE identified 860 QHEIs for 2024-25; each bears a unique AISHE CODE (e.g. U-0319, S-220); the list is revised as new NIRF rankings are released.",
+"src": "pp. 501-512",
+"retest": {
+"q": "Admission secured through which route is NOT eligible under PM-Vidyalaxmi?",
+"options": [
+"Open competitive examination",
+"Merit-based admission",
+"Management quota (or similar quota)",
+"Admission to a QHEI in the Uday category"
+],
+"answer": 2,
+"explain": "Students of all income groups admitted through open competitive examinations or merit-based admissions in select QHEIs are eligible; admission secured through management quota (or similar other quota) is NOT eligible."
+}
+}
 ]

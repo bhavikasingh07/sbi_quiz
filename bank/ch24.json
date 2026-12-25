@@ -1,19 +1,1810 @@
 [
-{"id":"c24-q001","ch":24,"topic":"BSBD account","subtopic":"Free withdrawals","level":4,"type":"numerical","q":"How many free cash withdrawals a month are allowed in a BSBD account, and what is charged beyond that?","options":["Unlimited free withdrawals","MAXIMUM 4 FREE withdrawals a month at Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4, RS. 15 + GST per withdrawal","Two free; Rs. 20 + GST thereafter","Four free; Rs. 25 + GST thereafter"],"answer":1,"explain":"A BSBD account allows a MAXIMUM OF 4 FREE CASH WITHDRAWALS IN A MONTH, counted across Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4 the charge is RS. 15 + GST per withdrawal. Crucially, DIGITAL TRANSFER TRANSACTIONS through UPI, IMPS, NEFT, RTGS, POS etc. are NOT COUNTED AS WITHDRAWALS.","why":["There is a four-withdrawal cap.","Correct — 4 free, then Rs. 15 + GST.","The cap is four, and the charge is Rs. 15 + GST.","The charge is Rs. 15 + GST, not Rs. 25."],"trick":"Four free withdrawals; digital transfers never count against them.","takeaway":"BSBD: MAX 4 FREE CASH WITHDRAWALS IN A MONTH at Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4, Rs. 15 + GST each. DIGITAL TRANSFER TRANSACTIONS through UPI, IMPS, NEFT, RTGS, POS etc. are NOT COUNTED AS WITHDRAWALS. FREE: receipt/credit through NEFT/RTGS · deposit/collection of cheques drawn by CENTRAL/STATE GOVERNMENT · activation of INOPERATIVE accounts · ACCOUNT CLOSURE.","src":"pp. 385-399","retest":{"q":"Is a UPI transfer from a BSBD account counted against the four free withdrawals?","options":["Yes, always","NO — digital transfer transactions through UPI, IMPS, NEFT, RTGS, POS etc. are NOT counted as withdrawals","Yes, if above Rs. 1,000","Only the first one is counted"],"answer":1,"explain":"Digital transfer transactions through UPI, IMPS, NEFT, RTGS, POS etc. are NOT counted as withdrawals in a BSBD account."}},
-{"id":"c24-q002","ch":24,"topic":"BSBD account","subtopic":"Other SB accounts","level":4,"type":"exception","q":"A customer opening a BSBD account who already has a Savings Bank Account must:","options":["Keep both accounts","CLOSE the existing SB account WITHIN 30 DAYS of opening the BSBD account","Convert the SB account to a current account","Transfer the SB account to another branch"],"answer":1,"explain":"A BSBD customer CANNOT HAVE ANY OTHER SAVINGS BANK ACCOUNT; an existing SB account MUST BE CLOSED WITHIN 30 DAYS of opening a BSBD account. BSBD and Small accounts together replace the old 'NO FRILLS' account.","why":["Holding both is not permitted.","Correct — the existing SB account must be closed within 30 days.","Conversion is not the prescribed remedy.","Transfer does not resolve the restriction."],"trick":"One BSBD means no other savings account — thirty days to close the old one.","takeaway":"BSBD: opened by ANY INDIVIDUAL with VALID KYC DOCUMENTS; primarily for the POORER SECTIONS OF SOCIETY, to encourage saving WITHOUT ANY BURDEN OF CHARGES OR FEES; BSBD and SMALL accounts REPLACE THE 'NO FRILLS' ACCOUNT. MINIMUM BALANCE NIL; MAXIMUM NO UPPER LIMIT; 25 CHEQUE LEAVES PER YEAR; withdrawals only by WITHDRAWAL FORM at branches or through ATMs; BASIC RUPAY ATM-cum-debit card issued FREE with NO ANNUAL MAINTENANCE CHARGE; FOREIGN REMITTANCES NOT ALLOWED. The customer CANNOT HAVE ANY OTHER SAVINGS BANK ACCOUNT — an existing SB account MUST BE CLOSED WITHIN 30 DAYS.","src":"pp. 385-399"},
-{"id":"c24-q003","ch":24,"topic":"Jan Dhan OD","subtopic":"Revised limits","level":4,"type":"numerical","q":"Under SB-OD in Jan Dhan, the maximum age and maximum loan limit were revised to:","options":["60 years and Rs. 5,000","MAXIMUM AGE RAISED FROM 60 TO 65 YEARS; MAXIMUM LOAN LIMIT REVISED FROM RS. 5,000 TO RS. 10,000","65 years and Rs. 5,000","60 years and Rs. 10,000"],"answer":1,"explain":"Under SB-OD in Jan Dhan the MAXIMUM AGE was raised FROM 60 TO 65 YEARS and the MAXIMUM LOAN LIMIT was revised FROM RS. 5,000 TO RS. 10,000. There is NO CONDITION attached for an OD up to RS. 2,000.","why":["These are the pre-revision figures.","Correct — age 60→65, limit Rs. 5,000→Rs. 10,000.","The limit was also revised, to Rs. 10,000.","The age was also revised, to 65 years."],"trick":"Both numbers moved — age up five years, limit doubled; and the first Rs. 2,000 carries no condition at all.","takeaway":"SB-OD UNDER JAN DHAN: MAXIMUM AGE RAISED FROM 60 TO 65 YEARS; MAXIMUM LOAN LIMIT REVISED FROM Rs. 5,000 TO Rs. 10,000; NO CONDITION attached for OD UP TO Rs. 2,000.","src":"pp. 385-399"},
-{"id":"c24-q004","ch":24,"topic":"Small accounts","subtopic":"Limits","level":4,"type":"numerical","q":"In a Small Account (Liberalised KYC), the maximum aggregate credits in a financial year and the maximum balance are:","options":["Rs. 50,000 and Rs. 1 lakh","RS. 1 LAKH aggregate credits in a financial year; balance should not exceed RS. 50,000","Rs. 10,000 and Rs. 50,000","Rs. 1 lakh and Rs. 1 lakh"],"answer":1,"explain":"A Small Account permits MAXIMUM AGGREGATE CREDITS IN A FINANCIAL YEAR OF RS. 1 LAKH, a BALANCE NOT EXCEEDING RS. 50,000, and MAXIMUM MONTHLY WITHDRAWALS AND TRANSFERS OF RS. 10,000. FOREIGN REMITTANCES: NO. Further transactions are not allowed if the limits are breached.","why":["These figures are reversed.","Correct — Rs. 1 lakh credits a year, Rs. 50,000 balance.","Rs. 10,000 is the monthly withdrawal limit.","The balance cap is Rs. 50,000."],"trick":"One lakh in over the year, fifty thousand held at a time, ten thousand out a month.","takeaway":"SMALL ACCOUNTS (LIBERALISED KYC): for any individual ABOVE 18 YEARS who does NOT have OFFICIALLY VALID KYC documents; convertible to a Regular Savings Account on submission of KYC. MAX AGGREGATE CREDITS IN A FINANCIAL YEAR Rs. 1 LAKH; BALANCE NOT TO EXCEED Rs. 50,000; MAX MONTHLY WITHDRAWALS & TRANSFERS Rs. 10,000; FOREIGN REMITTANCES NO. Further transactions NOT allowed if the limits are breached.","src":"pp. 385-399"},
-{"id":"c24-q005","ch":24,"topic":"Small accounts","subtopic":"Validity","level":5,"type":"sequence","q":"A Small Account is initially valid for 12 months. What happens thereafter?","options":["It is automatically closed","Further transactions are permitted only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED; it may continue ANOTHER 12 MONTHS on such proof; NO transactions after 24 MONTHS and the account SHOULD BE CLOSED if KYC is not submitted","It continues indefinitely","It converts automatically to a BSBD account"],"answer":1,"explain":"A Small Account is initially valid for 12 MONTHS ONLY. Further transactions are permitted only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED for them; on such proof the account may continue ANOTHER 12 MONTHS. After 24 MONTHS there can be NO TRANSACTIONS and the account SHOULD BE CLOSED if KYC is not submitted.","why":["There is a defined extension route before closure.","Correct — 12 months, extendable by 12 on proof, closed at 24 without KYC.","It cannot continue indefinitely.","Conversion is to a REGULAR SAVINGS account, and only on KYC submission."],"trick":"Twelve months, then twelve more on proof — twenty-four and out.","takeaway":"SMALL ACCOUNT VALIDITY: initially 12 MONTHS ONLY; further transactions only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED; allowed to continue ANOTHER 12 MONTHS on such proof; NO TRANSACTIONS AFTER 24 MONTHS and the ACCOUNT SHOULD BE CLOSED if KYC is not submitted.","src":"pp. 385-399"},
-{"id":"c24-q006","ch":24,"topic":"Insta Plus","subtopic":"Eligibility","level":5,"type":"exception","q":"Which customer is NOT eligible for an Insta Plus Savings Bank Account?","options":["A resident Indian aged 25 who is literate","A customer who ALREADY HAS A CIF / any active relationship with SBI","A customer with physical original PAN and an Aadhaar number","A customer physically present in India"],"answer":1,"explain":"Insta Plus requires a NEW-TO-BANK customer with NO CIF WITH SBI — ANY ACTIVE RELATIONSHIP OR CIF DISQUALIFIES. Eligibility is RESIDENT INDIANS ABOVE 18 AND LITERATE, with the MODE OF OPERATION ONLY SINGLE.","why":["This customer is eligible, if new to the bank.","Correct — an existing CIF or active relationship disqualifies.","These are the required documents.","Physical presence in India is required, not a disqualification."],"trick":"Insta Plus is for strangers to the bank only — one CIF and you are out.","takeaway":"INSTA PLUS SAVINGS BANK ACCOUNT: opened 24×7 WITHOUT VISITING A BRANCH, through VIDEO KYC; PAPERLESS. ONLY AADHAAR DETAILS & PAN (PHYSICAL) required. Funds transfer by NEFT/IMPS/UPI through YONO or OnlineSBI; RUPAY CLASSIC CARD; SMS alerts and SBI Quick missed-call; transfer of accounts through INB; NOMINATION IS MANDATORY; SIGNATURE CAPTURED DURING THE VIDEO KYC PROCESS; cheque book applied for through YONO/INB/Branch AFTER opening; passbook if requested; other charges as per Regular SB. ELIGIBILITY: RESIDENT INDIANS ABOVE 18 and LITERATE; NEW-TO-BANK with NO CIF WITH SBI (any active relationship/CIF DISQUALIFIES); MODE OF OPERATION ONLY SINGLE. REQUIREMENTS: PHYSICAL ORIGINAL PAN and AADHAAR NUMBER MANDATORY; Aadhaar must bear the CURRENT ADDRESS and the MOBILE NUMBER IN AADHAAR must be with the customer as the OTP goes there; MOBILE NUMBER MANDATORY; the customer must be PHYSICALLY PRESENT IN INDIA throughout the account opening process.","src":"pp. 385-399"},
-{"id":"c24-q007","ch":24,"topic":"Savings Plus","subtopic":"MOD mechanics","level":5,"type":"numerical","q":"In a Savings Plus account, the minimum threshold is Rs. 50,000 and the minimum amount transferred to MOD at one instance is Rs. 15,000. What resultant balance remains?","options":["Rs. 50,000","RS. 35,000","Rs. 15,000","Rs. 5,000"],"answer":1,"explain":"With a MINIMUM THRESHOLD of Rs. 50,000 and a MINIMUM TRANSFER TO MOD of Rs. 15,000 in multiples of Rs. 5,000 at one instance, the RESULTANT BALANCE is RS. 35,000. The MOD deposit period is 1 TO 5 YEARS and a MOD break, when needed, follows LAST IN FIRST OUT (LIFO).","why":["Rs. 50,000 is the threshold before the transfer.","Correct — Rs. 50,000 less Rs. 15,000 = Rs. 35,000.","Rs. 15,000 is the amount moved out, not what remains.","Rs. 5,000 is the multiple, not the resultant balance."],"trick":"Fifty thousand threshold, fifteen thousand swept, thirty-five thousand left.","takeaway":"SAVINGS PLUS: a Savings Bank Account LINKED TO MODS, where surplus above a threshold is AUTOMATICALLY TRANSFERRED to Term Deposits in MULTIPLES OF RS. 5,000. MINIMUM THRESHOLD Rs. 50,000; MINIMUM AMOUNT TRANSFERRED TO MOD Rs. 15,000 in multiples of Rs. 5,000 at one instance; RESULTANT BALANCE Rs. 35,000; PERIOD OF MOD DEPOSIT 1 TO 5 YEARS; MINIMUM BALANCE/MAB NIL; MAXIMUM BALANCE NO LIMIT; MOD BREAK WHEN NEEDED — LAST IN FIRST OUT (LIFO); 10 FREE CHEQUE LEAVES PER ANNUM; free withdrawals restricted based on MONTHLY AVERAGE BALANCE; LOAN AGAINST MOD DEPOSITS AVAILABLE. Passbook issued, duplicate on charges, statement also by e-mail.","src":"pp. 385-399"},
-{"id":"c24-q008","ch":24,"topic":"SBI Rishtey","subtopic":"Eligibility and cover","level":4,"type":"numerical","q":"SBI Rishtey permits how many linked accounts, and carries what accidental death cover?","options":["2 accounts; Rs. 2 lakh","MAXIMUM 4 individual accounts linked to the primary Salary Accountholder; PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF RS. 5 LAKH to EACH member EXCLUDING MINORS","6 accounts; Rs. 5 lakh","4 accounts; Rs. 10 lakh"],"answer":1,"explain":"SBI Rishtey permits a MAXIMUM OF 4 INDIVIDUAL ACCOUNTS linked to the primary Salary Accountholder's account, and carries PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF RS. 5 LAKH to EACH MEMBER, EXCLUDING MINORS. Eligibility is GOLD AND ABOVE variant Salary Package customers, for close relatives — PARENTS, SPOUSE, SIBLINGS and CHILDREN.","why":["Neither figure matches.","Correct — 4 accounts, Rs. 5 lakh cover each, minors excluded.","The maximum is 4 accounts.","The cover is Rs. 5 lakh."],"trick":"Four relatives, five lakh each — but never a minor.","takeaway":"SBI RISHTEY: savings accounts for the FAMILY MEMBERS of SBI Salary Package holders. ELIGIBILITY: GOLD AND ABOVE variant Salary Package customers, for close relatives — PARENTS, SPOUSE, SIBLINGS and CHILDREN. MAXIMUM 4 INDIVIDUAL ACCOUNTS linked to the primary Salary Accountholder's account. BENEFITS: ZERO BALANCE account; PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF Rs. 5 LAKH to EACH member EXCLUDING MINORS; 10% CONCESSION on annual locker rental; UNLIMITED FREE transactions on SBI and other banks' ATMs in India; AUTO SWEEP ON REQUEST; FREE MULTICITY CHEQUE LEAVES — 25 PER MONTH; concessions on DD issuance charges and online NEFT/RTGS.","src":"pp. 385-399"},
-{"id":"c24-q009","ch":24,"topic":"Pehla Kadam / Pehli Udaan","subtopic":"Age and operation","level":5,"type":"difference","q":"Pehli Udaan is available to a minor of what age, operated how?","options":["Any age; jointly with the guardian","A minor ABOVE 10 YEARS who can SIGN UNIFORMLY; mode of operation SINGLE","Above 14 years; jointly","Above 10 years; jointly with the guardian"],"answer":1,"explain":"PEHLI UDAAN is for a minor ABOVE 10 YEARS who can SIGN UNIFORMLY, with the MODE OF OPERATION SINGLE. PEHLA KADAM, by contrast, is for a minor of ANY AGE, operated JOINTLY WITH PARENTS/GUARDIAN OR SINGLY BY PARENTS/GUARDIAN.","why":["These are the Pehla Kadam terms.","Correct — above 10, signs uniformly, single operation.","The age threshold is 10 years, and operation is single.","Operation is single, not joint."],"trick":"Pehla Kadam = the first step, guardian holds the hand. Pehli Udaan = the first flight, the child signs alone.","takeaway":"PEHLA KADAM: minor of ANY AGE; mode JOINTLY WITH PARENTS/GUARDIAN OR SINGLY BY PARENTS/GUARDIAN; personalised cheque book of 10 LEAVES issued to the GUARDIAN in the NAME OF THE MINOR; child's PHOTO EMBOSSED ATM-cum-Debit Card with withdrawal/POS limit Rs. 5,000 issued in the name of the MINOR AND GUARDIAN; mobile banking with VIEWING RIGHTS and LIMITED TRANSACTION RIGHTS — Bill payment, Top-ups. PEHLI UDAAN: minor ABOVE 10 YEARS who can SIGN UNIFORMLY; mode SINGLE; personalised cheque book of 10 leaves if the minor can sign uniformly; photo embossed card Rs. 5,000 in the name of the MINOR; mobile banking ADDS IMPS. COMMON: MAB NOT APPLICABLE; MAXIMUM BALANCE Rs. 10 LAKH; INB LIMIT Rs. 5,000 PER DAY; MOBILE BANKING PER-DAY LIMIT Rs. 2,000; AUTO SWEEP with minimum threshold Rs. 20,000, sweep in multiples of Rs. 1,000 with a minimum of Rs. 10,000; cheque books available where the account holder's MOBILE NUMBER IS RECORDED.","src":"pp. 385-399","retest":{"q":"What is the maximum balance permitted in a Pehla Kadam or Pehli Udaan account?","options":["Rs. 1 lakh","RS. 10 LAKH","Rs. 50,000","No limit"],"answer":1,"explain":"The maximum balance in both Pehla Kadam and Pehli Udaan is Rs. 10 LAKH, with MAB not applicable, an INB limit of Rs. 5,000 per day and a mobile banking per-day transaction limit of Rs. 2,000."}},
-{"id":"c24-q010","ch":24,"topic":"Jan Dhan Mitra","subtopic":"Interest on OD","level":4,"type":"numerical","q":"The rate of interest on the overdraft in a Jan Dhan Mitra Saving Account is:","options":["1 year MCLR only","3% + 1 YEAR MCLR","2% + repo rate","4% + base rate"],"answer":1,"explain":"The RATE OF INTEREST ON OD in a Jan Dhan Mitra Saving Account is 3% + 1 YEAR MCLR. The ATM/PMJDY overdraft is up to RS. 10,000, enabled at the BC CHANNEL, in a FULL KYC ACCOUNT.","why":["A 3% spread is added.","Correct — 3% + 1 year MCLR.","MCLR, not the repo rate, is the benchmark.","MCLR, not the base rate, is the benchmark."],"trick":"Three percent over the one-year MCLR.","takeaway":"JAN DHAN MITRA SAVING ACCOUNT (earlier SBI TINY SPECIAL ACCOUNT): purpose — ENCOURAGE CUSTOMERS TO SAVE HIGHER AMOUNTS and ENSURE ALL GOVERNMENT CREDITS ARE ROUTED THROUGH THE BC CHANNEL. Eligibility 18 YEARS AND ABOVE; mode SINGLE; ATM/PMJDY OVERDRAFT UP TO Rs. 10,000; enabled at BC CHANNEL; FULL KYC ACCOUNT; MINIMUM BALANCE NIL, MAXIMUM NO LIMIT; INITIAL DEPOSIT no minimum, MAX Rs. 30,000; TRANSACTION LIMIT MAX Rs. 30,000 PER DAY / PER TRANSACTION; CEILING ON CREDITS IN A YEAR — NO LIMIT; RATE OF INTEREST ON OD = 3% + 1 YEAR MCLR; debits through RuPay (Debit) card / BIOMETRIC AUTHENTICATION at Kiosk and AEPS platforms; NO CHEQUE BOOK; INB WITH VIEW RIGHTS; RuPay card ON REQUEST; FOREIGN REMITTANCES ALLOWED.","src":"pp. 385-399"},
-{"id":"c24-q011","ch":24,"topic":"Tiny Special Term Deposit","subtopic":"Limits","level":4,"type":"numerical","q":"The SBI Tiny Special Term Deposit has a minimum of Rs. 1,000, except for senior citizens at:","options":["Rs. 1,000 — the same","RS. 10,000","Rs. 5,000","Rs. 30,000"],"answer":1,"explain":"The minimum is Rs. 1,000, or RS. 10,000 FOR SENIOR CITIZENS. The MAXIMUM SINGLE DEPOSIT is Rs. 30,000, tenure 6, 12, 24 or 36 MONTHS, with NO LOAN FACILITY, available at BC/CSP BRANCHES ONLY and SINGLE OPERATED ONLY.","why":["Senior citizens face a higher minimum.","Correct — Rs. 10,000 for senior citizens.","Not the prescribed figure.","Rs. 30,000 is the maximum single deposit."],"trick":"Same senior-citizen pattern as a YONO FD — ten times the ordinary minimum.","takeaway":"SBI TINY SPECIAL TERM DEPOSIT: for holders of a BSBD/PMJDY account at the BC channel; SINGLE OPERATED ONLY; AVAILABLE AT BC CHANNEL ONLY; MINIMUM Rs. 1,000 (Rs. 10,000 FOR SENIOR CITIZENS); MAXIMUM SINGLE DEPOSIT Rs. 30,000; TENURE 6, 12, 24, 36 MONTHS; NO LOAN FACILITY; nomination as per nomination rules; ONLY AT BC/CSP BRANCHES.","src":"pp. 385-399"},
-{"id":"c24-q012","ch":24,"topic":"Personal Flexi RD","subtopic":"Instalments and accounts","level":5,"type":"numerical","q":"In the SBI Personal Flexi RD at the BC channel, the maximum number of accounts per month per customer is:","options":["One","MAXIMUM 3 ACCOUNTS PER MONTH PER CUSTOMER","Five","No limit"],"answer":1,"explain":"The Personal Flexi RD permits a MAXIMUM OF 3 ACCOUNTS PER MONTH PER CUSTOMER. The minimum initial amount is Rs. 100 and thereafter multiples of Rs. 10; the minimum instalment is Rs. 50 and the maximum Rs. 30,000 with NO FIXED INSTALMENT; maximum deposit in a financial year Rs. 50,000; tenure 6, 12, 24, 36, 48 or 60 MONTHS; NO LOAN FACILITY.","why":["Three accounts are permitted.","Correct — maximum 3 accounts per month per customer.","The maximum is three.","There is an explicit cap."],"trick":"Three a month — and the instalment is flexible, between fifty and thirty thousand.","takeaway":"SBI RECURRING DEPOSIT (PERSONAL FLEXI RD): BSBD/PMJDY account at BC CHANNEL; SINGLE OPERATED ONLY; BC CHANNEL ONLY; MINIMUM INITIAL Rs. 100 and thereafter MULTIPLES OF Rs. 10; MINIMUM INSTALMENT Rs. 50 and MAXIMUM Rs. 30,000 with NO FIXED INSTALMENT; MAXIMUM DEPOSIT IN A FINANCIAL YEAR Rs. 50,000; TENURE 6, 12, 24, 36, 48, 60 MONTHS; MAXIMUM 3 ACCOUNTS PER MONTH PER CUSTOMER; NO LOAN FACILITY.","src":"pp. 385-399"},
-{"id":"c24-q013","ch":24,"topic":"MACT account","subtopic":"Restricted facilities","level":5,"type":"exception","q":"In a Motor Accidents Claim Account, the cheque book, ATM-cum-debit card and internet banking are made available:","options":["Automatically on opening","ONLY WITH THE PERMISSION OF THE COURT — by default NOT made available","On the claimant's written request","Only after one year"],"answer":1,"explain":"In a MACT account the CHEQUE BOOK, ATM-CUM-DEBIT CARD and INTERNET BANKING are available ONLY WITH THE PERMISSION OF THE COURT — by DEFAULT they are NOT MADE AVAILABLE. The account carries the EXISTING SB INTEREST RATE, with NOMINATION FOR INDIVIDUALS ONLY, and a passbook and Welcome Kit.","why":["They are not provided automatically.","Correct — only with the permission of the court.","The claimant's request is not sufficient; the court must permit.","Time does not relax the restriction."],"trick":"The court awarded the money and the court controls the taps.","takeaway":"MOTOR ACCIDENTS CLAIM ACCOUNT (MACT): to credit the COMPENSATION AMOUNT/INTEREST ON MACAD (MOTOR ACCIDENT CLAIM ANNUITY DEPOSIT) awarded by a TRIBUNAL/COURT to victims/claimants of motor accidents. EXISTING SB INTEREST RATE; NOMINATION FOR INDIVIDUALS ONLY; PASSBOOK and WELCOME KIT available; CHEQUE BOOK, ATM-CUM-DEBIT CARD and INTERNET BANKING ONLY WITH THE PERMISSION OF THE COURT — by default NOT made available. For withdrawal from a MINOR's account, a certificate/undertaking (ANNEXURE II) that 'FUNDS ARE BEING WITHDRAWN FOR THE BENEFIT OF THE MINOR' is obtained from the guardian. OPERATIONS MUST BE STOPPED ON THE DEATH OF THE GUARDIAN. KYC compliance meticulously ensured.","src":"pp. 385-399"},
-{"id":"c24-q014","ch":24,"topic":"MACT account","subtopic":"Guardian's death","level":4,"type":"application","q":"On the death of the guardian operating a minor's MACT account:","options":["The next of kin may continue operating it","OPERATIONS MUST BE STOPPED","The account is closed and paid out","A fresh guardian is appointed by the branch"],"answer":1,"explain":"OPERATIONS MUST BE STOPPED on the death of the guardian. For withdrawals from a minor's account a certificate/undertaking in ANNEXURE II, that 'FUNDS ARE BEING WITHDRAWN FOR THE BENEFIT OF THE MINOR', is obtained from the guardian.","why":["No one may continue operating without fresh authority.","Correct — operations must be stopped.","The branch does not close and pay out on its own.","The branch cannot appoint a guardian."],"trick":"The guardian's authority dies with the guardian — freeze the account.","takeaway":"MACT: on the DEATH OF THE GUARDIAN, OPERATIONS MUST BE STOPPED. Withdrawal from a minor's account requires the ANNEXURE II certificate/undertaking that 'funds are being withdrawn for the benefit of the Minor', obtained from the guardian.","src":"pp. 385-399"},
-{"id":"c24-q015","ch":24,"topic":"RFC (Domestic)","subtopic":"Nature","level":4,"type":"conceptual","q":"The Resident Foreign Currency (Domestic) Account is:","options":["An interest-bearing savings account with a cheque book","A NON-INTEREST BEARING CURRENT ACCOUNT with NO cheque book or ATM card, in USD, GBP and EURO, FREELY REPATRIABLE","A term deposit in foreign currency","A rupee account for NRIs"],"answer":1,"explain":"A Resident Indian may open and maintain a foreign currency account in USD, GBP and EURO. It is a NON-INTEREST BEARING CURRENT ACCOUNT with NO CHEQUE BOOK OR ATM CARD, with a MINIMUM BALANCE of USD 500 / GBP 250 / EURO 500, and the balance is FREELY REPATRIABLE.","why":["It bears no interest and has no cheque book.","Correct — non-interest bearing current account, no cheque book or card, freely repatriable.","It is a current account, not a term deposit.","It is a foreign currency account for residents."],"trick":"Foreign currency held at home — no interest, no cheque book, but free to send abroad.","takeaway":"RESIDENT FOREIGN CURRENCY (DOMESTIC) ACCOUNT: a Resident Indian may open and maintain a FOREIGN CURRENCY ACCOUNT in USD, GBP and EURO. A NON-INTEREST BEARING CURRENT ACCOUNT; NO CHEQUE BOOK OR ATM CARD; MINIMUM BALANCE USD 500, GBP 250, EURO 500; the balance is FREELY REPATRIABLE.","src":"pp. 385-399"},
-{"id":"c24-q016","ch":24,"topic":"RFC (Domestic)","subtopic":"Crystallisation","level":5,"type":"conceptual","q":"Under the RFC (Domestic) Account, 'crystallisation' means:","options":["Converting rupees into foreign currency on demand","The sum total of ALL CREDITS received during a calendar month, LESS the amount utilised, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after adjusting forward commitments","Freezing the account on an exchange-rate movement","Transferring the balance to an NRE account"],"answer":1,"explain":"CRYSTALLISATION means the SUM TOTAL OF ALL CREDITS received during a calendar month, LESS THE AMOUNT UTILISED, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after ADJUSTING FORWARD COMMITMENTS.","why":["Crystallisation runs the other way — foreign currency into rupees.","Correct — unutilised monthly credits converted to rupees by the last working day of the next month.","It is not a freeze.","It is not a transfer to NRE."],"trick":"Whatever you did not spend this month becomes rupees by the end of next month.","takeaway":"CRYSTALLISATION: the SUM TOTAL OF ALL CREDITS received during a CALENDAR MONTH, LESS AMOUNT UTILISED, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after adjusting FORWARD COMMITMENTS.","src":"pp. 385-399"},
-{"id":"c24-q017","ch":24,"topic":"RFC (Domestic)","subtopic":"Permissible credits","level":5,"type":"incorrect","q":"Which of the following is NOT listed as a permissible credit to an RFC (Domestic) Account?","options":["Unspent foreign exchange acquired from an authorised person for travel abroad","SALARY CREDITED MONTHLY BY AN INDIAN EMPLOYER","Honorarium or gift received while on a visit outside India","Proceeds of a life insurance policy claim settled in foreign currency by an insurance company in India permitted by IRDA"],"answer":1,"explain":"Monthly salary from an Indian employer is NOT among the permissible credits. The permitted credits are: payment while on a visit abroad for services NOT arising out of any business or anything done in India; honorarium/gift/payment for services rendered or settlement of any lawful obligation from a person NOT RESIDENT IN INDIA who is on a visit to India; honorarium or gift while on a visit OUTSIDE India; gift from a relative (subject to FEMA); UNSPENT FOREIGN EXCHANGE acquired from an authorised person for travel abroad; DISINVESTMENT PROCEEDS on conversion of shares to ADRs/GDRs under the DR SCHEME 2014; and proceeds of LIFE INSURANCE policy claims/maturity/surrender values settled in foreign currency by an insurance company in India permitted by IRDA.","why":["This is expressly permitted.","Correct — routine domestic salary is not a permissible credit.","This is expressly permitted.","This is expressly permitted."],"trick":"Every permissible credit has a foreign element — a visit abroad, a non-resident payer, or a foreign-currency settlement.","takeaway":"RFC (DOMESTIC) PERMISSIBLE CREDITS: payment while on a VISIT ABROAD for services NOT arising out of any business or anything done in India · HONORARIUM/GIFT/PAYMENT for services rendered or settlement of any lawful obligation from a person NOT RESIDENT IN INDIA who is on a visit to India · honorarium or gift while on a visit OUTSIDE India · GIFT FROM A RELATIVE (subject to FEMA) · UNSPENT FOREIGN EXCHANGE acquired from an authorised person for travel abroad · DISINVESTMENT PROCEEDS on conversion of shares to ADRs/GDRs under the DR SCHEME 2014 · proceeds of LIFE INSURANCE policy claims/maturity/surrender values settled in foreign currency by an insurance company in India permitted by IRDA.","src":"pp. 385-399"}
+{
+"id": "c24-q001",
+"ch": 24,
+"topic": "BSBD account",
+"subtopic": "Free withdrawals",
+"level": 4,
+"type": "numerical",
+"q": "How many free cash withdrawals a month are allowed in a BSBD account, and what is charged beyond that?",
+"options": [
+"Unlimited free withdrawals",
+"MAXIMUM 4 FREE withdrawals a month at Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4, RS. 15 + GST per withdrawal",
+"Two free; Rs. 20 + GST thereafter",
+"Four free; Rs. 25 + GST thereafter"
+],
+"answer": 1,
+"explain": "A BSBD account allows a MAXIMUM OF 4 FREE CASH WITHDRAWALS IN A MONTH, counted across Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4 the charge is RS. 15 + GST per withdrawal. Crucially, DIGITAL TRANSFER TRANSACTIONS through UPI, IMPS, NEFT, RTGS, POS etc. are NOT COUNTED AS WITHDRAWALS.",
+"why": [
+"There is a four-withdrawal cap.",
+"Correct — 4 free, then Rs. 15 + GST.",
+"The cap is four, and the charge is Rs. 15 + GST.",
+"The charge is Rs. 15 + GST, not Rs. 25."
+],
+"trick": "Four free withdrawals; digital transfers never count against them.",
+"takeaway": "BSBD: MAX 4 FREE CASH WITHDRAWALS IN A MONTH at Branch, ATM, micro-ATM, AEPS and CASH@POS; beyond 4, Rs. 15 + GST each. DIGITAL TRANSFER TRANSACTIONS through UPI, IMPS, NEFT, RTGS, POS etc. are NOT COUNTED AS WITHDRAWALS. FREE: receipt/credit through NEFT/RTGS · deposit/collection of cheques drawn by CENTRAL/STATE GOVERNMENT · activation of INOPERATIVE accounts · ACCOUNT CLOSURE.",
+"src": "pp. 385-399",
+"retest": {
+"q": "Is a UPI transfer from a BSBD account counted against the four free withdrawals?",
+"options": [
+"Yes, always",
+"NO — digital transfer transactions through UPI, IMPS, NEFT, RTGS, POS etc. are NOT counted as withdrawals",
+"Yes, if above Rs. 1,000",
+"Only the first one is counted"
+],
+"answer": 1,
+"explain": "Digital transfer transactions through UPI, IMPS, NEFT, RTGS, POS etc. are NOT counted as withdrawals in a BSBD account."
+}
+},
+{
+"id": "c24-q002",
+"ch": 24,
+"topic": "BSBD account",
+"subtopic": "Other SB accounts",
+"level": 4,
+"type": "exception",
+"q": "A customer opening a BSBD account who already has a Savings Bank Account must:",
+"options": [
+"Keep both accounts",
+"CLOSE the existing SB account WITHIN 30 DAYS of opening the BSBD account",
+"Convert the SB account to a current account",
+"Transfer the SB account to another branch"
+],
+"answer": 1,
+"explain": "A BSBD customer CANNOT HAVE ANY OTHER SAVINGS BANK ACCOUNT; an existing SB account MUST BE CLOSED WITHIN 30 DAYS of opening a BSBD account. BSBD and Small accounts together replace the old 'NO FRILLS' account.",
+"why": [
+"Holding both is not permitted.",
+"Correct — the existing SB account must be closed within 30 days.",
+"Conversion is not the prescribed remedy.",
+"Transfer does not resolve the restriction."
+],
+"trick": "One BSBD means no other savings account — thirty days to close the old one.",
+"takeaway": "BSBD: opened by ANY INDIVIDUAL with VALID KYC DOCUMENTS; primarily for the POORER SECTIONS OF SOCIETY, to encourage saving WITHOUT ANY BURDEN OF CHARGES OR FEES; BSBD and SMALL accounts REPLACE THE 'NO FRILLS' ACCOUNT. MINIMUM BALANCE NIL; MAXIMUM NO UPPER LIMIT; 25 CHEQUE LEAVES PER YEAR; withdrawals only by WITHDRAWAL FORM at branches or through ATMs; BASIC RUPAY ATM-cum-debit card issued FREE with NO ANNUAL MAINTENANCE CHARGE; FOREIGN REMITTANCES NOT ALLOWED. The customer CANNOT HAVE ANY OTHER SAVINGS BANK ACCOUNT — an existing SB account MUST BE CLOSED WITHIN 30 DAYS.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q003",
+"ch": 24,
+"topic": "Jan Dhan OD",
+"subtopic": "Revised limits",
+"level": 4,
+"type": "numerical",
+"q": "Under SB-OD in Jan Dhan, the maximum age and maximum loan limit were revised to:",
+"options": [
+"60 years and Rs. 5,000",
+"MAXIMUM AGE RAISED FROM 60 TO 65 YEARS; MAXIMUM LOAN LIMIT REVISED FROM RS. 5,000 TO RS. 10,000",
+"65 years and Rs. 5,000",
+"60 years and Rs. 10,000"
+],
+"answer": 1,
+"explain": "Under SB-OD in Jan Dhan the MAXIMUM AGE was raised FROM 60 TO 65 YEARS and the MAXIMUM LOAN LIMIT was revised FROM RS. 5,000 TO RS. 10,000. There is NO CONDITION attached for an OD up to RS. 2,000.",
+"why": [
+"These are the pre-revision figures.",
+"Correct — age 60→65, limit Rs. 5,000→Rs. 10,000.",
+"The limit was also revised, to Rs. 10,000.",
+"The age was also revised, to 65 years."
+],
+"trick": "Both numbers moved — age up five years, limit doubled; and the first Rs. 2,000 carries no condition at all.",
+"takeaway": "SB-OD UNDER JAN DHAN: MAXIMUM AGE RAISED FROM 60 TO 65 YEARS; MAXIMUM LOAN LIMIT REVISED FROM Rs. 5,000 TO Rs. 10,000; NO CONDITION attached for OD UP TO Rs. 2,000.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q004",
+"ch": 24,
+"topic": "Small accounts",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "In a Small Account (Liberalised KYC), the maximum aggregate credits in a financial year and the maximum balance are:",
+"options": [
+"Rs. 50,000 and Rs. 1 lakh",
+"RS. 1 LAKH aggregate credits in a financial year; balance should not exceed RS. 50,000",
+"Rs. 10,000 and Rs. 50,000",
+"Rs. 1 lakh and Rs. 1 lakh"
+],
+"answer": 1,
+"explain": "A Small Account permits MAXIMUM AGGREGATE CREDITS IN A FINANCIAL YEAR OF RS. 1 LAKH, a BALANCE NOT EXCEEDING RS. 50,000, and MAXIMUM MONTHLY WITHDRAWALS AND TRANSFERS OF RS. 10,000. FOREIGN REMITTANCES: NO. Further transactions are not allowed if the limits are breached.",
+"why": [
+"These figures are reversed.",
+"Correct — Rs. 1 lakh credits a year, Rs. 50,000 balance.",
+"Rs. 10,000 is the monthly withdrawal limit.",
+"The balance cap is Rs. 50,000."
+],
+"trick": "One lakh in over the year, fifty thousand held at a time, ten thousand out a month.",
+"takeaway": "SMALL ACCOUNTS (LIBERALISED KYC): for any individual ABOVE 18 YEARS who does NOT have OFFICIALLY VALID KYC documents; convertible to a Regular Savings Account on submission of KYC. MAX AGGREGATE CREDITS IN A FINANCIAL YEAR Rs. 1 LAKH; BALANCE NOT TO EXCEED Rs. 50,000; MAX MONTHLY WITHDRAWALS & TRANSFERS Rs. 10,000; FOREIGN REMITTANCES NO. Further transactions NOT allowed if the limits are breached.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q005",
+"ch": 24,
+"topic": "Small accounts",
+"subtopic": "Validity",
+"level": 5,
+"type": "sequence",
+"q": "A Small Account is initially valid for 12 months. What happens thereafter?",
+"options": [
+"It is automatically closed",
+"Further transactions are permitted only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED; it may continue ANOTHER 12 MONTHS on such proof; NO transactions after 24 MONTHS and the account SHOULD BE CLOSED if KYC is not submitted",
+"It continues indefinitely",
+"It converts automatically to a BSBD account"
+],
+"answer": 1,
+"explain": "A Small Account is initially valid for 12 MONTHS ONLY. Further transactions are permitted only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED for them; on such proof the account may continue ANOTHER 12 MONTHS. After 24 MONTHS there can be NO TRANSACTIONS and the account SHOULD BE CLOSED if KYC is not submitted.",
+"why": [
+"There is a defined extension route before closure.",
+"Correct — 12 months, extendable by 12 on proof, closed at 24 without KYC.",
+"It cannot continue indefinitely.",
+"Conversion is to a REGULAR SAVINGS account, and only on KYC submission."
+],
+"trick": "Twelve months, then twelve more on proof — twenty-four and out.",
+"takeaway": "SMALL ACCOUNT VALIDITY: initially 12 MONTHS ONLY; further transactions only on submission of KYC DOCUMENTS OR PROOF OF HAVING APPLIED; allowed to continue ANOTHER 12 MONTHS on such proof; NO TRANSACTIONS AFTER 24 MONTHS and the ACCOUNT SHOULD BE CLOSED if KYC is not submitted.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q006",
+"ch": 24,
+"topic": "Insta Plus",
+"subtopic": "Eligibility",
+"level": 5,
+"type": "exception",
+"q": "Which customer is NOT eligible for an Insta Plus Savings Bank Account?",
+"options": [
+"A resident Indian aged 25 who is literate",
+"A customer who ALREADY HAS A CIF / any active relationship with SBI",
+"A customer with physical original PAN and an Aadhaar number",
+"A customer physically present in India"
+],
+"answer": 1,
+"explain": "Insta Plus requires a NEW-TO-BANK customer with NO CIF WITH SBI — ANY ACTIVE RELATIONSHIP OR CIF DISQUALIFIES. Eligibility is RESIDENT INDIANS ABOVE 18 AND LITERATE, with the MODE OF OPERATION ONLY SINGLE.",
+"why": [
+"This customer is eligible, if new to the bank.",
+"Correct — an existing CIF or active relationship disqualifies.",
+"These are the required documents.",
+"Physical presence in India is required, not a disqualification."
+],
+"trick": "Insta Plus is for strangers to the bank only — one CIF and you are out.",
+"takeaway": "INSTA PLUS SAVINGS BANK ACCOUNT: opened 24×7 WITHOUT VISITING A BRANCH, through VIDEO KYC; PAPERLESS. ONLY AADHAAR DETAILS & PAN (PHYSICAL) required. Funds transfer by NEFT/IMPS/UPI through YONO or OnlineSBI; RUPAY CLASSIC CARD; SMS alerts and SBI Quick missed-call; transfer of accounts through INB; NOMINATION IS MANDATORY; SIGNATURE CAPTURED DURING THE VIDEO KYC PROCESS; cheque book applied for through YONO/INB/Branch AFTER opening; passbook if requested; other charges as per Regular SB. ELIGIBILITY: RESIDENT INDIANS ABOVE 18 and LITERATE; NEW-TO-BANK with NO CIF WITH SBI (any active relationship/CIF DISQUALIFIES); MODE OF OPERATION ONLY SINGLE. REQUIREMENTS: PHYSICAL ORIGINAL PAN and AADHAAR NUMBER MANDATORY; Aadhaar must bear the CURRENT ADDRESS and the MOBILE NUMBER IN AADHAAR must be with the customer as the OTP goes there; MOBILE NUMBER MANDATORY; the customer must be PHYSICALLY PRESENT IN INDIA throughout the account opening process.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q007",
+"ch": 24,
+"topic": "Savings Plus",
+"subtopic": "MOD mechanics",
+"level": 5,
+"type": "numerical",
+"q": "In a Savings Plus account, the minimum threshold is Rs. 50,000 and the minimum amount transferred to MOD at one instance is Rs. 15,000. What resultant balance remains?",
+"options": [
+"Rs. 50,000",
+"RS. 35,000",
+"Rs. 15,000",
+"Rs. 5,000"
+],
+"answer": 1,
+"explain": "With a MINIMUM THRESHOLD of Rs. 50,000 and a MINIMUM TRANSFER TO MOD of Rs. 15,000 in multiples of Rs. 5,000 at one instance, the RESULTANT BALANCE is RS. 35,000. The MOD deposit period is 1 TO 5 YEARS and a MOD break, when needed, follows LAST IN FIRST OUT (LIFO).",
+"why": [
+"Rs. 50,000 is the threshold before the transfer.",
+"Correct — Rs. 50,000 less Rs. 15,000 = Rs. 35,000.",
+"Rs. 15,000 is the amount moved out, not what remains.",
+"Rs. 5,000 is the multiple, not the resultant balance."
+],
+"trick": "Fifty thousand threshold, fifteen thousand swept, thirty-five thousand left.",
+"takeaway": "SAVINGS PLUS: a Savings Bank Account LINKED TO MODS, where surplus above a threshold is AUTOMATICALLY TRANSFERRED to Term Deposits in MULTIPLES OF RS. 5,000. MINIMUM THRESHOLD Rs. 50,000; MINIMUM AMOUNT TRANSFERRED TO MOD Rs. 15,000 in multiples of Rs. 5,000 at one instance; RESULTANT BALANCE Rs. 35,000; PERIOD OF MOD DEPOSIT 1 TO 5 YEARS; MINIMUM BALANCE/MAB NIL; MAXIMUM BALANCE NO LIMIT; MOD BREAK WHEN NEEDED — LAST IN FIRST OUT (LIFO); 10 FREE CHEQUE LEAVES PER ANNUM; free withdrawals restricted based on MONTHLY AVERAGE BALANCE; LOAN AGAINST MOD DEPOSITS AVAILABLE. Passbook issued, duplicate on charges, statement also by e-mail.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q008",
+"ch": 24,
+"topic": "SBI Rishtey",
+"subtopic": "Eligibility and cover",
+"level": 4,
+"type": "numerical",
+"q": "SBI Rishtey permits how many linked accounts, and carries what accidental death cover?",
+"options": [
+"2 accounts; Rs. 2 lakh",
+"MAXIMUM 4 individual accounts linked to the primary Salary Accountholder; PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF RS. 5 LAKH to EACH member EXCLUDING MINORS",
+"6 accounts; Rs. 5 lakh",
+"4 accounts; Rs. 10 lakh"
+],
+"answer": 1,
+"explain": "SBI Rishtey permits a MAXIMUM OF 4 INDIVIDUAL ACCOUNTS linked to the primary Salary Accountholder's account, and carries PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF RS. 5 LAKH to EACH MEMBER, EXCLUDING MINORS. Eligibility is GOLD AND ABOVE variant Salary Package customers, for close relatives — PARENTS, SPOUSE, SIBLINGS and CHILDREN.",
+"why": [
+"Neither figure matches.",
+"Correct — 4 accounts, Rs. 5 lakh cover each, minors excluded.",
+"The maximum is 4 accounts.",
+"The cover is Rs. 5 lakh."
+],
+"trick": "Four relatives, five lakh each — but never a minor.",
+"takeaway": "SBI RISHTEY: savings accounts for the FAMILY MEMBERS of SBI Salary Package holders. ELIGIBILITY: GOLD AND ABOVE variant Salary Package customers, for close relatives — PARENTS, SPOUSE, SIBLINGS and CHILDREN. MAXIMUM 4 INDIVIDUAL ACCOUNTS linked to the primary Salary Accountholder's account. BENEFITS: ZERO BALANCE account; PERSONAL ACCIDENTAL INSURANCE (DEATH) COVER OF Rs. 5 LAKH to EACH member EXCLUDING MINORS; 10% CONCESSION on annual locker rental; UNLIMITED FREE transactions on SBI and other banks' ATMs in India; AUTO SWEEP ON REQUEST; FREE MULTICITY CHEQUE LEAVES — 25 PER MONTH; concessions on DD issuance charges and online NEFT/RTGS.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q009",
+"ch": 24,
+"topic": "Pehla Kadam / Pehli Udaan",
+"subtopic": "Age and operation",
+"level": 5,
+"type": "difference",
+"q": "Pehli Udaan is available to a minor of what age, operated how?",
+"options": [
+"Any age; jointly with the guardian",
+"A minor ABOVE 10 YEARS who can SIGN UNIFORMLY; mode of operation SINGLE",
+"Above 14 years; jointly",
+"Above 10 years; jointly with the guardian"
+],
+"answer": 1,
+"explain": "PEHLI UDAAN is for a minor ABOVE 10 YEARS who can SIGN UNIFORMLY, with the MODE OF OPERATION SINGLE. PEHLA KADAM, by contrast, is for a minor of ANY AGE, operated JOINTLY WITH PARENTS/GUARDIAN OR SINGLY BY PARENTS/GUARDIAN.",
+"why": [
+"These are the Pehla Kadam terms.",
+"Correct — above 10, signs uniformly, single operation.",
+"The age threshold is 10 years, and operation is single.",
+"Operation is single, not joint."
+],
+"trick": "Pehla Kadam = the first step, guardian holds the hand. Pehli Udaan = the first flight, the child signs alone.",
+"takeaway": "PEHLA KADAM: minor of ANY AGE; mode JOINTLY WITH PARENTS/GUARDIAN OR SINGLY BY PARENTS/GUARDIAN; personalised cheque book of 10 LEAVES issued to the GUARDIAN in the NAME OF THE MINOR; child's PHOTO EMBOSSED ATM-cum-Debit Card with withdrawal/POS limit Rs. 5,000 issued in the name of the MINOR AND GUARDIAN; mobile banking with VIEWING RIGHTS and LIMITED TRANSACTION RIGHTS — Bill payment, Top-ups. PEHLI UDAAN: minor ABOVE 10 YEARS who can SIGN UNIFORMLY; mode SINGLE; personalised cheque book of 10 leaves if the minor can sign uniformly; photo embossed card Rs. 5,000 in the name of the MINOR; mobile banking ADDS IMPS. COMMON: MAB NOT APPLICABLE; MAXIMUM BALANCE Rs. 10 LAKH; INB LIMIT Rs. 5,000 PER DAY; MOBILE BANKING PER-DAY LIMIT Rs. 2,000; AUTO SWEEP with minimum threshold Rs. 20,000, sweep in multiples of Rs. 1,000 with a minimum of Rs. 10,000; cheque books available where the account holder's MOBILE NUMBER IS RECORDED.",
+"src": "pp. 385-399",
+"retest": {
+"q": "What is the maximum balance permitted in a Pehla Kadam or Pehli Udaan account?",
+"options": [
+"Rs. 1 lakh",
+"RS. 10 LAKH",
+"Rs. 50,000",
+"No limit"
+],
+"answer": 1,
+"explain": "The maximum balance in both Pehla Kadam and Pehli Udaan is Rs. 10 LAKH, with MAB not applicable, an INB limit of Rs. 5,000 per day and a mobile banking per-day transaction limit of Rs. 2,000."
+}
+},
+{
+"id": "c24-q010",
+"ch": 24,
+"topic": "Jan Dhan Mitra",
+"subtopic": "Interest on OD",
+"level": 4,
+"type": "numerical",
+"q": "The rate of interest on the overdraft in a Jan Dhan Mitra Saving Account is:",
+"options": [
+"1 year MCLR only",
+"3% + 1 YEAR MCLR",
+"2% + repo rate",
+"4% + base rate"
+],
+"answer": 1,
+"explain": "The RATE OF INTEREST ON OD in a Jan Dhan Mitra Saving Account is 3% + 1 YEAR MCLR. The ATM/PMJDY overdraft is up to RS. 10,000, enabled at the BC CHANNEL, in a FULL KYC ACCOUNT.",
+"why": [
+"A 3% spread is added.",
+"Correct — 3% + 1 year MCLR.",
+"MCLR, not the repo rate, is the benchmark.",
+"MCLR, not the base rate, is the benchmark."
+],
+"trick": "Three percent over the one-year MCLR.",
+"takeaway": "JAN DHAN MITRA SAVING ACCOUNT (earlier SBI TINY SPECIAL ACCOUNT): purpose — ENCOURAGE CUSTOMERS TO SAVE HIGHER AMOUNTS and ENSURE ALL GOVERNMENT CREDITS ARE ROUTED THROUGH THE BC CHANNEL. Eligibility 18 YEARS AND ABOVE; mode SINGLE; ATM/PMJDY OVERDRAFT UP TO Rs. 10,000; enabled at BC CHANNEL; FULL KYC ACCOUNT; MINIMUM BALANCE NIL, MAXIMUM NO LIMIT; INITIAL DEPOSIT no minimum, MAX Rs. 30,000; TRANSACTION LIMIT MAX Rs. 30,000 PER DAY / PER TRANSACTION; CEILING ON CREDITS IN A YEAR — NO LIMIT; RATE OF INTEREST ON OD = 3% + 1 YEAR MCLR; debits through RuPay (Debit) card / BIOMETRIC AUTHENTICATION at Kiosk and AEPS platforms; NO CHEQUE BOOK; INB WITH VIEW RIGHTS; RuPay card ON REQUEST; FOREIGN REMITTANCES ALLOWED.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q011",
+"ch": 24,
+"topic": "Tiny Special Term Deposit",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "The SBI Tiny Special Term Deposit has a minimum of Rs. 1,000, except for senior citizens at:",
+"options": [
+"Rs. 1,000 — the same",
+"RS. 10,000",
+"Rs. 5,000",
+"Rs. 30,000"
+],
+"answer": 1,
+"explain": "The minimum is Rs. 1,000, or RS. 10,000 FOR SENIOR CITIZENS. The MAXIMUM SINGLE DEPOSIT is Rs. 30,000, tenure 6, 12, 24 or 36 MONTHS, with NO LOAN FACILITY, available at BC/CSP BRANCHES ONLY and SINGLE OPERATED ONLY.",
+"why": [
+"Senior citizens face a higher minimum.",
+"Correct — Rs. 10,000 for senior citizens.",
+"Not the prescribed figure.",
+"Rs. 30,000 is the maximum single deposit."
+],
+"trick": "Same senior-citizen pattern as a YONO FD — ten times the ordinary minimum.",
+"takeaway": "SBI TINY SPECIAL TERM DEPOSIT: for holders of a BSBD/PMJDY account at the BC channel; SINGLE OPERATED ONLY; AVAILABLE AT BC CHANNEL ONLY; MINIMUM Rs. 1,000 (Rs. 10,000 FOR SENIOR CITIZENS); MAXIMUM SINGLE DEPOSIT Rs. 30,000; TENURE 6, 12, 24, 36 MONTHS; NO LOAN FACILITY; nomination as per nomination rules; ONLY AT BC/CSP BRANCHES.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q012",
+"ch": 24,
+"topic": "Personal Flexi RD",
+"subtopic": "Instalments and accounts",
+"level": 5,
+"type": "numerical",
+"q": "In the SBI Personal Flexi RD at the BC channel, the maximum number of accounts per month per customer is:",
+"options": [
+"One",
+"MAXIMUM 3 ACCOUNTS PER MONTH PER CUSTOMER",
+"Five",
+"No limit"
+],
+"answer": 1,
+"explain": "The Personal Flexi RD permits a MAXIMUM OF 3 ACCOUNTS PER MONTH PER CUSTOMER. The minimum initial amount is Rs. 100 and thereafter multiples of Rs. 10; the minimum instalment is Rs. 50 and the maximum Rs. 30,000 with NO FIXED INSTALMENT; maximum deposit in a financial year Rs. 50,000; tenure 6, 12, 24, 36, 48 or 60 MONTHS; NO LOAN FACILITY.",
+"why": [
+"Three accounts are permitted.",
+"Correct — maximum 3 accounts per month per customer.",
+"The maximum is three.",
+"There is an explicit cap."
+],
+"trick": "Three a month — and the instalment is flexible, between fifty and thirty thousand.",
+"takeaway": "SBI RECURRING DEPOSIT (PERSONAL FLEXI RD): BSBD/PMJDY account at BC CHANNEL; SINGLE OPERATED ONLY; BC CHANNEL ONLY; MINIMUM INITIAL Rs. 100 and thereafter MULTIPLES OF Rs. 10; MINIMUM INSTALMENT Rs. 50 and MAXIMUM Rs. 30,000 with NO FIXED INSTALMENT; MAXIMUM DEPOSIT IN A FINANCIAL YEAR Rs. 50,000; TENURE 6, 12, 24, 36, 48, 60 MONTHS; MAXIMUM 3 ACCOUNTS PER MONTH PER CUSTOMER; NO LOAN FACILITY.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q013",
+"ch": 24,
+"topic": "MACT account",
+"subtopic": "Restricted facilities",
+"level": 5,
+"type": "exception",
+"q": "In a Motor Accidents Claim Account, the cheque book, ATM-cum-debit card and internet banking are made available:",
+"options": [
+"Automatically on opening",
+"ONLY WITH THE PERMISSION OF THE COURT — by default NOT made available",
+"On the claimant's written request",
+"Only after one year"
+],
+"answer": 1,
+"explain": "In a MACT account the CHEQUE BOOK, ATM-CUM-DEBIT CARD and INTERNET BANKING are available ONLY WITH THE PERMISSION OF THE COURT — by DEFAULT they are NOT MADE AVAILABLE. The account carries the EXISTING SB INTEREST RATE, with NOMINATION FOR INDIVIDUALS ONLY, and a passbook and Welcome Kit.",
+"why": [
+"They are not provided automatically.",
+"Correct — only with the permission of the court.",
+"The claimant's request is not sufficient; the court must permit.",
+"Time does not relax the restriction."
+],
+"trick": "The court awarded the money and the court controls the taps.",
+"takeaway": "MOTOR ACCIDENTS CLAIM ACCOUNT (MACT): to credit the COMPENSATION AMOUNT/INTEREST ON MACAD (MOTOR ACCIDENT CLAIM ANNUITY DEPOSIT) awarded by a TRIBUNAL/COURT to victims/claimants of motor accidents. EXISTING SB INTEREST RATE; NOMINATION FOR INDIVIDUALS ONLY; PASSBOOK and WELCOME KIT available; CHEQUE BOOK, ATM-CUM-DEBIT CARD and INTERNET BANKING ONLY WITH THE PERMISSION OF THE COURT — by default NOT made available. For withdrawal from a MINOR's account, a certificate/undertaking (ANNEXURE II) that 'FUNDS ARE BEING WITHDRAWN FOR THE BENEFIT OF THE MINOR' is obtained from the guardian. OPERATIONS MUST BE STOPPED ON THE DEATH OF THE GUARDIAN. KYC compliance meticulously ensured.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q014",
+"ch": 24,
+"topic": "MACT account",
+"subtopic": "Guardian's death",
+"level": 4,
+"type": "application",
+"q": "On the death of the guardian operating a minor's MACT account:",
+"options": [
+"The next of kin may continue operating it",
+"OPERATIONS MUST BE STOPPED",
+"The account is closed and paid out",
+"A fresh guardian is appointed by the branch"
+],
+"answer": 1,
+"explain": "OPERATIONS MUST BE STOPPED on the death of the guardian. For withdrawals from a minor's account a certificate/undertaking in ANNEXURE II, that 'FUNDS ARE BEING WITHDRAWN FOR THE BENEFIT OF THE MINOR', is obtained from the guardian.",
+"why": [
+"No one may continue operating without fresh authority.",
+"Correct — operations must be stopped.",
+"The branch does not close and pay out on its own.",
+"The branch cannot appoint a guardian."
+],
+"trick": "The guardian's authority dies with the guardian — freeze the account.",
+"takeaway": "MACT: on the DEATH OF THE GUARDIAN, OPERATIONS MUST BE STOPPED. Withdrawal from a minor's account requires the ANNEXURE II certificate/undertaking that 'funds are being withdrawn for the benefit of the Minor', obtained from the guardian.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q015",
+"ch": 24,
+"topic": "RFC (Domestic)",
+"subtopic": "Nature",
+"level": 4,
+"type": "conceptual",
+"q": "The Resident Foreign Currency (Domestic) Account is:",
+"options": [
+"An interest-bearing savings account with a cheque book",
+"A NON-INTEREST BEARING CURRENT ACCOUNT with NO cheque book or ATM card, in USD, GBP and EURO, FREELY REPATRIABLE",
+"A term deposit in foreign currency",
+"A rupee account for NRIs"
+],
+"answer": 1,
+"explain": "A Resident Indian may open and maintain a foreign currency account in USD, GBP and EURO. It is a NON-INTEREST BEARING CURRENT ACCOUNT with NO CHEQUE BOOK OR ATM CARD, with a MINIMUM BALANCE of USD 500 / GBP 250 / EURO 500, and the balance is FREELY REPATRIABLE.",
+"why": [
+"It bears no interest and has no cheque book.",
+"Correct — non-interest bearing current account, no cheque book or card, freely repatriable.",
+"It is a current account, not a term deposit.",
+"It is a foreign currency account for residents."
+],
+"trick": "Foreign currency held at home — no interest, no cheque book, but free to send abroad.",
+"takeaway": "RESIDENT FOREIGN CURRENCY (DOMESTIC) ACCOUNT: a Resident Indian may open and maintain a FOREIGN CURRENCY ACCOUNT in USD, GBP and EURO. A NON-INTEREST BEARING CURRENT ACCOUNT; NO CHEQUE BOOK OR ATM CARD; MINIMUM BALANCE USD 500, GBP 250, EURO 500; the balance is FREELY REPATRIABLE.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q016",
+"ch": 24,
+"topic": "RFC (Domestic)",
+"subtopic": "Crystallisation",
+"level": 5,
+"type": "conceptual",
+"q": "Under the RFC (Domestic) Account, 'crystallisation' means:",
+"options": [
+"Converting rupees into foreign currency on demand",
+"The sum total of ALL CREDITS received during a calendar month, LESS the amount utilised, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after adjusting forward commitments",
+"Freezing the account on an exchange-rate movement",
+"Transferring the balance to an NRE account"
+],
+"answer": 1,
+"explain": "CRYSTALLISATION means the SUM TOTAL OF ALL CREDITS received during a calendar month, LESS THE AMOUNT UTILISED, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after ADJUSTING FORWARD COMMITMENTS.",
+"why": [
+"Crystallisation runs the other way — foreign currency into rupees.",
+"Correct — unutilised monthly credits converted to rupees by the last working day of the next month.",
+"It is not a freeze.",
+"It is not a transfer to NRE."
+],
+"trick": "Whatever you did not spend this month becomes rupees by the end of next month.",
+"takeaway": "CRYSTALLISATION: the SUM TOTAL OF ALL CREDITS received during a CALENDAR MONTH, LESS AMOUNT UTILISED, must be CONVERTED INTO INDIAN RUPEES ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH, after adjusting FORWARD COMMITMENTS.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q017",
+"ch": 24,
+"topic": "RFC (Domestic)",
+"subtopic": "Permissible credits",
+"level": 5,
+"type": "incorrect",
+"q": "Which of the following is NOT listed as a permissible credit to an RFC (Domestic) Account?",
+"options": [
+"Unspent foreign exchange acquired from an authorised person for travel abroad",
+"SALARY CREDITED MONTHLY BY AN INDIAN EMPLOYER",
+"Honorarium or gift received while on a visit outside India",
+"Proceeds of a life insurance policy claim settled in foreign currency by an insurance company in India permitted by IRDA"
+],
+"answer": 1,
+"explain": "Monthly salary from an Indian employer is NOT among the permissible credits. The permitted credits are: payment while on a visit abroad for services NOT arising out of any business or anything done in India; honorarium/gift/payment for services rendered or settlement of any lawful obligation from a person NOT RESIDENT IN INDIA who is on a visit to India; honorarium or gift while on a visit OUTSIDE India; gift from a relative (subject to FEMA); UNSPENT FOREIGN EXCHANGE acquired from an authorised person for travel abroad; DISINVESTMENT PROCEEDS on conversion of shares to ADRs/GDRs under the DR SCHEME 2014; and proceeds of LIFE INSURANCE policy claims/maturity/surrender values settled in foreign currency by an insurance company in India permitted by IRDA.",
+"why": [
+"This is expressly permitted.",
+"Correct — routine domestic salary is not a permissible credit.",
+"This is expressly permitted.",
+"This is expressly permitted."
+],
+"trick": "Every permissible credit has a foreign element — a visit abroad, a non-resident payer, or a foreign-currency settlement.",
+"takeaway": "RFC (DOMESTIC) PERMISSIBLE CREDITS: payment while on a VISIT ABROAD for services NOT arising out of any business or anything done in India · HONORARIUM/GIFT/PAYMENT for services rendered or settlement of any lawful obligation from a person NOT RESIDENT IN INDIA who is on a visit to India · honorarium or gift while on a visit OUTSIDE India · GIFT FROM A RELATIVE (subject to FEMA) · UNSPENT FOREIGN EXCHANGE acquired from an authorised person for travel abroad · DISINVESTMENT PROCEEDS on conversion of shares to ADRs/GDRs under the DR SCHEME 2014 · proceeds of LIFE INSURANCE policy claims/maturity/surrender values settled in foreign currency by an insurance company in India permitted by IRDA.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q101",
+"ch": 24,
+"topic": "BSBD Account",
+"subtopic": "Cheque book",
+"level": 2,
+"type": "direct",
+"q": "How many cheque book leaves per year are available as a facility in a BSBD account?",
+"options": [
+"10 leaves",
+"20 leaves",
+"25 leaves",
+"50 leaves"
+],
+"answer": 2,
+"explain": "The source states '25 leaves Cheque Book per year facility available' for the BSBD account. Note this is per YEAR, unlike SBI Rishtey where 25 free multicity cheque leaves are given per MONTH.",
+"why": [
+"10 free cheque leaves per annum is the Savings Plus Account entitlement, not BSBD.",
+"20 leaves is not stated anywhere in the unit.",
+"Correct - BSBD carries a 25-leaf cheque book per year facility.",
+"50 leaves is not provided under BSBD."
+],
+"trick": "BSBD = 25 leaves a YEAR; Rishtey = 25 leaves a MONTH.",
+"takeaway": "BSBD: minimum balance NIL, maximum NO UPPER LIMIT, 25 CHEQUE LEAVES PER YEAR, basic RuPay ATM-cum-debit card free with NO annual maintenance charge, foreign remittances NOT allowed, 4 FREE cash withdrawals per month then Rs. 15 + GST per withdrawal.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q102",
+"ch": 24,
+"topic": "BSBD Account",
+"subtopic": "Service charges",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following statements about BSBD service charges is INCORRECT as per the source?",
+"options": [
+"Basic RuPay ATM-cum-debit card is issued free with no annual maintenance charge",
+"Receipt or credit of money through NEFT/RTGS is free",
+"A charge is levied on activation of an inoperative BSBD account",
+"Deposit or collection of cheques drawn by Central/State Government is free"
+],
+"answer": 2,
+"explain": "The source expressly lists 'No charge on activation of inoperative accounts' and 'No account closure charges' among BSBD service charges, so saying a charge is levied on activation is wrong. The other three are stated verbatim in the service-charge list.",
+"why": [
+"This is stated - the basic RuPay card is free with no AMC.",
+"This is stated - electronic credits through NEFT/RTGS are free.",
+"Correct - this is the INCORRECT statement; the source says there is NO charge on activation of inoperative accounts.",
+"This is stated - collection of Central/State Government cheques is free."
+],
+"trick": "In BSBD, almost everything is NIL: no AMC, no activation charge, no closure charge.",
+"takeaway": "BSBD free items: RuPay card issue + NO AMC, NEFT/RTGS credits FREE, Central/State Govt cheque collection FREE, NO inoperative-account activation charge, NO account closure charge.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q103",
+"ch": 24,
+"topic": "BSBD Account",
+"subtopic": "Withdrawal counting",
+"level": 4,
+"type": "tricky",
+"q": "A BSBD customer makes 3 cash withdrawals at an ATM and 6 UPI/NEFT transfers in a month. How many chargeable withdrawals has he used?",
+"options": [
+"None - he is within the 4 free cash withdrawals and digital transfers are not counted",
+"Nine, so five are chargeable at Rs. 15 + GST each",
+"Five chargeable withdrawals",
+"Four free and five chargeable"
+],
+"answer": 0,
+"explain": "Maximum 4 cash withdrawals are free per month (Branch, ATM, micro-ATM, AEPS, CASH@POS). The source adds that 'Transfer transactions carried out digitally by the customer through UPI, IMPS, NEFT, RTGS, POS, etc. are not counted as withdrawals for this purpose'. So only the 3 ATM cash withdrawals count, which is inside the free limit of 4.",
+"why": [
+"Correct - 3 cash withdrawals are within the 4 free, and UPI/NEFT transfers are expressly not counted as withdrawals.",
+"Wrong - digital transfers are not added to the withdrawal count.",
+"Wrong - nothing is chargeable; only 3 of the 4 free cash withdrawals were used.",
+"Wrong - no chargeable withdrawal arises in this case."
+],
+"trick": "CASH counts, DIGITAL does not. Only Branch/ATM/micro-ATM/AEPS/CASH@POS are counted.",
+"takeaway": "BSBD: 4 FREE cash withdrawals per month across BRANCH, ATM, MICRO-ATM, AEPS, CASH@POS; beyond 4 costs Rs. 15 + GST each; UPI/IMPS/NEFT/RTGS/POS digital transfers are NOT counted.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q104",
+"ch": 24,
+"topic": "BSBD Account",
+"subtopic": "SB-OD under PMJDY",
+"level": 4,
+"type": "numerical",
+"q": "Under the revised SB-OD scheme for BSBD accounts, up to what overdraft amount is NO condition attached?",
+"options": [
+"Rs. 1,000",
+"Rs. 2,000",
+"Rs. 5,000",
+"Rs. 10,000"
+],
+"answer": 1,
+"explain": "The revised SB-OD scheme states: 'There will not be any condition attached for OD up to Rs 2000/-'. Separately the maximum age was raised from 60 to 65 years and the maximum loan limit from Rs. 5,000 to Rs. 10,000.",
+"why": [
+"Rs. 1,000 is not a figure used in the SB-OD scheme.",
+"Correct - no condition is attached for an OD up to Rs. 2,000.",
+"Rs. 5,000 was the OLD maximum loan limit, now revised upward.",
+"Rs. 10,000 is the revised MAXIMUM loan limit, not the no-condition threshold."
+],
+"trick": "2-5-10-65: no condition up to 2,000; old cap 5,000; new cap 10,000; age up to 65.",
+"takeaway": "SB-OD for BSBD under PMJDY: maximum age raised 60 -> 65 YEARS, maximum loan limit revised Rs. 5,000 -> Rs. 10,000, NO CONDITION for OD up to Rs. 2,000.",
+"src": "pp. 385-399",
+"retest": {
+"q": "The maximum age of an applicant under the revised SB-OD scheme for BSBD accounts is:",
+"options": [
+"55 years",
+"60 years",
+"65 years",
+"70 years"
+],
+"answer": 2,
+"explain": "Maximum age of applicant has been raised from 60 years to 65 years."
+}
+},
+{
+"id": "c24-q105",
+"ch": 24,
+"topic": "Small Account",
+"subtopic": "Eligibility and purpose",
+"level": 2,
+"type": "eligibility",
+"q": "A Small Account (Liberalised KYC) can be opened by:",
+"options": [
+"Any minor above 10 years of age who can sign uniformly",
+"Any resident Indian who has no CIF with the bank",
+"Any individual, with the sole condition of holding valid KYC documents",
+"Any individual above 18 years of age who does NOT have officially valid KYC documents"
+],
+"answer": 3,
+"explain": "The source says the Small Account 'can be opened by any individual above 18 years old, who do not have Officially Valid KYC documents'. Its stated purpose is 'To facilitate opening of accounts for individuals who do not have officially valid KYC documents'.",
+"why": [
+"Minor above 10 who can sign uniformly is the Pehli Udaan / Junior Jan Dhan eligibility.",
+"Having no CIF with SBI is the Insta Plus Savings Bank Account condition.",
+"Holding valid KYC documents is the BSBD condition; the Small Account is precisely for those who do not have them.",
+"Correct - above 18 years and WITHOUT officially valid KYC documents."
+],
+"trick": "Small Account = No OVD + above 18. BSBD = has valid KYC.",
+"takeaway": "SMALL ACCOUNT (Liberalised KYC): any individual ABOVE 18 YEARS without officially valid KYC documents; max aggregate credits Rs. 1 LAKH per financial year, balance must not exceed Rs. 50,000, max monthly withdrawals and transfers Rs. 10,000, foreign remittances NOT allowed.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q106",
+"ch": 24,
+"topic": "Small Account",
+"subtopic": "Transaction limits",
+"level": 3,
+"type": "numerical",
+"q": "What is the maximum monthly withdrawals and transfer limit in a Small Account?",
+"options": [
+"Rs. 10,000",
+"Rs. 30,000",
+"Rs. 50,000",
+"Rs. 1,00,000"
+],
+"answer": 0,
+"explain": "The Small Account grid gives: maximum aggregated credits in a financial year Rs. 1 lakh; balance in the account should not exceed Rs. 50,000; maximum monthly withdrawals and transfer limit Rs. 10,000. Further transactions are not allowed if the limits are breached.",
+"why": [
+"Correct - the monthly withdrawal and transfer limit is Rs. 10,000.",
+"Rs. 30,000 is the Jan Dhan Mitra / Junior Jan Dhan transaction limit, not this.",
+"Rs. 50,000 is the maximum BALANCE a Small Account may hold.",
+"Rs. 1,00,000 is the maximum aggregate CREDIT in a financial year."
+],
+"trick": "Small Account ladder 1 lakh (credits/year) -> 50,000 (balance) -> 10,000 (monthly withdrawal).",
+"takeaway": "SMALL ACCOUNT limits: credits in a financial year max Rs. 1 LAKH, balance max Rs. 50,000, monthly withdrawal/transfer max Rs. 10,000; breach of a limit STOPS further transactions.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q107",
+"ch": 24,
+"topic": "Small Account",
+"subtopic": "Validity and closure",
+"level": 4,
+"type": "sequence",
+"q": "What is the correct sequence for the validity of a Small Account?",
+"options": [
+"Valid 6 months -> extended 6 months on proof of KYC application -> closed at 12 months",
+"Valid 12 months -> extended another 12 months on proof of having applied for KYC -> no transactions after 24 months and account to be closed if KYC is not submitted",
+"Valid 24 months -> extended 12 months -> converted automatically to BSBD",
+"Valid 12 months -> frozen permanently with no extension possible"
+],
+"answer": 1,
+"explain": "The source states the Small Account is 'Initially valid for 12 months only', further transactions are permitted only if KYC documents or proof of having applied for KYC documents is submitted, it is 'Allowed to be continued for another 12 months, if proof of having applied for KYC documents', and there are 'No transactions after 24 months of opening the account and the account should be closed, if the customer fails to submit KYC documents'.",
+"why": [
+"6 + 6 months is not the prescribed cycle.",
+"Correct - 12 months, extendable by another 12 on proof of KYC application, closure after 24 months if KYC is not submitted.",
+"The account is not automatically converted; conversion to BSBD or Regular SB happens only on submission of KYC documents.",
+"An extension of 12 months is expressly available on proof of having applied for KYC."
+],
+"trick": "12 + 12 = 24 and OUT.",
+"takeaway": "SMALL ACCOUNT validity: INITIALLY 12 MONTHS, ANOTHER 12 MONTHS on proof of having applied for KYC, NO TRANSACTIONS AFTER 24 MONTHS and the account must be CLOSED if KYC is not submitted; on submission of KYC it converts to BSBD or Regular SB.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q108",
+"ch": 24,
+"topic": "Insta Plus Savings Bank Account",
+"subtopic": "Requirements",
+"level": 3,
+"type": "direct",
+"q": "Which combination of requirements is mandatory for opening an Insta Plus Savings Bank Account?",
+"options": [
+"Physical (original) PAN, Aadhaar number, mobile number, and physical presence in India during the whole account opening process",
+"Aadhaar only, with PAN to be submitted within 6 months",
+"Passport and a branch visit for signature verification",
+"Form 60 in place of PAN, with video KYC waived"
+],
+"answer": 0,
+"explain": "The Requirements list states: 'Physical (Original) PAN and Aadhaar number are mandatory', Aadhaar must bear the current address and the mobile number in Aadhaar must be in the customer's possession as OTP is triggered on it, 'Mobile number is mandatory', and the 'Customer should be physically present in India during the complete account opening process'.",
+"why": [
+"Correct - physical PAN plus Aadhaar plus mobile number plus physical presence in India are all mandatory.",
+"PAN cannot be deferred; physical original PAN is mandatory at the outset.",
+"The whole point is paperless opening with no branch visit; the signature is captured during Video KYC.",
+"Form 60 substitution and waiver of video KYC are not provided for in the source."
+],
+"trick": "Insta Plus = PAN (physical) + Aadhaar + mobile + feet on Indian soil.",
+"takeaway": "INSTA PLUS: opened 24x7 via VIDEO KYC, no branch visit; PHYSICAL ORIGINAL PAN and AADHAAR mandatory, mobile number mandatory (OTP on Aadhaar-registered number), customer must be PHYSICALLY PRESENT IN INDIA throughout, signature captured during video KYC.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q109",
+"ch": 24,
+"topic": "Insta Plus Savings Bank Account",
+"subtopic": "Features",
+"level": 3,
+"type": "statement",
+"q": "Consider the following about the Insta Plus Savings Bank Account: (i) Nomination facility is mandatory. (ii) Mode of operation allowed is only 'Single'. (iii) A RuPay Classic card is issued. (iv) A passbook is issued only if requested by the customer. Which are correct?",
+"options": [
+"(i) and (ii) only",
+"(ii), (iii) and (iv) only",
+"(i), (ii) and (iii) only",
+"All four"
+],
+"answer": 3,
+"explain": "All four are stated in the source: 'Nomination facility is mandatory', 'Mode of operation allowed is only Single', 'Rupay classic card will be issued', and 'Passbook will be issued if requested by the customer'. The customer can apply for a cheque book through YONO/INB/Branch after the account is opened.",
+"why": [
+"Incomplete - (iii) and (iv) are also correct.",
+"Incomplete - (i) is also correct; nomination is mandatory.",
+"Incomplete - (iv) is also correct; the passbook is issued on request.",
+"Correct - all four statements are stated in the source."
+],
+"trick": "Insta Plus: nomination MANDATORY, operation SINGLE only, RuPay CLASSIC, passbook ON REQUEST.",
+"takeaway": "INSTA PLUS: eligibility - RESIDENT INDIANS ABOVE 18 who are LITERATE and NEW TO BANK with NO CIF; MODE OF OPERATION SINGLE only; NOMINATION MANDATORY; RUPAY CLASSIC card; passbook ON REQUEST; other charges as per Regular SB account.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q110",
+"ch": 24,
+"topic": "Savings Plus Account",
+"subtopic": "Cheque leaves and balance",
+"level": 2,
+"type": "direct",
+"q": "The Savings Plus Account carries how many free cheque leaves per annum, and what Monthly Average Balance?",
+"options": [
+"25 free leaves per annum; MAB of Rs. 3,000",
+"10 free leaves per annum; MAB NIL",
+"10 free leaves per annum; MAB of Rs. 1,000",
+"No free leaves; MAB of Rs. 35,000"
+],
+"answer": 1,
+"explain": "The source states '10 free cheque leaves per annum. Further cheques leaves will be issued with charges' and gives 'Monthly Average Balance: NIL' along with 'Min balance requirement - Nil' and 'Maximum Balance No Limit'.",
+"why": [
+"25 leaves is the BSBD per-year / Rishtey per-month figure, and the MAB is not Rs. 3,000.",
+"Correct - 10 free cheque leaves per annum and MAB NIL.",
+"The leaf count is right but the MAB is NIL, not Rs. 1,000.",
+"Free leaves are provided, and Rs. 35,000 is the resultant SB balance after a MOD sweep, not a MAB."
+],
+"trick": "Savings Plus: 10 leaves, ZERO MAB, NO maximum balance.",
+"takeaway": "SAVINGS PLUS: 10 FREE CHEQUE LEAVES PER ANNUM (further leaves chargeable), MAB NIL, MINIMUM BALANCE NIL, MAXIMUM BALANCE NO LIMIT, free withdrawals restricted by the MAB maintained, passbook issued (duplicate on payment of charges), statement can be e-mailed.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q111",
+"ch": 24,
+"topic": "SBI Rishtey",
+"subtopic": "Benefits",
+"level": 3,
+"type": "direct",
+"q": "Under SBI Rishtey, the free multicity cheque leaves and the locker concession are:",
+"options": [
+"10 free cheque leaves per month and 25% concession on annual locker rental",
+"25 free cheque leaves per year and 10% concession on annual locker rental",
+"25 free cheque leaves per month and 10% concession on annual locker rental",
+"Unlimited free cheque leaves and 50% concession on annual locker rental"
+],
+"answer": 2,
+"explain": "The Rishtey benefits list gives 'FREE MULTICITY CHEQUE LEAVES (25 CHEQUE LEAVES FREE PER MONTH)' and '10 % CONCESSION ON ANNUAL LOCKER RENTAL', alongside zero balance, Rs. 5 lakh personal accidental (death) cover to each member excluding minors, unlimited free ATM transactions in India and auto sweep on request.",
+"why": [
+"The numbers are swapped; it is 25 leaves and a 10% concession.",
+"The entitlement is per MONTH, not per year - per year is BSBD's pattern.",
+"Correct - 25 free multicity cheque leaves PER MONTH and a 10% locker rental concession.",
+"The concession is 10%, not 50%, and the leaves are capped at 25 per month."
+],
+"trick": "Rishtey: 25 leaves a MONTH, 10% off the locker.",
+"takeaway": "SBI RISHTEY benefits: ZERO BALANCE account, PERSONAL ACCIDENTAL (DEATH) COVER Rs. 5 LAKH to each member EXCLUDING MINORS, 10% CONCESSION on annual locker rental, UNLIMITED FREE transactions at SBI and other banks' ATMs in India, AUTO SWEEP on request, 25 FREE MULTICITY CHEQUE LEAVES PER MONTH, plus DD issuance and online NEFT/RTGS benefits.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q112",
+"ch": 24,
+"topic": "SBI Rishtey",
+"subtopic": "Eligible relatives",
+"level": 3,
+"type": "eligibility",
+"q": "Which relatives of a Gold-and-above Salary Package customer can have accounts opened or converted under SBI Rishtey?",
+"options": [
+"Parents, spouse, siblings and children",
+"Spouse and children only",
+"Any relative as defined under FEMA",
+"Spouse, children and parents-in-law"
+],
+"answer": 0,
+"explain": "The source states that Gold and above variant Salary Package customers are eligible for opening or converting their 'close relatives (Parents, Spouse, Siblings and children) accounts under SBI Rishtey', with a maximum of 4 individual accounts linked to the primary salary accountholder's account.",
+"why": [
+"Correct - parents, spouse, siblings and children are the listed close relatives.",
+"Parents and siblings are also covered, so this is incomplete.",
+"FEMA's definition of relative is used in the RFC (Domestic) context, not for Rishtey.",
+"Parents-in-law are not in the listed set of close relatives."
+],
+"trick": "Rishtey covers the blood circle: Parents, Spouse, Siblings, Children - max 4 links.",
+"takeaway": "SBI RISHTEY: offered to family members of SBI Salary Package holders of GOLD AND ABOVE variants; close relatives = PARENTS, SPOUSE, SIBLINGS, CHILDREN; MAXIMUM 4 individual accounts linked to the primary salary account.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q113",
+"ch": 24,
+"topic": "Savings Plus Account",
+"subtopic": "MOD deposit period",
+"level": 3,
+"type": "direct",
+"q": "In the Savings Plus Account, what is the period of deposit for the Multi Option Deposit (MOD) and how is a MOD broken when funds are needed?",
+"options": [
+"1 to 5 years; broken on a First In First Out basis",
+"6 months to 10 years; broken on a LIFO basis",
+"3 to 10 years; broken proportionately across all units",
+"1 to 5 years; broken on a Last In First Out (LIFO) basis"
+],
+"answer": 3,
+"explain": "The Savings Plus summary table gives 'Period of deposit FOR MOD - 1 year to 5 years' and 'MoD break when needed - Last in first out (LIFO)'.",
+"why": [
+"The tenor is right but the break order is LIFO, not FIFO.",
+"6 months to 10 years is not the MOD tenor; 6 months is the STDR minimum tenure.",
+"3 to 10 years is the Har Ghar Lakhpati RD period, not the MOD tenor.",
+"Correct - MOD tenor is 1 to 5 years and breaking is Last In First Out."
+],
+"trick": "MOD breaks LIFO - the newest deposit dies first.",
+"takeaway": "SAVINGS PLUS: SB linked to MOD; MOD PERIOD 1 TO 5 YEARS; MINIMUM THRESHOLD Rs. 50,000; minimum transfer Rs. 15,000 in multiples of Rs. 5,000; RESULTANT BALANCE Rs. 35,000; MOD break on LIFO; loan against MOD available.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q114",
+"ch": 24,
+"topic": "Minor Accounts",
+"subtopic": "Maximum balance",
+"level": 2,
+"type": "direct",
+"q": "What is the maximum balance permitted in a Pehla Kadam / Pehli Udaan account, and what is the MAB requirement?",
+"options": [
+"Rs. 1 lakh; MAB of Rs. 1,000",
+"Rs. 5 lakh; MAB NIL",
+"Rs. 10 lakh; MAB requirement not applicable",
+"No limit; MAB not applicable"
+],
+"answer": 2,
+"explain": "The features state 'Monthly Average Balance (MAB) requirement not applicable' and 'Maximum Balance Rs. 10 lakh'. The comparison chart repeats 'Max Balance - Rs.10 Lac in the account' for both Pehla Kadam and Pehli Udaan.",
+"why": [
+"Rs. 1 lakh is the Junior Jan Dhan maximum balance, not Pehla Kadam's.",
+"Rs. 5 lakh is the Rishtey accidental death cover, not a balance cap.",
+"Correct - maximum balance Rs. 10 lakh with no MAB requirement.",
+"There is a limit: Rs. 10 lakh."
+],
+"trick": "Minor accounts cap at 10 LAC; Junior Jan Dhan caps at 1 LAKH.",
+"takeaway": "PEHLA KADAM / PEHLI UDAAN: MAB NOT APPLICABLE, MAXIMUM BALANCE Rs. 10 LAKH, personalised cheque book of 10 LEAVES, photo ATM-cum-debit card with withdrawal/POS limit Rs. 5,000, mobile banking per day limit Rs. 2,000, INB limit Rs. 5,000 per day.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q115",
+"ch": 24,
+"topic": "Minor Accounts",
+"subtopic": "Channel limits",
+"level": 4,
+"type": "difference",
+"q": "For Pehla Kadam / Pehli Udaan, the per-day MOBILE BANKING transaction limit and the per-day INTERNET BANKING limit are respectively:",
+"options": [
+"Rs. 2,000 and Rs. 5,000",
+"Rs. 5,000 and Rs. 2,000",
+"Rs. 5,000 and Rs. 5,000",
+"Rs. 2,000 and Rs. 2,000"
+],
+"answer": 0,
+"explain": "Mobile banking for both variants carries a 'Per day transaction limit of Rs. 2,000/-', while the comparison chart gives the INB limit as 'Rs.5000 per day' for both Pehla Kadam and Pehli Udaan. The photo ATM-cum-debit card withdrawal/POS limit is separately Rs. 5,000.",
+"why": [
+"Correct - mobile banking Rs. 2,000 per day; internet banking Rs. 5,000 per day.",
+"The figures are reversed.",
+"Mobile banking is capped lower, at Rs. 2,000 per day.",
+"INB is Rs. 5,000 per day, not Rs. 2,000."
+],
+"trick": "Mobile 2, Internet 5, Card 5 - the phone is the tightest leash.",
+"takeaway": "MINOR ACCOUNT LIMITS: MOBILE BANKING Rs. 2,000 PER DAY (Pehla Kadam: bill payment and top-ups; Pehli Udaan: bill payment, top-ups and IMPS), INB Rs. 5,000 PER DAY, ATM/POS withdrawal limit Rs. 5,000.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q116",
+"ch": 24,
+"topic": "Minor Accounts",
+"subtopic": "Auto sweep",
+"level": 4,
+"type": "numerical",
+"q": "The auto sweep facility in Pehla Kadam / Pehli Udaan operates with:",
+"options": [
+"Threshold Rs. 20,000; sweep in multiples of Rs. 1,000 with a minimum of Rs. 10,000",
+"Threshold Rs. 50,000; minimum sweep Rs. 15,000 in multiples of Rs. 5,000",
+"Threshold Rs. 10,000; sweep in multiples of Rs. 5,000 with a minimum of Rs. 20,000",
+"Threshold Rs. 35,000; sweep in multiples of Rs. 1,000 with no minimum"
+],
+"answer": 0,
+"explain": "The source states 'Auto sweep facility with a minimum threshold of Rs. 20,000/-. Sweep in multiple of Rs 1,000/- with a minimum of Rs. 10,000'. The comparison chart confirms the same for both variants.",
+"why": [
+"Correct - threshold Rs. 20,000, sweep in multiples of Rs. 1,000, minimum Rs. 10,000.",
+"50,000 / 15,000 / 5,000 is the SAVINGS PLUS MOD structure, not the minor-account sweep.",
+"The threshold and minimum are interchanged here.",
+"Rs. 35,000 is the Savings Plus resultant balance, and there IS a Rs. 10,000 minimum."
+],
+"trick": "Minor sweep 20-10-1; Savings Plus sweep 50-15-5.",
+"takeaway": "MINOR ACCOUNT AUTO SWEEP: minimum THRESHOLD Rs. 20,000, sweep in MULTIPLES OF Rs. 1,000 with a MINIMUM of Rs. 10,000. Compare SAVINGS PLUS: threshold Rs. 50,000, minimum transfer Rs. 15,000 in multiples of Rs. 5,000, resultant balance Rs. 35,000.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q117",
+"ch": 24,
+"topic": "Minor Accounts",
+"subtopic": "Cheque book",
+"level": 4,
+"type": "difference",
+"q": "What is the difference in how the personalised cheque book is issued between Pehla Kadam and Pehli Udaan?",
+"options": [
+"Pehla Kadam gets 25 leaves, Pehli Udaan gets 10 leaves",
+"In Pehla Kadam the 10-leaf book is issued to the guardian in the name of the minor under guardian; in Pehli Udaan the 10-leaf book is issued if the minor can sign uniformly",
+"Pehla Kadam has no cheque book; only Pehli Udaan has one",
+"Both books are issued only to the guardian regardless of the minor's ability to sign"
+],
+"answer": 1,
+"explain": "The source states for Pehla Kadam that a 'Specially designed Personalised chequebook (with 10 cheque leaves) will be issued to the Guardian in the name of minor under guardian', and for Pehli Udaan that the same 10-leaf book 'will be issued if the minor can sign uniformly'. In both cases the mobile number of the account holder must be recorded.",
+"why": [
+"Both get 10 cheque leaves, not 25 and 10.",
+"Correct - Pehla Kadam's book goes to the guardian; Pehli Udaan's is issued when the minor signs uniformly.",
+"Cheque books are available in both variants.",
+"In Pehli Udaan the book is issued on the minor's uniform signature, so the issue does turn on signing ability."
+],
+"trick": "Kadam = Guardian signs. Udaan = the child signs (if uniform).",
+"takeaway": "CHEQUE BOOK: both minor variants get a specially designed PERSONALISED book of 10 LEAVES and need the account holder's MOBILE NUMBER recorded; PEHLA KADAM issues it TO THE GUARDIAN in the name of the minor under guardian, PEHLI UDAAN issues it IF THE MINOR CAN SIGN UNIFORMLY.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q118",
+"ch": 24,
+"topic": "Minor Accounts",
+"subtopic": "Mode of operation",
+"level": 3,
+"type": "difference",
+"q": "In the comparison chart for minor accounts, the mode of operation (MOP) for Pehla Kadam and Pehli Udaan is respectively:",
+"options": [
+"Single for both",
+"Jointly with parents/guardian or singly by parents/guardian; and Single",
+"Single; and jointly with parents/guardian",
+"Joint for both"
+],
+"answer": 1,
+"explain": "The comparison chart gives Pehla Kadam MOP as 'Jointly with Parents/Guardian or singly by Parents/Guardian' and Pehli Udaan MOP as 'Single'. Pehla Kadam is for a minor of any age, Pehli Udaan for a minor above 10 years who can sign uniformly.",
+"why": [
+"Only Pehli Udaan is Single.",
+"Correct - Pehla Kadam is joint with or singly by the parent/guardian; Pehli Udaan is Single.",
+"The two are reversed here.",
+"Pehli Udaan is operated Single by the minor."
+],
+"trick": "Any age -> guardian drives (Kadam). Above 10 and signs -> child drives alone (Udaan).",
+"takeaway": "MINOR ACCOUNTS: PEHLA KADAM - minor of ANY AGE, MOP jointly with or singly by parents/guardian; PEHLI UDAAN - minor ABOVE 10 YEARS who can SIGN UNIFORMLY, MOP SINGLE; both max balance Rs. 10 LAC and INB Rs. 5,000 per day.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q119",
+"ch": 24,
+"topic": "Jan Dhan Mitra Saving Account",
+"subtopic": "Transaction limits",
+"level": 3,
+"type": "numerical",
+"q": "In the Jan Dhan Mitra Saving Account, the initial deposit maximum and the transaction limit are:",
+"options": [
+"Initial deposit max Rs. 10,000; transaction limit Rs. 10,000 per day",
+"Initial deposit max Rs. 50,000; transaction limit Rs. 50,000 per month",
+"No limits at all on either",
+"No minimum initial deposit with a maximum of Rs. 30,000; maximum Rs. 30,000 per day / per transaction"
+],
+"answer": 3,
+"explain": "The grid gives 'Initial Deposit Amount - No minimum amount (Max. Rs. 30,000/-)' and 'Transaction Limit - Maximum Rs. 30,000/- per day / per transaction'. Minimum balance is Nil and maximum balance has no limit, and there is no limit on credits in a year.",
+"why": [
+"Rs. 10,000 is the PMJDY overdraft ceiling in this product, not the deposit or transaction cap.",
+"Rs. 50,000 is the Small Account balance cap and the Flexi RD annual deposit cap, not this.",
+"There are limits: Rs. 30,000 on initial deposit and on each transaction / per day.",
+"Correct - no minimum initial deposit subject to a Rs. 30,000 maximum, and Rs. 30,000 per day / per transaction."
+],
+"trick": "Jan Dhan Mitra runs on 30,000 - initial deposit and per day / per transaction alike.",
+"takeaway": "JAN DHAN MITRA (earlier SBI Tiny Special Account): age 18+, MOP SINGLE, FULL KYC, enabled at BC CHANNEL, minimum balance NIL and maximum NO LIMIT, initial deposit NO MINIMUM but MAX Rs. 30,000, transaction limit MAX Rs. 30,000 PER DAY / PER TRANSACTION, NO LIMIT on credits in a year, PMJDY OD up to Rs. 10,000 at 3% + 1 YEAR MCLR.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q120",
+"ch": 24,
+"topic": "Jan Dhan Mitra Saving Account",
+"subtopic": "Operations",
+"level": 4,
+"type": "tricky",
+"q": "Which statement about the operation of a Jan Dhan Mitra Saving Account is CORRECT?",
+"options": [
+"A cheque book is provided on request",
+"Foreign remittances are allowed, debits are permitted through RuPay debit card or biometric authentication at Kiosk and AEPS platforms, and INB is allowed with view rights only",
+"Internet banking is allowed with full transaction rights",
+"Nomination is not permitted in this account"
+],
+"answer": 1,
+"explain": "The source states for Jan Dhan Mitra: 'Debits permitted through RuPay (Debit) card / biometric authentication at Kiosk and AEPS platforms', 'No Cheque Book facility', 'INB facility with view rights allowed', 'RuPay (Debit) card issued on request' and 'Foreign remittances allowed'. Unlike BSBD and the Small Account, foreign remittances ARE allowed here.",
+"why": [
+"There is NO cheque book facility in this account.",
+"Correct - foreign remittances allowed, debits through RuPay card or biometric at Kiosk/AEPS, and INB with view rights only.",
+"INB carries VIEW RIGHTS only, not full transaction rights.",
+"Nomination is not barred here; it is the JUNIOR JAN DHAN account where nomination is not allowed."
+],
+"trick": "Jan Dhan Mitra is the odd one out - foreign remittances ALLOWED, while BSBD, Small Account and Junior Jan Dhan all say NO.",
+"takeaway": "JAN DHAN MITRA: NO CHEQUE BOOK, INB with VIEW RIGHTS only, RUPAY DEBIT CARD ON REQUEST, FOREIGN REMITTANCES ALLOWED, debits via RuPay card or BIOMETRIC authentication at KIOSK and AEPS; purpose - encourage higher saving and route ALL GOVERNMENT CREDITS through the BC channel.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q121",
+"ch": 24,
+"topic": "SBI Tiny Special Term Deposit",
+"subtopic": "Tenure and amount",
+"level": 3,
+"type": "direct",
+"q": "The SBI TINY Special Term Deposit account is available for which tenures, and with what maximum single deposit?",
+"options": [
+"6, 12, 24 and 36 months; maximum single deposit Rs. 30,000",
+"6, 12, 24, 36, 48 and 60 months; maximum single deposit Rs. 50,000",
+"12, 24, 36 and 60 months; maximum single deposit Rs. 1,00,000",
+"7 days to 120 months; no maximum"
+],
+"answer": 0,
+"explain": "The SBI TINY Special Term Deposit grid gives 'Tenure: 6,12,24,36 months' and a maximum single deposit amount of Rs. 30,000, with a minimum of Rs. 1,000 (Rs. 10,000 for senior citizens), single operation only, available at BC/CSP branches only, and no loan facility.",
+"why": [
+"Correct - 6, 12, 24 and 36 months with a maximum single deposit of Rs. 30,000.",
+"6 to 60 months is the SBI Personal Flexi RD tenure range, and Rs. 50,000 is its annual deposit cap.",
+"These are not the tenures prescribed for the Tiny Special TD.",
+"7 days to 120 months is the general Term Deposit range, not this BC-channel product."
+],
+"trick": "Tiny TD: 6-12-24-36 months only; Flexi RD adds 48 and 60.",
+"takeaway": "SBI TINY SPECIAL TERM DEPOSIT: for BSBD/PMJDY holders at the BC channel, SINGLE operation, BC/CSP branches only, MIN Rs. 1,000 (Rs. 10,000 FOR SENIOR CITIZENS), MAX SINGLE DEPOSIT Rs. 30,000, TENURE 6/12/24/36 MONTHS, NO LOAN FACILITY, nomination as per nomination rules.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q122",
+"ch": 24,
+"topic": "SBI Personal Flexi RD",
+"subtopic": "Deposit amounts",
+"level": 4,
+"type": "numerical",
+"q": "In the SBI Personal Flexi RD (BC channel), the minimum initial deposit and the instalment range are:",
+"options": [
+"Minimum initial Rs. 50, instalments of Rs. 100 to Rs. 50,000",
+"Minimum initial Rs. 1,000, instalments of Rs. 100 to Rs. 30,000",
+"Minimum initial Rs. 100 and thereafter in multiples of Rs. 10, with instalments from Rs. 50 up to Rs. 30,000 and no fixed instalment",
+"Minimum initial Rs. 100, with a fixed monthly instalment that cannot be varied"
+],
+"answer": 2,
+"explain": "The source states 'Min initial Rs.100 N thereafter multiple of Rs 10' and a minimum deposit instalment of Rs. 50 with a maximum of Rs. 30,000 and no fixed instalment, with a maximum deposit in a financial year of Rs. 50,000.",
+"why": [
+"The initial amount and minimum instalment are reversed.",
+"Rs. 1,000 is the Tiny Special TD / general Term Deposit minimum, not the Flexi RD initial amount.",
+"Correct - initial Rs. 100 then multiples of Rs. 10, instalments Rs. 50 to Rs. 30,000 with no fixed instalment.",
+"The defining feature of the Flexi RD is precisely that there is NO fixed instalment."
+],
+"trick": "Flexi RD is flexible: 100 to start, steps of 10, pay anything from 50 to 30,000.",
+"takeaway": "SBI PERSONAL FLEXI RD (BC channel): MIN INITIAL Rs. 100 then MULTIPLES OF Rs. 10, instalment MIN Rs. 50 and MAX Rs. 30,000 with NO FIXED INSTALMENT, MAX DEPOSIT IN A FINANCIAL YEAR Rs. 50,000, TENURE 6/12/24/36/48/60 MONTHS, MAX 3 ACCOUNTS PER MONTH PER CUSTOMER, NO LOAN FACILITY, single operation at BC channel only.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q123",
+"ch": 24,
+"topic": "SBI Personal Flexi RD",
+"subtopic": "Annual cap and tenure",
+"level": 3,
+"type": "direct",
+"q": "What is the maximum deposit allowed in a financial year in the SBI Personal Flexi RD, and what is its longest tenure?",
+"options": [
+"Rs. 30,000 and 36 months",
+"Rs. 50,000 and 60 months",
+"Rs. 1,00,000 and 120 months",
+"Rs. 50,000 and 36 months"
+],
+"answer": 1,
+"explain": "The source gives 'Maximum deposit in financial year Rs 50000/-' and 'Tenure: 6,12,24,36,48,60 months', so the longest available tenure is 60 months.",
+"why": [
+"Rs. 30,000 is the maximum single instalment, and 36 months is not the longest tenure.",
+"Correct - Rs. 50,000 maximum in a financial year and a longest tenure of 60 months.",
+"Rs. 1 lakh is the Small Account annual credit cap; 120 months is the general Term Deposit outer limit.",
+"The amount is right but 60 months, not 36, is the longest tenure."
+],
+"trick": "Flexi RD year cap 50,000; tenure ladder runs 6-12-24-36-48-60.",
+"takeaway": "SBI PERSONAL FLEXI RD: MAX DEPOSIT IN A FINANCIAL YEAR Rs. 50,000, TENURES 6, 12, 24, 36, 48 and 60 MONTHS, MAXIMUM 3 ACCOUNTS PER MONTH PER CUSTOMER, NO LOAN FACILITY.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q124",
+"ch": 24,
+"topic": "Motor Accidents Claim Account",
+"subtopic": "Purpose and MACAD",
+"level": 3,
+"type": "conceptual",
+"q": "The Motor Accidents Claim Account (MACT) is maintained to:",
+"options": [
+"Credit the compensation amount or interest on MACAD awarded by a Tribunal or Court to victims or claimants of a motor accident",
+"Pay insurance premiums on behalf of motor vehicle owners",
+"Hold the bank's own motor vehicle loan recoveries",
+"Receive Central Government road safety grants"
+],
+"answer": 0,
+"explain": "The source explains that the Motor Accident Claim Tribunal (MACT) account 'is to credit the compensation amount/Interest on MACAD (Motor Accident Claim Annuity Deposit) awarded by a Tribunal/Court to victims/claimants of motor accident'. MACAD stands for Motor Accident Claim Annuity Deposit.",
+"why": [
+"Correct - it receives court/tribunal-awarded compensation and MACAD interest for motor accident victims and claimants.",
+"Premium payment is not the purpose of this account.",
+"It is a customer liability product for claimants, not a recovery account.",
+"Government grants in the name of a girl child relate to the Term Deposit for Girl Child scheme, not MACT."
+],
+"trick": "MACT = the Tribunal; MACAD = the Annuity Deposit that pays out.",
+"takeaway": "MACT ACCOUNT: credits COMPENSATION and INTEREST ON MACAD (MOTOR ACCIDENT CLAIM ANNUITY DEPOSIT) awarded by a TRIBUNAL/COURT; EXISTING SB INTEREST RATE applies; NOMINATION for INDIVIDUAL ONLY; passbook and welcome kit available; CHEQUE BOOK, ATM-CUM-DEBIT CARD and INTERNET BANKING only WITH THE PERMISSION OF THE COURT (not by default).",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q125",
+"ch": 24,
+"topic": "Motor Accidents Claim Account",
+"subtopic": "Minor withdrawals",
+"level": 4,
+"type": "situation",
+"q": "A guardian wishes to withdraw from a minor's MACT account. What does the source require?",
+"options": [
+"Fresh court permission for every withdrawal, irrespective of amount",
+"A suitable certificate or undertaking (Annexure II) from the guardian that 'funds are being withdrawn for the benefit of the Minor'",
+"A no-objection certificate from the insurance company",
+"Withdrawal only after the minor attains 18 years"
+],
+"answer": 1,
+"explain": "The source requires that 'A suitable certificate /undertaking (enclosed as Annexure II) that funds are being withdrawn for the benefit of the Minor to be obtained from the guardian, in case of withdrawal from the Minor's account'. It adds that operations must be stopped on the death of the guardian and KYC must be meticulously ensured.",
+"why": [
+"The stated requirement is the Annexure II undertaking from the guardian, not fresh court permission for each withdrawal.",
+"Correct - an Annexure II certificate/undertaking that the funds are for the minor's benefit must be obtained.",
+"An insurer NOC is not mentioned in the source.",
+"The source does not bar withdrawals until majority; it regulates them through the guardian's undertaking."
+],
+"trick": "Annexure II = the guardian's promise that the money is for the child.",
+"takeaway": "MACT MINOR WITHDRAWALS: guardian must give the ANNEXURE II certificate/undertaking that 'FUNDS ARE BEING WITHDRAWN FOR THE BENEFIT OF THE MINOR'; OPERATIONS MUST BE STOPPED ON THE DEATH OF THE GUARDIAN; KYC compliance to be meticulously ensured.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q126",
+"ch": 24,
+"topic": "RFC (Domestic) Account",
+"subtopic": "Minimum balance",
+"level": 4,
+"type": "numerical",
+"q": "The minimum balance required in a Resident Foreign Currency (Domestic) Account is:",
+"options": [
+"USD 250, GBP 500 and EURO 250",
+"USD 1,000, GBP 1,000 and EURO 1,000",
+"USD 500, GBP 500 and EURO 250",
+"USD 500, GBP 250 and EURO 500"
+],
+"answer": 3,
+"explain": "The source states 'The Minimum Balance required to be maintained is USD 500, GBP 250 and EURO 500'. The account can be maintained in USD, GBP and EURO, is a non-interest bearing current account with no cheque book or ATM card, and the balance is freely repatriable.",
+"why": [
+"The USD and GBP figures are swapped here.",
+"No currency carries a 1,000-unit minimum under this scheme.",
+"The EURO minimum is 500, not 250.",
+"Correct - USD 500, GBP 250 and EURO 500."
+],
+"trick": "Only the POUND is cheaper: 500 / 250 / 500.",
+"takeaway": "RFC (DOMESTIC) ACCOUNT: maintained in USD, GBP and EURO; NON-INTEREST BEARING CURRENT ACCOUNT; NO CHEQUE BOOK OR ATM CARD; MINIMUM BALANCE USD 500, GBP 250, EURO 500; balance FREELY REPATRIABLE; credits in a calendar month less amounts utilised must be CRYSTALLISED into rupees ON OR BEFORE THE LAST WORKING DAY OF THE SUCCEEDING CALENDAR MONTH.",
+"src": "pp. 385-399",
+"retest": {
+"q": "The RFC (Domestic) Account can be maintained in which currencies?",
+"options": [
+"USD, GBP and JPY",
+"USD, EURO and AUD",
+"USD, GBP and EURO",
+"Any freely convertible currency"
+],
+"answer": 2,
+"explain": "The source states the account can be maintained in USD, GBP and EURO currency."
+}
+},
+{
+"id": "c24-q127",
+"ch": 24,
+"topic": "RFC (Domestic) Account",
+"subtopic": "Permissible withdrawals",
+"level": 4,
+"type": "exception",
+"q": "Under permissible withdrawals from an RFC (Domestic) Account, private visits are allowed to any country EXCEPT:",
+"options": [
+"Pakistan and Bangladesh",
+"Nepal and Bhutan",
+"Nepal and Sri Lanka",
+"Bhutan and Myanmar"
+],
+"answer": 1,
+"explain": "The list of permissible withdrawals includes 'Private visits to any country (except Nepal and Bhutan)', along with gift or donation, going abroad for employment, emigration, maintenance of close relatives abroad, medical treatment abroad, studies abroad, any other current account transaction, and business travel or conference or specialised training.",
+"why": [
+"Pakistan and Bangladesh are not the excluded pair in the source.",
+"Correct - private visits to any country except NEPAL and BHUTAN.",
+"Sri Lanka is not among the excluded countries.",
+"Myanmar is not among the excluded countries."
+],
+"trick": "The two Himalayan neighbours are out: Nepal and Bhutan.",
+"takeaway": "RFC (DOMESTIC) PERMISSIBLE WITHDRAWALS: PRIVATE VISITS TO ANY COUNTRY EXCEPT NEPAL AND BHUTAN, gift or donation, going abroad for EMPLOYMENT, EMIGRATION, MAINTENANCE OF CLOSE RELATIVES ABROAD, MEDICAL TREATMENT abroad, STUDIES abroad, any other current account transaction, and travel for BUSINESS/CONFERENCE/SPECIALISED TRAINING or as attendant to a patient.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q128",
+"ch": 24,
+"topic": "RFC (Domestic) Account",
+"subtopic": "Capital account transactions",
+"level": 5,
+"type": "direct",
+"q": "Setting up Wholly Owned Subsidiaries and Joint Ventures outside India from an RFC (Domestic) Account is permitted with effect from which date, under which notification?",
+"options": [
+"With effect from March 5, 2013, under notification FEMA 2000",
+"With effect from August 05, 2013, under notification no. FEMA 263/RB-2013 dated March 5, 2013",
+"With effect from August 05, 2014, under the DR Scheme, 2014",
+"With effect from January 1, 2000, under the Companies Act, 1956"
+],
+"answer": 1,
+"explain": "The source permits 'Setting up Wholly Owned Subsidiaries and Joint Ventures (with effect from August 05, 2013) outside India for bona fide business subject to the terms & conditions stipulated in notification no FEMA 263/RB-2013 dated March 5, 2013', as a capital account transaction permissible under the FEMA (Permissible Capital Account Transactions) Regulations, 2000.",
+"why": [
+"March 5, 2013 is the DATE OF THE NOTIFICATION, not the effective date of the permission.",
+"Correct - effective August 05, 2013, under notification FEMA 263/RB-2013 dated March 5, 2013.",
+"The DR Scheme, 2014 relates to ADR/GDR disinvestment proceeds as a permissible CREDIT, not to WOS/JV.",
+"The Companies Act, 1956 is cited for the definition of 'relatives' for loans to NRIs."
+],
+"trick": "Notification dated 5 March 2013, effective 5 August 2013 - exactly five months later.",
+"takeaway": "RFC (DOMESTIC) CAPITAL ACCOUNT TRANSACTIONS under FEMA (PERMISSIBLE CAPITAL ACCOUNT TRANSACTIONS) REGULATIONS, 2000: opening a foreign currency account with a bank abroad, PURCHASE OF PROPERTY ABROAD, investment abroad in listed/unlisted shares or debt, setting up WOS and JV outside India W.E.F. AUGUST 05, 2013 under FEMA 263/RB-2013 DATED MARCH 5, 2013, and loans (including in Indian rupees) to NRI relatives as defined in the COMPANIES ACT, 1956.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q129",
+"ch": 24,
+"topic": "RFC (Domestic) Account",
+"subtopic": "Permissible credits",
+"level": 4,
+"type": "direct",
+"q": "Disinvestment proceeds received by a resident account holder on conversion of his shares to ADRs/GDRs may be credited to an RFC (Domestic) Account under:",
+"options": [
+"The DR Scheme, 2014",
+"The FEMA (Permissible Capital Account Transactions) Regulations, 2000",
+"Notification FEMA 263/RB-2013",
+"Section 194P of the Income Tax Act, 1961"
+],
+"answer": 0,
+"explain": "Among permissible credits the source lists 'Amount received by the resident account holder as disinvestment proceeds on conversion of shares held by him to ADRs/ GDRs under the DR Scheme, 2014'. It also allows proceeds of life insurance policy claims, maturity or surrender values settled in foreign currency from an Indian insurance company permitted by IRDA to undertake life insurance business.",
+"why": [
+"Correct - the DR Scheme, 2014 governs the ADR/GDR disinvestment proceeds credit.",
+"The 2000 Regulations govern permissible CAPITAL ACCOUNT WITHDRAWALS, not this credit.",
+"FEMA 263/RB-2013 governs setting up WOS and JV abroad.",
+"Section 194P relates to super senior citizens under SBI Patrons, a different scheme entirely."
+],
+"trick": "Depositary Receipts -> DR Scheme, 2014.",
+"takeaway": "RFC (DOMESTIC) PERMISSIBLE CREDITS: payment received on a visit abroad for non-India services, honorarium/gift/payment from a non-resident visiting India, honorarium or gift while abroad, GIFT FROM A RELATIVE subject to FEMA, UNSPENT foreign exchange acquired for travel, ADR/GDR DISINVESTMENT PROCEEDS UNDER THE DR SCHEME 2014, and LIFE INSURANCE claim/maturity/surrender values in foreign currency from an IRDA-permitted Indian insurer.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q130",
+"ch": 24,
+"topic": "Amrit Vrishti Deposit Scheme",
+"subtopic": "Tenor and product code",
+"level": 3,
+"type": "direct",
+"q": "How is the Amrit Vrishti scheme selected in the system, and for what tenor?",
+"options": [
+"A separate product code must be opened for a 400-day deposit",
+"No separate product code is required; on selecting the tenor of 444 days the system auto picks up the scheme",
+"A separate product code is required for the 444-day tenor",
+"It is selected only through the YONO app for a 1,111-day tenor"
+],
+"answer": 1,
+"explain": "The source states 'No separate product codes are required for AMRIT VRISHTI Deposit. On selection of specific tenor of 444 days in the period of deposits field, system will auto pickup this scheme'. It is available through Branch, INB and YONO channels.",
+"why": [
+"400 days is the AMRIT KALASH tenor, which is discontinued.",
+"Correct - no separate product code; entering a 444-day tenor auto-selects Amrit Vrishti.",
+"The source expressly says no separate product code is required.",
+"1,111 days is an SBI Green Rupee Term Deposit tenor, and Amrit Vrishti is available via Branch/INB/YONO."
+],
+"trick": "444 days = Amrit VRISHTI; 400 days = Amrit KALASH (withdrawn).",
+"takeaway": "AMRIT VRISHTI: period of availability 15.07.2024 TILL FURTHER INSTRUCTION, TENOR 444 DAYS auto-picked with NO SEPARATE PRODUCT CODE, available at BRANCH/INB/YONO, interest 7.25% P.A. and 7.75% P.A. FOR SENIOR CITIZENS, LOAN FACILITY YES.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q131",
+"ch": 24,
+"topic": "Amrit Vrishti Deposit Scheme",
+"subtopic": "Interest rate and availability",
+"level": 3,
+"type": "numerical",
+"q": "The Amrit Vrishti interest rates and the start of its period of availability are:",
+"options": [
+"7.10% general and 7.60% senior citizens; from 15.07.2023",
+"7.25% general and 8.00% senior citizens; from 01.04.2024",
+"6.30% general and 6.80% senior citizens; from 15.07.2024",
+"7.25% general and 7.75% senior citizens; from 15.07.2024"
+],
+"answer": 3,
+"explain": "The scheme table gives the Period of Availability as '15.07.2024 to till further instruction' and the Interest Rate as '7.25% P.A. 7.75% P.A. for Senior Citizens', with staff and staff pensioners eligible for the additional interest rate applicable to those categories.",
+"why": [
+"7.10% is the AMRIT KALASH rate, and the date is wrong.",
+"The senior citizen rate is 7.75%, a 50 bps premium, not 8.00%.",
+"6.30%/6.80% are SBI Green Rupee Term Deposit retail rates for 1111 and 1777 days.",
+"Correct - 7.25% p.a., 7.75% p.a. for senior citizens, available from 15.07.2024."
+],
+"trick": "Vrishti 7.25 / 7.75 from 15.07.2024; Kalash 7.10 for 400 days.",
+"takeaway": "AMRIT VRISHTI: available from 15.07.2024; INTEREST 7.25% P.A., 7.75% P.A. FOR SENIOR CITIZENS; STAFF and STAFF PENSIONERS get their additional applicable rate; interest paid MONTHLY/QUARTERLY/HALF YEARLY on Term Deposits and ON MATURITY for Special Term Deposits, credited NET OF TDS to the customer's account.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q132",
+"ch": 24,
+"topic": "Amrit Vrishti Deposit Scheme",
+"subtopic": "Eligible and excluded deposits",
+"level": 4,
+"type": "exception",
+"q": "Which of the following IS eligible under the Amrit Vrishti Deposit Scheme?",
+"options": [
+"A Recurring Deposit",
+"A Tax Savings Deposit",
+"A Special Term Deposit of a domestic retail customer below Rs. 3 crore",
+"A Multi Option Deposit (MOD)"
+],
+"answer": 2,
+"explain": "Eligible deposits are 'Domestic Retail Term Deposits including NRI Rupee Term Deposits (< Rs 3 crore)', both new and renewal, and 'Term Deposit and Special Term Deposit only'. Expressly excluded are Recurring Deposit, Tax Savings Deposits, Annuity Deposits, MACAD, Multi Option Deposits (MODs), Capital Gains Scheme etc., and NRI deposits of staff and senior citizens.",
+"why": [
+"Recurring Deposits are expressly excluded.",
+"Tax Savings Deposits are expressly excluded.",
+"Correct - Term Deposit and Special Term Deposit of domestic retail customers below Rs. 3 crore are the eligible products.",
+"Multi Option Deposits are expressly excluded."
+],
+"trick": "Only plain TD and STDR qualify - RD, Tax Saver, Annuity, MACAD, MOD and Capital Gains are all out.",
+"takeaway": "AMRIT VRISHTI ELIGIBILITY: DOMESTIC RETAIL TERM DEPOSITS including NRI RUPEE TERM DEPOSITS BELOW Rs. 3 CRORE, NEW and RENEWAL, TERM DEPOSIT and SPECIAL TERM DEPOSIT ONLY. EXCLUDED: RECURRING DEPOSIT, TAX SAVINGS DEPOSITS, ANNUITY DEPOSITS, MACAD, MOD, CAPITAL GAINS SCHEME, and NRI DEPOSITS OF STAFF AND SENIOR CITIZENS.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q133",
+"ch": 24,
+"topic": "Amrit Vrishti Deposit Scheme",
+"subtopic": "Premature withdrawal",
+"level": 5,
+"type": "case",
+"q": "A retail Amrit Vrishti deposit of Rs. 8 lakh is prematurely withdrawn after 5 days. What is payable?",
+"options": [
+"Interest at the contracted rate less a 0.50% penalty",
+"Interest at 1% below the applicable or contracted rate, whichever is lower",
+"No interest at all, because the deposit remained with the bank for less than 7 days",
+"Full contracted interest, since the amount exceeds Rs. 5 lakh"
+],
+"answer": 2,
+"explain": "For retail term deposits above Rs. 5 lakh but below Rs. 3 crore the penalty is 1% for all tenors, but the source overrides this with 'no interest will be paid on deposits which remained with the bank for a period of less than 7 days'. At 5 days, therefore, nothing is payable. There is also no discretion for reduction or waiver of the premature penalty.",
+"why": [
+"0.50% is the penalty slab for deposits up to Rs. 5 lakh, and in any case no interest accrues below 7 days.",
+"The 1% rule would apply beyond 7 days; below 7 days no interest is paid at all.",
+"Correct - no interest is paid on deposits that remained with the bank for less than 7 days.",
+"Exceeding Rs. 5 lakh attracts the HIGHER 1% penalty, and below 7 days there is no interest."
+],
+"trick": "Under 7 days = ZERO interest, whatever the slab.",
+"takeaway": "AMRIT VRISHTI PREMATURE WITHDRAWAL: penalty 0.50% (all tenors) up to Rs. 5 LACS and 1% (all tenors) ABOVE Rs. 5 LACS BUT BELOW Rs. 3 CRORE; NO DISCRETION for reduction or waiver; interest = 0.50%/1% BELOW the rate applicable on the date of deposit for the period run OR below the contracted rate, WHICHEVER IS LOWER; NO INTEREST if the deposit ran LESS THAN 7 DAYS; NO PREMATURE PENALTY on STAFF and SBI PENSIONERS' deposits.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q134",
+"ch": 24,
+"topic": "Amrit Kalash Deposit",
+"subtopic": "Discontinued scheme",
+"level": 3,
+"type": "difference",
+"q": "The discontinued Amrit Kalash deposit had which period, rate and eligibility ceiling?",
+"options": [
+"444 days at 7.25% for deposits below Rs. 3 crore",
+"400 days at 7.10% for deposits below Rs. 2 crore",
+"400 days at 7.75% for deposits below Rs. 3 crore",
+"444 days at 7.10% for deposits below Rs. 2 crore"
+],
+"answer": 1,
+"explain": "Amrit Kalash (discontinued) had a Period of Deposit of 400 Days, an interest rate of 7.10%, and covered Domestic Retail Term Deposits including NRI Rupee Term Deposits below Rs. 2 crore, both new and renewal, Term Deposit and Special Term Deposit only.",
+"why": [
+"444 days at 7.25% below Rs. 3 crore is AMRIT VRISHTI, the live scheme.",
+"Correct - 400 days at 7.10% for deposits below Rs. 2 crore.",
+"The rate 7.75% is the Amrit Vrishti senior citizen rate, and the ceiling was Rs. 2 crore.",
+"The tenor was 400 days, not 444 days."
+],
+"trick": "KALASH: 400 days, 7.10%, 2 crore. VRISHTI: 444 days, 7.25%, 3 crore.",
+"takeaway": "AMRIT KALASH (DISCONTINUED): PERIOD 400 DAYS, RATE 7.10%, Domestic Retail TDs including NRI Rupee TDs BELOW Rs. 2 CRORE, new and renewal, TD and STDR ONLY; SAME EXCLUSIONS as Amrit Vrishti (RD, Tax Savings, Annuity, MACAD, MOD, Capital Gains and NRI deposits of staff and senior citizens); senior citizens, staff and staff pensioners got the additional applicable rate.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q135",
+"ch": 24,
+"topic": "SBI WECARE",
+"subtopic": "Period of deposit",
+"level": 2,
+"type": "direct",
+"q": "The period of deposit under the SBI WECARE Senior Citizens Term Deposit Scheme is:",
+"options": [
+"Minimum 3 years, maximum 10 years",
+"Minimum 1 year, maximum 5 years",
+"Minimum 444 days, maximum 10 years",
+"Minimum 5 years, maximum 10 years"
+],
+"answer": 3,
+"explain": "The WECARE table gives 'Period of Deposit - Min = 5 years, Max = 10 years' for this domestic term deposit for senior citizens, whose purpose is 'Protecting income of Senior Citizens by providing additional interest on their Term Deposits'.",
+"why": [
+"3 to 10 years is the Har Ghar Lakhpati RD period, not WECARE.",
+"1 to 5 years is the Savings Plus MOD period.",
+"444 days is the Amrit Vrishti tenor.",
+"Correct - minimum 5 years and maximum 10 years."
+],
+"trick": "WECARE cares for the long haul: 5 to 10 years.",
+"takeaway": "SBI WECARE: for SENIOR CITIZENS, DOMESTIC TERM DEPOSIT, PERIOD MINIMUM 5 YEARS to MAXIMUM 10 YEARS, additional premium of 30 BPS over the existing 50 BPS premium = 80 BPS OVER THE PUBLIC CARD RATE, LOAN FACILITY AVAILABLE, TDS at applicable rate, available through BRANCH/INB/YONO, on FRESH DEPOSITS and RENEWAL of maturing deposits.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q136",
+"ch": 24,
+"topic": "SBI WECARE",
+"subtopic": "Interest premium",
+"level": 4,
+"type": "numerical",
+"q": "How much above the card rate for the public does an SBI WECARE deposit earn?",
+"options": [
+"30 bps",
+"50 bps",
+"80 bps",
+"10 bps"
+],
+"answer": 2,
+"explain": "The source states the WECARE interest rate is an 'Additional premium of 30 bps (over and above existing premium of 50 bps) over card rate for Public i.e. 80 bps over card rate for Public'. So the total is 50 + 30 = 80 bps.",
+"why": [
+"30 bps is only the ADDITIONAL premium granted by WECARE.",
+"50 bps is the EXISTING senior citizen premium, before the WECARE addition.",
+"Correct - 30 bps on top of the existing 50 bps gives 80 bps over the public card rate.",
+"10 bps is the SBI PATRONS premium over the senior citizen card rate."
+],
+"trick": "50 (senior) + 30 (WECARE) = 80 bps over public.",
+"takeaway": "INTEREST PREMIUMS: SENIOR CITIZEN existing premium 50 BPS; SBI WECARE adds 30 BPS, totalling 80 BPS OVER THE PUBLIC CARD RATE; SBI PATRONS (super senior, 80 years and above) gets 10 BPS ABOVE THE SENIOR CITIZEN CARD RATE.",
+"src": "pp. 385-399",
+"retest": {
+"q": "Under SBI Patrons, super senior citizens are offered interest at what margin?",
+"options": [
+"10 bps above the card rate for senior citizens",
+"30 bps above the card rate for the public",
+"80 bps above the card rate for the public",
+"50 bps above the card rate for senior citizens"
+],
+"answer": 0,
+"explain": "Under SBI Patrons, super senior citizens are offered an interest rate of 10 bps above the card rates applicable for senior citizens."
+}
+},
+{
+"id": "c24-q137",
+"ch": 24,
+"topic": "Junior Jan Dhan Account",
+"subtopic": "Balance and credit ceilings",
+"level": 4,
+"type": "numerical",
+"q": "For the Junior Jan Dhan Savings Account, the maximum balance at any point of time and the ceiling on credits in a year are:",
+"options": [
+"Rs. 50,000 and Rs. 1,00,000",
+"Rs. 30,000 and Rs. 1,00,000",
+"Rs. 2,00,000 and Rs. 1,00,000",
+"Rs. 1,00,000 and Rs. 2,00,000"
+],
+"answer": 3,
+"explain": "The Junior Jan Dhan product grid gives Maximum Balance at any point of time Rs. 1,00,000 and Ceilings on Credits in a year Rs. 2,00,000, with maximum transaction amount Rs. 30,000 and initial deposit having no minimum but a maximum of Rs. 30,000.",
+"why": [
+"Rs. 50,000 and Rs. 1 lakh are the SMALL ACCOUNT's balance and annual credit limits.",
+"Rs. 30,000 is the maximum TRANSACTION amount and initial deposit cap, not the balance cap.",
+"The two figures are reversed; credits in a year is the larger of the two.",
+"Correct - maximum balance Rs. 1,00,000 and annual credit ceiling Rs. 2,00,000."
+],
+"trick": "Junior Jan Dhan 30,000 per transaction -> 1 lakh balance -> 2 lakh credits a year.",
+"takeaway": "JUNIOR JAN DHAN: minor ABOVE 10 AND BELOW 18 YEARS, MOP SINGLE, initial deposit NO MINIMUM but MAX Rs. 30,000, MAXIMUM TRANSACTION Rs. 30,000, MAXIMUM BALANCE Rs. 1,00,000, CREDITS IN A YEAR Rs. 2,00,000, FREE CASH WITHDRAWALS 4, NOMINATION/OD/FOREIGN REMITTANCE NOT ALLOWED, INB VIEW RIGHTS ONLY, NO CHEQUE BOOK, RuPay card on request, MOBILE NUMBER COMPULSORY.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q138",
+"ch": 24,
+"topic": "Junior Jan Dhan Account",
+"subtopic": "Facilities not allowed",
+"level": 3,
+"type": "incorrect",
+"q": "Which facility IS available in a Junior Jan Dhan Savings Account?",
+"options": [
+"Nomination",
+"Overdraft",
+"A RuPay debit card on request",
+"Foreign remittance"
+],
+"answer": 2,
+"explain": "The source states for Junior Jan Dhan: 'No cheque book', 'No OD', 'INB with view rights', 'Rupay debit card on request', foreign remittance not allowed, mobile number compulsory and 'Nomination not allowed'. The grid repeats Nomination/OD/Foreign Remittance as 'Not Allowed (INB: - Only View Rights)'.",
+"why": [
+"Nomination is expressly NOT allowed in this account.",
+"There is NO overdraft in Junior Jan Dhan; the PMJDY OD of Rs. 10,000 belongs to Jan Dhan Mitra.",
+"Correct - a RuPay debit card is issued on request.",
+"Foreign remittance is expressly not allowed."
+],
+"trick": "Junior Jan Dhan says NO to nomination, OD, cheque book and foreign remittance - only the RuPay card on request gets through.",
+"takeaway": "JUNIOR JAN DHAN - NOT ALLOWED: NOMINATION, OVERDRAFT, FOREIGN REMITTANCE, CHEQUE BOOK; ALLOWED: RUPAY DEBIT CARD ON REQUEST, INB with VIEW RIGHTS ONLY, 4 FREE CASH WITHDRAWALS; MOBILE NUMBER COMPULSORY.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q139",
+"ch": 24,
+"topic": "SBI Green Rupee Term Deposit",
+"subtopic": "Tenors",
+"level": 3,
+"type": "direct",
+"q": "The SBI Green Rupee Term Deposit (SGRTD) is available for which three tenors?",
+"options": [
+"400, 444 and 1,000 days",
+"1,111, 1,777 and 2,222 days",
+"1,000, 2,000 and 3,000 days",
+"1,111 days, 1,777 days and 10 years"
+],
+"answer": 1,
+"explain": "The SGRTD table gives 'Three tenors - 1111 days, 1777 days, 2222 days', for retail and bulk both, with minimum deposit Rs. 1,000 and no maximum, in INR only, for Term Deposit and Special Term Deposit only.",
+"why": [
+"400 and 444 days are the Amrit Kalash and Amrit Vrishti tenors.",
+"Correct - 1,111 days, 1,777 days and 2,222 days.",
+"Round thousands are not the SGRTD tenors.",
+"The third tenor is 2,222 days, not 10 years."
+],
+"trick": "Green deposit runs on repeated digits: 1111, 1777, 2222.",
+"takeaway": "SGRTD: eligible RESIDENT INDIVIDUALS, NON-INDIVIDUALS and NRI (in NRO and NRE), MINIMUM Rs. 1,000 with NO MAXIMUM, INR ONLY, TERM DEPOSIT and SPECIAL TERM DEPOSIT ONLY (not MOD/Tax Saving/Annuity/RD), THREE TENORS 1111, 1777 and 2222 DAYS, rate AT PAR WITH TERM DEPOSIT CARD RATE for the respective tenors.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q140",
+"ch": 24,
+"topic": "SBI Green Rupee Term Deposit",
+"subtopic": "Rates of interest",
+"level": 5,
+"type": "numerical",
+"q": "Under the present effective SGRTD rates, which tenor carries a RETAIL general public rate different from the other two?",
+"options": [
+"1,111 days at 6.05%",
+"1,777 days at 6.00%",
+"2,222 days at 6.05%",
+"All three carry 6.30%"
+],
+"answer": 2,
+"explain": "The SGRTD rate grid shows retail general public rates of 6.30% for 1111 days and 6.30% for 1777 days, but 6.05% for 2222 days. The corresponding retail senior citizen rates are 6.80%, 6.80% and 6.55%. Bulk rates are a flat 6.00% general public and 6.50% senior citizen for all three tenors.",
+"why": [
+"1,111 days carries 6.30% for the retail general public, not 6.05%.",
+"6.00% is the BULK general public rate, which applies to all three tenors alike.",
+"Correct - 2,222 days is the odd tenor at 6.05% retail general public (6.55% for senior citizens).",
+"Only 1111 and 1777 days carry 6.30%; the 2222-day tenor is lower at 6.05%."
+],
+"trick": "The longest green tenor pays LESS in retail: 2222 days = 6.05 / 6.55.",
+"takeaway": "SGRTD PRESENT EFFECTIVE RATES - RETAIL: 1111 DAYS 6.30% general / 6.80% senior, 1777 DAYS 6.30% / 6.80%, 2222 DAYS 6.05% / 6.55%. BULK: 6.00% general / 6.50% senior for ALL THREE tenors. INCREMENTAL RATE ON BULK DEPOSITS NOT APPLICABLE on tenors of 3 YEARS AND ABOVE.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q141",
+"ch": 24,
+"topic": "SBI Green Rupee Term Deposit",
+"subtopic": "Loan and conversion",
+"level": 4,
+"type": "conceptual",
+"q": "What happens to an SBI Green Rupee Term Deposit once a loan facility is availed against it?",
+"options": [
+"The deposit is closed and reopened at the prevailing rate",
+"The rate of interest drops by 1%",
+"The deposit automatically converts into a Sarvottam Non-Callable deposit",
+"The deposit shall be categorised as a Normal Deposit"
+],
+"answer": 3,
+"explain": "The source states that overdraft or demand loan facility against a Green Deposit is allowed, 'However, once loan facility is availed the deposit shall be categorised as Normal Deposit'. It also provides that 'Conversion from Green Deposit to existing TDR/STDR and vice-versa not allowed'.",
+"why": [
+"There is no closure-and-reopening provision in the source.",
+"No rate reduction is prescribed for availing a loan.",
+"Sarvottam is a separate non-callable product; there is no automatic conversion.",
+"Correct - once a loan is availed, the deposit is categorised as a Normal Deposit."
+],
+"trick": "Borrow against GREEN and it turns NORMAL - and you can never convert back.",
+"takeaway": "SGRTD LOAN AND CONVERSION: OVERDRAFT / DEMAND LOAN against a Green Deposit IS ALLOWED, but once availed the deposit is CATEGORISED AS A NORMAL DEPOSIT; CONVERSION from Green Deposit to existing TDR/STDR AND VICE VERSA IS NOT ALLOWED; premature withdrawal as per normal Time Deposit rules, with STAFF and STAFF SENIOR CITIZENS EXEMPT from the premature payment penalty.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q142",
+"ch": 24,
+"topic": "Sarvottam Non-Callable Deposit",
+"subtopic": "Eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "Who is NOT eligible for the 'Sarvottam' (Non-Callable) Term Deposit?",
+"options": [
+"Resident individuals",
+"Non-individual customers",
+"Minors, NRI, NRI staff and NRI senior citizen customers",
+"Resident individuals holding jointly"
+],
+"answer": 2,
+"explain": "The source gives eligibility as 'Resident Individuals and Non-Individual Customers' and expressly says 'Not Eligible: Minors, NRI, NRI staff, NRI Senior citizen customers are not eligible'.",
+"why": [
+"Resident individuals are expressly eligible.",
+"Non-individual customers are expressly eligible.",
+"Correct - minors, NRIs, NRI staff and NRI senior citizens are expressly not eligible.",
+"Joint holding by resident individuals is not excluded by the source."
+],
+"trick": "Sarvottam bars the MINOR and everything NRI.",
+"takeaway": "SARVOTTAM (NON-CALLABLE): eligible RESIDENT INDIVIDUALS and NON-INDIVIDUAL customers; NOT ELIGIBLE - MINORS, NRI, NRI STAFF, NRI SENIOR CITIZENS; RETAIL amount ABOVE Rs. 1.0001 CRORE and BELOW Rs. 3 CRORE, BULK MINIMUM Rs. 3 CRORE with NO LIMIT; TDR/STDR ONLY; account must be FUNDED THE SAME DAY or the system closes it automatically.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q143",
+"ch": 24,
+"topic": "Sarvottam Non-Callable Deposit",
+"subtopic": "Amount and tenor",
+"level": 5,
+"type": "numerical",
+"q": "For a RETAIL Sarvottam deposit, the amount range and the available tenors are:",
+"options": [
+"Above Rs. 1.0001 crore but below Rs. 3 crore; 1 year and 2 years",
+"Minimum Rs. 3 crore with no limit; 7 days to less than 3 years",
+"Above Rs. 1 crore; 1 year to 5 years",
+"Minimum Rs. 1,000 with no limit; 1,111 to 2,222 days"
+],
+"answer": 0,
+"explain": "The Sarvottam table gives Retail: 'Above 1.0001 cr (one crore one thousand)' minimum and 'Below 3cr' maximum, with Tenor Retail of '1 year & 2 years'. Bulk is a minimum of Rs. 3 crore with no limit, with tenors of 7 days to less than 3 years under different slabs.",
+"why": [
+"Correct - retail runs above Rs. 1.0001 crore and below Rs. 3 crore, for 1 year and 2 years.",
+"That is the BULK slab, not retail.",
+"The retail outer limit is below Rs. 3 crore and tenors are only 1 and 2 years.",
+"Rs. 1,000 minimum and the 1111/1777/2222 day tenors belong to SGRTD."
+],
+"trick": "Sarvottam retail: one crore one thousand to under three crore, for one or two years only.",
+"takeaway": "SARVOTTAM AMOUNTS AND TENORS: RETAIL above Rs. 1.0001 CRORE to BELOW Rs. 3 CRORE for 1 YEAR and 2 YEARS; BULK MINIMUM Rs. 3 CRORE with NO LIMIT for 7 DAYS TO LESS THAN 3 YEARS under different slabs; RATE 30 BPS over card rate (retail, 1 year) and 40 BPS over card rate (retail, 2 years).",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q144",
+"ch": 24,
+"topic": "Sarvottam Non-Callable Deposit",
+"subtopic": "Rate of interest",
+"level": 4,
+"type": "direct",
+"q": "The Sarvottam retail rate of interest over the card rate for the 1-year and 2-year tenors is respectively:",
+"options": [
+"10 bps and 20 bps",
+"20 bps and 30 bps",
+"30 bps and 40 bps",
+"40 bps and 50 bps"
+],
+"answer": 2,
+"explain": "The source gives '30 bps over Card Rate, retail for 1 year tenor' and '40 bps over Card Rate, retail for 2 years tenor'.",
+"why": [
+"10 bps is the SBI Patrons premium over the senior citizen card rate.",
+"These are not the Sarvottam margins.",
+"Correct - 30 bps for 1 year and 40 bps for 2 years over the card rate.",
+"The 2-year margin is 40 bps, not 50 bps."
+],
+"trick": "Lock it longer, earn more: 1 year = 30 bps, 2 years = 40 bps.",
+"takeaway": "SARVOTTAM RATE: 30 BPS over Card Rate for RETAIL 1 YEAR and 40 BPS over Card Rate for RETAIL 2 YEARS; interest pay-out MONTHLY/QUARTERLY/HALF YEARLY/YEARLY, and FOR STDR ON MATURITY; TDS APPLICABLE; RENEWAL OF DEPOSIT NOT ALLOWED.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q145",
+"ch": 24,
+"topic": "Sarvottam Non-Callable Deposit",
+"subtopic": "Premature withdrawal and loans",
+"level": 5,
+"type": "statement",
+"q": "Consider the following about Sarvottam: (i) Premature withdrawal is not allowed except on death of the individual depositor, if directed by a Court or Regulator, in winding up or bankruptcy, or on the bank's right of set off. (ii) Demand loan is available to the account holder only, and third-party demand loans are not allowed. (iii) No overdraft facility is allowed. (iv) Renewal of the deposit is not allowed. Which are correct?",
+"options": [
+"(i) and (iii) only",
+"(i), (ii) and (iv) only",
+"(ii) and (iii) only",
+"All four"
+],
+"answer": 3,
+"explain": "All four are stated. Premature withdrawal is 'Not allowed except in case of Death of Individual Depositor(s)', if directed by Court/Regulator or in case of winding up/bankruptcy, and on right of set off. Demand loan is available 'to account holder only' with 'Demand Loan to third party against Sarvottam Deposit is not allowed', 'No Overdraft facility allowed', and 'Renewal of Deposit - Not allowed'.",
+"why": [
+"Incomplete - (ii) and (iv) are also correct.",
+"Incomplete - (iii) is also correct; no overdraft is allowed.",
+"Incomplete - (i) and (iv) are also correct.",
+"Correct - all four statements match the source."
+],
+"trick": "Non-callable means locked: no premature exit, no third-party loan, no OD, no renewal.",
+"takeaway": "SARVOTTAM: PREMATURE WITHDRAWAL NOT ALLOWED except DEATH of individual depositor, COURT/REGULATOR direction, WINDING UP/BANKRUPTCY and RIGHT OF SET OFF; on DEATH, premature payment BEFORE 1 YEAR and between 1 and 2 YEARS is AT CARD RATE for the period run with NO PENALTY; in other permitted cases NO INTEREST is paid or as directed by Court; DEMAND LOAN TO ACCOUNT HOLDER ONLY (no third party), NO OVERDRAFT, NO RENEWAL; premature payment is not permitted for repayment of a loan except on death, right of set off or court direction/bankruptcy.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q146",
+"ch": 24,
+"topic": "Recurring Deposit",
+"subtopic": "Tenure and instalment",
+"level": 3,
+"type": "direct",
+"q": "For a Recurring Deposit, the tenure range, the minimum monthly instalment and the maximum amount payable for an RD of a minor are:",
+"options": [
+"1 to 10 years; Rs. 100 in multiples of Rs. 10; Rs. 2 lakh",
+"3 to 10 years; Rs. 50 in multiples of Rs. 10; Rs. 2 lakh",
+"1 to 5 years; Rs. 100 in multiples of Rs. 100; Rs. 20 lakh",
+"6 months to 10 years; Rs. 1,000; Rs. 1 lakh"
+],
+"answer": 0,
+"explain": "The RD table gives Tenure 'Min = 1 Year, Max = 10 Years', 'Minimum instalment Rs. 100/- & multiple of Rs. 10/- thereof', and 'Max amount payable for RD of minor - 2 lakh'. Non-credit of six consecutive instalments leads to premature closure.",
+"why": [
+"Correct - 1 to 10 years, minimum Rs. 100 in multiples of Rs. 10, and Rs. 2 lakh for a minor's RD.",
+"3 to 10 years is the Har Ghar Lakhpati period, and Rs. 50 is the Flexi RD minimum instalment.",
+"The RD maximum tenure is 10 years and the minor cap is Rs. 2 lakh, not Rs. 20 lakh (that is a minor's TD held jointly with the guardian).",
+"Rs. 1,000 is the Term Deposit minimum amount, not an RD instalment."
+],
+"trick": "RD: 1 to 10 years, Rs. 100 start, Rs. 10 steps, minor capped at 2 lakh.",
+"takeaway": "RECURRING DEPOSIT: TENURE MIN 1 YEAR, MAX 10 YEARS; MINIMUM INSTALMENT Rs. 100 and MULTIPLES OF Rs. 10; SIX CONSECUTIVE unpaid instalments force PREMATURE CLOSURE with the balance paid to the account holder; MAX AMOUNT PAYABLE FOR AN RD OF A MINOR Rs. 2 LAKH; deposits with interest of Rs. 20,000 AND ABOVE must be paid by CREDIT TO ACCOUNT / BANK DRAFT / CROSSED CHEQUE.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q147",
+"ch": 24,
+"topic": "Recurring Deposit",
+"subtopic": "Default penalty",
+"level": 4,
+"type": "numerical",
+"q": "The penalty for delayed payment of an RD instalment is Rs. 1.50 per Rs. 100 per month for deposits of 5 years or less. What is it for deposits above 5 years, and what service charge applies on payout after maturity where three or more consecutive instalments were in default?",
+"options": [
+"Rs. 2.00 per Rs. 100 per month; service charge of Rs. 10",
+"Rs. 2.50 per Rs. 100 per month; service charge of Rs. 15",
+"Rs. 3.00 per Rs. 100 per month; service charge of Rs. 10",
+"Rs. 2.00 per Rs. 100 per month; service charge of Rs. 20"
+],
+"answer": 0,
+"explain": "The source states 'if the period of deposit is 5 years and less, penalty shall be Rs. 1.50 for every Rs. 100 per month & if the deposit is above 5 years, the penalty is Rs. 2.00 for every Rs.100 per month', and 'A service charge of Rs. 10/- will be levied on such accounts at the time of payment at or after maturity' where there is default in payment of three or more consecutive instalments and the account has not been regularised.",
+"why": [
+"Correct - Rs. 2.00 per Rs. 100 per month above 5 years, with a Rs. 10 service charge.",
+"Rs. 2.50 and Rs. 15 are not the prescribed figures; Rs. 15 + GST is the BSBD excess-withdrawal charge.",
+"The long-tenor penalty is Rs. 2.00, not Rs. 3.00.",
+"The service charge is Rs. 10, not Rs. 20."
+],
+"trick": "1.50 short, 2.00 long, 10 rupees to settle a 3-default account.",
+"takeaway": "RD DEFAULT: penalty Rs. 1.50 PER Rs. 100 PER MONTH for tenor of 5 YEARS OR LESS and Rs. 2.00 PER Rs. 100 PER MONTH for tenor ABOVE 5 YEARS; penalty SHALL NOT EXCEED THE INTEREST PAID to the depositor; SERVICE CHARGE Rs. 10 on payout at or after maturity where THREE OR MORE consecutive instalments were in default and the account was not regularised; SIX consecutive defaults force premature closure.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q148",
+"ch": 24,
+"topic": "Har Ghar Lakhpati",
+"subtopic": "Scheme design",
+"level": 4,
+"type": "direct",
+"q": "Under the Har Ghar Lakhpati recurring deposit, the maturity amount and the period of deposit are:",
+"options": [
+"Rs. 50,000 or its multiple; 1 to 10 years",
+"Rs. 1 lakh fixed; 5 to 10 years",
+"Rs. 2 lakh or its multiple; 3 to 10 years",
+"Rs. 1 lakh or its multiple with a correspondingly selected instalment and tenor; 3 to 10 years"
+],
+"answer": 3,
+"explain": "The HGL table gives Maturity Amount as 'Rs.1.00 lakh (Rupee one lakh) or its multiple with selection of corresponding instalment and tenor by the customer' and Period of Deposit as '3 to 10 Years', with pre-calculated instalments and partial payment of instalment allowed.",
+"why": [
+"The scheme is built to make customers LAKHPATI, so the target is Rs. 1 lakh, and the period starts at 3 years.",
+"The maturity amount can be a multiple of Rs. 1 lakh, and the period starts at 3 years, not 5.",
+"Rs. 2 lakh is the maximum payable on an ordinary RD of a minor, not the HGL target.",
+"Correct - Rs. 1 lakh or its multiple, over a period of 3 to 10 years."
+],
+"trick": "Har Ghar LAKHPATI = Rs. 1 lakh target, 3 to 10 year run-up.",
+"takeaway": "HAR GHAR LAKHPATI (RD variant): purpose - become LAKHPATI by accumulating Rs. 1.00 LAKH OR MORE; eligible ALL RESIDENT INDIVIDUALS singly or jointly, and a MINOR ALONE if ABOVE 10 YEARS and able to SIGN LEGIBLY, else with parents/legal guardian; PRE-CALCULATED INSTALMENT with PARTIAL PAYMENT ALLOWED; MATURITY Rs. 1 LAKH OR ITS MULTIPLE; PERIOD 3 TO 10 YEARS.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q149",
+"ch": 24,
+"topic": "Har Ghar Lakhpati",
+"subtopic": "Maturity date and advance payment",
+"level": 5,
+"type": "application",
+"q": "Under Har Ghar Lakhpati, when is the maturity value paid, and what is the effect of paying an instalment in advance?",
+"options": [
+"Immediately on deposit of the last instalment; advance payment increases the maturity value",
+"30 days / one month after deposit of the last instalment or on expiry of the period for which the deposit was accepted, whichever is LATER; advance payment does NOT change the maturity value",
+"On the expiry of the period only; advance payment reduces the tenor",
+"30 days after the last instalment or on expiry of the period, whichever is EARLIER; advance payment has no effect"
+],
+"answer": 1,
+"explain": "The source states 'The maturity value of RD is rounded off to the nearest rupee and paid on 30 days/ one month after deposit of last instalment or on the expiry of the period for which the deposit was accepted, whichever is later' and that 'Advance payment of Instalment does not lead to change in maturity value. However, delayed payment of instalment leads to deduction of penalty from maturity amount.'",
+"why": [
+"Payment is not immediate and advance payment does not raise the maturity value.",
+"Correct - 30 days / one month after the last instalment or on expiry of the accepted period, whichever is LATER, and advance payment does not change the maturity value.",
+"Expiry of the period is only one limb of the test, and advance payment does not shorten the tenor.",
+"The test is 'whichever is LATER', not earlier."
+],
+"trick": "Pay early, gain nothing; pay late, lose penalty. Maturity falls on the LATER of the two dates.",
+"takeaway": "HAR GHAR LAKHPATI MATURITY: value ROUNDED OFF TO THE NEAREST RUPEE and paid 30 DAYS / ONE MONTH AFTER THE LAST INSTALMENT or on EXPIRY OF THE ACCEPTED PERIOD, WHICHEVER IS LATER; ADVANCE PAYMENT does NOT change maturity value; DELAYED PAYMENT deducts penalty (Rs. 1.50 per Rs. 100 per month up to 5 years, Rs. 2.00 above 5 years) which SHALL NOT EXCEED THE INTEREST PAID; PREMATURE CLOSURE penalty 0.50% up to Rs. 5 LACS principal and 1% above, with NO INTEREST below 7 DAYS; SERVICE CHARGE Rs. 10 and closure on 6 CONSECUTIVE unpaid instalments with the balance to the linked SB account.",
+"src": "pp. 385-399"
+},
+{
+"id": "c24-q150",
+"ch": 24,
+"topic": "Term Deposit",
+"subtopic": "Tenure and TDS",
+"level": 4,
+"type": "numerical",
+"q": "A Term Deposit runs from 07 days to 120 months. What is the minimum tenure for an STDR and for a TDR, and the TDS threshold for a senior citizen?",
+"options": [
+"STDR 7 days, TDR 6 months; TDS above Rs. 40,000",
+"STDR 6 months, TDR 15 days; TDS above Rs. 50,000",
+"STDR 1 year, TDR 7 days; TDS above Rs. 1,00,000",
+"STDR 6 months, TDR 7 days; TDS above Rs. 1,00,000"
+],
+"answer": 3,
+"explain": "The Term Deposit table gives 'Minimum Tenure - STDR = 6 month, TDR = 7 days' and maximum tenure 10 years, and states TDS is applicable when interest on a time deposit exceeds Rs. 40,000, or Rs. 1,00,000 for a senior citizen. If PAN is not provided, TDS on a resident individual is 20% + 3% cess, and Form 121 applies where PAN is not available.",
+"why": [
+"The STDR and TDR minimums are reversed; Rs. 40,000 is the general, not senior citizen, threshold.",
+"TDR's minimum is 7 days and no Rs. 50,000 TDS threshold is stated.",
+"STDR's minimum tenure is 6 months, not 1 year.",
+"Correct - STDR minimum 6 months, TDR minimum 7 days, and TDS for a senior citizen above Rs. 1,00,000."
+],
+"trick": "TDR can be as short as a week; STDR needs half a year. TDS at 40,000 / 1,00,000 for seniors.",
+"takeaway": "TERM DEPOSIT: period 07 DAYS TO 120 MONTHS, MAX TENURE 10 YEARS; MINIMUM TENURE STDR = 6 MONTHS, TDR = 7 DAYS; amount MIN Rs. 1,000 with NO MAXIMUM; TDS when interest exceeds Rs. 40,000 (Rs. 1,00,000 FOR SENIOR CITIZENS); NO PAN -> TDS 20% + 3% CESS on a resident individual, with FORM 121 where PAN is not available; TDR interest paid QUARTERLY, or HALF YEARLY/MONTHLY on request.",
+"src": "pp. 385-399",
+"retest": {
+"q": "In the absence of maturity instructions on a term deposit, the balance payable on maturity is paid to:",
+"options": [
+"The bank's suspense account",
+"The surviving joint holder alone",
+"Jointly to the survivor(s) and legal representative(s) of the deceased depositor(s)",
+"The nominee only"
+],
+"answer": 2,
+"explain": "The source states that in the absence of maturity instructions the balance payable on maturity goes jointly to the survivor(s) and legal representative(s) of the deceased depositor(s)."
+}
+}
 ]

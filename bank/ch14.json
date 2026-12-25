@@ -1,14 +1,1669 @@
 [
-{"id":"c14-q001","ch":14,"topic":"PMMY","subtopic":"Categories","level":2,"type":"numerical","q":"Under PMMY, the Shishu, Kishore and Tarun categories cover loans of:","options":["Up to Rs. 50,000; Rs. 50,001–5 lakh; above Rs. 5 lakh to Rs. 10 lakh","Up to Rs. 1 lakh; Rs. 1–5 lakh; Rs. 5–10 lakh","Up to Rs. 50,000; Rs. 50,001–2 lakh; Rs. 2–10 lakh","Up to Rs. 25,000; Rs. 25,001–5 lakh; Rs. 5–20 lakh"],"answer":0,"explain":"Shishu covers up to Rs. 50,000, Kishore Rs. 50,001 to Rs. 5 lakh, and Tarun above Rs. 5 lakh to Rs. 10 lakh. Tarun Plus, launched in 2025 and available through BRE only, covers above Rs. 10 lakh to Rs. 20 lakh.","why":["Correct — Rs. 50,000 / Rs. 50,001–5 lakh / Rs. 5–10 lakh.","Shishu stops at Rs. 50,000, not Rs. 1 lakh.","Kishore runs to Rs. 5 lakh, not Rs. 2 lakh.","Shishu runs to Rs. 50,000, not Rs. 25,000."],"trick":"Shishu (infant) 50,000 · Kishore (adolescent) 5 lakh · Tarun (youth) 10 lakh · Tarun Plus 20 lakh. Growing up as the amount grows.","takeaway":"PMMY launched 8 APRIL 2015, up to Rs. 10 lakh for non-corporate, non-farm small/micro enterprises. Shishu ≤Rs. 50,000 · Kishore Rs. 50,001–5 lakh · Tarun Rs. 5–10 lakh · Tarun Plus Rs. 10–20 lakh (2025, BRE only).","src":"pp. 406-425"},
-{"id":"c14-q002","ch":14,"topic":"PMMY","subtopic":"Tarun Plus guarantee","level":4,"type":"tricky","q":"Tarun Plus differs from the other PMMY categories in which respect?","options":["It carries no guarantee cover","It is covered under CGTMSE (not CGFMU) and requires a previously availed AND successfully repaid Tarun loan","It has no margin requirement","It is available only to women"],"answer":1,"explain":"PMMY loans are generally guaranteed under CGFMU, but TARUN PLUS is covered under CGTMSE instead, and requires that the borrower has previously availed AND successfully repaid a Tarun loan. It is available through BRE only.","why":["Tarun Plus does carry guarantee cover, under CGTMSE.","Correct — CGTMSE cover and a previously repaid Tarun loan required.","A 20% margin applies from Rs. 50,001 to Rs. 20 lakh.","It is not restricted to women."],"trick":"Tarun Plus is a reward for a good track record — repay a Tarun loan first, and the guarantee shifts to CGTMSE.","takeaway":"PMMY guarantee is CGFMU, premium recovered from the borrower — EXCEPT Tarun Plus, which is under CGTMSE and needs a previously availed AND successfully repaid Tarun loan.","src":"pp. 406-425","retest":{"q":"PMMY loans up to Rs. 20 lakh are generally guaranteed under:","options":["CGTMSE","CGFMU","CGSSI","No guarantee"],"answer":1,"explain":"PMMY is guaranteed under CGFMU, with the premium recovered from the borrower. Tarun Plus is the exception, under CGTMSE."}},
-{"id":"c14-q003","ch":14,"topic":"PMMY","subtopic":"Margin and repayment","level":3,"type":"numerical","q":"Under PMMY, the margin and the maximum repayment period for a loan of Rs. 8 lakh are:","options":["NIL margin; 5 years including 6 months moratorium","20% margin; 7 years including up to 12 months moratorium","20% margin; 5 years including 6 months moratorium","15% margin; 7 years including 18 months moratorium"],"answer":1,"explain":"Margin is NIL up to Rs. 50,000 and 20% from Rs. 50,001 to Rs. 20 lakh. Repayment is a maximum of 5 years including up to 6 months moratorium below Rs. 5 lakh, and a maximum of 7 years including up to 12 months moratorium for Rs. 5–10 lakh. An Rs. 8 lakh loan therefore attracts 20% margin and 7 years.","why":["NIL margin applies only up to Rs. 50,000.","Correct — 20% margin, 7 years including up to 12 months moratorium.","Rs. 8 lakh falls in the Rs. 5–10 lakh band, which allows 7 years.","15% margin is the Stand-up India figure, not PMMY."],"trick":"Below 5 lakh: 5 years, 6 months moratorium. Above 5 lakh: 7 years, 12 months moratorium.","takeaway":"PMMY margin: NIL to Rs. 50,000, 20% from Rs. 50,001 to Rs. 20 lakh. Repayment: below Rs. 5 lakh — 5 years incl. 6 months moratorium; Rs. 5–10 lakh — 7 years incl. 12 months moratorium. Processing fee NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun/Tarun Plus. TAT 7 days.","src":"pp. 406-425"},
-{"id":"c14-q004","ch":14,"topic":"Stand-up India","subtopic":"Scheme design","level":3,"type":"direct","q":"Stand-up India provides loans of Rs. 10 lakh to Rs. 1 crore to:","options":["Any MSME borrower","At least one SC/ST borrower AND at least one woman borrower PER BRANCH, for a GREENFIELD enterprise","Only SC/ST borrowers","Only women borrowers"],"answer":1,"explain":"Stand-up India, launched 05.04.2016 and extended to 2025, provides Rs. 10 lakh to Rs. 1 crore to at least one SC/ST borrower AND at least one woman borrower PER BRANCH, for a GREENFIELD enterprise in manufacturing, services or trading.","why":["It is targeted, not open to any MSME borrower.","Correct — one SC/ST and one woman borrower per branch, greenfield enterprise.","Women borrowers are also covered.","SC/ST borrowers are also covered."],"trick":"Two borrowers per branch: one SC/ST and one woman. And it must be GREENFIELD — a brand new venture.","takeaway":"Stand-up India (05.04.2016, extended to 2025): Rs. 10 lakh–Rs. 1 crore, at least one SC/ST AND one woman borrower per branch, GREENFIELD only. Non-individual entities need at least 51% shareholding and controlling stake with the SC/ST or woman entrepreneur.","src":"pp. 406-425"},
-{"id":"c14-q005","ch":14,"topic":"Stand-up India","subtopic":"Margin and guarantee","level":4,"type":"numerical","q":"Under Stand-up India, the margin, repayment and guarantee cover are:","options":["15% margin with at least 10% own contribution; 7 years with max 18-month moratorium; CGSSI up to 80%","20% margin; 5 years with 6-month moratorium; CGTMSE up to 85%","10% margin; 7 years; CGFMU up to 75%","25% margin; 10 years; no guarantee"],"answer":0,"explain":"Margin is 15%, available in convergence with Central or State schemes, but the borrower must contribute at least 10% of project cost as own contribution. Repayment is 7 years with a maximum 18-month moratorium. The credit guarantee is CGSSI, up to a maximum of 80%. Interest subvention is NIL.","why":["Correct — 15% margin with 10% own contribution, 7 years/18 months, CGSSI up to 80%.","These figures belong to other schemes.","The guarantee is CGSSI, not CGFMU.","There is a guarantee, and the margin is 15%."],"trick":"CGSSI is the Stand-up India guarantee — the 'SI' matches the scheme name. Maximum 80%.","takeaway":"Stand-up India: 15% margin (convergence allowed but borrower puts in at least 10% of project cost), 7 years with 18-month moratorium, CGSSI guarantee max 80%, interest subvention NIL. Apply at the branch or www.standupmitra.in.","src":"pp. 406-425"},
-{"id":"c14-q006","ch":14,"topic":"PM SVANidhi","subtopic":"Tranche structure","level":3,"type":"numerical","q":"Under PM SVANidhi, the three tranches and their tenures are:","options":["Rs. 10,000/12 months; Rs. 20,000/18 months; Rs. 50,000/24 months","Rs. 15,000/12 months; Rs. 25,000/18 months; Rs. 50,000 (min Rs. 30,000)/36 months","Rs. 10,000/12 months; Rs. 25,000/24 months; Rs. 50,000/36 months","Rs. 15,000/18 months; Rs. 30,000/24 months; Rs. 50,000/36 months"],"answer":1,"explain":"The first tranche is a maximum of Rs. 15,000 over 12 months, the second a maximum of Rs. 25,000 over 18 months, and the third a maximum of Rs. 50,000 (minimum Rs. 30,000) over 36 months. Collateral is NIL.","why":["These figures understate the tranches.","Correct — Rs. 15,000/12, Rs. 25,000/18, Rs. 50,000 (min Rs. 30,000)/36.","The first tranche is Rs. 15,000 and the second runs 18 months.","The first tranche runs 12 months, not 18."],"trick":"15-25-50 over 12-18-36 months. The third tranche uniquely has a MINIMUM of Rs. 30,000.","takeaway":"PM SVANidhi (urban street vendors): 1st Rs. 15,000/12 months · 2nd Rs. 25,000/18 months · 3rd Rs. 50,000 (min Rs. 30,000)/36 months. Collateral NIL.","src":"pp. 406-425"},
-{"id":"c14-q007","ch":14,"topic":"PM SVANidhi","subtopic":"Eligibility","level":4,"type":"eligibility","q":"Which street vendor is NOT eligible under PM SVANidhi?","options":["A vendor holding a Certificate of Vending from the ULB","A vendor surveyed but not yet issued a Certificate of Vending","A vendor from a peri-urban area vending within ULB limits with a Letter of Recommendation","A vendor operating entirely outside any ULB limits with no Letter of Recommendation"],"answer":3,"explain":"PM SVANidhi is for URBAN street vendors. Eligible are: holders of a Certificate of Vending or Identity Card from the ULB; those surveyed but not yet issued one; those left out of the survey or who started vending after it, holding a Letter of Recommendation from the ULB or Town Vending Committee; and vendors of surrounding development, peri-urban or rural areas vending WITHIN ULB limits with an LoR.","why":["Certificate of Vending holders are eligible.","Those surveyed but not yet issued a certificate are eligible.","Peri-urban vendors vending within ULB limits with an LoR are eligible.","Correct — vending wholly outside ULB limits without an LoR falls outside the scheme."],"trick":"The link is to the Urban Local Body — either a certificate, or a Letter of Recommendation, and vending within ULB limits.","takeaway":"PM SVANidhi covers vendors with a ULB Certificate of Vending/ID, those surveyed but not yet issued one, those with a ULB/TVC Letter of Recommendation, and peri-urban/rural vendors vending WITHIN ULB limits with an LoR.","src":"pp. 406-425"},
-{"id":"c14-q008","ch":14,"topic":"PM SVANidhi","subtopic":"Digital cashback","level":4,"type":"numerical","q":"Under PM SVANidhi's digital cashback incentive, 100 digital transactions in a month earn a cashback of:","options":["Rs. 50","Rs. 75","Rs. 100","Rs. 25"],"answer":1,"explain":"The structure is Rs. 50 for the first 50 transactions, a further Rs. 25 for the next 50 — making Rs. 75 at 100 transactions — and a further amount for the next 100 or more.","why":["Rs. 50 is earned at 50 transactions, not 100.","Correct — Rs. 50 + Rs. 25 = Rs. 75 at 100 transactions.","Rs. 100 is not the figure at this level.","Rs. 25 is the incremental amount for the second block of 50."],"trick":"First 50 earns Rs. 50; the next 50 earns only Rs. 25 more. Rs. 75 at a hundred.","takeaway":"PM SVANidhi digital cashback: 50 transactions Rs. 50; next 50 a further Rs. 25 (Rs. 75 at 100); next 100 or more a further amount.","src":"pp. 406-425"},
-{"id":"c14-q009","ch":14,"topic":"Scheme coverage","subtopic":"Guarantee schemes","level":3,"type":"match","q":"Match the guarantee scheme to its use: CGTMSE, CGFMU and CGSSI.","options":["CGTMSE for PMMY; CGFMU for MSE; CGSSI for Stand-up India","CGTMSE for eligible SME up to Rs. 10 crore; CGFMU for PMMY/micro units; CGSSI for Stand-up India","All three cover PMMY","CGSSI for MSE; CGTMSE for PMMY; CGFMU for Stand-up India"],"answer":1,"explain":"CGTMSE covers all eligible SME exposures up to Rs. 10 crore (and Tarun Plus); CGFMU covers PMMY and micro units up to Rs. 20 lakh; CGSSI covers Stand-up India up to a maximum of 80%.","why":["PMMY is generally under CGFMU, not CGTMSE.","Correct — CGTMSE for SME up to Rs. 10 crore, CGFMU for PMMY/micro, CGSSI for Stand-up India.","The three schemes serve different segments.","This mismatches all three."],"trick":"CGFMU = Micro Units (PMMY). CGTMSE = Micro and Small Enterprises generally. CGSSI = Stand-up India.","takeaway":"CGTMSE: eligible SME up to Rs. 10 crore, AGF borne by borrower. CGFMU: PMMY up to Rs. 20 lakh. CGSSI: Stand-up India, maximum 80%.","src":"pp. 406-425"},
-{"id":"c14-q010","ch":14,"topic":"Scheme list","subtopic":"Named schemes","level":3,"type":"incorrect","q":"Which of the following is NOT one of the fourteen Government Sponsored Credit/Loan items?","options":["PM Vishwakarma","DAY-NRLM and DAY-NULM","PM KUSUM","Pradhan Mantri Jan Dhan Yojana"],"answer":3,"explain":"PMJDY is a government sponsored DEPOSIT scheme, not a credit/loan scheme. The fourteen credit items are PMMY, SBI e-Mudra (discontinued), Stand-up India, PM SVANidhi, PM Vishwakarma, PMEGP, DAY-NRLM, DAY-NULM, National Livestock Mission, PM KUSUM, CGTMSE, CGFMU, CGSSI and Interest Subvention.","why":["PM Vishwakarma is among the fourteen.","DAY-NRLM and DAY-NULM are among the fourteen.","PM KUSUM is among the fourteen.","Correct answer — PMJDY is a DEPOSIT scheme, listed among the ten deposit schemes."],"trick":"Jan Dhan is about ACCOUNTS, not loans — it belongs with the deposit schemes.","takeaway":"Fourteen credit items: PMMY · SBI e-Mudra (discontinued) · Stand-up India · PM SVANidhi · PM Vishwakarma · PMEGP · DAY-NRLM · DAY-NULM · National Livestock Mission · PM KUSUM · CGTMSE · CGFMU · CGSSI · Interest Subvention.","src":"pp. 406-425"},
-{"id":"c14-q011","ch":14,"topic":"PMMY","subtopic":"Eligible activities","level":3,"type":"eligibility","q":"PMMY loans are available to non-corporate, non-farm small and micro enterprises in which activities?","options":["Manufacturing only","Manufacturing, trading and services INCLUDING allied agricultural activities","Agriculture only","Services only"],"answer":1,"explain":"PMMY covers manufacturing, trading and services, INCLUDING allied agricultural activities. The enterprise must be non-corporate and non-farm, so crop agriculture itself is excluded while allied activities are covered.","why":["Trading and services are also covered.","Correct — manufacturing, trading and services including allied agricultural activities.","Farm agriculture is excluded; only ALLIED activities qualify.","Manufacturing and trading are also covered."],"trick":"'Non-farm' excludes crop agriculture, but ALLIED activities — dairy, poultry, fisheries — are in.","takeaway":"PMMY: non-corporate, non-farm small/micro enterprises in manufacturing, trading and services INCLUDING allied agricultural activities. Apply at https://jansamarth.in/apply/sbi.","src":"pp. 406-425"},
-{"id":"c14-q012","ch":14,"topic":"PMMY","subtopic":"Processing fee","level":3,"type":"numerical","q":"The processing fee under PMMY is:","options":["NIL for all categories","NIL for Shishu and Kishore to MSE units; 0.50% plus tax for Tarun and Tarun Plus","0.50% for all categories","1% for all categories"],"answer":1,"explain":"The processing fee is NIL for Shishu and Kishore loans to MSE units, and 0.50% plus tax for Tarun and Tarun Plus. The turnaround time for PMMY is 7 days.","why":["Tarun and Tarun Plus attract a fee.","Correct — NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun/Tarun Plus.","Shishu and Kishore to MSE units attract no fee.","The fee is 0.50%, not 1%."],"trick":"The small borrowers pay nothing. Only Tarun and above pay the 0.50%.","takeaway":"PMMY processing fee: NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun and Tarun Plus. TAT 7 days. Facility: CC or TL.","src":"pp. 406-425"}
+{
+"id": "c14-q001",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Categories",
+"level": 2,
+"type": "numerical",
+"q": "Under PMMY, the Shishu, Kishore and Tarun categories cover loans of:",
+"options": [
+"Up to Rs. 50,000; Rs. 50,001–5 lakh; above Rs. 5 lakh to Rs. 10 lakh",
+"Up to Rs. 1 lakh; Rs. 1–5 lakh; Rs. 5–10 lakh",
+"Up to Rs. 50,000; Rs. 50,001–2 lakh; Rs. 2–10 lakh",
+"Up to Rs. 25,000; Rs. 25,001–5 lakh; Rs. 5–20 lakh"
+],
+"answer": 0,
+"explain": "Shishu covers up to Rs. 50,000, Kishore Rs. 50,001 to Rs. 5 lakh, and Tarun above Rs. 5 lakh to Rs. 10 lakh. Tarun Plus, launched in 2025 and available through BRE only, covers above Rs. 10 lakh to Rs. 20 lakh.",
+"why": [
+"Correct — Rs. 50,000 / Rs. 50,001–5 lakh / Rs. 5–10 lakh.",
+"Shishu stops at Rs. 50,000, not Rs. 1 lakh.",
+"Kishore runs to Rs. 5 lakh, not Rs. 2 lakh.",
+"Shishu runs to Rs. 50,000, not Rs. 25,000."
+],
+"trick": "Shishu (infant) 50,000 · Kishore (adolescent) 5 lakh · Tarun (youth) 10 lakh · Tarun Plus 20 lakh. Growing up as the amount grows.",
+"takeaway": "PMMY launched 8 APRIL 2015, up to Rs. 10 lakh for non-corporate, non-farm small/micro enterprises. Shishu ≤Rs. 50,000 · Kishore Rs. 50,001–5 lakh · Tarun Rs. 5–10 lakh · Tarun Plus Rs. 10–20 lakh (2025, BRE only).",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q002",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Tarun Plus guarantee",
+"level": 4,
+"type": "tricky",
+"q": "Tarun Plus differs from the other PMMY categories in which respect?",
+"options": [
+"It carries no guarantee cover",
+"It is covered under CGTMSE (not CGFMU) and requires a previously availed AND successfully repaid Tarun loan",
+"It has no margin requirement",
+"It is available only to women"
+],
+"answer": 1,
+"explain": "PMMY loans are generally guaranteed under CGFMU, but TARUN PLUS is covered under CGTMSE instead, and requires that the borrower has previously availed AND successfully repaid a Tarun loan. It is available through BRE only.",
+"why": [
+"Tarun Plus does carry guarantee cover, under CGTMSE.",
+"Correct — CGTMSE cover and a previously repaid Tarun loan required.",
+"A 20% margin applies from Rs. 50,001 to Rs. 20 lakh.",
+"It is not restricted to women."
+],
+"trick": "Tarun Plus is a reward for a good track record — repay a Tarun loan first, and the guarantee shifts to CGTMSE.",
+"takeaway": "PMMY guarantee is CGFMU, premium recovered from the borrower — EXCEPT Tarun Plus, which is under CGTMSE and needs a previously availed AND successfully repaid Tarun loan.",
+"src": "pp. 406-425",
+"retest": {
+"q": "PMMY loans up to Rs. 20 lakh are generally guaranteed under:",
+"options": [
+"CGTMSE",
+"CGFMU",
+"CGSSI",
+"No guarantee"
+],
+"answer": 1,
+"explain": "PMMY is guaranteed under CGFMU, with the premium recovered from the borrower. Tarun Plus is the exception, under CGTMSE."
+}
+},
+{
+"id": "c14-q003",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Margin and repayment",
+"level": 3,
+"type": "numerical",
+"q": "Under PMMY, the margin and the maximum repayment period for a loan of Rs. 8 lakh are:",
+"options": [
+"NIL margin; 5 years including 6 months moratorium",
+"20% margin; 7 years including up to 12 months moratorium",
+"20% margin; 5 years including 6 months moratorium",
+"15% margin; 7 years including 18 months moratorium"
+],
+"answer": 1,
+"explain": "Margin is NIL up to Rs. 50,000 and 20% from Rs. 50,001 to Rs. 20 lakh. Repayment is a maximum of 5 years including up to 6 months moratorium below Rs. 5 lakh, and a maximum of 7 years including up to 12 months moratorium for Rs. 5–10 lakh. An Rs. 8 lakh loan therefore attracts 20% margin and 7 years.",
+"why": [
+"NIL margin applies only up to Rs. 50,000.",
+"Correct — 20% margin, 7 years including up to 12 months moratorium.",
+"Rs. 8 lakh falls in the Rs. 5–10 lakh band, which allows 7 years.",
+"15% margin is the Stand-up India figure, not PMMY."
+],
+"trick": "Below 5 lakh: 5 years, 6 months moratorium. Above 5 lakh: 7 years, 12 months moratorium.",
+"takeaway": "PMMY margin: NIL to Rs. 50,000, 20% from Rs. 50,001 to Rs. 20 lakh. Repayment: below Rs. 5 lakh — 5 years incl. 6 months moratorium; Rs. 5–10 lakh — 7 years incl. 12 months moratorium. Processing fee NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun/Tarun Plus. TAT 7 days.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q004",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Scheme design",
+"level": 3,
+"type": "direct",
+"q": "Stand-up India provides loans of Rs. 10 lakh to Rs. 1 crore to:",
+"options": [
+"Any MSME borrower",
+"At least one SC/ST borrower AND at least one woman borrower PER BRANCH, for a GREENFIELD enterprise",
+"Only SC/ST borrowers",
+"Only women borrowers"
+],
+"answer": 1,
+"explain": "Stand-up India, launched 05.04.2016 and extended to 2025, provides Rs. 10 lakh to Rs. 1 crore to at least one SC/ST borrower AND at least one woman borrower PER BRANCH, for a GREENFIELD enterprise in manufacturing, services or trading.",
+"why": [
+"It is targeted, not open to any MSME borrower.",
+"Correct — one SC/ST and one woman borrower per branch, greenfield enterprise.",
+"Women borrowers are also covered.",
+"SC/ST borrowers are also covered."
+],
+"trick": "Two borrowers per branch: one SC/ST and one woman. And it must be GREENFIELD — a brand new venture.",
+"takeaway": "Stand-up India (05.04.2016, extended to 2025): Rs. 10 lakh–Rs. 1 crore, at least one SC/ST AND one woman borrower per branch, GREENFIELD only. Non-individual entities need at least 51% shareholding and controlling stake with the SC/ST or woman entrepreneur.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q005",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Margin and guarantee",
+"level": 4,
+"type": "numerical",
+"q": "Under Stand-up India, the margin, repayment and guarantee cover are:",
+"options": [
+"15% margin with at least 10% own contribution; 7 years with max 18-month moratorium; CGSSI up to 80%",
+"20% margin; 5 years with 6-month moratorium; CGTMSE up to 85%",
+"10% margin; 7 years; CGFMU up to 75%",
+"25% margin; 10 years; no guarantee"
+],
+"answer": 0,
+"explain": "Margin is 15%, available in convergence with Central or State schemes, but the borrower must contribute at least 10% of project cost as own contribution. Repayment is 7 years with a maximum 18-month moratorium. The credit guarantee is CGSSI, up to a maximum of 80%. Interest subvention is NIL.",
+"why": [
+"Correct — 15% margin with 10% own contribution, 7 years/18 months, CGSSI up to 80%.",
+"These figures belong to other schemes.",
+"The guarantee is CGSSI, not CGFMU.",
+"There is a guarantee, and the margin is 15%."
+],
+"trick": "CGSSI is the Stand-up India guarantee — the 'SI' matches the scheme name. Maximum 80%.",
+"takeaway": "Stand-up India: 15% margin (convergence allowed but borrower puts in at least 10% of project cost), 7 years with 18-month moratorium, CGSSI guarantee max 80%, interest subvention NIL. Apply at the branch or www.standupmitra.in.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q006",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Tranche structure",
+"level": 3,
+"type": "numerical",
+"q": "Under PM SVANidhi, the three tranches and their tenures are:",
+"options": [
+"Rs. 10,000/12 months; Rs. 20,000/18 months; Rs. 50,000/24 months",
+"Rs. 15,000/12 months; Rs. 25,000/18 months; Rs. 50,000 (min Rs. 30,000)/36 months",
+"Rs. 10,000/12 months; Rs. 25,000/24 months; Rs. 50,000/36 months",
+"Rs. 15,000/18 months; Rs. 30,000/24 months; Rs. 50,000/36 months"
+],
+"answer": 1,
+"explain": "The first tranche is a maximum of Rs. 15,000 over 12 months, the second a maximum of Rs. 25,000 over 18 months, and the third a maximum of Rs. 50,000 (minimum Rs. 30,000) over 36 months. Collateral is NIL.",
+"why": [
+"These figures understate the tranches.",
+"Correct — Rs. 15,000/12, Rs. 25,000/18, Rs. 50,000 (min Rs. 30,000)/36.",
+"The first tranche is Rs. 15,000 and the second runs 18 months.",
+"The first tranche runs 12 months, not 18."
+],
+"trick": "15-25-50 over 12-18-36 months. The third tranche uniquely has a MINIMUM of Rs. 30,000.",
+"takeaway": "PM SVANidhi (urban street vendors): 1st Rs. 15,000/12 months · 2nd Rs. 25,000/18 months · 3rd Rs. 50,000 (min Rs. 30,000)/36 months. Collateral NIL.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q007",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "Which street vendor is NOT eligible under PM SVANidhi?",
+"options": [
+"A vendor holding a Certificate of Vending from the ULB",
+"A vendor surveyed but not yet issued a Certificate of Vending",
+"A vendor from a peri-urban area vending within ULB limits with a Letter of Recommendation",
+"A vendor operating entirely outside any ULB limits with no Letter of Recommendation"
+],
+"answer": 3,
+"explain": "PM SVANidhi is for URBAN street vendors. Eligible are: holders of a Certificate of Vending or Identity Card from the ULB; those surveyed but not yet issued one; those left out of the survey or who started vending after it, holding a Letter of Recommendation from the ULB or Town Vending Committee; and vendors of surrounding development, peri-urban or rural areas vending WITHIN ULB limits with an LoR.",
+"why": [
+"Certificate of Vending holders are eligible.",
+"Those surveyed but not yet issued a certificate are eligible.",
+"Peri-urban vendors vending within ULB limits with an LoR are eligible.",
+"Correct — vending wholly outside ULB limits without an LoR falls outside the scheme."
+],
+"trick": "The link is to the Urban Local Body — either a certificate, or a Letter of Recommendation, and vending within ULB limits.",
+"takeaway": "PM SVANidhi covers vendors with a ULB Certificate of Vending/ID, those surveyed but not yet issued one, those with a ULB/TVC Letter of Recommendation, and peri-urban/rural vendors vending WITHIN ULB limits with an LoR.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q008",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Digital cashback",
+"level": 4,
+"type": "numerical",
+"q": "Under PM SVANidhi's digital cashback incentive, 100 digital transactions in a month earn a cashback of:",
+"options": [
+"Rs. 50",
+"Rs. 75",
+"Rs. 100",
+"Rs. 25"
+],
+"answer": 1,
+"explain": "The structure is Rs. 50 for the first 50 transactions, a further Rs. 25 for the next 50 — making Rs. 75 at 100 transactions — and a further amount for the next 100 or more.",
+"why": [
+"Rs. 50 is earned at 50 transactions, not 100.",
+"Correct — Rs. 50 + Rs. 25 = Rs. 75 at 100 transactions.",
+"Rs. 100 is not the figure at this level.",
+"Rs. 25 is the incremental amount for the second block of 50."
+],
+"trick": "First 50 earns Rs. 50; the next 50 earns only Rs. 25 more. Rs. 75 at a hundred.",
+"takeaway": "PM SVANidhi digital cashback: 50 transactions Rs. 50; next 50 a further Rs. 25 (Rs. 75 at 100); next 100 or more a further amount.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q009",
+"ch": 14,
+"topic": "Scheme coverage",
+"subtopic": "Guarantee schemes",
+"level": 3,
+"type": "match",
+"q": "Match the guarantee scheme to its use: CGTMSE, CGFMU and CGSSI.",
+"options": [
+"CGTMSE for PMMY; CGFMU for MSE; CGSSI for Stand-up India",
+"CGTMSE for eligible SME up to Rs. 10 crore; CGFMU for PMMY/micro units; CGSSI for Stand-up India",
+"All three cover PMMY",
+"CGSSI for MSE; CGTMSE for PMMY; CGFMU for Stand-up India"
+],
+"answer": 1,
+"explain": "CGTMSE covers all eligible SME exposures up to Rs. 10 crore (and Tarun Plus); CGFMU covers PMMY and micro units up to Rs. 20 lakh; CGSSI covers Stand-up India up to a maximum of 80%.",
+"why": [
+"PMMY is generally under CGFMU, not CGTMSE.",
+"Correct — CGTMSE for SME up to Rs. 10 crore, CGFMU for PMMY/micro, CGSSI for Stand-up India.",
+"The three schemes serve different segments.",
+"This mismatches all three."
+],
+"trick": "CGFMU = Micro Units (PMMY). CGTMSE = Micro and Small Enterprises generally. CGSSI = Stand-up India.",
+"takeaway": "CGTMSE: eligible SME up to Rs. 10 crore, AGF borne by borrower. CGFMU: PMMY up to Rs. 20 lakh. CGSSI: Stand-up India, maximum 80%.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q010",
+"ch": 14,
+"topic": "Scheme list",
+"subtopic": "Named schemes",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT one of the fourteen Government Sponsored Credit/Loan items?",
+"options": [
+"PM Vishwakarma",
+"DAY-NRLM and DAY-NULM",
+"PM KUSUM",
+"Pradhan Mantri Jan Dhan Yojana"
+],
+"answer": 3,
+"explain": "PMJDY is a government sponsored DEPOSIT scheme, not a credit/loan scheme. The fourteen credit items are PMMY, SBI e-Mudra (discontinued), Stand-up India, PM SVANidhi, PM Vishwakarma, PMEGP, DAY-NRLM, DAY-NULM, National Livestock Mission, PM KUSUM, CGTMSE, CGFMU, CGSSI and Interest Subvention.",
+"why": [
+"PM Vishwakarma is among the fourteen.",
+"DAY-NRLM and DAY-NULM are among the fourteen.",
+"PM KUSUM is among the fourteen.",
+"Correct answer — PMJDY is a DEPOSIT scheme, listed among the ten deposit schemes."
+],
+"trick": "Jan Dhan is about ACCOUNTS, not loans — it belongs with the deposit schemes.",
+"takeaway": "Fourteen credit items: PMMY · SBI e-Mudra (discontinued) · Stand-up India · PM SVANidhi · PM Vishwakarma · PMEGP · DAY-NRLM · DAY-NULM · National Livestock Mission · PM KUSUM · CGTMSE · CGFMU · CGSSI · Interest Subvention.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q011",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Eligible activities",
+"level": 3,
+"type": "eligibility",
+"q": "PMMY loans are available to non-corporate, non-farm small and micro enterprises in which activities?",
+"options": [
+"Manufacturing only",
+"Manufacturing, trading and services INCLUDING allied agricultural activities",
+"Agriculture only",
+"Services only"
+],
+"answer": 1,
+"explain": "PMMY covers manufacturing, trading and services, INCLUDING allied agricultural activities. The enterprise must be non-corporate and non-farm, so crop agriculture itself is excluded while allied activities are covered.",
+"why": [
+"Trading and services are also covered.",
+"Correct — manufacturing, trading and services including allied agricultural activities.",
+"Farm agriculture is excluded; only ALLIED activities qualify.",
+"Manufacturing and trading are also covered."
+],
+"trick": "'Non-farm' excludes crop agriculture, but ALLIED activities — dairy, poultry, fisheries — are in.",
+"takeaway": "PMMY: non-corporate, non-farm small/micro enterprises in manufacturing, trading and services INCLUDING allied agricultural activities. Apply at https://jansamarth.in/apply/sbi.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q012",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Processing fee",
+"level": 3,
+"type": "numerical",
+"q": "The processing fee under PMMY is:",
+"options": [
+"NIL for all categories",
+"NIL for Shishu and Kishore to MSE units; 0.50% plus tax for Tarun and Tarun Plus",
+"0.50% for all categories",
+"1% for all categories"
+],
+"answer": 1,
+"explain": "The processing fee is NIL for Shishu and Kishore loans to MSE units, and 0.50% plus tax for Tarun and Tarun Plus. The turnaround time for PMMY is 7 days.",
+"why": [
+"Tarun and Tarun Plus attract a fee.",
+"Correct — NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun/Tarun Plus.",
+"Shishu and Kishore to MSE units attract no fee.",
+"The fee is 0.50%, not 1%."
+],
+"trick": "The small borrowers pay nothing. Only Tarun and above pay the 0.50%.",
+"takeaway": "PMMY processing fee: NIL for Shishu and Kishore to MSE units; 0.50% + tax for Tarun and Tarun Plus. TAT 7 days. Facility: CC or TL.",
+"src": "pp. 406-425"
+},
+{
+"id": "c14-q101",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Launch and scope",
+"level": 2,
+"type": "direct",
+"q": "Pradhan Mantri MUDRA Yojana (PMMY) was launched on which date and for loans up to what amount?",
+"options": [
+"April 8, 2015 - loans up to Rs. 10 lakh",
+"April 5, 2016 - loans up to Rs. 10 lakh",
+"April 8, 2015 - loans up to Rs. 20 lakh",
+"April 1, 2013 - loans up to Rs. 5 lakh"
+],
+"answer": 0,
+"explain": "PMMY was launched by the Hon'ble Prime Minister on April 8, 2015 for providing loans up to Rs. 10 lakh to the non-corporate, non-farm small/micro enterprises in Manufacturing, Trading and Services Sector including allied agricultural activities.",
+"why": [
+"Correct - PMMY launched 08.04.2015, loans up to Rs. 10 lakh.",
+"05.04.2016 is the Stand-up India launch date, not PMMY.",
+"Rs. 20 lakh is the outer limit only after Tarun Plus was launched in 2025; the original PMMY limit is Rs. 10 lakh.",
+"01.04.2013 is the effective date of DAY-NRLM replacing SGSY."
+],
+"trick": "MUDRA = 8-4-2015, Stand-up India = 5-4-2016 - both April, one year apart.",
+"takeaway": "PMMY: launched 8 APRIL 2015, loans up to RS. 10 LAKH, non-corporate non-farm small/micro enterprises in MANUFACTURING, TRADING and SERVICES including ALLIED AGRICULTURAL activities.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q102",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Loan categories",
+"level": 3,
+"type": "direct",
+"q": "Which statement about the PMMY loan categories is correct?",
+"options": [
+"Shishu covers loans up to Rs. 1 lakh",
+"Kishore covers Rs. 1 lakh to Rs. 5 lakh",
+"Tarun covers above Rs. 10 lakh to Rs. 20 lakh",
+"Tarun Plus covers above Rs. 10 lakh to Rs. 20 lakh and was launched in 2025, BRE only"
+],
+"answer": 3,
+"explain": "The categories are Shishu - loan up to Rs. 50,000; Kishore - Rs. 50,001 to Rs. 5 lakh; Tarun - above Rs. 5 lakh to Rs. 10 lakh; Tarun Plus - above Rs. 10 lakh to Rs. 20 lakh, launched in 2025 and sanctioned through BRE only.",
+"why": [
+"Shishu is up to Rs. 50,000, not Rs. 1 lakh.",
+"Kishore starts at Rs. 50,001, not Rs. 1 lakh.",
+"Above Rs. 10 lakh to Rs. 20 lakh is Tarun Plus; Tarun is above Rs. 5 lakh to Rs. 10 lakh.",
+"Correct - Tarun Plus = above Rs. 10 lakh to Rs. 20 lakh, launched 2025, BRE only."
+],
+"trick": "Shishu-Kishore-Tarun-Tarun Plus = 0.5 / 5 / 10 / 20 lakh ladder.",
+"takeaway": "PMMY categories: SHISHU up to RS. 50,000; KISHORE RS. 50,001 to RS. 5 LAKH; TARUN above RS. 5 LAKH to RS. 10 LAKH; TARUN PLUS above RS. 10 LAKH to RS. 20 LAKH (launched 2025, BRE ONLY, facility CC/TL).",
+"src": "pp. 205-222",
+"retest": {
+"q": "Tarun Plus loans are made available through which facility?",
+"options": [
+"Only Term Loan",
+"CC/TL",
+"Only Dropline Overdraft",
+"Only Bank Guarantee"
+],
+"answer": 1,
+"explain": "The source states CC/TL - FOR TARUN PLUS."
+}
+},
+{
+"id": "c14-q103",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Margin",
+"level": 3,
+"type": "numerical",
+"q": "A PMMY loan of Rs. 45,000 and another of Rs. 6 lakh attract margins of:",
+"options": [
+"20% and 20%",
+"Nil and 20%",
+"Nil and 10%",
+"10% and 25%"
+],
+"answer": 1,
+"explain": "PMMY margin is Nil up to Rs. 50,000 and 20% for Rs. 50,001 to Rs. 20 lacs. So Rs. 45,000 carries Nil margin and Rs. 6 lakh carries 20%.",
+"why": [
+"Rs. 45,000 is within the Nil-margin band of up to Rs. 50,000.",
+"Correct - Nil up to Rs. 50,000 and 20% from Rs. 50,001 to Rs. 20 lacs.",
+"10% is not a PMMY margin figure.",
+"Neither 10% nor 25% applies; 25% is the National Livestock Mission margin."
+],
+"trick": "Below half a lakh - no margin; cross Rs. 50,000 and 20% bites, all the way to Rs. 20 lacs.",
+"takeaway": "PMMY MARGIN: up to RS. 50,000 = NIL; RS. 50,001 to RS. 20 LACS = 20%. Processing fee NIL for Shishu and Kishore to MSE units, 0.50% plus applicable tax for Tarun/Tarun Plus.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q104",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "Repayment",
+"level": 3,
+"type": "numerical",
+"q": "For a PMMY term loan / dropline OD BELOW Rs. 5 lakh, the maximum repayment period is:",
+"options": [
+"Max 7 years including moratorium up to 12 months",
+"Max 5 years including moratorium up to 12 months",
+"Max 5 years including maximum moratorium of up to 6 months",
+"Max 3 years including moratorium up to 6 months"
+],
+"answer": 2,
+"explain": "TL/Dropline OD below Rs. 5 lakh: Max. 5 years including maximum moratorium period of up to 6 months. From Rs. 5 lakh to Rs. 10 lakh it is Max. 7 years including maximum moratorium of up to 12 months.",
+"why": [
+"7 years with 12 months moratorium applies to loans from Rs. 5 lakh to Rs. 10 lakh.",
+"The moratorium for the below-Rs. 5 lakh slab is 6 months, not 12.",
+"Correct - below Rs. 5 lakh = max 5 years inclusive of maximum 6 months moratorium.",
+"3 years is not a PMMY repayment figure."
+],
+"trick": "Small loan, small numbers: 5 lakh -> 5 years -> 6 months. Bigger loan: 10 lakh -> 7 years -> 12 months.",
+"takeaway": "PMMY REPAYMENT: below RS. 5 LAKH = MAX 5 YEARS incl. moratorium up to 6 MONTHS; RS. 5 LAKH to RS. 10 LAKH = MAX 7 YEARS incl. moratorium up to 12 MONTHS.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q105",
+"ch": 14,
+"topic": "PMMY",
+"subtopic": "TAT and channel",
+"level": 2,
+"type": "rapidfire",
+"q": "The Turn Around Time prescribed for a PMMY loan, and the portal on which customers apply, are:",
+"options": [
+"15 days and kviconline.gov.in",
+"7 days and jansamarth.in/apply/sbi",
+"7 days and standupmitra.in",
+"30 days and nlm.udyamimitra.in"
+],
+"answer": 1,
+"explain": "PMMY Turn Around Time is 7 days, and customers can login and apply for Mudra loans on the Bank specific URL https://jansamarth.in/apply/sbi.",
+"why": [
+"kviconline.gov.in is the PMEGP portal, and 15 days is not the PMMY TAT.",
+"Correct - TAT 7 days and the Bank-specific URL jansamarth.in/apply/sbi.",
+"standupmitra.in is the Stand-up India government portal.",
+"nlm.udyamimitra.in is the National Livestock Mission portal."
+],
+"trick": "Portals: MUDRA = Jansamarth, Stand-up = Standupmitra, PMEGP = KVIC online, NLM = Udyamimitra.",
+"takeaway": "PMMY: TAT 7 DAYS; apply at https://JANSAMARTH.IN/APPLY/SBI. Guarantee under CGFMU (premium recovered from borrower); TARUN PLUS is covered under CGTMSE instead and is eligible only for entrepreneurs who availed and SUCCESSFULLY REPAID a previous TARUN loan. SBI e-Mudra is DISCONTINUED.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q106",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Launch and validity",
+"level": 2,
+"type": "direct",
+"q": "The Stand-up India scheme was launched on which date and extended till when?",
+"options": [
+"08.04.2015, extended till 2027-28",
+"05.04.2016, extended till 2025",
+"25.04.2016, extended till 2030",
+"01.04.2013, extended till 2025"
+],
+"answer": 1,
+"explain": "The Stand-up India scheme was launched by the Prime Minister on 05.04.2016 and was extended till 2025.",
+"why": [
+"08.04.2015 is PMMY; 2027-28 is the PM Vishwakarma implementation horizon.",
+"Correct - launched 05.04.2016 and extended till 2025.",
+"25.04.2016 is the gazette notification date of CGSSI, not the Stand-up India launch.",
+"01.04.2013 is the effective date of DAY-NRLM."
+],
+"trick": "Stand-up India launched 5-4-2016; CGSSI notified 20 days later on 25-4-2016.",
+"takeaway": "STAND-UP INDIA: launched 05.04.2016, extended till 2025; loans RS. 10 LAKH to RS. 1 CRORE for GREENFIELD enterprises in manufacturing, trading or services, to at least ONE SC/ST borrower and at least ONE WOMAN borrower PER BANK BRANCH.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q107",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Non-individual borrowers",
+"level": 3,
+"type": "eligibility",
+"q": "In the case of a non-individual enterprise under Stand-up India, what shareholding condition must be met?",
+"options": [
+"At least 51% of the shareholding AND controlling stake must be held by SC/ST or Women entrepreneurs",
+"At least 26% of the shareholding must be held by SC/ST borrowers",
+"At least 70% of the members must be from urban poor families",
+"At least 30% of the shareholding must be held by women"
+],
+"answer": 0,
+"explain": "In case of non-individual enterprises at least 51% of the shareholding and controlling stake should be held by SC/ST or Women entrepreneur.",
+"why": [
+"Correct - 51% shareholding plus controlling stake with SC/ST or Women entrepreneur.",
+"26% is not a Stand-up India figure.",
+"The 70%-from-urban-poor-families condition belongs to DAY-NULM group enterprise loans.",
+"30% is the DAY-NULM minimum share of women beneficiaries under SEP, not a Stand-up India shareholding rule."
+],
+"trick": "51% = majority control - remember Stand-up India demands BOTH the stake and the control.",
+"takeaway": "STAND-UP INDIA: non-individual enterprises need at least 51% SHAREHOLDING AND CONTROLLING STAKE with SC/ST or WOMEN entrepreneur; purpose - setting up a NEW (greenfield) enterprise in manufacturing, trading or services and allied activities.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q108",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Margin and own contribution",
+"level": 4,
+"type": "tricky",
+"q": "Stand-up India envisages 15% margin money. What is the borrower's own minimum contribution?",
+"options": [
+"The borrower need not contribute anything if a State scheme funds the margin",
+"The borrower must contribute the entire 15% from own sources",
+"The borrower must contribute at least 5% of the project cost",
+"The borrower must continue to contribute at least 10% of the project cost as own contribution"
+],
+"answer": 3,
+"explain": "The scheme envisages 15% margin money which can be provided in convergence with eligible Central/State schemes; however, the borrower will continue to contribute at least 10% of the project cost as own contribution.",
+"why": [
+"Convergence can fund part of the margin, but the borrower's own 10% floor stands.",
+"The 15% may be met in convergence with eligible Central/State schemes, so it need not all be own money.",
+"5% is the PMEGP margin for categories other than general, not Stand-up India.",
+"Correct - 15% margin may come through convergence, but at least 10% of project cost must be the borrower's own contribution."
+],
+"trick": "15 total, 10 must be yours - convergence can only fill the 5% gap.",
+"takeaway": "STAND-UP INDIA: MARGIN 15% (may converge with eligible Central/State schemes) but OWN CONTRIBUTION at least 10% of PROJECT COST. Interest subvention NIL.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q109",
+"ch": 14,
+"topic": "Stand-up India",
+"subtopic": "Repayment and guarantee",
+"level": 3,
+"type": "numerical",
+"q": "Stand-up India loans are repayable in how many years, with what maximum moratorium, and under which guarantee?",
+"options": [
+"5 years, 6 months moratorium, CGFMU",
+"7 years, 12 months moratorium, CGTMSE",
+"7 years, 18 months moratorium, CGSSI with maximum cover of 80%",
+"10 years, 12 months moratorium, CGSSI with maximum cover of 75%"
+],
+"answer": 2,
+"explain": "The loan is repayable in 7 years with a maximum moratorium period of 18 months, interest subvention is NIL, and the credit guarantee is CGSSI with a maximum of 80%.",
+"why": [
+"5 years and CGFMU relate to PMMY loans below Rs. 5 lakh, not Stand-up India.",
+"CGTMSE covers PMEGP, PM Vishwakarma and PMMY Tarun Plus - Stand-up India is covered by CGSSI.",
+"Correct - 7 years repayment, maximum 18 months moratorium, CGSSI cover maximum 80%.",
+"The tenure is 7 years, not 10, and the CGSSI maximum cover is 80%."
+],
+"trick": "Stand-up = 7 years to stand up, 18 months to find your feet, 80% of the fall is cushioned.",
+"takeaway": "STAND-UP INDIA: REPAYMENT 7 YEARS, max moratorium 18 MONTHS, interest subvention NIL, guarantee CGSSI MAX 80%; apply directly at the branch or at the Govt portal https://www.standupmitra.in/.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q110",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Loan tranches",
+"level": 4,
+"type": "numerical",
+"q": "Under PM SVANidhi, the THIRD tranche carries which amount and tenure?",
+"options": [
+"Max Rs. 25,000, max 18 months",
+"Minimum Rs. 30,000 and maximum Rs. 50,000, max 36 months",
+"Max Rs. 50,000, max 24 months",
+"Minimum Rs. 15,000 and maximum Rs. 50,000, max 36 months"
+],
+"answer": 1,
+"explain": "The tranches are: 1st - max Rs. 15,000 for max 12 months; 2nd - max Rs. 25,000 for max 18 months; 3rd - max Rs. 50,000 with a minimum of Rs. 30,000 for max 36 months.",
+"why": [
+"Rs. 25,000 for 18 months is the SECOND tranche.",
+"Correct - the 3rd tranche is max Rs. 50,000 with a Rs. 30,000 minimum, repayable in max 36 months.",
+"The tenure of the 3rd tranche is 36 months, not 24.",
+"The 3rd tranche minimum is Rs. 30,000; Rs. 15,000 is the maximum of the FIRST tranche."
+],
+"trick": "15-25-50 thousand and 12-18-36 months; only the third tranche has a floor (Rs. 30,000).",
+"takeaway": "PM SVANIDHI: 1st tranche MAX RS. 15,000 / 12 MONTHS; 2nd MAX RS. 25,000 / 18 MONTHS; 3rd MAX RS. 50,000 (MIN RS. 30,000) / 36 MONTHS. COLLATERAL NIL.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q111",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Digital cashback",
+"level": 4,
+"type": "tricky",
+"q": "Under PM SVANidhi, what is the minimum value of a digital pay-out or receipt for it to count as an eligible transaction, and what is the maximum monthly cashback?",
+"options": [
+"Rs. 10 and Rs. 50",
+"Rs. 25 and Rs. 75",
+"Rs. 50 and Rs. 100",
+"Rs. 25 and Rs. 100"
+],
+"answer": 3,
+"explain": "Eligible transactions mean a digital pay-out or receipt with minimum value of Rs. 25. Monthly cashback ranges from Rs. 50 to Rs. 100: Rs. 50 on 50 eligible transactions, Rs. 25 more on the next 50 (Rs. 75 at 100 transactions) and Rs. 25 more on the next 100 or more (Rs. 100 at 200 transactions).",
+"why": [
+"The minimum eligible transaction value is Rs. 25 and the cashback goes up to Rs. 100.",
+"Rs. 75 is the cashback at 100 transactions, not the monthly maximum.",
+"Rs. 50 is not the minimum transaction value; Rs. 50 is the first cashback slab.",
+"Correct - minimum transaction value Rs. 25 and maximum monthly cashback Rs. 100 at 200 eligible transactions."
+],
+"trick": "Rs. 25 per transaction to qualify; 50 / 100 / 200 transactions earn Rs. 50 / 75 / 100.",
+"takeaway": "PM SVANIDHI DIGITAL CASHBACK: RS. 50-100 per month - 50 txns = RS. 50; next 50 txns = RS. 25 more (RS. 75 at 100); next 100 or more = RS. 25 more (RS. 100 at 200). Eligible txn = digital pay-out/receipt of MINIMUM RS. 25.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q112",
+"ch": 14,
+"topic": "PM SVANidhi",
+"subtopic": "Lending period",
+"level": 2,
+"type": "direct",
+"q": "The lending period under PM SVANidhi was extended from March 2022 to:",
+"options": [
+"March 2030",
+"March 2025",
+"March 2027",
+"March 2028"
+],
+"answer": 0,
+"explain": "The source lists as a scheme feature: extension of the lending period from March 2022 to March 2030.",
+"why": [
+"Correct - the lending period runs to March 2030.",
+"2025 is the extension year of the Stand-up India scheme.",
+"March 2027 is not mentioned in the source.",
+"2027-28 is the initial five-year implementation period of PM Vishwakarma, not SVANidhi."
+],
+"trick": "SVANidhi lends till 2030 - the longest runway of the schemes in this unit.",
+"takeaway": "PM SVANIDHI: open to ALL STREET VENDORS vending in URBAN AREAS (holders of Certificate of Vending / Identity Card from ULBs, those surveyed but not issued one, and those with a LETTER OF RECOMMENDATION from the ULB / TOWN VENDING COMMITTEE); COLLATERAL NIL; lending period extended from MARCH 2022 to MARCH 2030.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q113",
+"ch": 14,
+"topic": "PM Vishwakarma",
+"subtopic": "Scheme design",
+"level": 3,
+"type": "direct",
+"q": "PM Vishwakarma is implemented for an initial period up to which year, with what outlay and funding pattern?",
+"options": [
+"Up to 2025, Rs. 10,000 crore, shared Centre-State scheme",
+"Up to 2030, Rs. 13,000 crore, fully funded by States",
+"Up to 2027-28, Rs. 13,000 crore, Central Sector Scheme fully funded by the Government of India",
+"Up to 2027-28, Rs. 15,000 crore, Centrally Sponsored Scheme"
+],
+"answer": 2,
+"explain": "PM Vishwakarma will be initially implemented for five years up to 2027-28 as a Central Sector Scheme, fully funded by the Government of India, with an initial outlay of Rs. 13,000 crores. Target group: Artisans and Crafts People.",
+"why": [
+"The horizon is 2027-28 and the outlay is Rs. 13,000 crore, fully Central.",
+"The scheme is fully funded by the Government of India, not by States.",
+"Correct - five years up to 2027-28, Rs. 13,000 crore, Central Sector Scheme fully funded by GoI.",
+"Rs. 15,000 is the toolkit incentive in rupees, not the outlay in crores; and it is a Central Sector Scheme."
+],
+"trick": "Vishwakarma: 5 years, 2027-28, Rs. 13,000 crore - all Central money for artisans.",
+"takeaway": "PM VISHWAKARMA: target ARTISANS AND CRAFTS PEOPLE; CENTRAL SECTOR SCHEME fully funded by GoI; initial outlay RS. 13,000 CRORE; 5 YEARS up to 2027-28; minimum age 18 YEARS on the date of registration.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q114",
+"ch": 14,
+"topic": "PM Vishwakarma",
+"subtopic": "Loan terms",
+"level": 3,
+"type": "numerical",
+"q": "Under PM Vishwakarma, the loan amount, tranche structure and concessional rate of interest are:",
+"options": [
+"Rs. 3 lakh in two tranches - Rs. 1 lakh then Rs. 2 lakh for 30 months, at 5% concessional ROI, with Nil margin and Nil processing fee",
+"Rs. 3 lakh in one tranche at 7% ROI with 10% margin",
+"Rs. 2 lakh in two tranches - Rs. 1 lakh each - at 4% ROI",
+"Rs. 3 lakh in three tranches of Rs. 1 lakh each at 5% ROI"
+],
+"answer": 0,
+"explain": "PM Vishwakarma gives a loan of Rs. 3 lakh in two tranches - 1st tranche Rs. 1 lakh and 2nd tranche Rs. 2 lakh for 30 months - at a concessional ROI of 5%, with Nil margin and Nil processing fee, covered under CGTMSE.",
+"why": [
+"Correct - Rs. 3 lakh as Rs. 1 lakh plus Rs. 2 lakh for 30 months at 5%, margin Nil, processing fee Nil.",
+"The loan comes in two tranches, the rate is 5% and the margin is Nil.",
+"The total is Rs. 3 lakh, not Rs. 2 lakh, and the rate is 5%, not 4%.",
+"There are two tranches of Rs. 1 lakh and Rs. 2 lakh, not three of Rs. 1 lakh."
+],
+"trick": "1 + 2 = 3 lakh at 5% for 30 months - nothing to pay as margin or fee.",
+"takeaway": "PM VISHWAKARMA LOAN: RS. 3 LAKH in TWO TRANCHES (1st RS. 1 LAKH, 2nd RS. 2 LAKH for 30 MONTHS), concessional ROI 5%, MARGIN NIL, PROCESSING FEE NIL, loan covered under CGTMSE.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q115",
+"ch": 14,
+"topic": "PM Vishwakarma",
+"subtopic": "Training",
+"level": 4,
+"type": "numerical",
+"q": "Basic Training and Advanced Training under PM Vishwakarma run for:",
+"options": [
+"20 hours over 3 days, and 10 days / 80 hours",
+"About 40 hours over 5-7 days, and 15 days / 120 hours or more",
+"40 hours over 5 days, and 20 days / 160 hours",
+"120 hours over 15 days, and 40 hours over 5-7 days"
+],
+"answer": 1,
+"explain": "Basic Training will be provided of about 40 hours over 5-7 days. Beneficiaries interested in further skill upgradation are enrolled for Advanced Training of 15 days / 120 hours or more at designated Training Centres. Both are conducted by MSDE and NSQF certification is provided to skilled Vishwakarmas.",
+"why": [
+"20 hours / 3 days and 10 days / 80 hours are not in the source.",
+"Correct - Basic about 40 hours over 5-7 days; Advanced 15 days / 120 hours or more.",
+"The Basic Training spans 5-7 days and Advanced is 15 days / 120 hours, not 20 days / 160 hours.",
+"The figures are reversed - 40 hours is Basic and 120 hours / 15 days is Advanced."
+],
+"trick": "Basic 40 hours in a week; Advanced triples it to 120 hours in a fortnight.",
+"takeaway": "PM VISHWAKARMA TRAINING: BASIC about 40 HOURS over 5-7 DAYS; ADVANCED 15 DAYS / 120 HOURS or more at designated Training Centres; both conducted by MSDE (Ministry of Skill Development and Entrepreneurship); NSQF CERTIFICATION given to skilled Vishwakarmas.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q116",
+"ch": 14,
+"topic": "PM Vishwakarma",
+"subtopic": "Stipend and toolkit",
+"level": 3,
+"type": "numerical",
+"q": "The training stipend and the toolkit incentive under PM Vishwakarma are:",
+"options": [
+"Rs. 300 per day and Rs. 10,000",
+"Rs. 500 per day and Rs. 10,000",
+"Rs. 500 per day and up to Rs. 15,000 after Skill Assessment at the start of Basic Training",
+"Rs. 1,000 per day and up to Rs. 15,000 after Advanced Training"
+],
+"answer": 2,
+"explain": "Each beneficiary is eligible for a training stipend of Rs. 500 per day while undergoing the Basic and Advanced Training programmes, and a toolkit incentive of up to Rs. 15,000 is provided after Skill Assessment at the start of Basic Training.",
+"why": [
+"The stipend is Rs. 500 per day and the toolkit incentive is up to Rs. 15,000.",
+"The toolkit incentive is up to Rs. 15,000, not Rs. 10,000.",
+"Correct - Rs. 500 per day stipend and toolkit incentive up to Rs. 15,000 paid after Skill Assessment at the START of Basic Training.",
+"The stipend is Rs. 500 per day and the toolkit is paid at the start of Basic Training, not after Advanced Training."
+],
+"trick": "Rs. 500 a day to learn, Rs. 15,000 of tools before you even start.",
+"takeaway": "PM VISHWAKARMA: STIPEND RS. 500 PER DAY during Basic and Advanced Training; TOOLKIT INCENTIVE up to RS. 15,000 after SKILL ASSESSMENT at the START of BASIC TRAINING.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q117",
+"ch": 14,
+"topic": "PM Vishwakarma",
+"subtopic": "Digital incentive",
+"level": 4,
+"type": "direct",
+"q": "The digital transaction incentive under PM Vishwakarma is:",
+"options": [
+"Rs. 5 per transaction up to 50 transactions monthly, paid in cash",
+"Rs. 1 per eligible digital transaction up to 50 transactions monthly, paid by cheque",
+"Rs. 2 per eligible digital transaction with no monthly cap, credited through NEFT",
+"Re. 1 per eligible digital transaction up to a maximum of 100 eligible transactions monthly, credited in DBT mode through the Aadhaar Payment Bridge System (APBS)"
+],
+"answer": 3,
+"explain": "An amount of Re. 1 per eligible digital transaction (up to maximum 100 eligible transactions monthly) will be credited to the beneficiary's bank account in DBT mode through Aadhaar Payment Bridge System (APBS).",
+"why": [
+"The incentive is Re. 1 per transaction up to 100 transactions, credited by DBT, not cash.",
+"The monthly cap is 100 transactions, not 50, and payment is by DBT through APBS.",
+"There is a monthly cap of 100 transactions and the amount is Re. 1.",
+"Correct - Re. 1 per eligible digital transaction, maximum 100 monthly, credited in DBT mode through APBS."
+],
+"trick": "One rupee, one hundred transactions, one route - APBS.",
+"takeaway": "PM VISHWAKARMA DIGITAL INCENTIVE: RE. 1 per eligible digital transaction, MAXIMUM 100 TRANSACTIONS MONTHLY, credited in DBT mode via AADHAAR PAYMENT BRIDGE SYSTEM (APBS). Objective - incentives for digital transactions to encourage DIGITAL EMPOWERMENT of Vishwakarmas.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q118",
+"ch": 14,
+"topic": "PMEGP",
+"subtopic": "Eligibility",
+"level": 4,
+"type": "eligibility",
+"q": "Under PMEGP, the minimum VIII standard pass educational qualification is insisted upon for projects costing above:",
+"options": [
+"Rs. 10 lakh in manufacturing and Rs. 5 lakh in the service sector",
+"Rs. 5 lakh in manufacturing and Rs. 10 lakh in the service sector",
+"Rs. 25 lakh in manufacturing and Rs. 10 lakh in the service sector",
+"Rs. 2 lakh in both manufacturing and the service sector"
+],
+"answer": 0,
+"explain": "PMEGP eligibility: any individual above 18 years of age; the beneficiaries should possess at least VIII standard pass educational qualification; there is no income ceiling; and the condition applies for projects costing above Rs. 10 lakh in manufacturing and Rs. 5 lakh in the service sector. SHGs, Societies and existing units set up under PMRY and other Govt sponsored schemes are also eligible.",
+"why": [
+"Correct - above Rs. 10 lakh in manufacturing and above Rs. 5 lakh in service.",
+"The figures are reversed - manufacturing is the higher threshold at Rs. 10 lakh.",
+"Rs. 25 lakh is the PMEGP second-dose ceiling for the business/service sector, not a qualification threshold.",
+"Rs. 2 lakh is the DAY-NULM individual micro enterprise project cost ceiling."
+],
+"trick": "Manufacturing is the bigger business - the bigger threshold (Rs. 10 lakh) goes with it.",
+"takeaway": "PMEGP ELIGIBILITY: any individual ABOVE 18 YEARS; at least VIII STANDARD PASS for projects above RS. 10 LAKH (MANUFACTURING) and RS. 5 LAKH (SERVICE); NO INCOME CEILING; SHGs, SOCIETIES and EXISTING UNITS set up under PMRY and other Govt sponsored schemes also eligible.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q119",
+"ch": 14,
+"topic": "PMEGP",
+"subtopic": "Loan ceiling and agency",
+"level": 3,
+"type": "numerical",
+"q": "The maximum PMEGP loan amounts, and the single nodal agency implementing the scheme, are:",
+"options": [
+"Rs. 25 lakh manufacturing / Rs. 10 lakh service; implemented by SIDBI",
+"Rs. 50 lakh manufacturing / Rs. 20 lakh business or service; implemented by Khadi and Village Industries Commission (KVIC)",
+"Rs. 50 lakh manufacturing / Rs. 25 lakh business or service; implemented by NCGTC",
+"Rs. 1 crore manufacturing / Rs. 25 lakh service; implemented by KVIC"
+],
+"answer": 1,
+"explain": "Maximum amount of loan under PMEGP is Rs. 50 lakhs for the manufacturing sector and Rs. 20 lakhs for the business/service sector. The scheme is administered by the Ministry of Micro, Small and Medium Enterprises and implemented by KVIC, a statutory organisation under the administrative control of the Ministry of MSME, as the single nodal agency at the National level.",
+"why": [
+"Rs. 25 lakh / Rs. 10 lakh are not the PMEGP first-dose ceilings and SIDBI is not the nodal agency.",
+"Correct - Rs. 50 lakh manufacturing and Rs. 20 lakh business/service, implemented by KVIC as single nodal agency.",
+"Rs. 25 lakh is the second-dose service ceiling, and NCGTC is the trustee for CGFMU/CGSSI.",
+"Rs. 1 crore and Rs. 25 lakh are the SECOND DOSE (upgradation) ceilings, not the first-dose maxima."
+],
+"trick": "First dose 50/20; second dose 100/25 (in lakh) - the service leg always trails the manufacturing leg.",
+"takeaway": "PMEGP: MAX LOAN RS. 50 LAKH (MANUFACTURING) and RS. 20 LAKH (BUSINESS/SERVICE); administered by MINISTRY OF MSME; implemented by KVIC (a statutory organisation) as SINGLE NODAL AGENCY at National level; portal https://kviconline.gov.in/; credit guarantee CGTMSE.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q120",
+"ch": 14,
+"topic": "PMEGP",
+"subtopic": "Margin and subsidy",
+"level": 3,
+"type": "numerical",
+"q": "Under PMEGP, the margin money and the Government subsidy range are:",
+"options": [
+"5% for general and 10% for others; subsidy 10 to 25% of project cost",
+"10% for all categories; subsidy 15% flat",
+"10% for general category and 5% for others; subsidy ranging from 15 to 35% of project cost provided through KVIC",
+"15% for general and 10% for others; subsidy 20 to 35% of project cost"
+],
+"answer": 2,
+"explain": "PMEGP margin money is 10% for the general category and 5% for others, with repayment of 3 to 7 years. The subsidy ranges from 15 to 35% of project cost, provided by the Government of India through the Khadi and Village Industries Boards (KVIC).",
+"why": [
+"The percentages are reversed and the subsidy band is 15 to 35%.",
+"The margin differs by category (10% general, 5% others) and the subsidy is a 15-35% band.",
+"Correct - margin 10% general / 5% others; subsidy 15 to 35% of project cost through KVIC; repayment 3 to 7 years.",
+"15% is the Stand-up India margin; the PMEGP general-category margin is 10%."
+],
+"trick": "PMEGP general pays double the margin of others (10 vs 5) and gets back 15-35% as subsidy.",
+"takeaway": "PMEGP: MARGIN MONEY 10% GENERAL / 5% OTHERS; REPAYMENT 3 TO 7 YEARS; SUBSIDY 15 TO 35% of project cost by GoI through KVIC; purpose - financial assistance for creation of SELF-EMPLOYMENT opportunities.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q121",
+"ch": 14,
+"topic": "PMEGP",
+"subtopic": "Second dose",
+"level": 5,
+"type": "numerical",
+"q": "For the PMEGP second dose (loan for up-gradation), the manufacturing sector ceiling and maximum subsidy are:",
+"options": [
+"Rs. 50 lakh and Rs. 10 lakh (Rs. 15 lakh for NER and Hill States)",
+"Rs. 25 lakh and Rs. 3.75 lakh (Rs. 5 lakh for NER and Hill States)",
+"Rs. 1 crore and Rs. 20 lakh for all States",
+"Rs. 1.00 crore and Rs. 15 lakh (Rs. 20 lakh for NER and Hill States)"
+],
+"answer": 3,
+"explain": "Second dose for up-gradation: Manufacturing sector - Rs. 1.00 crore, maximum subsidy Rs. 15 lakh (Rs. 20 lakh for NER and Hill States). Business/Service sector - Rs. 25 lakhs, maximum subsidy Rs. 3.75 lakh (Rs. 5 lakh for NER and Hill States).",
+"why": [
+"Rs. 50 lakh is the first-dose manufacturing ceiling, not the second dose.",
+"Rs. 25 lakh and Rs. 3.75 lakh (Rs. 5 lakh NER) are the BUSINESS/SERVICE sector second-dose figures.",
+"Rs. 20 lakh subsidy applies only to NER and Hill States; the normal cap is Rs. 15 lakh.",
+"Correct - manufacturing second dose Rs. 1.00 crore with maximum subsidy Rs. 15 lakh, raised to Rs. 20 lakh for NER and Hill States."
+],
+"trick": "Second dose manufacturing: Rs. 1 crore loan, Rs. 15 lakh subsidy, Rs. 5 lakh more for NER/Hills.",
+"takeaway": "PMEGP 2ND DOSE (up-gradation): MANUFACTURING RS. 1.00 CRORE, max subsidy RS. 15 LAKH (RS. 20 LAKH for NER and HILL STATES); BUSINESS/SERVICE RS. 25 LAKH, max subsidy RS. 3.75 LAKH (RS. 5 LAKH for NER and HILL STATES).",
+"src": "pp. 205-222",
+"retest": {
+"q": "For the business/service sector second dose under PMEGP, the maximum subsidy for NER and Hill States is:",
+"options": [
+"Rs. 3.75 lakh",
+"Rs. 5 lakh",
+"Rs. 15 lakh",
+"Rs. 20 lakh"
+],
+"answer": 1,
+"explain": "Business/Service sector second dose: Rs. 25 lakh loan with maximum subsidy Rs. 3.75 lakh, raised to Rs. 5 lakh for NER and Hill States."
+}
+},
+{
+"id": "c14-q122",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "Origin",
+"level": 3,
+"type": "direct",
+"q": "DAY-NRLM was launched by which Ministry, by restructuring which scheme, and with effect from which date?",
+"options": [
+"Ministry of MSME, restructuring PMRY, effective 08.04.2015",
+"Ministry of Rural Development, restructuring Swarnajayanti Gram Swarozgar Yojana (SGSY), effective April 1, 2013",
+"Ministry of Housing and Urban Affairs, restructuring SGSY, effective April 1, 2013",
+"Ministry of Finance, restructuring SGSY, effective 25.04.2016"
+],
+"answer": 1,
+"explain": "The Ministry of Rural Development, Government of India launched the National Rural Livelihood Mission (NRLM) by restructuring Swarnajayanti Gram Swarozgar Yojana (SGSY), replacing the existing SGSY scheme, effective from April 1, 2013. NRLM implementation is in a Mission Mode.",
+"why": [
+"The Ministry of MSME administers PMEGP, not NRLM.",
+"Correct - Ministry of Rural Development, restructuring SGSY, effective 01.04.2013.",
+"NRLM is the rural mission and is run by the Ministry of Rural Development.",
+"The Ministry of Finance (DFS) issued the CGSSI notification of 25.04.2016, which is unrelated to NRLM."
+],
+"trick": "NRLM = Rural, so Ministry of RURAL Development; SGSY (Gram) became NRLM on 1-4-2013.",
+"takeaway": "DAY-NRLM: launched by MINISTRY OF RURAL DEVELOPMENT by restructuring SGSY, effective 1 APRIL 2013, in MISSION MODE; objective - reduce poverty by enabling poor households to access gainful SELF-EMPLOYMENT and SKILLED WAGE EMPLOYMENT through strong grassroots institutions of the poor.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q123",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "Coverage targets",
+"level": 4,
+"type": "numerical",
+"q": "DAY-NRLM targets adequate coverage of vulnerable sections in which proportions?",
+"options": [
+"30% SC/ST, 15% minorities, 3% persons with disability",
+"50% SC/ST, 10% minorities, 5% persons with disability",
+"50% of beneficiaries SC/ST, 15% minorities and 3% persons with disability, with the ultimate target of 100% coverage of BPL families",
+"70% SC/ST, 15% minorities, 3% persons with disability"
+],
+"answer": 2,
+"explain": "NRLM would ensure adequate coverage of vulnerable sections such that 50% of the beneficiaries are SC/STs, 15% are minorities and 3% are persons with disability, while keeping in view the ultimate target of 100% coverage of BPL families.",
+"why": [
+"30% is the minimum share of women beneficiaries under DAY-NULM SEP, not the NRLM SC/ST target.",
+"The minority share is 15% and the disability share is 3%.",
+"Correct - 50% SC/ST, 15% minorities, 3% persons with disability, aiming at 100% BPL coverage.",
+"The SC/ST target is 50%, not 70%; 70% is the DAY-NULM group loan urban-poor-member condition."
+],
+"trick": "NRLM: 50-15-3 and ultimately 100% of BPL families.",
+"takeaway": "DAY-NRLM COVERAGE: 50% SC/ST, 15% MINORITIES, 3% PERSONS WITH DISABILITY, ultimate target 100% of BPL FAMILIES. UNIVERSAL SOCIAL MOBILIZATION - at least ONE MEMBER from each identified rural poor household, PREFERABLY A WOMAN, brought under the SHG network in a time bound manner.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q124",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "SHG composition",
+"level": 4,
+"type": "exception",
+"q": "Women SHGs under DAY-NRLM consist of 10-20 members. In which case may an SHG have BOTH men and women, and what is the reduced minimum size for special SHGs?",
+"options": [
+"Any SHG in a rural area may be mixed; minimum 10 members",
+"Only groups formed with persons with disabilities and other special categories like elders and transgenders may be mixed; special SHGs in difficult areas, with disabled persons or in remote tribal areas may have a minimum of 5 members",
+"Only SHGs in urban areas may be mixed; minimum 7 members",
+"Mixed SHGs are never permitted; minimum 5 members in all cases"
+],
+"answer": 1,
+"explain": "DAY-NRLM promotes affinity-based women SHGs. Only in the case of groups formed with persons with disabilities and other special categories like elders and transgenders may DAY-NRLM have both men and women in the SHGs. Women SHGs consist of 10-20 members; for special SHGs, i.e. groups in difficult areas, groups with disabled persons and groups formed in remote tribal areas, the number may be a minimum of 5 members.",
+"why": [
+"Mixed membership is an exception confined to special categories, not a general rural entitlement.",
+"Correct - mixed groups only for persons with disabilities, elders and transgenders; special SHGs may have a minimum of 5 members.",
+"DAY-NRLM is a rural mission; the urban counterpart is DAY-NULM.",
+"Mixed SHGs ARE permitted for the stated special categories, and the normal minimum is 10 members."
+],
+"trick": "Normal women SHG 10-20; difficult areas / disabled / remote tribal drop the floor to 5; men allowed only with PwD, elders and transgenders.",
+"takeaway": "DAY-NRLM SHGs: AFFINITY-BASED WOMEN SHGs of 10-20 MEMBERS; SPECIAL SHGs (difficult areas, disabled persons, remote tribal areas) minimum 5 MEMBERS; BOTH MEN AND WOMEN allowed ONLY for groups of PERSONS WITH DISABILITIES and other special categories like ELDERS and TRANSGENDERS.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q125",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "Revolving Fund",
+"level": 4,
+"type": "numerical",
+"q": "The Revolving Fund corpus support under DAY-NRLM, and the minimum age of the SHG that may receive it, are:",
+"options": [
+"Rs. 20,000 - Rs. 30,000 per SHG, for SHGs in existence for a minimum of 3/6 months that follow the Panchasutras and have not received any RF earlier",
+"Rs. 10,000 - Rs. 15,000 per SHG, for SHGs in existence for a minimum of 12 months",
+"Rs. 20,000 - Rs. 30,000 per SHG, for SHGs in existence for a minimum of 12 months",
+"Rs. 30,000 - Rs. 50,000 per SHG, for SHGs in existence for a minimum of 6 months"
+],
+"answer": 0,
+"explain": "DAY-NRLM, MoRD, provides Revolving Fund (RF) support as corpus ranging between Rs. 20,000 and Rs. 30,000 per SHG to strengthen their institutional and financial management capacity and build a good credit history. SHGs in existence for a minimum period of 3/6 months that follow the Panchasutras and have not received any RF earlier are eligible. No capital subsidy is sanctioned to any SHG under DAY-NRLM.",
+"why": [
+"Correct - RF Rs. 20,000 to Rs. 30,000 per SHG for SHGs of 3/6 months standing following the Panchasutras and not having received RF earlier.",
+"The corpus band is Rs. 20,000 - Rs. 30,000, not Rs. 10,000 - Rs. 15,000.",
+"The minimum standing is 3/6 months, not 12 months.",
+"The upper limit of the corpus is Rs. 30,000, not Rs. 50,000."
+],
+"trick": "RF 20-30 thousand, SHG age 3/6 months, and only once - no second RF, and never a capital subsidy.",
+"takeaway": "DAY-NRLM REVOLVING FUND: RS. 20,000 - RS. 30,000 per SHG as corpus; SHG must be in existence MINIMUM 3/6 MONTHS, follow the PANCHASUTRAS and NOT have received RF earlier; NO CAPITAL SUBSIDY to any SHG; there IS a provision for INTEREST SUBVENTION for WOMEN SHGs.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q126",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "Panchasutras",
+"level": 3,
+"type": "match",
+"q": "Which of the following is NOT one of the Panchasutras of a good SHG under DAY-NRLM?",
+"options": [
+"Regular meetings and regular savings",
+"Payment of a regular capital subsidy to members",
+"Regular internal lending and regular recoveries",
+"Maintenance of proper books of accounts"
+],
+"answer": 1,
+"explain": "The Panchasutras are: regular meetings, regular savings, regular internal lending, regular recoveries and maintenance of proper books of accounts. The source expressly states that no capital subsidy would be sanctioned to any SHG under DAY-NRLM.",
+"why": [
+"Regular meetings and regular savings are the first two Panchasutras.",
+"Correct - no capital subsidy is sanctioned to any SHG under DAY-NRLM, so this is not a Panchasutra.",
+"Regular internal lending and regular recoveries are the third and fourth Panchasutras.",
+"Maintenance of proper books of accounts is the fifth Panchasutra."
+],
+"trick": "Panchasutras = Meet, Save, Lend, Recover, Record. Five habits, no handouts.",
+"takeaway": "PANCHASUTRAS of a good SHG: (1) REGULAR MEETINGS (2) REGULAR SAVINGS (3) REGULAR INTERNAL LENDING (4) REGULAR RECOVERIES (5) MAINTENANCE OF PROPER BOOKS OF ACCOUNTS. NO CAPITAL SUBSIDY is sanctioned to any SHG under DAY-NRLM.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q127",
+"ch": 14,
+"topic": "DAY-NRLM",
+"subtopic": "Security and margin",
+"level": 4,
+"type": "situation",
+"q": "For an SHG loan of Rs. 16 lakh under DAY-NRLM, what security and margin apply?",
+"options": [
+"Collateral mandatory and margin 20%",
+"A lien is to be marked on the SHG savings account and the margin is 15%",
+"No collateral and no lien on the SHG savings account; margin of not exceeding 10% of the loan amount exceeding Rs. 10 lakh",
+"No collateral and no margin at all"
+],
+"answer": 2,
+"explain": "Loans up to Rs. 10 lakh carry no collateral and no margin, with no lien on SHG savings bank accounts and no deposit insisted upon. For loans above Rs. 10 lakh and up to Rs. 20 lakh the margin is 10%, with no collateral obtained and no lien marked; margin of not exceeding 10% of the loan amount exceeding Rs. 10 lakh may be obtained as per bank's policy.",
+"why": [
+"Collateral is expressly not to be obtained, and the margin is capped at 10%.",
+"No lien should be marked against the SHG savings bank accounts, and 15% is not the figure.",
+"Correct - no collateral and no lien; margin not exceeding 10% of the portion exceeding Rs. 10 lakh.",
+"A margin of up to 10% applies above Rs. 10 lakh; no margin applies only up to Rs. 10 lakh."
+],
+"trick": "Up to Rs. 10 lakh - nothing; Rs. 10 to 20 lakh - 10% only on the excess over Rs. 10 lakh. Never a lien, never collateral.",
+"takeaway": "DAY-NRLM SECURITY/MARGIN: up to RS. 10 LAKH - NO COLLATERAL, NO MARGIN, NO LIEN on SHG SB accounts, NO DEPOSIT insisted; above RS. 10 LAKH up to RS. 20 LAKH - 10% MARGIN (not exceeding 10% of the amount exceeding Rs. 10 lakh), still NO COLLATERAL and NO LIEN; the ENTIRE loan remains eligible for CGFMU cover even if the outstanding later falls below Rs. 10 lakh.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q128",
+"ch": 14,
+"topic": "DAY-NULM",
+"subtopic": "Reservations under SEP",
+"level": 4,
+"type": "numerical",
+"q": "Under the DAY-NULM Self Employment Programme, the minimum shares for women, the differently-abled and minority communities are:",
+"options": [
+"Not less than 30% women, 3% reservation for the differently-abled and at least 15% of physical and financial targets for minority communities",
+"Not less than 50% women, 3% differently-abled and 15% minorities",
+"Not less than 30% women, 5% differently-abled and 10% minorities",
+"Not less than 15% women, 3% differently-abled and 30% minorities"
+],
+"answer": 0,
+"explain": "Under SEP, the percentage of women beneficiaries shall not be less than 30 percent; a special provision of 3 percent reservation is made for the differently-abled; and in view of the Prime Minister's 15-Point Programme for the Welfare of Minorities, at least 15 percent of the physical and financial targets under this component shall be earmarked for minority communities. SCs and STs must be benefited at least to the extent of the proportion of their strength in the city/town population of poor.",
+"why": [
+"Correct - 30% women, 3% differently-abled, 15% minorities.",
+"50% SC/ST is the DAY-NRLM target; the NULM women share is 30%.",
+"The differently-abled provision is 3% and the minority earmark is 15%.",
+"The figures for women and minorities are swapped - women 30%, minorities 15%."
+],
+"trick": "NULM: Women 30, Minorities 15, Differently-abled 3 - and SC/ST in proportion to their share of the town's poor.",
+"takeaway": "DAY-NULM SEP: WOMEN beneficiaries NOT LESS THAN 30%; DIFFERENTLY-ABLED 3% reservation; MINORITIES at least 15% of PHYSICAL AND FINANCIAL TARGETS (PM's 15-POINT PROGRAMME); SC/ST at least in PROPORTION to their strength in the city/town population of poor.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q129",
+"ch": 14,
+"topic": "DAY-NULM",
+"subtopic": "Interest subsidy",
+"level": 4,
+"type": "conceptual",
+"q": "How does the DAY-NULM interest subsidy work?",
+"options": [
+"The entire interest is waived for urban poor borrowers",
+"Interest subsidy over and above 7% p.a. is available - the difference between 7% p.a. and the prevailing rate is provided to banks - only in case of timely repayment, with an additional 3% interest subvention for Women SHGs repaying in time",
+"A flat 5% subsidy is credited to the borrower's account monthly",
+"Interest subsidy of 1.5% is paid to banks on loans up to Rs. 3 lakh"
+],
+"answer": 1,
+"explain": "Financial assistance to the urban poor is in the form of interest subsidy on bank loans. Interest subsidy over and above 7% rate of interest is available; the difference between 7% p.a. and the prevailing rate of interest is provided to banks under DAY-NULM; interest subsidy is given only in case of timely repayment of loan. An additional 3 percent interest subvention is provided to all Women Self Help Groups (WSHGs) who repay their loan in time.",
+"why": [
+"The borrower still bears 7% p.a.; only the excess over 7% is subsidised.",
+"Correct - the difference between 7% and the prevailing rate goes to the bank, only on timely repayment, plus 3% extra for WSHGs repaying in time.",
+"There is no flat 5% monthly credit under DAY-NULM; 5% is the PM Vishwakarma concessional ROI.",
+"The 1.5% to banks on loans up to Rs. 3 lakh is the agricultural Interest Subvention Scheme, not DAY-NULM."
+],
+"trick": "NULM pegs the borrower at 7% - the bank gets the gap; women SHGs get 3% more, but only if they repay on time.",
+"takeaway": "DAY-NULM: INTEREST SUBSIDY over and above 7% P.A. - the DIFFERENCE between 7% and the prevailing rate is paid to BANKS; given ONLY ON TIMELY REPAYMENT; ADDITIONAL 3% interest subvention to all WOMEN SHGs (WSHGs) repaying in time. Core belief - the poor are ENTREPRENEURIAL and have an innate desire to come out of poverty.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q130",
+"ch": 14,
+"topic": "DAY-NULM",
+"subtopic": "Individual and group limits",
+"level": 3,
+"type": "numerical",
+"q": "Under DAY-NULM SEP, the maximum unit project cost for an individual micro enterprise and for a group enterprise are:",
+"options": [
+"Rs. 1 lakh and Rs. 5 lakh",
+"Rs. 2 lakh and Rs. 5 lakh",
+"Rs. 2 lakh and Rs. 10 lakh",
+"Rs. 5 lakh and Rs. 10 lakh"
+],
+"answer": 2,
+"explain": "The maximum unit project cost for individual micro enterprise cases is Rs. 2 lakh (applicant aged 18 years and above, no collateral required, repayment period 5 to 7 years with a moratorium of 6-18 months). The maximum unit project cost for a group finance enterprise is Rs. 10,00,000 (Rs. Ten Lakhs).",
+"why": [
+"Both figures are understated - individual is Rs. 2 lakh and group is Rs. 10 lakh.",
+"The group ceiling is Rs. 10 lakh, not Rs. 5 lakh.",
+"Correct - Rs. 2 lakh individual and Rs. 10 lakh group.",
+"The individual ceiling is Rs. 2 lakh, not Rs. 5 lakh."
+],
+"trick": "NULM: Rs. 2 lakh alone, Rs. 10 lakh together - five times the money for a group of at least five.",
+"takeaway": "DAY-NULM SEP: INDIVIDUAL max unit project cost RS. 2 LAKH, age 18 YEARS AND ABOVE, NO COLLATERAL, repayment 5 TO 7 YEARS with moratorium of 6-18 MONTHS; GROUP max unit project cost RS. 10 LAKH.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q131",
+"ch": 14,
+"topic": "DAY-NULM",
+"subtopic": "Group norms and margin",
+"level": 4,
+"type": "eligibility",
+"q": "For a DAY-NULM group micro enterprise loan, the group composition requirement and margin money rules are:",
+"options": [
+"Minimum 10 members with 50% from urban poor families; margin 10% on all loans",
+"Minimum 5 members with a minimum of 70% members from urban poor families; no margin money up to Rs. 50,000, preferably 5% above that and in no case more than 10% of the project cost",
+"Minimum 5 members with 30% women; margin 20% on all loans",
+"Minimum 7 members with 70% from BPL families; margin 15%"
+],
+"answer": 1,
+"explain": "The group should have minimum 5 members with a minimum of 70% members from urban poor families. Margin money: no margin money should be taken for loan up to Rs. 50,000 and for higher amount loans preferably 5% should be taken as margin money, and it should in no case be more than 10% of the project cost.",
+"why": [
+"The minimum is 5 members and 70% urban poor, and margin is nil up to Rs. 50,000.",
+"Correct - minimum 5 members, at least 70% from urban poor families; margin nil up to Rs. 50,000, preferably 5% beyond, never more than 10% of project cost.",
+"The 30% women norm applies to overall SEP beneficiaries, not to group composition, and there is no 20% margin.",
+"The group minimum is 5 members and the margin cap is 10%."
+],
+"trick": "Group of 5, seven-in-ten poor; margin: zero to Rs. 50,000, then 5% preferred, 10% ceiling.",
+"takeaway": "DAY-NULM GROUP LOANS: MINIMUM 5 MEMBERS with at least 70% from URBAN POOR families, max project cost RS. 10 LAKH; MARGIN MONEY - NIL up to RS. 50,000, PREFERABLY 5% above that, IN NO CASE MORE THAN 10% of project cost.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q132",
+"ch": 14,
+"topic": "National Livestock Mission",
+"subtopic": "Loan terms",
+"level": 3,
+"type": "numerical",
+"q": "Under the National Livestock Mission (ATL Sheep/Goat/Pig), the limit, margin, repayment and moratorium are:",
+"options": [
+"Rs. 50,000 to Rs. 1 crore; margin 20%; repayment 84 months; moratorium 6 months",
+"Rs. 25,000 to Rs. 2.00 crore; margin 25%; repayment up to 120 months in EMIs; moratorium 12 months",
+"Rs. 25,000 to Rs. 2.00 crore; margin 10%; repayment up to 180 months; moratorium 12 months",
+"Rs. 1 lakh to Rs. 2.00 crore; margin 25%; repayment up to 120 months; moratorium 18 months"
+],
+"answer": 1,
+"explain": "NLM facility: ATL Sheep/Goat/Pig; Limit Rs. 25,000 to Rs. 2.00 Cr; Margin 25%; Repayment up to 120 months in EMIs; Moratorium 12 months. The scheme aims at employment generation, entrepreneurship development and increase in per animal productivity, targeting increased production of meat, goat milk, eggs and wool.",
+"why": [
+"The limit starts at Rs. 25,000 and the margin is 25%.",
+"Correct - Rs. 25,000 to Rs. 2.00 crore, margin 25%, repayment up to 120 months in EMIs, moratorium 12 months.",
+"The margin is 25% and repayment is up to 120 months, not 180.",
+"The floor is Rs. 25,000 and the moratorium is 12 months, not 18."
+],
+"trick": "NLM: Rs. 25,000 to Rs. 2 crore, 25% margin, 120 months, 12 months moratorium.",
+"takeaway": "NLM: facility ATL SHEEP/GOAT/PIG; LIMIT RS. 25,000 to RS. 2.00 CRORE; MARGIN 25%; REPAYMENT up to 120 MONTHS in EMIs; MORATORIUM 12 MONTHS; online portal www.nlm.udyamimitra.in; targets MEAT, GOAT MILK, EGGS and WOOL.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q133",
+"ch": 14,
+"topic": "National Livestock Mission",
+"subtopic": "Collateral LTV",
+"level": 5,
+"type": "match",
+"q": "Under NLM, the LTV / margin against NSC-KVP, LIC policies, bank fixed deposits and Sovereign Gold Bonds respectively are:",
+"options": [
+"LTV 75%, 90%, 85% and margin 50%",
+"LTV 50%, 90%, 95% and margin 70%",
+"LTV 60% of face value plus accrued interest, 95% of surrender value, 90% of principal plus accrued, and margin 65% of market value",
+"LTV 65%, 95%, 90% and margin 60%"
+],
+"answer": 2,
+"explain": "NLM collateral: up to Rs. 2.0 lakh - NIL. Above Rs. 2.0 lakh - mortgage of land/building; National Saving Certificates/KVPs - LTV 60% of face value plus accrued interest; LIC Policies - LTV 95% of surrender value; Bank's Fixed Deposits - LTV 90% of principal plus accrued; Sovereign Gold Bonds - Margin 65% of Market Value.",
+"why": [
+"None of these figures matches the source.",
+"The NSC/KVP LTV is 60% and the LIC LTV is 95% of surrender value.",
+"Correct - NSC/KVP 60% of face value plus accrued interest, LIC 95% of surrender value, bank FD 90% of principal plus accrued, SGB margin 65% of market value.",
+"The first two values are transposed - NSC/KVP is 60% and the SGB margin is 65%."
+],
+"trick": "NLM securities ladder: NSC/KVP 60, SGB margin 65, FD 90, LIC 95 - paper certificates least, insurance most.",
+"takeaway": "NLM COLLATERAL: up to RS. 2.0 LAKH - NIL; above RS. 2.0 LAKH - MORTGAGE of land/building, NSC/KVP LTV 60% of FACE VALUE plus accrued interest, LIC POLICIES LTV 95% of SURRENDER VALUE, BANK FD LTV 90% of PRINCIPAL plus accrued, SOVEREIGN GOLD BONDS MARGIN 65% of MARKET VALUE.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q134",
+"ch": 14,
+"topic": "National Livestock Mission",
+"subtopic": "Subsidy treatment",
+"level": 4,
+"type": "conceptual",
+"q": "How is the subsidy under the National Livestock Mission released and treated?",
+"options": [
+"Fully released at sanction and treated as repayment of the first EMI",
+"The first instalment of subsidy (50%) is released after disbursement of the first instalment of loan, and because the subsidy is front ended it can be treated as margin",
+"Released only after full repayment of the loan, as a back-ended incentive",
+"Released in three equal instalments and credited as interest subvention"
+],
+"answer": 1,
+"explain": "NLM subsidy: the first instalment of subsidy (50%) will be released after disbursement of the first instalment of loan. As the subsidy is front ended, it can be treated as margin.",
+"why": [
+"The subsidy is released only after the first loan instalment is disbursed, and it is treated as margin, not as an EMI.",
+"Correct - the first instalment of subsidy is 50%, released after disbursement of the first loan instalment, and being front ended it can be treated as margin.",
+"The subsidy is FRONT ENDED, not back ended.",
+"The source specifies a 50% first instalment treated as margin, not three equal instalments of interest subvention."
+],
+"trick": "Front-ended subsidy = it arrives early, so it does the job of margin.",
+"takeaway": "NLM SUBSIDY: FIRST INSTALMENT 50% released AFTER DISBURSEMENT OF THE FIRST LOAN INSTALMENT; being FRONT ENDED it CAN BE TREATED AS MARGIN (NLM margin is 25%).",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q135",
+"ch": 14,
+"topic": "PM KUSUM",
+"subtopic": "Component A",
+"level": 3,
+"type": "direct",
+"q": "Component (A) of PM KUSUM finances renewable energy based power plants (REPP) of what capacity, and on what basis?",
+"options": [
+"500 kW to 2 MW on barren/uncultivable land backed by a Power Purchase Agreement (PPA) with DISCOMs; agricultural land permitted only if panels are installed in stilt fashion with adequate spacing between panel rows",
+"1 MW to 5 MW on agricultural land without any PPA",
+"100 kW to 1 MW on any land with a State Government guarantee",
+"2 MW to 10 MW on marshland only, backed by a PPA"
+],
+"answer": 0,
+"explain": "Component (A) finances solar or other renewable energy-based power plants (REPP) of capacity 500 kW to 2 MW on barren/uncultivable land backed by a PPA with Distribution Companies (DISCOM). Agricultural land is also permitted provided solar plants are installed in stilt fashion (raised structure) with adequate spacing between panel rows so that farming activity is not affected. Activity covers barren/fallow land, pasturelands and marshlands, or stilt fashion on agricultural land owned by the farmer.",
+"why": [
+"Correct - 500 kW to 2 MW, barren/uncultivable land, PPA with DISCOM, stilt fashion on agricultural land.",
+"The capacity band is 500 kW to 2 MW and a PPA with DISCOMs is required.",
+"The band starts at 500 kW and runs to 2 MW, and the backing is a PPA with DISCOMs.",
+"The upper limit is 2 MW and marshlands are only one of the permitted land types."
+],
+"trick": "KUSUM-A: half a megawatt to two megawatts, on land that grows nothing - or on stilts over land that does.",
+"takeaway": "PM KUSUM COMPONENT (A): REPP of 500 KW to 2 MW on BARREN/UNCULTIVABLE land (also FALLOW land, PASTURELANDS, MARSHLANDS) backed by PPA with DISCOM; AGRICULTURAL LAND allowed only in STILT FASHION with adequate spacing so farming is not affected; facility AGRICULTURAL TERM LOAN plus BG against 100% CASH MARGIN.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q136",
+"ch": 14,
+"topic": "PM KUSUM",
+"subtopic": "Component A finance",
+"level": 4,
+"type": "numerical",
+"q": "For PM KUSUM Component (A), the quantum of finance, margin, loan tenor and moratorium are:",
+"options": [
+"Max 80% of project cost, ceiling Rs. 5 crore; margin 20%; tenor 10 years; moratorium 6 months post COD",
+"Max 70% of project cost with a maximum ceiling of Rs. 10 crore; RPG contribution 30% of project cost; tenor maximum 15 years including construction, moratorium and repayment; moratorium maximum 12 months post COD",
+"Max 70% of project cost, no ceiling; margin 30%; tenor 20 years; moratorium 18 months",
+"Max 90% of project cost, ceiling Rs. 10 crore; margin 10%; tenor 15 years; moratorium 12 months"
+],
+"answer": 1,
+"explain": "Component (A): Quantum of finance - max 70% of the project cost with a maximum ceiling of Rs. 10 Cr; Margin - RPG contribution 30% of the project cost; Loan tenor - maximum 15 years comprising construction, moratorium and repayment period; Moratorium period - maximum 12 months post COD.",
+"why": [
+"The quantum is 70% with a Rs. 10 crore ceiling and the tenor is 15 years.",
+"Correct - 70% of project cost, ceiling Rs. 10 crore, RPG contribution 30%, tenor max 15 years inclusive, moratorium max 12 months post COD.",
+"There IS a ceiling of Rs. 10 crore and the tenor is 15 years, not 20.",
+"The quantum is 70% and the margin is 30%, not 90% and 10%."
+],
+"trick": "70 / 30 split, Rs. 10 crore cap, 15 years all-inclusive, 12 months after COD.",
+"takeaway": "PM KUSUM (A): QUANTUM max 70% of PROJECT COST, MAX CEILING RS. 10 CRORE; MARGIN - RPG CONTRIBUTION 30% of project cost; LOAN TENOR max 15 YEARS (construction + moratorium + repayment); MORATORIUM max 12 MONTHS POST COD.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q137",
+"ch": 14,
+"topic": "PM KUSUM",
+"subtopic": "Components B and C",
+"level": 3,
+"type": "numerical",
+"q": "For Components (B) and (C) of PM KUSUM - stand-alone solar pumps and solarisation of grid connected agriculture pumps - the margin and repayment are:",
+"options": [
+"Margin 30% and repayment 15 years",
+"Margin 25% and repayment 7 years",
+"Margin 10% and repayment 10 years, under an Agri Term Loan with no ceiling on minimum or maximum loan",
+"Margin Nil and repayment 5 years"
+],
+"answer": 2,
+"explain": "Components (B) and (C) finance stand-alone solar pumps / solarisation of grid connected agriculture pumps. Minimum loan - no ceiling; maximum loan - no ceiling; facility - Agri Term Loan; margin 10%; repayment 10 years.",
+"why": [
+"30% margin and 15 years belong to Component (A).",
+"25% is the National Livestock Mission margin, not KUSUM B/C.",
+"Correct - margin 10%, repayment 10 years, Agri Term Loan, no ceiling on minimum or maximum loan.",
+"The margin is 10%, not Nil, and repayment is 10 years."
+],
+"trick": "KUSUM pumps: 10% and 10 years - two tens, no ceilings.",
+"takeaway": "PM KUSUM COMPONENTS (B) and (C): STAND-ALONE SOLAR PUMPS / SOLARISATION of GRID CONNECTED AGRICULTURE PUMPS - MINIMUM and MAXIMUM LOAN both NO CEILING; facility AGRI TERM LOAN; MARGIN 10%; REPAYMENT 10 YEARS (contrast Component A: 70% of cost, Rs. 10 Cr ceiling, 30% margin, 15 years).",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q138",
+"ch": 14,
+"topic": "CGTMSE",
+"subtopic": "Coverage and Udyam",
+"level": 3,
+"type": "direct",
+"q": "CGTMSE cover is available on loans to MSE units engaged in all eligible activities including trading up to what amount, and what registration is mandatory?",
+"options": [
+"Up to Rs. 5 crore, with GST registration mandatory",
+"Up to Rs. 10 crore with no limit for startups, with Aadhaar seeding mandatory",
+"Up to Rs. 2 crore, with Udyam Registration mandatory",
+"Up to Rs. 10.00 crore, and Rs. 20 crore for a Startup project, with obtention of an Udyam Registration Number mandatory for obtaining guarantee cover"
+],
+"answer": 3,
+"explain": "Loans sanctioned to Micro and Small Enterprises (MSE) units as per the definition of the Ministry of MSMEs, engaged in all eligible activities including trading activity, up to Rs. 10.00 crores, and Startup Project Rs. 20 crore, are covered. Obtention of Udyam Registration Number is mandatory for obtaining guarantee cover.",
+"why": [
+"The MSE ceiling is Rs. 10.00 crore and the mandatory registration is Udyam, not GST.",
+"There is a defined Rs. 20 crore limit for startup projects; Aadhaar seeding is a KCC interest-subvention requirement.",
+"Rs. 2 crore is not the CGTMSE ceiling - the limit is Rs. 10.00 crore (Rs. 20 crore for startups).",
+"Correct - up to Rs. 10.00 crore for MSEs and Rs. 20 crore for a Startup project, with a mandatory Udyam Registration Number."
+],
+"trick": "CGTMSE: Rs. 10 crore ordinary, Rs. 20 crore startup - and no Udyam number, no cover.",
+"takeaway": "CGTMSE: covers MSE loans (including TRADING ACTIVITY) up to RS. 10.00 CRORE and STARTUP PROJECTS up to RS. 20 CRORE; UDYAM REGISTRATION NUMBER MANDATORY for guarantee cover; objective - give importance to PROJECT VIABILITY and secure the facility purely on the PRIMARY SECURITY of the assets financed.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q139",
+"ch": 14,
+"topic": "CGTMSE",
+"subtopic": "Annual Guarantee Fee",
+"level": 5,
+"type": "numerical",
+"q": "Under the revised CGTMSE Annual Guarantee Fee structure, the rates for the slabs 'Above Rs. 1 crore - Rs. 2 crore' and 'Above Rs. 2 crore - Rs. 5 crore' (excluding GST) are:",
+"options": [
+"0.85% and 1.00%, revised down from 1.20% and 1.35%",
+"1.20% and 1.35%, unchanged",
+"0.60% and 0.85%",
+"1.10% and 1.20%"
+],
+"answer": 0,
+"explain": "The CGTMSE AGF slabs are: 0 to 10 lakh 0.37 (no change); above 10 lakh to 50 lakh 0.55 (no change); above 50 lakh to 100 lakh 0.60 (no change); above Rs. 1 crore to Rs. 2 crore revised from 1.20% to 0.85%; above Rs. 2 crore to Rs. 5 crore revised from 1.35% to 1.00%; above Rs. 5 crore to Rs. 8 crore 1.10% (previously NA); above Rs. 8 crore to Rs. 10 crore 1.20% (previously NA).",
+"why": [
+"Correct - the revised rates are 0.85% and 1.00%, down from the old 1.20% and 1.35%.",
+"1.20% and 1.35% are the OLD rates for those slabs.",
+"0.60% is the rate for above Rs. 50 lakh to Rs. 100 lakh and 0.85% is the revised rate for the Rs. 1-2 crore slab.",
+"1.10% and 1.20% are the new rates for the above Rs. 5-8 crore and above Rs. 8-10 crore slabs."
+],
+"trick": "Only the slabs above Rs. 1 crore were cut (1.20 -> 0.85 and 1.35 -> 1.00); the small slabs 0.37 / 0.55 / 0.60 were left alone; the new big slabs are 1.10 and 1.20.",
+"takeaway": "CGTMSE AGF (excl. GST): 0-10 LAKH 0.37 (no change); 10-50 LAKH 0.55 (no change); 50-100 LAKH 0.60 (no change); 1-2 CRORE 1.20% -> 0.85%; 2-5 CRORE 1.35% -> 1.00%; 5-8 CRORE 1.10% (new); 8-10 CRORE 1.20% (new). AGF payable UPFRONT for the FIRST ONE YEAR and ANNUALLY for continuation; fee concession for select categories of borrowers, units at designated places and units with ZED CERTIFICATION.",
+"src": "pp. 205-222",
+"retest": {
+"q": "The CGTMSE Annual Guarantee Fee for a loan of Rs. 40 lakh (excluding GST) is:",
+"options": [
+"0.37",
+"0.55",
+"0.60",
+"0.85%"
+],
+"answer": 1,
+"explain": "The slab above Rs. 10 lakh to Rs. 50 lakh carries 0.55, which was left unchanged in the revision."
+}
+},
+{
+"id": "c14-q140",
+"ch": 14,
+"topic": "CGTMSE",
+"subtopic": "Hybrid Security",
+"level": 4,
+"type": "conceptual",
+"q": "The CGTMSE 'Hybrid Security' product, introduced in which year, permits what?",
+"options": [
+"Introduced in 2015; permits full collateral cover with no CGTMSE guarantee",
+"Introduced in 2018; Banks/FIs may obtain collateral security for a part of the credit facility while the remaining part is covered under CGTMSE up to a maximum of Rs. 10.00 crore, with the unsecured part coverable up to an overall exposure of Rs. 1000 lakh",
+"Introduced in 2020; permits third party guarantees to be covered under CGTMSE",
+"Introduced in 2016; permits coverage of facilities already guaranteed by NCGTC"
+],
+"answer": 1,
+"explain": "CGTMSE introduced in 2018 a new 'Hybrid Security' product where Banks/FIs are allowed to obtain collateral security for a part of the credit facility, whereas the remaining can be covered under CGTMSE up to a maximum of Rs. 10.00 crores. After the introduction of the Hybrid Security model, MLIs can cover the unsecured part of the credit facility(ies) under CGTMSE up to the overall exposure of Rs. 1000 lakh.",
+"why": [
+"Hybrid Security was introduced in 2018 and its whole point is partial collateral plus partial guarantee.",
+"Correct - 2018; part collateral, remaining under CGTMSE up to Rs. 10.00 crore, unsecured part coverable up to an overall exposure of Rs. 1000 lakh.",
+"The year is 2018, and a facility sanctioned against a third party guarantee is otherwise ineligible.",
+"CGSSI was notified in 2016; a facility covered for guarantee through NCGTC Ltd is NOT eligible under CGTMSE."
+],
+"trick": "Hybrid = part collateral, part guarantee - a 2018 idea, Rs. 10 crore ceiling, Rs. 1000 lakh unsecured exposure.",
+"takeaway": "CGTMSE HYBRID SECURITY (introduced 2018): COLLATERAL for PART of the facility, REMAINDER covered under CGTMSE up to MAX RS. 10.00 CRORE; MLIs may cover the UNSECURED PART up to OVERALL EXPOSURE OF RS. 1000 LAKH. Normally a facility sanctioned against COLLATERAL SECURITY and/or THIRD PARTY GUARANTEE is NOT eligible, nor is one covered through DICGC/RBI schemes, by Government or an insurer, or through NCGTC LTD.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q141",
+"ch": 14,
+"topic": "CGTMSE",
+"subtopic": "Product cover ceiling",
+"level": 4,
+"type": "direct",
+"q": "For products such as Healthcare Business Loan, E-Smart Score, Fleet Finance, CBG Satat, MSME Udaan, Marble Plus, Dal Mill Plus, financing of Ceramic Units in Morbi and the E-DFS Scheme, the revised maximum CGTMSE insurance cover limit is:",
+"options": [
+"Rs. 2 crore",
+"Rs. 5 crore",
+"Rs. 10 crore",
+"Rs. 20 crore"
+],
+"answer": 2,
+"explain": "The source lists these nine products under 'CGTMSE COVER CEILING FOR THE PRODUCT' and states that the revised maximum insurance cover limit is 10 crore.",
+"why": [
+"Rs. 2 crore is not the revised ceiling for these products.",
+"Rs. 5 crore is not the revised ceiling.",
+"Correct - the revised maximum insurance cover limit for these listed products is Rs. 10 crore.",
+"Rs. 20 crore is the CGTMSE limit for a Startup project, not the product cover ceiling."
+],
+"trick": "Nine named products, one ceiling - Rs. 10 crore, the same as the general CGTMSE MSE cap.",
+"takeaway": "CGTMSE PRODUCT COVER CEILING - REVISED MAXIMUM INSURANCE COVER RS. 10 CRORE for: HEALTHCARE BUSINESS LOAN, E-SMART SCORE, FLEET FINANCE (Regular Scheme), CBG SATAT, MSME UDAAN, MARBLE PLUS, DAL MILL PLUS, CERAMIC UNITS IN MORBI and the E-DFS SCHEME.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q142",
+"ch": 14,
+"topic": "CGFMU",
+"subtopic": "Eligibility",
+"level": 3,
+"type": "direct",
+"q": "Which of the following is eligible for cover under CGFMU?",
+"options": [
+"A crop loan of Rs. 3 lakh to a farmer",
+"An overdraft facility of Rs. 10,000 sanctioned under a PMJDY account, and micro loans up to Rs. 10 lakh under manufacturing/services including retail trade",
+"A loan of Rs. 15 lakh to an individual granted against mortgage of land",
+"Land improvement finance for construction of an irrigation well"
+],
+"answer": 1,
+"explain": "Micro loans up to Rs. 10 lakh under the manufacturing/services sector including retail trade, and loans for allied agricultural activities, are eligible under CGFMU. Further, an overdraft facility of Rs. 10,000 sanctioned under Prime Minister Jan Dhan Yojana (PMJDY) accounts is also eligible. Loans to SHGs between Rs. 10 lakh and Rs. 20 lakh during FY 2020-21 and thereafter are eligible irrespective of the availability of group guarantee of SHG members, provided collateral is not stipulated.",
+"why": [
+"Loans extended for purely agricultural activities, including crop loans, are not eligible under CGFMU.",
+"Correct - the Rs. 10,000 PMJDY overdraft and micro loans up to Rs. 10 lakh in manufacturing/services including retail trade are eligible.",
+"CGFMU exists to extend credit WITHOUT collateral and third party guarantee; SHG loans of Rs. 10-20 lakh are eligible only if collateral is not stipulated.",
+"Land improvement such as canals, irrigation and wells is expressly excluded."
+],
+"trick": "CGFMU covers the small and the unsecured - Rs. 10 lakh micro loans and the Rs. 10,000 Jan Dhan OD.",
+"takeaway": "CGFMU: Trust Fund set up by the GOVERNMENT OF INDIA, managed by NCGTC as TRUSTEE, guaranteeing default in MICRO LOANS by Banks/NBFCs/MFIs/other financial intermediaries; covers MICRO LOANS up to RS. 10 LAKH (manufacturing/services incl. RETAIL TRADE and ALLIED AGRI) plus the RS. 10,000 PMJDY OVERDRAFT; SHG loans RS. 10-20 LAKH from FY 2020-21 eligible irrespective of group guarantee provided COLLATERAL IS NOT STIPULATED.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q143",
+"ch": 14,
+"topic": "CGFMU",
+"subtopic": "Agricultural exclusion",
+"level": 4,
+"type": "exception",
+"q": "Which agricultural lending is NOT eligible for CGFMU cover?",
+"options": [
+"Loans for purely agricultural activities, including crop loans and land improvement such as canals, irrigation and wells",
+"Loans up to Rs. 10 lakh for pisciculture and beekeeping",
+"Loans up to Rs. 10 lakh for poultry and livestock",
+"Loans up to Rs. 10 lakh for Agri clinics and agribusiness centres"
+],
+"answer": 0,
+"explain": "Loans extended for purely agricultural activities are not eligible for CGFMU cover. However, loans up to Rs. 10.00 lakh extended for activities ALLIED to agriculture such as pisciculture, beekeeping, poultry, livestock, grading, sorting, aggregation agro industries, dairy, fishery, Agri clinics and agribusiness centres, food and agro processing etc. (excluding crop loans and land improvement such as canals, irrigation and wells) which promote livelihood or are income generating are eligible MUDRA loans, hence eligible for CGFMU cover.",
+"why": [
+"Correct - purely agricultural activities, crop loans and land improvement (canals, irrigation, wells) are excluded.",
+"Pisciculture and beekeeping are allied activities and are eligible up to Rs. 10 lakh.",
+"Poultry and livestock are allied activities and are eligible up to Rs. 10 lakh.",
+"Agri clinics and agribusiness centres are expressly listed as eligible allied activities."
+],
+"trick": "Allied = in; purely agricultural (crop loans, canals, irrigation, wells) = out.",
+"takeaway": "CGFMU AGRI RULE: PURELY AGRICULTURAL activities NOT eligible - EXCLUDES CROP LOANS and LAND IMPROVEMENT (canals, irrigation, wells); ALLIED ACTIVITIES up to RS. 10.00 LAKH ARE eligible - PISCICULTURE, BEEKEEPING, POULTRY, LIVESTOCK, GRADING, SORTING, AGGREGATION AGRO INDUSTRIES, DAIRY, FISHERY, AGRI CLINICS and AGRIBUSINESS CENTRES, FOOD and AGRO PROCESSING, if they PROMOTE LIVELIHOOD or are INCOME GENERATING.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q144",
+"ch": 14,
+"topic": "CGFMU",
+"subtopic": "Guarantee fee",
+"level": 5,
+"type": "numerical",
+"q": "The CGFMU guarantee fee for micro loans, for micro loans in aspirational districts, and for SHGs in the first year are respectively:",
+"options": [
+"1% plus GST flat for all, with no concession anywhere",
+"Standard Basic Rate (SBR) of 1% plus GST plus Risk Premium per annum of the sanctioned amount; 0.5% p.a. in aspirational districts; and 0.25% p.a. for SHGs in the first year",
+"0.5%, 0.25% and 0.1% per annum",
+"2% plus GST, 1% and 0.5% per annum"
+],
+"answer": 1,
+"explain": "Guarantee fee for micro loans is charged at the Standard Basic Rate (SBR) of 1% plus GST plus Risk Premium per annum of the sanctioned amount for the initial years, after which a risk-based structure applies. For micro loans in aspirational districts the fee is 0.5% p.a. (on prorata basis for the first year) for guarantees availed on portfolios of FY 2020-21 and FY 2021-22, to be reviewed at the end of two years. The guarantee fee for SHGs is 0.25% p.a. during the first year and 0.5% p.a. in subsequent years, charged on the outstanding balance at the time of sanction (pro rata) and thereafter annually at renewal.",
+"why": [
+"There IS a concession - 0.5% p.a. for aspirational districts and a lower SHG scale.",
+"Correct - SBR 1% plus GST plus Risk Premium for micro loans; 0.5% p.a. for aspirational districts; SHG 0.25% in year one and 0.5% thereafter.",
+"The standard micro loan rate is 1% plus GST plus risk premium, not 0.5%.",
+"There is no 2% rate in the CGFMU fee structure."
+],
+"trick": "CGFMU fees: micro 1% (SBR) + GST + risk premium; aspirational half that; SHG a quarter in year 1, then half.",
+"takeaway": "CGFMU GUARANTEE FEE: MICRO LOANS - SBR 1% + GST + RISK PREMIUM p.a. on SANCTIONED AMOUNT for initial years, then RISK-BASED; ASPIRATIONAL DISTRICTS - 0.5% P.A. (pro rata first year) for FY 2020-21 and FY 2021-22, reviewed after two years; SHGs - 0.25% P.A. FIRST YEAR and 0.5% P.A. SUBSEQUENTLY, charged on OUTSTANDING BALANCE at sanction (pro rata) then annually at renewal. The fee may be RECOVERED FROM THE BORROWER at the MLI's discretion.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q145",
+"ch": 14,
+"topic": "CGSSI",
+"subtopic": "Notification and coverage",
+"level": 4,
+"type": "sequence",
+"q": "CGSSI was notified by the Ministry of Finance (DFS) on which date, and from which date is guarantee coverage available?",
+"options": [
+"Notified 05.04.2016; coverage from 25.04.2016",
+"Notified 08.04.2015; coverage from 08.04.2015",
+"Notified by gazette on 25th April 2016 and in force from that date, but SIDBI clarified that coverage is available for all cases sanctioned since the launch of the Stand Up India scheme, i.e. 05.04.2016",
+"Notified 25.04.2016; coverage only for cases sanctioned on or after 01.04.2017"
+],
+"answer": 2,
+"explain": "The Ministry of Finance (Department of Financial Services), vide gazette notification dated 25th April 2016, announced CGSSI to guarantee credit facilities of over Rs. 10 lakh and up to Rs. 100 lakh sanctioned by Scheduled Commercial Banks under the Stand Up India Scheme. The scheme came into force from the date of notification, i.e. 25.04.2016. Subsequently SIDBI clarified that guarantee coverage will be available for all cases sanctioned since the launch of the SUI scheme, i.e. 05.04.2016.",
+"why": [
+"The dates are reversed - the notification is 25.04.2016 and coverage reaches back to the SUI launch of 05.04.2016.",
+"08.04.2015 is the PMMY launch date.",
+"Correct - gazette notification 25 April 2016, in force from that date, with coverage extended back to all cases sanctioned since 05.04.2016.",
+"Coverage reaches back to 05.04.2016, not forward to 01.04.2017."
+],
+"trick": "Scheme notified on 25 April but the cover reaches back 20 days to the 5 April Stand-up India launch.",
+"takeaway": "CGSSI: notified by MINISTRY OF FINANCE (DEPARTMENT OF FINANCIAL SERVICES) gazette dated 25 APRIL 2016, in force from 25.04.2016; SIDBI clarified coverage for ALL CASES SANCTIONED SINCE 05.04.2016 (SUI launch); guarantees facilities OVER RS. 10 LAKH and UP TO RS. 100 LAKH by SCHEDULED COMMERCIAL BANKS; NCGTC acts as TRUSTEE and runs the operations; the Bank is enrolled as an MLI.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q146",
+"ch": 14,
+"topic": "CGSSI",
+"subtopic": "Eligible borrower and facility",
+"level": 4,
+"type": "eligibility",
+"q": "Under CGSSI, who is an eligible borrower and what facilities are covered?",
+"options": [
+"Any MSME borrower; only term loans",
+"SC, ST and Women Entrepreneurs above 18 years of age setting up Greenfield Enterprises in manufacturing, services or trading and loans for activities allied to agriculture; term loan and/or fund-based and non-fund based working capital such as Bank Guarantee and Letter of Credit",
+"Only SC and ST entrepreneurs; only working capital",
+"Street vendors holding a Certificate of Vending; only overdraft facilities"
+],
+"answer": 1,
+"explain": "CGSSI eligible borrowers are SC, ST and Women Entrepreneurs above 18 years of age setting up Greenfield Enterprises under manufacturing, services or the trading sector, and loans extended for enterprises in 'Activities allied to agriculture'. The credit facility covered is financial assistance by way of Term Loan and/or fund-based and non-fund based working capital, e.g. Bank Guarantee, Letter of Credit, etc. The Trust covers assistance of over Rs. 10 lacs and up to Rs. 100 lacs inclusive of WC, extended without collateral security and/or third-party guarantees.",
+"why": [
+"CGSSI is confined to SC/ST and Women entrepreneurs setting up greenfield enterprises, and it covers working capital too.",
+"Correct - SC, ST and Women Entrepreneurs above 18 setting up greenfield enterprises; term loan plus fund-based and non-fund based working capital including BG and LC.",
+"Women Entrepreneurs are equally eligible and term loans are covered.",
+"Street vendors with a Certificate of Vending are the PM SVANidhi target group, not CGSSI."
+],
+"trick": "CGSSI mirrors Stand-up India - SC/ST/Women, greenfield, over Rs. 10 lakh to Rs. 100 lakh, no collateral.",
+"takeaway": "CGSSI: ELIGIBLE BORROWER - SC, ST and WOMEN ENTREPRENEURS ABOVE 18 YEARS setting up GREENFIELD enterprises in manufacturing/services/trading and ACTIVITIES ALLIED TO AGRICULTURE; FACILITIES - TERM LOAN and/or FUND-BASED and NON-FUND BASED WORKING CAPITAL (BANK GUARANTEE, LETTER OF CREDIT); COVER over RS. 10 LACS up to RS. 100 LACS inclusive of WC, WITHOUT COLLATERAL or THIRD-PARTY GUARANTEE; conditions - dues NOT BAD OR DOUBTFUL at the time of applying, BUSINESS ACTIVITY NOT CEASED, facility not used to adjust bad/doubtful debts without the Trust's PRIOR CONSENT.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q147",
+"ch": 14,
+"topic": "Interest Subvention",
+"subtopic": "Scheme basics",
+"level": 3,
+"type": "direct",
+"q": "The interest subvention scheme for farmers came into force from which season, and what subvention does the Government of India pay to banks?",
+"options": [
+"Rabi 2010-11; 2% per annum on crop loans up to Rs. 5 lakh",
+"Kharif 2006-07; 1.5% per annum on their own funds used for short term crop loans up to Rs. 3.00 lakh per farmer, provided ground level credit is made available at 7% per annum",
+"Kharif 2015-16; 3% per annum on all agricultural loans",
+"Rabi 2006-07; 1.5% per annum on loans up to Rs. 2 lakh"
+],
+"answer": 1,
+"explain": "The interest subvention scheme for farmers aims at providing short term credit to farmers at a subsidised interest rate and came into force with effect from Kharif 2006-07. The Government of India pays interest subvention of 1.5% per annum to Public Sector Banks, Private Sector Scheduled Commercial Banks, Cooperative Banks and Regional Rural Banks on their own funds used for short term crop loans up to Rs. 3.00 lakh per farmer, provided the lending institutions make available short-term credit at the ground level at 7% per annum to farmers.",
+"why": [
+"The season is Kharif 2006-07, the subvention is 1.5% and the limit is Rs. 3.00 lakh.",
+"Correct - Kharif 2006-07, 1.5% p.a. to banks on own funds for short term crop loans up to Rs. 3.00 lakh, with ground level lending at 7% p.a.",
+"The scheme dates from Kharif 2006-07 and 3% is the prompt repayment support, not the basic subvention.",
+"It is Kharif, not Rabi, and the limit is Rs. 3.00 lakh, not Rs. 2 lakh."
+],
+"trick": "Kharif 2006-07 is where it starts: 1.5% to the bank, 7% to the farmer, Rs. 3 lakh the cap.",
+"takeaway": "INTEREST SUBVENTION: in force from KHARIF 2006-07; GoI pays 1.5% P.A. to PUBLIC SECTOR BANKS, PRIVATE SECTOR SCHEDULED COMMERCIAL BANKS, COOPERATIVE BANKS and RRBs on OWN FUNDS used for SHORT TERM CROP LOANS up to RS. 3.00 LAKH PER FARMER, provided ground level credit is at 7% P.A.; benefit also available on PRODUCE MARKETING LOAN, KCC (AH&F) and KCC GOLD LOAN.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q148",
+"ch": 14,
+"topic": "Interest Subvention",
+"subtopic": "Prompt repayment",
+"level": 3,
+"type": "numerical",
+"q": "With the additional Prompt Repayment Support, what is the effective interest rate for a farmer who repays a short term crop loan within the stipulated period?",
+"options": [
+"7% per annum",
+"5% per annum",
+"4% per annum, being 7% less the additional 3% per annum prompt repayment incentive",
+"2% per annum"
+],
+"answer": 2,
+"explain": "Short term crop loans up to Rs. 3.00 lacs per season/per farmer are charged at 7% p.a. (fixed) as per GoI directives, subject to GoI providing 1.5% p.a. interest subvention to the Bank. An additional subvention of 3 per cent per annum for prompt/timely repayment reduces the effective interest rate charged to farmers to 4 per cent per annum.",
+"why": [
+"7% is the rate before the prompt repayment incentive is applied.",
+"5% is the PM Vishwakarma concessional ROI, not the effective KCC rate.",
+"Correct - 7% less the 3% prompt repayment incentive gives an effective 4% p.a.",
+"2% is not a rate mentioned in the source."
+],
+"trick": "7 minus 3 equals 4 - the prompt payer's rate.",
+"takeaway": "REVISED KCC: short term crop loans up to RS. 3.00 LACS per season/per farmer at 7% P.A. FIXED, subject to GoI giving the Bank 1.5% P.A. subvention; ADDITIONAL 3% P.A. for PROMPT/TIMELY REPAYMENT makes the EFFECTIVE RATE 4% P.A.; short term production credit up to RS. 3.00 LAKH gets 7% from disbursement/drawl to actual repayment or the DUE DATE, WHICHEVER IS EARLIER, subject to a MAXIMUM PERIOD OF 12 MONTHS; 100% AADHAAR SEEDING in KCC is mandatory as per RBI guidelines.",
+"src": "pp. 205-222",
+"retest": {
+"q": "Which is NOT a criterion for a crop loan to be eligible for Agri Interest Subvention?",
+"options": [
+"The borrower should be an agriculturist",
+"The rate of interest charged should not exceed the rate stipulated by the Government of India",
+"The loan amount is fixed according to the prescribed Scale of Finance (SOF) and used for the stated purpose",
+"The borrower must provide collateral security of at least 50% of the loan"
+],
+"answer": 3,
+"explain": "The stated criteria are: borrower an agriculturist; rate of interest not exceeding the GoI stipulated rate; loan fixed per the prescribed Scale of Finance and used for the stated purpose; and seasonality observed in both disbursement and delivery. No collateral condition is stated."
+}
+},
+{
+"id": "c14-q149",
+"ch": 14,
+"topic": "KCC (AH&F)",
+"subtopic": "Credit limits",
+"level": 5,
+"type": "situation",
+"q": "A farmer already holding a KCC for crop loan also takes up fishery activity. What are the applicable interest subvention limits?",
+"options": [
+"Rs. 5 lakh overall with Rs. 3 lakh for animal husbandry and fisheries",
+"The KCC for animal husbandry/fisheries shall be within the overall limit of Rs. 3 lakh, with interest subvention restricted to a maximum of Rs. 2 lakh for activities only related to animal husbandry and/or fisheries, and the crop loan component takes priority",
+"Rs. 3 lakh exclusively for crop loan and a separate Rs. 3 lakh for fishery",
+"Rs. 2 lakh overall, with no separate crop loan limit"
+],
+"answer": 1,
+"explain": "For existing KCC holders (crop loan) the limit is up to Rs. 3.00 lakh including fishery; for new KCC-Animal Husbandry and Fishery holders it is up to Rs. 2.00 lakh for working capital. Where a farmer possesses a KCC for raising crops and is also involved in animal husbandry and/or fisheries, the KCC for animal husbandry/fisheries shall be within the overall limit of Rs. 3 lakh. Interest subvention is provided on a maximum limit of Rs. 2 lakh short term loan for animal husbandry and fisheries, and the overall benefit is available only on an overall limit of Rs. 3 lakh per annum. The limit for the crop loan component takes priority for interest subvention and prompt repayment incentive, and the residual amount is considered towards animal husbandry and/or fisheries.",
+"why": [
+"The overall limit is Rs. 3 lakh, not Rs. 5 lakh.",
+"Correct - AH/fisheries sits within the overall Rs. 3 lakh limit, subvention capped at Rs. 2 lakh for AH/fisheries only, with the crop loan component taking priority.",
+"There is a single overall limit of Rs. 3 lakh, not two separate Rs. 3 lakh limits.",
+"The crop loan component exists and takes priority; Rs. 2 lakh is the AH/fisheries sub-cap, not the overall limit."
+],
+"trick": "Rs. 3 lakh is the roof, Rs. 2 lakh is the animal-and-fish room inside it, and the crop loan gets first claim on the space.",
+"takeaway": "KCC (AH&F): EXISTING KCC (crop loan) holders up to RS. 3.00 LAKH INCLUDING FISHERY; NEW KCC-AH&F holders up to RS. 2.00 LAKH working capital; AH/fisheries KCC sits WITHIN the OVERALL RS. 3 LAKH limit; interest subvention on a MAXIMUM OF RS. 2 LAKH for AH/fisheries, overall benefit only on RS. 3 LAKH PER ANNUM; CROP LOAN COMPONENT TAKES PRIORITY and the RESIDUAL goes to AH/fisheries; concessional 7% with 1.5% subvention plus 3% prompt repayment giving 4% P.A. during 2018-19 and 2019-20; AADHAAR LINKAGE MANDATORY; additional subvention only if CREDIT SUMMATION for one year from sanction/renewal/review EXCEEDS the limit sanctioned, and an OVERDUE account loses the prompt repayment benefit.",
+"src": "pp. 205-222"
+},
+{
+"id": "c14-q150",
+"ch": 14,
+"topic": "Produce Marketing Loan",
+"subtopic": "Interest subvention conditions",
+"level": 4,
+"type": "incorrect",
+"q": "Which statement about interest subvention on a Produce Marketing Loan (PML) is INCORRECT?",
+"options": [
+"Interest subvention of 1.5% p.a. is available for a period of 6 months and the rate of interest on such PML is 7% p.a.",
+"The farmer must keep his farm produce in a warehouse against NWR only, must be a small or marginal farmer having a KCC, and must have taken a crop loan from the banking system",
+"The benefit is available only up to a loan limit of Rs. 3 lacs and is over and above the interest subvention available on the crop loan",
+"Interest subvention on account of prompt repayment is also available on PML, in addition to the 1.5%"
+],
+"answer": 3,
+"explain": "Interest subvention of 1.5% p.a. is available on PML where the farmer keeps his farm produce in a warehouse against NWR only, is a small or marginal farmer having a KCC and has taken a crop loan from the banking system; the benefit is only up to a loan limit of Rs. 3 lacs, the rate of interest is 7% p.a., the 1.5% is reimbursed for the period of the loan or a maximum of 6 months, and it is over and above the subvention on the crop loan. The amount of crop loan is to be recovered from the proceeds of the PML. Interest subvention on account of prompt repayment is NOT applicable.",
+"why": [
+"This is correct - 1.5% p.a. for a period of 6 months, at a rate of interest of 7% p.a.",
+"This is correct - NWR-backed warehouse storage, small/marginal farmer with KCC, and a crop loan from the banking system are all conditions.",
+"This is correct - the limit is Rs. 3 lacs and the benefit is over and above the crop loan subvention.",
+"Correct - this is the INCORRECT statement: interest subvention on account of PROMPT REPAYMENT is NOT applicable on PML."
+],
+"trick": "PML gets the 1.5% for 6 months but never the 3% prompt repayment bonus - and the crop loan is repaid out of the PML proceeds.",
+"takeaway": "PML INTEREST SUBVENTION: 1.5% P.A. for the period of the loan or a MAXIMUM 6 MONTHS; produce kept in warehouse against NWR ONLY; SMALL and MARGINAL farmers HAVING KCC; only farmers who took a CROP LOAN from the banking system; limit RS. 3 LACS; ROI 7% P.A.; OVER AND ABOVE the crop loan subvention; CROP LOAN RECOVERED FROM PML PROCEEDS; PROMPT REPAYMENT SUBVENTION NOT APPLICABLE. KCC GOLD LOAN: all short term crop loans extended ONLY THROUGH KCC w.e.f. 1 JULY 2020 are eligible for IS and PRI, effective rate 4% P.A., AADHAAR MANDATORY, subject to aggregate limits up to RS. 3 LAKH under KCC and KCC (AH&F).",
+"src": "pp. 205-222"
+}
 ]

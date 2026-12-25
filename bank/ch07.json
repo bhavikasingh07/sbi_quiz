@@ -1,16 +1,1831 @@
 [
-{"id":"c07-q001","ch":7,"topic":"Eligibility","subtopic":"Who may hire","level":2,"type":"difference","q":"Who may hire a Safe Deposit Locker, as against who may lodge a Safe Custody Article?","options":["Lockers: all customers including firms and companies; Articles: individuals only","Lockers: individuals including minors; Articles: all customers — individuals, HUFs, firms and companies","Both are restricted to individuals","Both are open to all categories of customers"],"answer":1,"explain":"A locker may be hired only by INDIVIDUALS, including minors (a guardian acts for the minor). A Safe Custody Article may be lodged by ALL customers — individuals, HUFs, firms and companies. The locker is the narrower facility.","why":["This reverses the two — firms and companies cannot hire lockers.","Correct — lockers for individuals including minors; articles for all customer types.","Safe custody articles are not restricted to individuals.","Lockers are restricted to individuals."],"trick":"Locker = individual only. Article = anyone. The box is personal; the packet is not.","takeaway":"Locker: individuals including minors. Safe Custody Article: individuals, HUFs, firms and companies.","src":"pp. 231-250","retest":{"q":"May a locker be rented to an NRI?","options":["No, never","Yes, lockers may be rented to NRIs","Only with RBI approval","Only jointly with a resident"],"answer":1,"explain":"Lockers may be rented to NRIs. Note that an NRI's POA holder may operate the locker but may NOT surrender it."}},
-{"id":"c07-q002","ch":7,"topic":"Eligibility","subtopic":"Visually impaired hirers","level":3,"type":"exception","q":"What special provision applies to blind or visually impaired locker hirers?","options":["They must always operate jointly with a sighted person","They may hold singly or jointly without insisting on joint operation, and get an additional locking facility","They are not eligible to hire lockers","They may hold only through a Power of Attorney"],"answer":1,"explain":"Illiterate, blind and visually impaired persons may hold lockers singly or jointly WITHOUT the Bank insisting on joint operation, and blind or visually impaired hirers are given an additional locking facility. They may operate singly (self or POA) or jointly (with one sighted hirer, all blind, or through a POA).","why":["Joint operation must not be insisted upon.","Correct — singly or jointly without insisting on joint operation, plus an additional locking facility.","They are fully eligible.","A POA is one option, not the only one."],"trick":"No insisting on a joint operation, and an EXTRA lock for security. Accessibility plus protection.","takeaway":"Blind/visually impaired: may hold singly or jointly, no insistence on joint operation, additional locking facility provided.","src":"pp. 231-250"},
-{"id":"c07-q003","ch":7,"topic":"STDR","subtopic":"Security deposit","level":3,"type":"numerical","q":"The STDR taken as security for a locker covers:","options":["1 year's rent plus break-open charge","2 years' rent plus break-open charge","3 years' rent plus break-open charge","5 years' rent only"],"answer":2,"explain":"The STDR covers 3 years' rent plus the break-open charge. A lien is marked on it and removed when the locker is surrendered.","why":["One year's rent is insufficient cover.","Two years' rent relates to the average balance test for waiver, not the STDR itself.","Correct — 3 years' rent plus the break-open charge.","The STDR also covers the break-open charge, and the period is 3 years."],"trick":"Three years of rent plus the cost of breaking in — the Bank covers its worst case.","takeaway":"STDR = 3 years' rent + break-open charge; lien marked, removed on surrender.","src":"pp. 231-250"},
-{"id":"c07-q004","ch":7,"topic":"STDR","subtopic":"Waiver conditions","level":4,"type":"eligibility","q":"The STDR is NOT obtained from a customer with a 'satisfactory operative account'. Which set of conditions defines that?","options":["KYC compliant; SB/CA for the last 3 years; not inoperative for the last 1 year; average balance covering 2 years' rent for the last 1 year","KYC compliant; account for 1 year; balance covering 1 year's rent","Any account holder with a minimum balance of Rs. 25,000","Only salaried customers qualify"],"answer":0,"explain":"A satisfactory operative account means: KYC compliant, an SB or CA held for the last 3 years, not inoperative in the last 1 year, and an average balance covering 2 years' rent during the last 1 year. The STDR stipulation also does not apply to Salaried, HNI, Wealth, VIP and Staff/Staff Pensioner customers.","why":["Correct — all four conditions must be met together.","These conditions are far looser than those prescribed.","A flat balance figure is not the test.","Salaried customers are separately exempt, but they are not the only exempt group."],"trick":"3 years of account, 1 year of activity, 2 years of rent in average balance. 3-1-2.","takeaway":"Satisfactory operative account: KYC compliant + SB/CA 3 years + not inoperative 1 year + average balance covering 2 years' rent in the last 1 year. Exempt groups: Salaried, HNI, Wealth, VIP, Staff/Staff Pensioners.","src":"pp. 231-250"},
-{"id":"c07-q005","ch":7,"topic":"Power of Attorney","subtopic":"Agent's powers","level":3,"type":"exception","q":"A locker hirer appoints an agent under a notarised Power of Attorney. What can the agent NOT do?","options":["Operate the locker","Surrender the locker","Access the locker in the hirer's absence","Sign the SD Locker Access Register"],"answer":1,"explain":"A POA holder may OPERATE the locker but may NOT surrender it. The same restriction applies to an NRI's POA holder. The POA must be notarised, specific to the locker and must mention the locker number, and CIF creation of the agent and linking to the locker is mandatory.","why":["Operation is exactly what the POA permits.","Correct — the POA holder may operate but NOT surrender.","Access in the hirer's absence is the purpose of the POA.","The agent signs the register when operating."],"trick":"Open yes, close no. Surrender ends the contract and only the hirer can do that.","takeaway":"POA holder may OPERATE but NOT SURRENDER. POA must be notarised before a Notary Public/Executive Magistrate, specific to the locker, mentioning the locker number; agent's CIF creation and linking is mandatory.","src":"pp. 231-250"},
-{"id":"c07-q006","ch":7,"topic":"Rent","subtopic":"Rent schedule","level":3,"type":"numerical","q":"The annual rent (excluding GST) for a Small locker at a Metro/Urban centre and a RUSU centre respectively is:","options":["Rs. 2,000 and Rs. 1,500","Rs. 4,000 and Rs. 3,000","Rs. 1,500 and Rs. 1,000","Rs. 2,500 and Rs. 2,000"],"answer":0,"explain":"Small lockers cost Rs. 2,000 at Metro/Urban centres and Rs. 1,500 at RUSU centres. Medium is Rs. 4,000/Rs. 3,000, Large Rs. 8,000/Rs. 6,000 and Very Large (Extra) Rs. 12,000/Rs. 9,000.","why":["Correct — Small: Rs. 2,000 Metro/Urban, Rs. 1,500 RUSU.","These are the MEDIUM locker rates.","These figures are below the prescribed rates.","These figures do not match the schedule."],"trick":"2-4-8-12 for Metro/Urban; 1.5-3-6-9 for RUSU. The RUSU rate is three-quarters of the urban one.","takeaway":"Rent (Metro-Urban/RUSU): Small 2,000/1,500 · Medium 4,000/3,000 · Large 8,000/6,000 · Very Large 12,000/9,000, plus GST.","src":"pp. 231-250"},
-{"id":"c07-q007","ch":7,"topic":"Rent","subtopic":"Payment timing","level":3,"type":"application","q":"When is locker rent payable, and when is it recovered in subsequent years?","options":["Monthly in arrears","In advance up to 31 March of the current financial year, pro-rata including the month of hiring; thereafter on 2 April every year","Annually on the anniversary of hiring","Quarterly in advance"],"answer":1,"explain":"Rent is payable in advance up to 31 March of the current financial year, calculated pro-rata and including the month of hiring. No advance rent is collected for the NEXT financial year at that time. Thereafter rent is recovered on 2 April every year.","why":["Rent is payable in advance, not monthly in arrears.","Correct — in advance to 31 March pro-rata, then on 2 April each year.","Recovery is aligned to the financial year, not the hiring anniversary.","Recovery is annual, not quarterly."],"trick":"Everything lines up with the financial year: pay to 31 March, then every 2 April.","takeaway":"Rent in advance to 31 March pro-rata including the month of hiring; no advance for the next FY; thereafter recovered on 2 April each year.","src":"pp. 231-250"},
-{"id":"c07-q008","ch":7,"topic":"Charges","subtopic":"Overdue penalty","level":4,"type":"numerical","q":"For overdue locker rent, the penalty in addition to the pending rent is:","options":["A flat 10% of annual rental","10%, 20%, 30% and 40% of annual rental for the 1st, 2nd, 3rd and 4th quarter and a one-year delay respectively","2% per month of delay","25% of annual rental in all cases"],"answer":1,"explain":"The penalty escalates with the delay: 10% for the first quarter, 20% for the second, 30% for the third and 40% for the fourth quarter and a one-year delay — all as a percentage of the annual rental, in addition to the pending rent itself.","why":["The penalty escalates and is not flat.","Correct — 10%, 20%, 30%, 40% by quarter of delay.","It is not calculated on a per-month basis.","The penalty varies by the length of delay."],"trick":"Ten per cent per quarter of delay, compounding the pressure: 10-20-30-40.","takeaway":"Overdue rent penalty: 10%/20%/30%/40% of annual rental for 1st/2nd/3rd/4th quarter and one-year delay, plus the pending rent.","src":"pp. 231-250"},
-{"id":"c07-q009","ch":7,"topic":"Charges","subtopic":"Visits","level":2,"type":"numerical","q":"How many free locker visits are allowed per financial year, and what is charged thereafter?","options":["6 free, then Rs. 100 + GST per visit","12 free, then Rs. 100 + GST per visit","12 free, then Rs. 50 + GST per visit","Unlimited free visits"],"answer":1,"explain":"Twelve visits are free per financial year, after which Rs. 100 plus GST is charged per visit. One-time registration is Rs. 500 + GST for small and medium lockers and Rs. 1,000 + GST for large and extra large.","why":["The free allowance is 12, not 6.","Correct — 12 free visits per FY, then Rs. 100 + GST per visit.","The charge thereafter is Rs. 100 + GST, not Rs. 50.","Visits are not unlimited."],"trick":"One free visit a month on average — 12 a year.","takeaway":"12 free visits per FY, then Rs. 100 + GST. Registration Rs. 500 + GST (small/medium), Rs. 1,000 + GST (large/extra large). Break open/loss of key Rs. 1,000 + GST plus actual cost.","src":"pp. 231-250"},
-{"id":"c07-q010","ch":7,"topic":"Concessions","subtopic":"Rent concessions","level":4,"type":"numerical","q":"The locker rent concession for Exclusif/Wealth customers is:","options":["10%","25%","50%","Nil"],"answer":2,"explain":"Exclusif and Wealth customers receive a 50% concession, as do Rhodium and Platinum variants and SBI ROYLE, and the Rhodium, Platinum and Diamond variants of RSP, PSP, CGSP and SGSP salary accounts. Gold variants get 10%, Diamond 15% and Platinum 25% for DSP/CAPSP/ICGSP.","why":["10% applies to Gold variant DSP/CAPSP/ICGSP and retired personnel.","25% applies to Platinum variant DSP/CAPSP/ICGSP, and to lockers awkwardly positioned.","Correct — 50% for Exclusif/Wealth.","A concession is available."],"trick":"Defence variants climb 10-15-25 (Gold-Diamond-Platinum). Wealth and Exclusif go straight to 50%.","takeaway":"10% Gold DSP/CAPSP/ICGSP and retired personnel · 15% Diamond · 25% Platinum · 50% Exclusif/Wealth, Rhodium & Platinum, SBI ROYLE · 25% one-time first year for lockers above 5.5 feet or below 3 feet.","src":"pp. 231-250"},
-{"id":"c07-q011","ch":7,"topic":"Operation","subtopic":"Unoperated lockers","level":4,"type":"application","q":"A locker has not been operated for more than 7 years, although the rent has been paid regularly. What should the branch do?","options":["Take no action, as the rent is being paid","Advise the hirer to operate or surrender the locker, and on failure open it after due notice","Immediately break open the locker","Transfer the locker to another customer"],"answer":1,"explain":"Even where rent is being paid regularly, a locker unoperated for more than 7 years triggers action: the hirer is advised to operate or surrender it, and on failure the locker is opened after due notice. Payment of rent does not by itself justify indefinite inactivity.","why":["Regular payment of rent does NOT excuse seven years of inactivity.","Correct — advise to operate or surrender, then open after due notice.","Break-open may only follow due notice and the prescribed procedure.","The locker cannot simply be reassigned."],"trick":"Paying rent is not enough — the Bank wants to know the locker is genuinely in use.","takeaway":"Unoperated more than 7 years → advise to operate or surrender EVEN IF rent is paid regularly; open after due notice.","src":"pp. 231-250","retest":{"q":"Break-open of a locker must take place before a committee comprising:","options":["Two branch officers only","Two branch officers and two independent witnesses","The Branch Manager alone","One officer and the hirer"],"answer":1,"explain":"Break-open requires two branch officers plus two independent witnesses. A video of the break-open, inventory and safekeeping is preserved for 5 years or until any dispute or court case is settled, whichever is longer."}},
-{"id":"c07-q012","ch":7,"topic":"Overdue notices","subtopic":"Notice sequence","level":4,"type":"sequence","q":"The correct sequence of overdue locker rent notices is:","options":["Reminder-I, Reminder-II, Final Notice, Public Notice","Notice on or before due date, Reminder-I after 1 month, Reminder-II on COS 405 after 2 months, Final Notice on COS 406 after 3 months","Final Notice first, then reminders","A single notice after 6 months"],"answer":1,"explain":"The sequence is: notice on or before the due date; Reminder-I after 1 month; Reminder-II on COS 405 after 2 months; and a Final Notice on COS 406 after 3 months, giving one month to pay. Notices go by letter, email and SMS, and the acknowledgement card must be preserved.","why":["This omits the initial notice on or before the due date and the specific COS forms.","Correct — notice, Reminder-I (1 month), Reminder-II on COS 405 (2 months), Final Notice on COS 406 (3 months).","The Final Notice comes last, not first.","A graduated sequence of four communications is prescribed."],"trick":"COS 405 is the second reminder, COS 406 the final notice — the numbers run in order.","takeaway":"Notice by due date → Reminder-I at 1 month → Reminder-II (COS 405) at 2 months → Final Notice (COS 406) at 3 months with one month to pay. If undelivered or untraceable: public notice in two dailies (one English, one local) giving 30 days.","src":"pp. 231-250"},
-{"id":"c07-q013","ch":7,"topic":"Operation","subtopic":"Joint lockers","level":3,"type":"application","q":"A locker is held jointly on an 'Either or Survivor' basis. Who may surrender and close it?","options":["Either of the hirers","Both hirers only","The senior hirer alone","Any hirer with the Branch Manager's approval"],"answer":1,"explain":"Although an E or S mandate permits either hirer to OPERATE the locker, surrender and closure require BOTH hirers to act. Ending the contract is a more serious act than merely accessing the locker.","why":["Either may operate, but not surrender.","Correct — surrender and closure by both hirers only.","There is no concept of a senior hirer for this purpose.","The Branch Manager cannot substitute for the second hirer's consent."],"trick":"E or S lets either one IN; it takes both to get OUT.","takeaway":"E or S joint locker: operation by either, but SURRENDER AND CLOSURE BY BOTH only. A revoked mandate in a joint locker means access to all hirers jointly.","src":"pp. 231-250"},
-{"id":"c07-q014","ch":7,"topic":"Operation","subtopic":"System and controls","level":3,"type":"direct","q":"Locker accounts are opened in which system, and what must be embossed on every locker key?","options":["CBS directly; the hirer's account number","LAMP (Locker Allocation Management Project) of CBS; the five-digit branch code","LAMS; the locker size code","YONO; the customer's CIF"],"answer":1,"explain":"Locker accounts are opened in LAMP — the Locker Allocation Management Project of CBS. Every locker key must be embossed with the five-digit branch code, for example SBI/00001. For unrented or surrendered lockers, the custodian key and the hirer key must not be held by the same official.","why":["Lockers are handled through LAMP within CBS, and the key carries the branch code.","Correct — LAMP of CBS; five-digit branch code embossed, e.g. SBI/00001.","LAMS is a different system referenced in the Chairman's priorities.","YONO is not used for locker allocation."],"trick":"LAMP lights up the locker allocation. The key carries the branch, not the customer.","takeaway":"LAMP (Locker Allocation Management Project) of CBS; five-digit branch code embossed on every key (SBI/00001); custodian key and hirer key never with the same official.","src":"pp. 231-250"}
+{
+"id": "c07-q001",
+"ch": 7,
+"topic": "Eligibility",
+"subtopic": "Who may hire",
+"level": 2,
+"type": "difference",
+"q": "Who may hire a Safe Deposit Locker, as against who may lodge a Safe Custody Article?",
+"options": [
+"Lockers: all customers including firms and companies; Articles: individuals only",
+"Lockers: individuals including minors; Articles: all customers — individuals, HUFs, firms and companies",
+"Both are restricted to individuals",
+"Both are open to all categories of customers"
+],
+"answer": 1,
+"explain": "A locker may be hired only by INDIVIDUALS, including minors (a guardian acts for the minor). A Safe Custody Article may be lodged by ALL customers — individuals, HUFs, firms and companies. The locker is the narrower facility.",
+"why": [
+"This reverses the two — firms and companies cannot hire lockers.",
+"Correct — lockers for individuals including minors; articles for all customer types.",
+"Safe custody articles are not restricted to individuals.",
+"Lockers are restricted to individuals."
+],
+"trick": "Locker = individual only. Article = anyone. The box is personal; the packet is not.",
+"takeaway": "Locker: individuals including minors. Safe Custody Article: individuals, HUFs, firms and companies.",
+"src": "pp. 231-250",
+"retest": {
+"q": "May a locker be rented to an NRI?",
+"options": [
+"No, never",
+"Yes, lockers may be rented to NRIs",
+"Only with RBI approval",
+"Only jointly with a resident"
+],
+"answer": 1,
+"explain": "Lockers may be rented to NRIs. Note that an NRI's POA holder may operate the locker but may NOT surrender it."
+}
+},
+{
+"id": "c07-q002",
+"ch": 7,
+"topic": "Eligibility",
+"subtopic": "Visually impaired hirers",
+"level": 3,
+"type": "exception",
+"q": "What special provision applies to blind or visually impaired locker hirers?",
+"options": [
+"They must always operate jointly with a sighted person",
+"They may hold singly or jointly without insisting on joint operation, and get an additional locking facility",
+"They are not eligible to hire lockers",
+"They may hold only through a Power of Attorney"
+],
+"answer": 1,
+"explain": "Illiterate, blind and visually impaired persons may hold lockers singly or jointly WITHOUT the Bank insisting on joint operation, and blind or visually impaired hirers are given an additional locking facility. They may operate singly (self or POA) or jointly (with one sighted hirer, all blind, or through a POA).",
+"why": [
+"Joint operation must not be insisted upon.",
+"Correct — singly or jointly without insisting on joint operation, plus an additional locking facility.",
+"They are fully eligible.",
+"A POA is one option, not the only one."
+],
+"trick": "No insisting on a joint operation, and an EXTRA lock for security. Accessibility plus protection.",
+"takeaway": "Blind/visually impaired: may hold singly or jointly, no insistence on joint operation, additional locking facility provided.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q003",
+"ch": 7,
+"topic": "STDR",
+"subtopic": "Security deposit",
+"level": 3,
+"type": "numerical",
+"q": "The STDR taken as security for a locker covers:",
+"options": [
+"1 year's rent plus break-open charge",
+"2 years' rent plus break-open charge",
+"3 years' rent plus break-open charge",
+"5 years' rent only"
+],
+"answer": 2,
+"explain": "The STDR covers 3 years' rent plus the break-open charge. A lien is marked on it and removed when the locker is surrendered.",
+"why": [
+"One year's rent is insufficient cover.",
+"Two years' rent relates to the average balance test for waiver, not the STDR itself.",
+"Correct — 3 years' rent plus the break-open charge.",
+"The STDR also covers the break-open charge, and the period is 3 years."
+],
+"trick": "Three years of rent plus the cost of breaking in — the Bank covers its worst case.",
+"takeaway": "STDR = 3 years' rent + break-open charge; lien marked, removed on surrender.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q004",
+"ch": 7,
+"topic": "STDR",
+"subtopic": "Waiver conditions",
+"level": 4,
+"type": "eligibility",
+"q": "The STDR is NOT obtained from a customer with a 'satisfactory operative account'. Which set of conditions defines that?",
+"options": [
+"KYC compliant; SB/CA for the last 3 years; not inoperative for the last 1 year; average balance covering 2 years' rent for the last 1 year",
+"KYC compliant; account for 1 year; balance covering 1 year's rent",
+"Any account holder with a minimum balance of Rs. 25,000",
+"Only salaried customers qualify"
+],
+"answer": 0,
+"explain": "A satisfactory operative account means: KYC compliant, an SB or CA held for the last 3 years, not inoperative in the last 1 year, and an average balance covering 2 years' rent during the last 1 year. The STDR stipulation also does not apply to Salaried, HNI, Wealth, VIP and Staff/Staff Pensioner customers.",
+"why": [
+"Correct — all four conditions must be met together.",
+"These conditions are far looser than those prescribed.",
+"A flat balance figure is not the test.",
+"Salaried customers are separately exempt, but they are not the only exempt group."
+],
+"trick": "3 years of account, 1 year of activity, 2 years of rent in average balance. 3-1-2.",
+"takeaway": "Satisfactory operative account: KYC compliant + SB/CA 3 years + not inoperative 1 year + average balance covering 2 years' rent in the last 1 year. Exempt groups: Salaried, HNI, Wealth, VIP, Staff/Staff Pensioners.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q005",
+"ch": 7,
+"topic": "Power of Attorney",
+"subtopic": "Agent's powers",
+"level": 3,
+"type": "exception",
+"q": "A locker hirer appoints an agent under a notarised Power of Attorney. What can the agent NOT do?",
+"options": [
+"Operate the locker",
+"Surrender the locker",
+"Access the locker in the hirer's absence",
+"Sign the SD Locker Access Register"
+],
+"answer": 1,
+"explain": "A POA holder may OPERATE the locker but may NOT surrender it. The same restriction applies to an NRI's POA holder. The POA must be notarised, specific to the locker and must mention the locker number, and CIF creation of the agent and linking to the locker is mandatory.",
+"why": [
+"Operation is exactly what the POA permits.",
+"Correct — the POA holder may operate but NOT surrender.",
+"Access in the hirer's absence is the purpose of the POA.",
+"The agent signs the register when operating."
+],
+"trick": "Open yes, close no. Surrender ends the contract and only the hirer can do that.",
+"takeaway": "POA holder may OPERATE but NOT SURRENDER. POA must be notarised before a Notary Public/Executive Magistrate, specific to the locker, mentioning the locker number; agent's CIF creation and linking is mandatory.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q006",
+"ch": 7,
+"topic": "Rent",
+"subtopic": "Rent schedule",
+"level": 3,
+"type": "numerical",
+"q": "The annual rent (excluding GST) for a Small locker at a Metro/Urban centre and a RUSU centre respectively is:",
+"options": [
+"Rs. 2,000 and Rs. 1,500",
+"Rs. 4,000 and Rs. 3,000",
+"Rs. 1,500 and Rs. 1,000",
+"Rs. 2,500 and Rs. 2,000"
+],
+"answer": 0,
+"explain": "Small lockers cost Rs. 2,000 at Metro/Urban centres and Rs. 1,500 at RUSU centres. Medium is Rs. 4,000/Rs. 3,000, Large Rs. 8,000/Rs. 6,000 and Very Large (Extra) Rs. 12,000/Rs. 9,000.",
+"why": [
+"Correct — Small: Rs. 2,000 Metro/Urban, Rs. 1,500 RUSU.",
+"These are the MEDIUM locker rates.",
+"These figures are below the prescribed rates.",
+"These figures do not match the schedule."
+],
+"trick": "2-4-8-12 for Metro/Urban; 1.5-3-6-9 for RUSU. The RUSU rate is three-quarters of the urban one.",
+"takeaway": "Rent (Metro-Urban/RUSU): Small 2,000/1,500 · Medium 4,000/3,000 · Large 8,000/6,000 · Very Large 12,000/9,000, plus GST.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q007",
+"ch": 7,
+"topic": "Rent",
+"subtopic": "Payment timing",
+"level": 3,
+"type": "application",
+"q": "When is locker rent payable, and when is it recovered in subsequent years?",
+"options": [
+"Monthly in arrears",
+"In advance up to 31 March of the current financial year, pro-rata including the month of hiring; thereafter on 2 April every year",
+"Annually on the anniversary of hiring",
+"Quarterly in advance"
+],
+"answer": 1,
+"explain": "Rent is payable in advance up to 31 March of the current financial year, calculated pro-rata and including the month of hiring. No advance rent is collected for the NEXT financial year at that time. Thereafter rent is recovered on 2 April every year.",
+"why": [
+"Rent is payable in advance, not monthly in arrears.",
+"Correct — in advance to 31 March pro-rata, then on 2 April each year.",
+"Recovery is aligned to the financial year, not the hiring anniversary.",
+"Recovery is annual, not quarterly."
+],
+"trick": "Everything lines up with the financial year: pay to 31 March, then every 2 April.",
+"takeaway": "Rent in advance to 31 March pro-rata including the month of hiring; no advance for the next FY; thereafter recovered on 2 April each year.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q008",
+"ch": 7,
+"topic": "Charges",
+"subtopic": "Overdue penalty",
+"level": 4,
+"type": "numerical",
+"q": "For overdue locker rent, the penalty in addition to the pending rent is:",
+"options": [
+"A flat 10% of annual rental",
+"10%, 20%, 30% and 40% of annual rental for the 1st, 2nd, 3rd and 4th quarter and a one-year delay respectively",
+"2% per month of delay",
+"25% of annual rental in all cases"
+],
+"answer": 1,
+"explain": "The penalty escalates with the delay: 10% for the first quarter, 20% for the second, 30% for the third and 40% for the fourth quarter and a one-year delay — all as a percentage of the annual rental, in addition to the pending rent itself.",
+"why": [
+"The penalty escalates and is not flat.",
+"Correct — 10%, 20%, 30%, 40% by quarter of delay.",
+"It is not calculated on a per-month basis.",
+"The penalty varies by the length of delay."
+],
+"trick": "Ten per cent per quarter of delay, compounding the pressure: 10-20-30-40.",
+"takeaway": "Overdue rent penalty: 10%/20%/30%/40% of annual rental for 1st/2nd/3rd/4th quarter and one-year delay, plus the pending rent.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q009",
+"ch": 7,
+"topic": "Charges",
+"subtopic": "Visits",
+"level": 2,
+"type": "numerical",
+"q": "How many free locker visits are allowed per financial year, and what is charged thereafter?",
+"options": [
+"6 free, then Rs. 100 + GST per visit",
+"12 free, then Rs. 100 + GST per visit",
+"12 free, then Rs. 50 + GST per visit",
+"Unlimited free visits"
+],
+"answer": 1,
+"explain": "Twelve visits are free per financial year, after which Rs. 100 plus GST is charged per visit. One-time registration is Rs. 500 + GST for small and medium lockers and Rs. 1,000 + GST for large and extra large.",
+"why": [
+"The free allowance is 12, not 6.",
+"Correct — 12 free visits per FY, then Rs. 100 + GST per visit.",
+"The charge thereafter is Rs. 100 + GST, not Rs. 50.",
+"Visits are not unlimited."
+],
+"trick": "One free visit a month on average — 12 a year.",
+"takeaway": "12 free visits per FY, then Rs. 100 + GST. Registration Rs. 500 + GST (small/medium), Rs. 1,000 + GST (large/extra large). Break open/loss of key Rs. 1,000 + GST plus actual cost.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q010",
+"ch": 7,
+"topic": "Concessions",
+"subtopic": "Rent concessions",
+"level": 4,
+"type": "numerical",
+"q": "The locker rent concession for Exclusif/Wealth customers is:",
+"options": [
+"10%",
+"25%",
+"50%",
+"Nil"
+],
+"answer": 2,
+"explain": "Exclusif and Wealth customers receive a 50% concession, as do Rhodium and Platinum variants and SBI ROYLE, and the Rhodium, Platinum and Diamond variants of RSP, PSP, CGSP and SGSP salary accounts. Gold variants get 10%, Diamond 15% and Platinum 25% for DSP/CAPSP/ICGSP.",
+"why": [
+"10% applies to Gold variant DSP/CAPSP/ICGSP and retired personnel.",
+"25% applies to Platinum variant DSP/CAPSP/ICGSP, and to lockers awkwardly positioned.",
+"Correct — 50% for Exclusif/Wealth.",
+"A concession is available."
+],
+"trick": "Defence variants climb 10-15-25 (Gold-Diamond-Platinum). Wealth and Exclusif go straight to 50%.",
+"takeaway": "10% Gold DSP/CAPSP/ICGSP and retired personnel · 15% Diamond · 25% Platinum · 50% Exclusif/Wealth, Rhodium & Platinum, SBI ROYLE · 25% one-time first year for lockers above 5.5 feet or below 3 feet.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q011",
+"ch": 7,
+"topic": "Operation",
+"subtopic": "Unoperated lockers",
+"level": 4,
+"type": "application",
+"q": "A locker has not been operated for more than 7 years, although the rent has been paid regularly. What should the branch do?",
+"options": [
+"Take no action, as the rent is being paid",
+"Advise the hirer to operate or surrender the locker, and on failure open it after due notice",
+"Immediately break open the locker",
+"Transfer the locker to another customer"
+],
+"answer": 1,
+"explain": "Even where rent is being paid regularly, a locker unoperated for more than 7 years triggers action: the hirer is advised to operate or surrender it, and on failure the locker is opened after due notice. Payment of rent does not by itself justify indefinite inactivity.",
+"why": [
+"Regular payment of rent does NOT excuse seven years of inactivity.",
+"Correct — advise to operate or surrender, then open after due notice.",
+"Break-open may only follow due notice and the prescribed procedure.",
+"The locker cannot simply be reassigned."
+],
+"trick": "Paying rent is not enough — the Bank wants to know the locker is genuinely in use.",
+"takeaway": "Unoperated more than 7 years → advise to operate or surrender EVEN IF rent is paid regularly; open after due notice.",
+"src": "pp. 231-250",
+"retest": {
+"q": "Break-open of a locker must take place before a committee comprising:",
+"options": [
+"Two branch officers only",
+"Two branch officers and two independent witnesses",
+"The Branch Manager alone",
+"One officer and the hirer"
+],
+"answer": 1,
+"explain": "Break-open requires two branch officers plus two independent witnesses. A video of the break-open, inventory and safekeeping is preserved for 5 years or until any dispute or court case is settled, whichever is longer."
+}
+},
+{
+"id": "c07-q012",
+"ch": 7,
+"topic": "Overdue notices",
+"subtopic": "Notice sequence",
+"level": 4,
+"type": "sequence",
+"q": "The correct sequence of overdue locker rent notices is:",
+"options": [
+"Reminder-I, Reminder-II, Final Notice, Public Notice",
+"Notice on or before due date, Reminder-I after 1 month, Reminder-II on COS 405 after 2 months, Final Notice on COS 406 after 3 months",
+"Final Notice first, then reminders",
+"A single notice after 6 months"
+],
+"answer": 1,
+"explain": "The sequence is: notice on or before the due date; Reminder-I after 1 month; Reminder-II on COS 405 after 2 months; and a Final Notice on COS 406 after 3 months, giving one month to pay. Notices go by letter, email and SMS, and the acknowledgement card must be preserved.",
+"why": [
+"This omits the initial notice on or before the due date and the specific COS forms.",
+"Correct — notice, Reminder-I (1 month), Reminder-II on COS 405 (2 months), Final Notice on COS 406 (3 months).",
+"The Final Notice comes last, not first.",
+"A graduated sequence of four communications is prescribed."
+],
+"trick": "COS 405 is the second reminder, COS 406 the final notice — the numbers run in order.",
+"takeaway": "Notice by due date → Reminder-I at 1 month → Reminder-II (COS 405) at 2 months → Final Notice (COS 406) at 3 months with one month to pay. If undelivered or untraceable: public notice in two dailies (one English, one local) giving 30 days.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q013",
+"ch": 7,
+"topic": "Operation",
+"subtopic": "Joint lockers",
+"level": 3,
+"type": "application",
+"q": "A locker is held jointly on an 'Either or Survivor' basis. Who may surrender and close it?",
+"options": [
+"Either of the hirers",
+"Both hirers only",
+"The senior hirer alone",
+"Any hirer with the Branch Manager's approval"
+],
+"answer": 1,
+"explain": "Although an E or S mandate permits either hirer to OPERATE the locker, surrender and closure require BOTH hirers to act. Ending the contract is a more serious act than merely accessing the locker.",
+"why": [
+"Either may operate, but not surrender.",
+"Correct — surrender and closure by both hirers only.",
+"There is no concept of a senior hirer for this purpose.",
+"The Branch Manager cannot substitute for the second hirer's consent."
+],
+"trick": "E or S lets either one IN; it takes both to get OUT.",
+"takeaway": "E or S joint locker: operation by either, but SURRENDER AND CLOSURE BY BOTH only. A revoked mandate in a joint locker means access to all hirers jointly.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q014",
+"ch": 7,
+"topic": "Operation",
+"subtopic": "System and controls",
+"level": 3,
+"type": "direct",
+"q": "Locker accounts are opened in which system, and what must be embossed on every locker key?",
+"options": [
+"CBS directly; the hirer's account number",
+"LAMP (Locker Allocation Management Project) of CBS; the five-digit branch code",
+"LAMS; the locker size code",
+"YONO; the customer's CIF"
+],
+"answer": 1,
+"explain": "Locker accounts are opened in LAMP — the Locker Allocation Management Project of CBS. Every locker key must be embossed with the five-digit branch code, for example SBI/00001. For unrented or surrendered lockers, the custodian key and the hirer key must not be held by the same official.",
+"why": [
+"Lockers are handled through LAMP within CBS, and the key carries the branch code.",
+"Correct — LAMP of CBS; five-digit branch code embossed, e.g. SBI/00001.",
+"LAMS is a different system referenced in the Chairman's priorities.",
+"YONO is not used for locker allocation."
+],
+"trick": "LAMP lights up the locker allocation. The key carries the branch, not the customer.",
+"takeaway": "LAMP (Locker Allocation Management Project) of CBS; five-digit branch code embossed on every key (SBI/00001); custodian key and hirer key never with the same official.",
+"src": "pp. 231-250"
+},
+{
+"id": "c07-q101",
+"ch": 7,
+"topic": "Locker Eligibility",
+"subtopic": "Minor",
+"level": 2,
+"type": "eligibility",
+"q": "A Safe Deposit Locker is extended to a Minor. What must the branch ensure?",
+"options": [
+"Minors are not eligible for lockers at all",
+"The minor may operate the locker personally after attaining 10 years of age",
+"The lawful guardian must act on behalf of the minor and the account must clearly read 'lawful guardian and acting on behalf of Name (minor)'",
+"A court-appointed guardian is compulsory in every minor locker case"
+],
+"answer": 2,
+"explain": "Individuals including Minors are eligible for the Locker facility. Where the facility is extended to a Minor it must be ensured that the lawful guardian of the minor is acting on behalf of the Minor, and it should be clearly mentioned as: Mr/Mrs ____ lawful guardian and acting on behalf of Name (minor).",
+"why": [
+"Wrong - minors are expressly eligible for the locker facility",
+"Wrong - no such age-based self-operation is permitted; the lawful guardian acts throughout",
+"Correct - the lawful guardian acts on behalf of the minor and the prescribed wording must be recorded",
+"Wrong - the lawful guardian acts; no court order is stipulated"
+],
+"trick": "Minor locker = guardian's hands, minor's name.",
+"takeaway": "LOCKER: individuals including MINORS eligible; SAFE CUSTODY ARTICLE: ALL customers (individuals, HUFs, firms, companies) eligible. Minor locker -> LAWFUL GUARDIAN acting on behalf, recorded as 'lawful guardian and acting on behalf of Name (minor)'.",
+"src": "pp. 83-93",
+"retest": {
+"q": "Which customers are eligible for the facility of Safe Custody Article?",
+"options": [
+"Only individuals",
+"Only individuals and sole proprietorships",
+"All customers - individuals, HUFs, Firms, Companies etc.",
+"Only resident individuals and HUFs"
+],
+"answer": 2,
+"explain": "All customers (individuals, HUFs, Firms, Companies etc.) are eligible for the facility of Safe Custody Article, whereas the locker facility is for individuals including minors."
+}
+},
+{
+"id": "c07-q102",
+"ch": 7,
+"topic": "Locker Allotment",
+"subtopic": "Mandates",
+"level": 3,
+"type": "direct",
+"q": "In which forms can a Safe Deposit Locker be allotted to individuals?",
+"options": [
+"Single or joint name with E or S, F or S, L or S, or Jointly mandate with other individuals",
+"Only in single name",
+"Only jointly, never singly",
+"Single name or 'Either or Survivor' only - F or S and L or S are not permitted for lockers"
+],
+"answer": 0,
+"explain": "A locker is allotted to an individual, in single or joint name with E or S (Either or Survivor), F or S (Former or Survivor), L or S (Latter or Survivor) or on a Jointly mandate with other individuals.",
+"why": [
+"Correct - single, E or S, F or S, L or S and Jointly are all permitted locker mandates",
+"Wrong - joint allotment with survivorship mandates is expressly allowed",
+"Wrong - single allotment to an individual is the basic form",
+"Wrong - F or S and L or S are both listed as permissible locker mandates"
+],
+"trick": "Locker mandates read like a deposit account: E or S, F or S, L or S, Jointly.",
+"takeaway": "LOCKER MANDATES: single, E or S, F or S, L or S, or JOINTLY with other individuals. Relationship = LESSOR and LESSEE on a LEASE AGREEMENT; allotment on FIRST-COME FIRST-SERVED basis.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q103",
+"ch": 7,
+"topic": "Locker Allotment",
+"subtopic": "Number of lockers",
+"level": 2,
+"type": "tricky",
+"q": "How many Safe Deposit Lockers may be allotted to one individual?",
+"options": [
+"Only one locker per individual",
+"Maximum two lockers per individual",
+"Maximum two lockers, and a third only with Regional Manager's approval",
+"There is no restriction on the number of lockers allotted to any individual"
+],
+"answer": 3,
+"explain": "The source states plainly that there is no restriction on allotment of number of lockers to any individual.",
+"why": [
+"Wrong - there is no one-locker cap",
+"Wrong - no numerical cap of two is prescribed",
+"Wrong - no approval-based cap exists",
+"Correct - there is NO restriction on the number of lockers that may be allotted to any individual"
+],
+"trick": "No cap on count - the only queue is first-come first-served.",
+"takeaway": "NO RESTRICTION on the NUMBER of lockers per individual. Allotment is FIRST-COME FIRST-SERVED, on a LEASE AGREEMENT, relationship LESSOR-LESSEE.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q104",
+"ch": 7,
+"topic": "Locker Allotment",
+"subtopic": "Legal relationship",
+"level": 3,
+"type": "conceptual",
+"q": "On what basis is a locker allotted, and what document governs it?",
+"options": [
+"On seniority of the customer's relationship, under a bailment contract",
+"On a first-come first-served basis, under a lease agreement between bank and customer",
+"On the branch head's discretion, under a safe custody receipt",
+"On a lottery basis among applicants, under a power of attorney"
+],
+"answer": 1,
+"explain": "Locker allotment is on a first-come first-served basis and the locker is allotted on a lease agreement between the bank and the customer; the legal relationship is that of lessor and lessee.",
+"why": [
+"Wrong - bailment governs Safe Custody Articles, not lockers, and allotment is not by seniority",
+"Correct - first-come first-served allotment on a LEASE AGREEMENT, making the parties lessor and lessee",
+"Wrong - a safe custody receipt relates to safe deposit articles",
+"Wrong - no lottery system is prescribed"
+],
+"trick": "Locker = LEASE (lessor/lessee); Article = BAILMENT (bailee/bailor).",
+"takeaway": "LOCKER: first-come first-served, LEASE AGREEMENT, LESSOR-LESSEE, agreement on COS 404. SAFE CUSTODY ARTICLE: BAILMENT, BAILEE-BAILOR, Sections 151 & 152 Indian Contract Act 1872.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q105",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "Visually impaired hirers",
+"level": 4,
+"type": "exception",
+"q": "Which mode of operation is recognised for visually impaired/blind locker hirers?",
+"options": [
+"Only joint operation with a sighted hirer is permitted",
+"Only operation through a power of attorney holder is permitted",
+"Singly by the hirer himself or through power of attorney, and jointly where one joint hirer is not blind, where all joint hirers are blind, or through power of attorney",
+"A blind person can never be allotted a locker in single name"
+],
+"answer": 2,
+"explain": "A locker may be allotted to an illiterate/visually impaired/blind person singly or jointly operated, without insisting on joint operation. Singly, such a person operates the locker himself or through a power of attorney; jointly, operation is allowed where one of the joint hirers is not blind, where all the joint hirers are blind/visually impaired, or through a power of attorney.",
+"why": [
+"Wrong - joint operation must not be insisted upon; single operation is allowed",
+"Wrong - the hirer may operate the locker himself",
+"Correct - all four routes are listed: self singly, POA singly, joint (one sighted, or all blind), and joint through POA",
+"Wrong - allotment to a blind person in single name is expressly permitted"
+],
+"trick": "Never insist on joint operation - blind hirers may operate alone, together, or by POA.",
+"takeaway": "ILLITERATE/VISUALLY IMPAIRED/BLIND: locker allotted SINGLY or JOINTLY, WITHOUT insisting on joint operation; such hirers get an ADDITIONAL (person) LOCKING FACILITY. Operation singly (self or POA) or jointly (one hirer sighted, all hirers blind, or via POA).",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q106",
+"ch": 7,
+"topic": "Locker Security",
+"subtopic": "STDR lien",
+"level": 3,
+"type": "direct",
+"q": "What happens to the lien marked on the STDR taken as locker security?",
+"options": [
+"Lien is marked over the deposit and is removed on surrender of the locker",
+"The lien continues for three years after surrender of the locker",
+"No lien is marked - only the receipt is held in safe custody",
+"The deposit is appropriated towards rent at the time of surrender in all cases"
+],
+"answer": 0,
+"explain": "An STDR covering 3 years' rent and the charge of breaking open the locker in case of eventuality is obtained. Lien will be marked over the deposit and on surrender of the Locker the lien will be removed.",
+"why": [
+"Correct - lien is marked on the STDR and removed when the locker is surrendered",
+"Wrong - the lien is removed on surrender, not carried for three further years",
+"Wrong - a lien is specifically marked over the deposit",
+"Wrong - the lien is simply removed on surrender; automatic appropriation is not stipulated"
+],
+"trick": "Lien on, locker on; locker off, lien off.",
+"takeaway": "LOCKER STDR covers 3 YEARS' RENT + BREAK-OPEN CHARGE. LIEN marked over the deposit, REMOVED on SURRENDER of locker. Not obtained from existing locker holders or those with satisfactory operative accounts.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q107",
+"ch": 7,
+"topic": "Locker Security",
+"subtopic": "Satisfactory operative account",
+"level": 4,
+"type": "numerical",
+"q": "To qualify as a 'satisfactory operative account' so that no Term Deposit is obtained, for how long must the Savings Bank/Current Account have been maintained and what balance must it show?",
+"options": [
+"1 year of account, average balance covering 1 year's rent",
+"2 years of account, average balance covering 3 years' rent",
+"5 years of account, average balance covering 2 years' rent",
+"3 years of account, average balance for the last one year covering two years' rent"
+],
+"answer": 3,
+"explain": "Satisfactory operative account criteria: the account should be KYC compliant; the customer should be maintaining a Savings Bank/Current Account for the last 3 years; the account should not be inoperative for the last year; and the customer should be maintaining an average account balance that would cover two years' rent for the last one year.",
+"why": [
+"Wrong - the account tenure is 3 years and the balance benchmark is two years' rent",
+"Wrong - the balance must cover two years' rent, not three, and tenure is 3 years",
+"Wrong - the account requirement is 3 years, not 5",
+"Correct - SB/CA for the last 3 YEARS and average balance for the last ONE YEAR covering TWO YEARS' rent"
+],
+"trick": "3 years old, 1 year watched, 2 years' rent covered.",
+"takeaway": "SATISFACTORY OPERATIVE ACCOUNT = KYC compliant + SB/CA for last 3 YEARS + NOT inoperative for last 1 YEAR + average balance for last 1 YEAR covering 2 YEARS' RENT. Such customers give NO STDR (STDR otherwise covers 3 years' rent + break-open charge).",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q108",
+"ch": 7,
+"topic": "Locker Security",
+"subtopic": "STDR exemptions",
+"level": 4,
+"type": "eligibility",
+"q": "The stipulation for obtaining a Term Deposit while availing the locker facility is NOT applicable to which categories?",
+"options": [
+"Only Staff and Staff Pensioners",
+"Salaried, HNI, Wealth, VIP customers and Staff/Staff Pensioners",
+"Only NRI and HUF customers",
+"Only customers holding lockers of Small and Medium size"
+],
+"answer": 1,
+"explain": "The stipulation for obtaining a Term Deposit will not be applicable for Salaried, HNI, Wealth, VIP Customers, and Staff/Staff Pensioners while availing the locker facility.",
+"why": [
+"Wrong - staff are included but the exempt list is wider",
+"Correct - Salaried, HNI, Wealth, VIP customers and Staff/Staff Pensioners are exempt from the Term Deposit stipulation",
+"Wrong - NRI and HUF are not the listed exemption",
+"Wrong - the exemption is by customer category, not locker size"
+],
+"trick": "SHWVS - Salaried, HNI, Wealth, VIP, Staff: no STDR needed.",
+"takeaway": "NO TERM DEPOSIT stipulation for SALARIED, HNI, WEALTH, VIP customers and STAFF/STAFF PENSIONERS. Also not obtained from EXISTING locker holders or those with SATISFACTORY OPERATIVE ACCOUNTS.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q109",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "Non-home branch",
+"level": 3,
+"type": "situation",
+"q": "A locker hirer of Branch X visits Branch Y and asks to operate his locker and withdraw goods lodged in safe custody. What is the position?",
+"options": [
+"Permitted at any branch in the same district",
+"Permitted at any CBS branch after identity verification",
+"Transactions relating to the locker and lodgment/withdrawal of goods from safe are not allowed at non-home branches",
+"Permitted only for withdrawal, not for lodgment"
+],
+"answer": 2,
+"explain": "Transactions related to the locker and lodgment/withdrawal of goods from the safe are not allowed at non-home branches.",
+"why": [
+"Wrong - there is no same-district relaxation",
+"Wrong - CBS does not make locker transactions portable across branches",
+"Correct - locker transactions and lodgment/withdrawal of safe goods are NOT allowed at non-home branches",
+"Wrong - neither lodgment nor withdrawal is allowed away from the home branch"
+],
+"trick": "Lockers never travel - home branch only.",
+"takeaway": "LOCKER transactions and LODGMENT/WITHDRAWAL of safe goods: NOT allowed at NON-HOME branches. Deceased locker claims too are submitted and sanctioned at the HOME BRANCH ONLY.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q110",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "Agent / POA",
+"level": 4,
+"type": "direct",
+"q": "Where a locker is to be operated by an agent, what is required in addition to a duly notarised Power of Attorney?",
+"options": [
+"The Power of Attorney must be specific and mention the locker number, the agent's photograph and KYC must be obtained, and CIF creation of the agent and its linking with the locker is mandatory",
+"A general Power of Attorney is enough; no locker number need be mentioned",
+"Only the agent's photograph is required; CIF creation is optional",
+"The agent must himself open a locker at the same branch"
+],
+"answer": 0,
+"explain": "Where locker-hirer(s) wish to operate the locker through an individual (agent), a notarised Power of Attorney in favour of that individual shall be obtained. The Power of Attorney should be specific and mention the locker number also. Photograph and KYC documents of the agent shall be obtained, and CIF creation of the agent and linking of the same with the locker is mandatory.",
+"why": [
+"Correct - specific POA quoting the locker number, agent's photograph and KYC, and mandatory CIF creation and linking",
+"Wrong - the POA must be specific and must mention the locker number",
+"Wrong - CIF creation of the agent and linking with the locker is mandatory",
+"Wrong - no such requirement exists"
+],
+"trick": "Specific POA + locker number + agent's CIF linked - nothing general will do.",
+"takeaway": "AGENT OPERATION: NOTARISED POA (before Notary Public/Executive Magistrate), SPECIFIC and quoting the LOCKER NUMBER; agent's PHOTOGRAPH + KYC; CIF CREATION of agent and LINKING with locker MANDATORY. POA holder can OPERATE but CANNOT SURRENDER the locker.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q111",
+"ch": 7,
+"topic": "Locker Charges",
+"subtopic": "Types of charges",
+"level": 3,
+"type": "rapidfire",
+"q": "Apart from locker rent, which custody charges are recovered?",
+"options": [
+"Processing fee, documentation charge, inspection charge and closure charge",
+"Annual maintenance charge, insurance premium, key deposit and CCTV charge",
+"Nomination charge, access charge, renewal charge and stamp duty",
+"One-time registration charge, break open charge for locker, locker visit charge and locker rent overdue charge"
+],
+"answer": 3,
+"explain": "Custody charges recovered apart from locker rent are (a) One time Registration Charge, (b) Break open charge for Locker, (c) Locker Visit Charge, and (d) Locker Rent Overdue Charge.",
+"why": [
+"Wrong - these are not the prescribed locker charges",
+"Wrong - no insurance premium, key deposit or CCTV charge is levied on the hirer",
+"Wrong - these items are not listed",
+"Correct - registration, break open, visit and rent overdue charges are the four recovered apart from rent"
+],
+"trick": "Register, Break, Visit, Overdue - the four extras beyond rent.",
+"takeaway": "APART FROM RENT: (1) ONE-TIME REGISTRATION CHARGE - Small/Medium Rs.500+GST, Large/Extra Large Rs.1000+GST; (2) BREAK OPEN CHARGE Rs.1000+GST plus actual expenditure; (3) LOCKER VISIT CHARGE - 12 free in a FY, then Rs.100+GST per visit; (4) LOCKER RENT OVERDUE CHARGE 10/20/30/40 PERCENT.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q112",
+"ch": 7,
+"topic": "Locker Documentation",
+"subtopic": "COS forms",
+"level": 3,
+"type": "direct",
+"q": "Which form number is the locker agreement between the bank and the customer?",
+"options": [
+"COS 405",
+"COS 404",
+"COS 406",
+"COS 403"
+],
+"answer": 1,
+"explain": "COS 404 is the Locker agreement between the bank and the customer.",
+"why": [
+"Wrong - COS 405 is the Reminder-II notice sent 2 months after the due date",
+"Correct - COS 404 is the locker agreement between bank and customer",
+"Wrong - COS 406 is the Final Notice sent 3 months after the due date",
+"Wrong - COS 403 is not the locker agreement"
+],
+"trick": "404 Agreement, 405 Reminder-II, 406 Final Notice - count upward with the trouble.",
+"takeaway": "COS 404 = LOCKER AGREEMENT. COS 405 = REMINDER-II (2 months after due date). COS 406 = FINAL NOTICE (3 months after due date, giving 1 month to pay). Reminder-I goes 1 MONTH after due date.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q113",
+"ch": 7,
+"topic": "Locker Rent Recovery",
+"subtopic": "Notices",
+"level": 4,
+"type": "sequence",
+"q": "Which notices are sent on COS 405 and COS 406, and when?",
+"options": [
+"COS 405 on the due date and COS 406 one month after the due date",
+"COS 405 one month after and COS 406 two months after the due date",
+"COS 405 as Reminder-II two months after the due date, and COS 406 as the Final Notice three months after the due date giving one month's time to pay",
+"COS 405 as the Final Notice three months after and COS 406 as a public notice six months after the due date"
+],
+"answer": 2,
+"explain": "Notices run as: notice on or before the due date for payment of locker rent/charges due; Reminder-I 1 month after the due date; Reminder-II on COS 405, 2 months after the due date; Final Notice on COS 406, 3 months after the due date giving one-month time to pay.",
+"why": [
+"Wrong - COS 405 goes two months after the due date, not on it",
+"Wrong - Reminder-I at one month carries no COS number in the list; COS 405 is at two months",
+"Correct - COS 405 = Reminder-II at 2 months; COS 406 = Final Notice at 3 months with one month to pay",
+"Wrong - the final notice is COS 406 at three months; public notice follows only if the letter returns undelivered"
+],
+"trick": "Due date -> 1 month Reminder-I -> 2 months COS 405 -> 3 months COS 406 (+1 month to pay).",
+"takeaway": "NOTICE SEQUENCE: notice ON/BEFORE DUE DATE -> REMINDER-I at 1 MONTH -> REMINDER-II on COS 405 at 2 MONTHS -> FINAL NOTICE on COS 406 at 3 MONTHS giving 1 MONTH to pay. Notice goes by LETTER + EMAIL + SMS; the ACKNOWLEDGEMENT CARD must be kept on record.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q114",
+"ch": 7,
+"topic": "Locker Rent",
+"subtopic": "Very Large locker",
+"level": 3,
+"type": "numerical",
+"q": "What is the annual rent (excluding GST) of a Very Large/Extra locker at Metro/Urban and at Semi-Urban/Rural centres?",
+"options": [
+"Rs.8000 and Rs.6000",
+"Rs.10000 and Rs.7500",
+"Rs.15000 and Rs.12000",
+"Rs.12000 and Rs.9000"
+],
+"answer": 3,
+"explain": "The locker rent table shows Very Large (Extra) lockers at Rs.12000 for Metro/Urban and Rs.9000 for RUSU (semi-urban and rural), plus GST in each case.",
+"why": [
+"Wrong - Rs.8000/Rs.6000 is the Large locker rent",
+"Wrong - these figures do not appear in the rent table",
+"Wrong - no size carries Rs.15000/Rs.12000",
+"Correct - Very Large/Extra = Rs.12000 Metro/Urban and Rs.9000 RUSU, plus GST"
+],
+"trick": "2-4-8-12 in metro; three-quarters of each in RUSU: 1.5-3-6-9.",
+"takeaway": "LOCKER RENT +GST (Metro/Urban | RUSU): SMALL Rs.2000 | Rs.1500; MEDIUM Rs.4000 | Rs.3000; LARGE Rs.8000 | Rs.6000; VERY LARGE/EXTRA Rs.12000 | Rs.9000.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q115",
+"ch": 7,
+"topic": "Locker Rent",
+"subtopic": "Large locker",
+"level": 2,
+"type": "numerical",
+"q": "The annual rent plus GST of a Large locker at a Semi-Urban/Rural centre is:",
+"options": [
+"Rs.3000",
+"Rs.8000",
+"Rs.9000",
+"Rs.6000"
+],
+"answer": 3,
+"explain": "Large lockers carry an annual rent of Rs.8000 at Metro/Urban centres and Rs.6000 at semi-urban and rural (RUSU) centres, plus GST.",
+"why": [
+"Wrong - Rs.3000 is the RUSU rent of a Medium locker",
+"Wrong - Rs.8000 is the Metro/Urban rent of a Large locker",
+"Wrong - Rs.9000 is the RUSU rent of a Very Large/Extra locker",
+"Correct - Large locker at RUSU is Rs.6000 + GST, against Rs.8000 + GST at Metro/Urban"
+],
+"trick": "Large: 8 in the city, 6 in the country.",
+"takeaway": "LARGE locker = Rs.8000 Metro/Urban, Rs.6000 RUSU (+GST). Large/Extra Large sizes also attract the higher ONE-TIME REGISTRATION CHARGE of Rs.1000+GST.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q116",
+"ch": 7,
+"topic": "Locker Rent",
+"subtopic": "Medium locker",
+"level": 2,
+"type": "numerical",
+"q": "A Medium locker is hired at a Metro centre. The annual rent excluding GST is:",
+"options": [
+"Rs.4000",
+"Rs.3000",
+"Rs.2000",
+"Rs.8000"
+],
+"answer": 0,
+"explain": "Medium lockers carry Rs.4000 annual rent at Metro/Urban centres and Rs.3000 at RUSU centres, plus GST.",
+"why": [
+"Correct - Medium at Metro/Urban is Rs.4000 + GST",
+"Wrong - Rs.3000 is the Medium locker rent at RUSU centres",
+"Wrong - Rs.2000 is the Small locker rent at Metro/Urban",
+"Wrong - Rs.8000 is the Large locker rent at Metro/Urban"
+],
+"trick": "Medium doubles Small: 2000 -> 4000 metro, 1500 -> 3000 RUSU.",
+"takeaway": "MEDIUM locker = Rs.4000 Metro/Urban, Rs.3000 RUSU (+GST). Small/Medium one-time REGISTRATION CHARGE = Rs.500+GST.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q117",
+"ch": 7,
+"topic": "Locker Sizes",
+"subtopic": "Sizes and variants",
+"level": 3,
+"type": "direct",
+"q": "Safe deposit lockers are available in how many sizes and how many variant types?",
+"options": [
+"4 sizes and 11 variants",
+"8 sizes and 4 variants",
+"11 sizes and 4 variants",
+"12 sizes and 3 variants"
+],
+"answer": 2,
+"explain": "Safe deposit lockers are in 11 sizes and 4 variant types - Small, Medium, Large and Extra (Very Large).",
+"why": [
+"Wrong - the numbers are the other way round: 11 sizes, 4 variants",
+"Wrong - there are 11 sizes, not 8",
+"Correct - 11 SIZES grouped into 4 VARIANTS (Small, Medium, Large, Extra)",
+"Wrong - no such split is given"
+],
+"trick": "11 sizes squeeze into 4 rent slabs.",
+"takeaway": "11 LOCKER SIZES, 4 VARIANTS. SMALL = sizes A, B; MEDIUM = C, D, E; LARGE = H1, F, G, H, L1; EXTRA = L. Rents Rs.2000/4000/8000/12000 (Metro-Urban) and Rs.1500/3000/6000/9000 (RUSU).",
+"src": "pp. 83-93",
+"retest": {
+"q": "Locker Size A measures 125 x 175 x 492. Which variant does it belong to?",
+"options": [
+"Small",
+"Medium",
+"Large",
+"Extra"
+],
+"answer": 0,
+"explain": "Size A (125 x 175 x 492) and Size B (159 x 210 x 492) form the SMALL variant, rented at Rs.2000 Metro/Urban and Rs.1500 RUSU plus GST."
+}
+},
+{
+"id": "c07-q118",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "Digital mode",
+"level": 4,
+"type": "application",
+"q": "On the digital claim mode, what does a claimant input before pressing 'Fetch', and what happens if the deceased has no locker against that account?",
+"options": [
+"PAN of the claimant and CIF number; the system opens a grievance ticket",
+"Only the locker number; the system routes the claim to the nearest branch",
+"Death certificate number and nominee details; the system auto-sanctions the claim",
+"Name of the deceased locker customer and the Deposit Account Number; the system displays 'Customer does not have locker facility' and does not allow the claimant to proceed"
+],
+"answer": 3,
+"explain": "On the Bank's website (bank.sbi > Customer Care > Claim request for settlement of deceased locker hirer(s)) the claimant inputs the name of the deceased locker customer and the Deposit Account Number and presses 'Fetch'. The system displays lockers available at branches; a separate request must be created for each locker/branch. If the deceased customer has no locker against the deposit account, the system displays 'Customer does not have locker facility' and shall not allow the claimant to proceed further.",
+"why": [
+"Wrong - name of the deceased and the deposit account number are the inputs",
+"Wrong - the locker is fetched from the deposit account number, not keyed in",
+"Wrong - no auto-sanction exists; branch processing and sanction follow",
+"Correct - name of deceased + Deposit Account Number, and the 'Customer does not have locker facility' message blocks further progress"
+],
+"trick": "Name + deposit account -> Fetch -> one request per locker per branch.",
+"takeaway": "DIGITAL CLAIM PATH: bank.sbi > Customer Care > Claim request for settlement of deceased locker hirer(s). Input NAME of deceased + DEPOSIT ACCOUNT NUMBER -> FETCH -> select branch; SEPARATE request for EACH locker/branch; no locker -> 'Customer does not have locker facility'. Upload claimant KYC with latest address + DEATH CERTIFICATE; mobile and email mandatory; a CRM CASE ID is created.",
+"src": "pp. 83-93",
+"retest": {
+"q": "Where the customer has died abroad, which circular lays down guidelines for establishing the veracity of the death certificate issued abroad?",
+"options": [
+"Circular no NBG/PBBU/NRIDEPOSIT/38/2014-15 dated 24.01.2015",
+"Circular no NBG/S&P/LOCKER/12/2015-16 dated 24.01.2016",
+"Circular no NBG/PBBU/NRIDEPOSIT/24/2015-16 dated 38.01.2015",
+"No circular exists; branches rely on the Indian Embassy only"
+],
+"answer": 0,
+"explain": "In case the customer has passed away at abroad locations, guidelines for establishing the veracity of the death certificate issued abroad are laid down in Circular no NBG/PBBU/NRIDEPOSIT/38/2014-15 dated 24.01.2015."
+}
+},
+{
+"id": "c07-q119",
+"ch": 7,
+"topic": "Locker Charges",
+"subtopic": "Registration charge",
+"level": 3,
+"type": "numerical",
+"q": "The one-time locker registration charge for Small/Medium and for Large/Extra Large lockers respectively is:",
+"options": [
+"Rs.1000 + GST and Rs.2000 + GST",
+"Rs.250 + GST and Rs.500 + GST",
+"Rs.500 + GST and Rs.1000 + GST",
+"Rs.500 + GST for all sizes"
+],
+"answer": 2,
+"explain": "One Time Locker Registration Charge is Rs.500 + GST for Small/Medium lockers and Rs.1000 + GST for Large/Extra Large lockers.",
+"why": [
+"Wrong - the charges are Rs.500 and Rs.1000, not Rs.1000 and Rs.2000",
+"Wrong - no Rs.250 slab exists",
+"Correct - Rs.500+GST for Small/Medium and Rs.1000+GST for Large/Extra Large",
+"Wrong - the charge is size-linked, not uniform"
+],
+"trick": "Small/Medium pay 500; Large/Extra pay 1000 - same 1000 as a break-open.",
+"takeaway": "ONE-TIME REGISTRATION CHARGE: Small/Medium Rs.500+GST; Large/Extra Large Rs.1000+GST. BREAK OPEN / LOSS OF KEY / NON-PAYMENT OF RENT: Rs.1000+GST plus ACTUAL EXPENDITURE for breaking open and changing the lock by the locker manufacturers.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q120",
+"ch": 7,
+"topic": "Locker Charges",
+"subtopic": "Break open charge",
+"level": 4,
+"type": "numerical",
+"q": "What is recovered for breaking open a locker on loss of key or non-payment of locker rent?",
+"options": [
+"Rs.500 + GST only",
+"Rs.1000 + GST, plus the actual expenditure incurred for breaking open the locker and changing the lock by the locker manufacturers",
+"Rs.1000 + GST only, with the bank absorbing the manufacturer's cost",
+"The annual rent of the locker, plus GST"
+],
+"answer": 1,
+"explain": "Breaking open of Locker, Loss of Key or Non-Payment of Locker Rent attracts Rs.1000/- + GST, plus the actual expenditure incurred for breaking open the locker and changing the lock by the manufacturers of the locker.",
+"why": [
+"Wrong - Rs.500+GST is the registration charge for Small/Medium lockers",
+"Correct - Rs.1000+GST PLUS actual expenditure for break-open and lock change by the manufacturers",
+"Wrong - the actual manufacturer expenditure is recovered from the hirer as well",
+"Wrong - the charge is a flat Rs.1000+GST plus actuals, not the annual rent"
+],
+"trick": "Break open = 1000 + whatever the locksmith's bill says.",
+"takeaway": "BREAK OPEN / LOSS OF KEY / RENT DEFAULT: Rs.1000+GST PLUS ACTUAL EXPENDITURE (break open + lock change by manufacturer). The STDR obtained at the time of hiring covers 3 YEARS' RENT AND the BREAK-OPEN CHARGE.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q121",
+"ch": 7,
+"topic": "Rent Concessions",
+"subtopic": "Gold variant",
+"level": 4,
+"type": "direct",
+"q": "Gold variant account holders under DSP/CAPSP/ICGSP, retired personnel, Shaurya family pension account holders and SBI RISHTEY/DSP Agniveer family savings accounts get what locker rent concession?",
+"options": [
+"25 percent",
+"50 percent",
+"10 percent concession in annual locker rentals",
+"15 percent"
+],
+"answer": 2,
+"explain": "Gold variant account holders under DSP/CAPSP/ICGSP, retired personnel and Shaurya family pension accountholders and Family Saving Account - SBI RISHTEY/DSP Agniveer get 10% concession in Annual Locker Rentals.",
+"why": [
+"Wrong - 25% applies to Platinum variant DSP/CAPSP/ICGSP accounts",
+"Wrong - 50% applies to Exclusif/Wealth, Rhodium/Platinum and SBI ROYLE accounts",
+"Correct - the Gold variant group gets 10% concession in annual locker rentals",
+"Wrong - 15% applies to Diamond variant DSP/CAPSP/ICGSP accounts"
+],
+"trick": "Gold 10, Diamond 15, Platinum 25, Rhodium/Wealth 50.",
+"takeaway": "LOCKER RENT CONCESSION LADDER: GOLD variant (DSP/CAPSP/ICGSP), retired personnel, Shaurya family pension, SBI RISHTEY/DSP Agniveer = 10 PERCENT; DIAMOND = 15 PERCENT; PLATINUM = 25 PERCENT; EXCLUSIF/WEALTH, RHODIUM & PLATINUM, SBI ROYLE and Rhodium/Platinum/Diamond of RSP, PSP, CGSP, SGSP salary accounts = 50 PERCENT.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q122",
+"ch": 7,
+"topic": "Rent Concessions",
+"subtopic": "Diamond vs Platinum",
+"level": 4,
+"type": "difference",
+"q": "What is the difference in locker rent concession between Diamond variant and Platinum variant DSP/CAPSP/ICGSP accounts?",
+"options": [
+"Diamond 15 percent and Platinum 25 percent",
+"Diamond 25 percent and Platinum 50 percent",
+"Both get 25 percent",
+"Diamond 10 percent and Platinum 15 percent"
+],
+"answer": 0,
+"explain": "Diamond variant accounts under DSP/CAPSP/ICGSP get 15% concession on locker rent while Platinum variant accounts under DSP/CAPSP/ICGSP get 25% concession on locker rent.",
+"why": [
+"Correct - Diamond 15% and Platinum 25% on locker rent",
+"Wrong - 50% is for Exclusif/Wealth, Rhodium & Platinum and SBI ROYLE",
+"Wrong - the two variants carry different concessions",
+"Wrong - 10% is the Gold variant concession"
+],
+"trick": "Step up the metals: 10 Gold, 15 Diamond, 25 Platinum, 50 Rhodium.",
+"takeaway": "DIAMOND variant = 15 PERCENT; PLATINUM variant = 25 PERCENT; GOLD variant = 10 PERCENT; EXCLUSIF/WEALTH, RHODIUM & PLATINUM, SBI ROYLE = 50 PERCENT locker rent concession.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q123",
+"ch": 7,
+"topic": "Rent Concessions",
+"subtopic": "50 percent slab",
+"level": 3,
+"type": "eligibility",
+"q": "Which of these gets a 50 percent concession on locker rent?",
+"options": [
+"Gold variant DSP accounts",
+"Diamond variant CAPSP accounts",
+"Platinum variant ICGSP accounts",
+"Rhodium and Platinum variant accounts, SBI ROYLE, and Rhodium/Platinum/Diamond variants of RSP, PSP, CGSP, SGSP salary accounts"
+],
+"answer": 3,
+"explain": "Rhodium & Platinum variant accounts and SBI ROYLE get 50% concession on locker rent, as do Rhodium, Platinum & Diamond variants of RSP, PSP, CGSP, SGSP salary accounts, and Exclusif/Wealth accounts.",
+"why": [
+"Wrong - Gold variant gets 10%",
+"Wrong - Diamond variant of DSP/CAPSP/ICGSP gets 15%",
+"Wrong - Platinum variant of DSP/CAPSP/ICGSP gets 25%",
+"Correct - Rhodium & Platinum, SBI ROYLE and Rhodium/Platinum/Diamond of RSP, PSP, CGSP, SGSP salary accounts all get 50%"
+],
+"trick": "Rhodium, ROYLE, Wealth - the half-rent club.",
+"takeaway": "50 PERCENT LOCKER RENT CONCESSION: EXCLUSIF/WEALTH; RHODIUM & PLATINUM variants and SBI ROYLE; RHODIUM, PLATINUM & DIAMOND variants of RSP, PSP, CGSP, SGSP salary accounts. Compare 10/15/25 PERCENT for Gold/Diamond/Platinum of DSP, CAPSP, ICGSP.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q124",
+"ch": 7,
+"topic": "Rent Concessions",
+"subtopic": "Inconvenient position",
+"level": 5,
+"type": "exception",
+"q": "What one-time concession is available to a hirer allotted a locker in an inconvenient position?",
+"options": [
+"50 percent discount for the first two years for lockers above 6 feet",
+"25 percent discount for the first and one time year for lockers positioned above 5.5 feet height and below 3 feet",
+"10 percent discount every year as long as the locker is held",
+"No concession - position of the locker is immaterial"
+],
+"answer": 1,
+"explain": "One time concession for inconvenient position locker holders: lockers at a position above 5.5 feet height and below 3 feet are eligible for 25% discount for the 1st and one time year.",
+"why": [
+"Wrong - the discount is 25% and the height trigger is above 5.5 feet (or below 3 feet)",
+"Correct - 25% discount for the first year only, where the locker sits above 5.5 feet or below 3 feet",
+"Wrong - the concession is a one-time first-year benefit, not perpetual",
+"Wrong - an inconvenient-position concession does exist"
+],
+"trick": "Too high (above 5.5 ft) or too low (below 3 ft) = 25 percent off, once only.",
+"takeaway": "INCONVENIENT POSITION LOCKER: above 5.5 FEET or below 3 FEET -> 25 PERCENT discount for the 1st and ONE TIME year only.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q125",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "Revocation of mandate",
+"level": 4,
+"type": "situation",
+"q": "A jointly operated locker account receives a notice revoking the mandate of operation. How should access now be allowed?",
+"options": [
+"Access is frozen until a court order is produced",
+"Access continues as per the original mandate until the next rent due date",
+"Access should be allowed to all the hirers jointly",
+"Access is allowed only to the hirer who sent the revocation notice"
+],
+"answer": 2,
+"explain": "In the case of a jointly operated account, if a notice regarding revoking the mandate of operation is received, access should be allowed to all the hirers jointly.",
+"why": [
+"Wrong - no court order is needed; joint access is the remedy",
+"Wrong - the revocation takes effect at once, not at the next due date",
+"Correct - on revocation of the mandate, access is allowed to ALL the hirers JOINTLY",
+"Wrong - the revoking hirer gets no preferential single access"
+],
+"trick": "Mandate revoked -> everybody comes together.",
+"takeaway": "JOINT LOCKER, MANDATE REVOKED -> access to ALL HIRERS JOINTLY. JOINT (E or S) locker can be SURRENDERED and CLOSED only by BOTH hirers. Key lost in a joint locker -> advising letter SIGNED BY ALL HIRERS.",
+"src": "pp. 83-93",
+"retest": {
+"q": "A locker is operated jointly, there is no nomination, and one of the hirers dies. To whom may access be given?",
+"options": [
+"To the surviving hirer alone",
+"To the survivor jointly with the legal heirs of the deceased hirer, against death certificate and proof of legal representation",
+"To the legal heirs of the deceased alone",
+"To nobody until the locker is broken open by a committee"
+],
+"answer": 1,
+"explain": "Where the locker is operated jointly and there is no nomination, if one of the hirers dies, access may be given to the survivor jointly with the legal heirs of the deceased hirer; death certificate and proof of legal representation (Probate or Letters of Administration) must be obtained."
+}
+},
+{
+"id": "c07-q126",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "POA execution",
+"level": 3,
+"type": "direct",
+"q": "Before whom must the power of attorney permitting an agent to access a locker be executed?",
+"options": [
+"Before the Notary Public or Executive Magistrate",
+"Before the Branch Manager alone",
+"Before two independent witnesses at the branch",
+"Before a Judicial Magistrate First Class only"
+],
+"answer": 0,
+"explain": "Access to the hirer's agent or attorney should be allowed only against a power of attorney duly executed before the Notary public / Executive Magistrate in favour of the latter.",
+"why": [
+"Correct - the POA must be executed before a Notary Public or an Executive Magistrate",
+"Wrong - branch attestation does not substitute for notarisation",
+"Wrong - witnesses of two are required for break-open, not POA execution",
+"Wrong - an Executive Magistrate or Notary Public is specified"
+],
+"trick": "Notary or Executive Magistrate - nobody else can bless a locker POA.",
+"takeaway": "LOCKER POA: executed before NOTARY PUBLIC / EXECUTIVE MAGISTRATE, SPECIFIC and quoting the LOCKER NUMBER, with agent's PHOTOGRAPH, KYC and mandatory CIF LINKING. The POA holder can OPERATE but CANNOT SURRENDER the locker.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q127",
+"ch": 7,
+"topic": "Locker Eligibility",
+"subtopic": "NRI",
+"level": 3,
+"type": "eligibility",
+"q": "Can a locker be rented out to an NRI, and what can the NRI's POA holder do?",
+"options": [
+"NRIs cannot be allotted lockers",
+"An NRI may hire a locker but no POA holder may be appointed",
+"An NRI may hire a locker and the POA holder may both operate and surrender it",
+"An NRI may hire a locker and the POA holder can operate the locker but cannot surrender it"
+],
+"answer": 3,
+"explain": "A locker can also be rented out to an NRI and the POA holder can operate the locker but cannot surrender it.",
+"why": [
+"Wrong - lockers may be rented to NRIs",
+"Wrong - a POA holder may be appointed and may operate the locker",
+"Wrong - surrender is outside the POA holder's powers",
+"Correct - NRIs may hire lockers; the POA holder may operate but NOT surrender"
+],
+"trick": "POA can open the locker, never close the account.",
+"takeaway": "NRI can hire a LOCKER; POA holder may OPERATE but NOT SURRENDER. On surrender the KEY is recovered and the hirer signs a LETTER TERMINATING the agreement; rent is charged UP TO THE MONTH of surrender and ADVANCE RENT for the remaining period is REFUNDED.",
+"src": "pp. 83-93",
+"retest": {
+"q": "The nominee/survivor/legal heir wishes to continue with the locker after the claim is settled. What should the branch do?",
+"options": [
+"Allow continuation on the existing agreement without any fresh formality",
+"Enter into a fresh contract with the nominee(s)/survivor(s)/legal heir(s) and adhere to KYC norms in respect of them",
+"Refuse continuation and allot the locker to the next applicant in the waiting list",
+"Allow continuation only if the claimant opens a term deposit for five years' rent"
+],
+"answer": 1,
+"explain": "Where the nominee(s)/survivor(s)/legal heir(s) wish to continue with the locker, the branch may enter into a fresh contract with them and also adhere to KYC norms in respect of the nominee(s)/legal heir(s)."
+}
+},
+{
+"id": "c07-q128",
+"ch": 7,
+"topic": "Locker Operation",
+"subtopic": "Lost key",
+"level": 3,
+"type": "situation",
+"q": "A locker is hired in joint names and the key is reported lost. Who must sign the advising letter?",
+"options": [
+"The hirer who lost the key",
+"All the hirers",
+"Any one of the hirers, with the others informed by SMS",
+"The first-named hirer and one witness"
+],
+"answer": 1,
+"explain": "In the lockers hired in joint names, if the key is reported lost, the advising letter should be signed by all the hirers.",
+"why": [
+"Wrong - a single signature is not enough in a joint locker",
+"Correct - the advising letter reporting the lost key must be signed by ALL the hirers",
+"Wrong - SMS intimation does not replace signatures",
+"Wrong - all hirers, not the first-named plus a witness, must sign"
+],
+"trick": "Joint locker, lost key - all hands sign.",
+"takeaway": "JOINT LOCKER, KEY LOST -> advising letter signed by ALL HIRERS; LOSS OF KEY attracts Rs.1000+GST plus ACTUAL break-open and lock-changing expenditure. For UNRENTED/SURRENDERED lockers, the custodian key and the hirer's key must NOT be held by the SAME official.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q129",
+"ch": 7,
+"topic": "Locker Room",
+"subtopic": "Valuables left behind",
+"level": 4,
+"type": "case",
+"q": "A hirer inadvertently leaves valuables outside the locker in the locker room. How must the branch deal with them?",
+"options": [
+"Place them back inside the hirer's locker after breaking it open",
+"Keep them in the cash safe and hand them over against a simple acknowledgement",
+"Retain them as a safe deposit article in a packet sealed with the personal seals of the joint custodians",
+"Record them in the Safe Deposit Locker Access Register only"
+],
+"answer": 2,
+"explain": "Valuables inadvertently left by hirer(s) outside the lockers in the room should be retained as safe deposit article in a packet sealed with the personal seals of the joint custodian. The officer in charge should also check the locker room immediately after the hirer has used it to ensure nothing has been left outside and that the locker door is properly closed.",
+"why": [
+"Wrong - the locker is not broken open for this purpose",
+"Wrong - a sealed packet held as a safe deposit article is required, not loose safekeeping",
+"Correct - retained as a SAFE DEPOSIT ARTICLE in a packet sealed with the JOINT CUSTODIANS' PERSONAL SEALS",
+"Wrong - a register entry alone does not discharge the branch"
+],
+"trick": "Left outside -> seal it as a safe deposit article under joint custodians' seals.",
+"takeaway": "OFFICER IN CHARGE must check the locker room IMMEDIATELY after each hirer's use (nothing left outside, locker door closed). Valuables left behind -> retained as SAFE DEPOSIT ARTICLE in a packet sealed with the JOINT CUSTODIAN'S PERSONAL SEALS.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q130",
+"ch": 7,
+"topic": "Locker Keys",
+"subtopic": "Custody of keys",
+"level": 3,
+"type": "direct",
+"q": "For unrented or surrendered lockers, what is the rule regarding custody of keys?",
+"options": [
+"Both the custodian key and the hirer's key should not be held by the same official",
+"Both keys must be held by the Branch Manager personally",
+"The hirer's key is destroyed and only the custodian key is retained",
+"Both keys are sent to the Zonal Office for safekeeping"
+],
+"answer": 0,
+"explain": "For unrented or surrendered lockers, both the keys (custodian key and hirers' key) should not be held by the same official.",
+"why": [
+"Correct - the custodian key and the hirer's key must be in different hands",
+"Wrong - concentrating both keys with one official is exactly what is prohibited",
+"Wrong - the hirer's key is retained, not destroyed",
+"Wrong - no despatch to Zonal Office is prescribed"
+],
+"trick": "Two keys, two people - never one pocket.",
+"takeaway": "UNRENTED/SURRENDERED LOCKERS: custodian key and hirer's key NOT with the SAME official. Locker keys carry an EMBOSSED IDENTIFICATION CODE - the FIVE-DIGIT BRANCH CODE, e.g. SBI/00001. Surrendered locker's LOCK must be INTERCHANGED with a vacant locker before re-letting.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q131",
+"ch": 7,
+"topic": "Break Open",
+"subtopic": "Public notice",
+"level": 4,
+"type": "numerical",
+"q": "The notice to a locker hirer returns undelivered and the hirer is not traceable. What must the branch do?",
+"options": [
+"Issue a public notice in one English daily giving 15 days' time",
+"Break open the locker immediately in the presence of the Branch Manager",
+"Wait for one year and then transfer the contents to the nominee",
+"Issue a public notice in two newspaper dailies - one in English and another in the local language - giving 30 days' time to the hirer or any other interested person to respond"
+],
+"answer": 3,
+"explain": "If the letter is returned undelivered or the Locker-hirer is not traceable, the branch shall issue a public notice in two newspaper dailies (one in English and another in the local language) giving 30 days' time to the Locker-hirer or to any other person(s) who has interest in the contents of the locker to respond.",
+"why": [
+"Wrong - two dailies and 30 days, not one daily and 15 days",
+"Wrong - break open follows only after due notice and the public notice process",
+"Wrong - the 7-year inoperative rule is separate from the undelivered notice procedure",
+"Correct - TWO dailies (one English, one local language) with 30 DAYS to respond"
+],
+"trick": "Untraceable hirer -> 2 papers, 2 languages, 30 days.",
+"takeaway": "NOTICE UNDELIVERED / HIRER UNTRACEABLE -> PUBLIC NOTICE in 2 NEWSPAPER DAILIES (1 ENGLISH + 1 LOCAL LANGUAGE) giving 30 DAYS to respond. Due notice also goes by LETTER + EMAIL + SMS to the registered email id and mobile; the ACKNOWLEDGEMENT CARD must be preserved.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q132",
+"ch": 7,
+"topic": "Break Open",
+"subtopic": "Committee",
+"level": 4,
+"type": "direct",
+"q": "A locker is to be broken open. In whose presence must this be done?",
+"options": [
+"Two officers of the branch and one independent witness",
+"A committee of two officers of the branch and two independent witnesses",
+"The Branch Manager and the locker manufacturer's representative",
+"One officer of the branch and the nominee of the hirer"
+],
+"answer": 1,
+"explain": "The locker should be broken open in the presence of a committee consisting of two officers of the branch and two independent witnesses. A video of the break-open process together with the inventory assessment must also be recorded.",
+"why": [
+"Wrong - two independent witnesses are required, not one",
+"Correct - a committee of TWO BRANCH OFFICERS and TWO INDEPENDENT WITNESSES",
+"Wrong - the manufacturer may change the lock but the committee composition is as prescribed",
+"Wrong - one officer with the nominee is not the prescribed committee"
+],
+"trick": "2 + 2 for break open; 2 witnesses + 1 non-custodian officer + claimant for inventory.",
+"takeaway": "BREAK OPEN COMMITTEE = 2 BRANCH OFFICERS + 2 INDEPENDENT WITNESSES, with a VIDEO of the break-open and inventory preserved 5 YEARS. CLAIM INVENTORY = 2 INDEPENDENT WITNESSES + 1 BANK OFFICER who is NOT the custodian + the CLAIMANT.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q133",
+"ch": 7,
+"topic": "Break Open",
+"subtopic": "Video preservation",
+"level": 5,
+"type": "numerical",
+"q": "For how long must the video recording of the break-open process and inventory assessment be preserved?",
+"options": [
+"180 days, as for CCTV footage",
+"Three years from the date of break open",
+"Five years, and in the event of a dispute or court case till the dispute/court case is settled or five years, whichever is higher",
+"Permanently, in all cases"
+],
+"answer": 2,
+"explain": "The branch shall record a video of the break open process together with inventory assessment and preserve the same for five years to provide evidence in case of any dispute or Court case in future. In the event of a dispute or Court case, the same shall be preserved till the dispute/Court case is settled or five years, whichever is higher.",
+"why": [
+"Wrong - 180 days is the minimum CCTV retention for the strong room, not the break-open video",
+"Wrong - the retention is five years, not three",
+"Correct - FIVE YEARS, and in a dispute/court case till settlement or five years, WHICHEVER IS HIGHER",
+"Wrong - permanent retention is not prescribed"
+],
+"trick": "Video 5 years; CCTV 180 days - don't swap them.",
+"takeaway": "BREAK-OPEN VIDEO + INVENTORY: preserve 5 YEARS; in dispute/court case till SETTLED or 5 YEARS WHICHEVER IS HIGHER. STRONG ROOM CCTV recording of entry/exit and common areas: preserve NOT LESS THAN 180 DAYS.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q134",
+"ch": 7,
+"topic": "Bank Liability",
+"subtopic": "100 times rent",
+"level": 5,
+"type": "numerical",
+"q": "Where locker contents are lost due to fire, theft, burglary, robbery, dacoity, building collapse or fraud by a bank employee, the bank's liability is limited to:",
+"options": [
+"The actual value of the contents as declared by the hirer",
+"Ten times the prevailing annual rent of the safe deposit locker",
+"One hundred times the prevailing annual rent of the safe deposit locker",
+"Fifty times the annual rent, capped at Rs.5 lakh"
+],
+"answer": 2,
+"explain": "Branches shall bear responsibility to ensure that in incidents like fire, theft/burglary/robbery, dacoity, building collapse and loss of contents of locker due to these incidents or attributable to fraud committed by its employee(s), the bank's liability shall be for an amount equivalent to one hundred (100) times the prevailing annual rent of the safe deposit locker.",
+"why": [
+"Wrong - the bank does not know the contents and liability is rent-linked, not value-linked",
+"Wrong - the multiple is one hundred, not ten",
+"Correct - liability equals 100 TIMES the PREVAILING ANNUAL RENT of the locker",
+"Wrong - no such fifty-times or rupee cap is prescribed"
+],
+"trick": "100 x annual rent - the bank's ceiling for fire, theft and employee fraud.",
+"takeaway": "BANK LIABILITY for FIRE, THEFT/BURGLARY/ROBBERY, DACOITY, BUILDING COLLAPSE or EMPLOYEE FRAUD = 100 TIMES the PREVAILING ANNUAL RENT. Example: a Metro Large locker at Rs.8000 rent -> liability Rs.8,00,000.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q135",
+"ch": 7,
+"topic": "Inoperative Lockers",
+"subtopic": "7 years",
+"level": 4,
+"type": "situation",
+"q": "A safe deposit locker has remained inoperative for 7 years, rent is being paid regularly, but the hirer cannot be located. What shall the branch do?",
+"options": [
+"Continue to collect rent and take no further action",
+"Close the locker and credit the contents' value to the hirer's deposit account",
+"Wait until the rent itself falls into arrears before acting",
+"Transfer the contents of the locker to the nominee/legal heir or dispose of the article as the case may be"
+],
+"answer": 3,
+"explain": "If the safe deposit locker remains inoperative for a period of 7 years and the Locker hirer cannot be located, even if rent is being paid regularly, the branch shall transfer the contents of the locker to their nominee/legal heir or dispose of the article as the case may be. Where the locker has remained unoperated for more than 7 years the hirer is first advised immediately to either operate or surrender it, and on failure the branch initiates opening of the locker after due notice.",
+"why": [
+"Wrong - regular rent payment does not excuse inaction after 7 years",
+"Wrong - contents go to the nominee/legal heir or are disposed of; no valuation credit is made",
+"Wrong - the trigger is 7 years of non-operation, independent of rent arrears",
+"Correct - contents are transferred to the NOMINEE/LEGAL HEIR or disposed of as the case may be"
+],
+"trick": "7 years silent + hirer untraceable = contents move on, even if rent is paid.",
+"takeaway": "LOCKER UNOPERATED OVER 7 YEARS (even if RENT PAID REGULARLY): hirer advised IMMEDIATELY to operate or surrender; on failure the branch opens it after DUE NOTICE. If inoperative 7 YEARS and hirer NOT LOCATABLE -> contents TRANSFERRED to NOMINEE/LEGAL HEIR or DISPOSED of.",
+"src": "pp. 83-93",
+"retest": {
+"q": "In whose presence must the branch prepare the inventory of articles in a deceased locker claim?",
+"options": [
+"Two independent witnesses, one officer of the Bank who is not the custodian of the locker/safe deposit articles, and the claimant",
+"The locker custodian and the Branch Manager only",
+"Two officers of the branch alone",
+"The claimant and any one bank employee"
+],
+"answer": 0,
+"explain": "The branch shall prepare an inventory of the articles in the presence of two independent witnesses, one officer of the Bank who is NOT the custodian of the locker facility or safe deposit articles, and the claimant(s) - who may be a nominee or an individual receiving the articles on behalf of a minor."
+}
+},
+{
+"id": "c07-q136",
+"ch": 7,
+"topic": "Surrender of Locker",
+"subtopic": "Rent refund",
+"level": 3,
+"type": "direct",
+"q": "A customer surrenders a locker mid-year. How is the rent dealt with?",
+"options": [
+"The full year's rent is retained with no refund",
+"Rent is charged up to the month in which the locker is surrendered and advance rent, if any, for the remaining period is refunded",
+"Rent is refunded only if surrender takes place before 2nd April",
+"Rent for the whole financial year is refunded on surrender"
+],
+"answer": 1,
+"explain": "In the event of surrender of a locker by a customer, he/she shall be charged rent up to the month in which the locker is surrendered and advance rent, if any, for the remaining period shall be refunded. The key must also be recovered and the hirer must sign a letter terminating the agreement.",
+"why": [
+"Wrong - advance rent for the unexpired period is refundable",
+"Correct - rent charged up to the MONTH of surrender; ADVANCE RENT for the remaining period REFUNDED",
+"Wrong - no such date condition applies",
+"Wrong - rent for the elapsed months up to surrender is retained"
+],
+"trick": "Pay till the month you leave; the rest comes back.",
+"takeaway": "SURRENDER: recover the KEY, hirer SIGNS LETTER TERMINATING the agreement, rent charged UP TO THE MONTH of surrender, ADVANCE RENT for the remaining period REFUNDED, LIEN on STDR REMOVED, and the LOCK INTERCHANGED with a vacant locker before re-letting.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q137",
+"ch": 7,
+"topic": "Surrender of Locker",
+"subtopic": "Interchange of lock",
+"level": 4,
+"type": "conceptual",
+"q": "Why must the lock of a surrendered locker be interchanged with that of another vacant locker before it is let out again?",
+"options": [
+"To allow the manufacturer to re-certify the locker cabinet",
+"To change the locker's size classification in LAMP",
+"So that the previous hirer's key cannot open the locker allotted to the new hirer, the locker key register being amended accordingly",
+"To reduce the one-time registration charge for the new hirer"
+],
+"answer": 2,
+"explain": "Interchange of Locker: the lock of a surrendered locker must be interchanged with that of another vacant locker before being let out to another hirer, and the locker key register should be amended accordingly - which protects the new hirer from any key retained by the previous hirer.",
+"why": [
+"Wrong - re-certification by the manufacturer is not the reason stated",
+"Wrong - size classification has nothing to do with the lock",
+"Correct - the lock is interchanged before re-letting and the LOCKER KEY REGISTER is amended accordingly",
+"Wrong - registration charges are unaffected"
+],
+"trick": "New hirer, new lock - and amend the key register.",
+"takeaway": "INTERCHANGE OF LOCKER: lock of a SURRENDERED locker must be INTERCHANGED with another VACANT locker BEFORE re-letting, and the LOCKER KEY REGISTER AMENDED. Keys carry an embossed FIVE-DIGIT BRANCH CODE (e.g. SBI/00001).",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q138",
+"ch": 7,
+"topic": "Strong Room Security",
+"subtopic": "CCTV",
+"level": 4,
+"type": "numerical",
+"q": "For what minimum period must the CCTV recording of the strong room entry/exit and common areas of operation be preserved?",
+"options": [
+"Not less than 180 days",
+"Not less than 90 days",
+"Not less than 30 days",
+"Five years in every case"
+],
+"answer": 0,
+"explain": "Branches may cover the entry and exit of the strong room and the common areas of operation under CCTV camera and preserve its recording for a period of not less than 180 days, to observe cases of theft or security breach.",
+"why": [
+"Correct - CCTV recordings must be preserved for NOT LESS THAN 180 DAYS",
+"Wrong - 90 days falls short of the prescribed 180",
+"Wrong - 30 days is far short of the requirement",
+"Wrong - five years is the retention for the break-open video, not routine CCTV footage"
+],
+"trick": "CCTV 180 days (half a year); break-open video 5 years.",
+"takeaway": "STRONG ROOM/VAULT: locker cabinets secured, SINGLE POINT ENTRY/EXIT, protected against FIRE and RAIN/FLOOD water; CCTV over entry, exit and common areas with recording preserved NOT LESS THAN 180 DAYS. Branches act in consultation with the SECURITY DEPARTMENT.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q139",
+"ch": 7,
+"topic": "Safe Custody Article",
+"subtopic": "Legal relationship",
+"level": 4,
+"type": "conceptual",
+"q": "Under Safe Custody of Articles, the relationship between bank and customer is governed by which provisions?",
+"options": [
+"Sections 45 and 46 of the Banking Regulation Act 1949",
+"Sections 131 and 138 of the Negotiable Instruments Act 1881",
+"Sections 171 and 172 of the Indian Contract Act 1872",
+"Sections 151 and 152 of the Indian Contract Act 1872, the relationship being that of bailee and bailor"
+],
+"answer": 3,
+"explain": "Under safe custody the bank accepts articles in a sealed envelope, packet or box under bailment. The legal relationship between the bank and the customer is bailee and bailor, governed by Sections 151 and 152 of the Indian Contract Act 1872.",
+"why": [
+"Wrong - the Banking Regulation Act 1949 governs nomination (Sec 42ZC and 42ZE), not the bailment relationship",
+"Wrong - the Negotiable Instruments Act has no application here",
+"Wrong - the relevant sections are 151 and 152, not 171 and 172",
+"Correct - SECTIONS 151 and 152 of the INDIAN CONTRACT ACT 1872; relationship BAILEE and BAILOR"
+],
+"trick": "151-152 Contract Act = bailment; 42ZC/42ZE BR Act = nomination.",
+"takeaway": "SAFE CUSTODY ARTICLE: BAILMENT, bank = BAILEE, customer = BAILOR, governed by SECTIONS 151 & 152 of the INDIAN CONTRACT ACT 1872. LOCKER: LEASE, LESSOR-LESSEE. NOMINATION: Sec 42ZC (safe custody) and Sec 42ZE (locker) of the BANKING REGULATION ACT 1949.",
+"src": "pp. 83-93",
+"retest": {
+"q": "What is issued to the customer when articles are received for safe deposit?",
+"options": [
+"A locker agreement on COS 404",
+"A Safe Deposit Receipt, with the articles entered in the Safe Custody Register",
+"A term deposit receipt with lien marked",
+"A CRM case ID generated through the portal"
+],
+"answer": 1,
+"explain": "A Safe Deposit Receipt shall be issued to the customer on receipt of articles, and articles received for safe deposit are entered in the Safe Custody Register. The counter-foil of the receipt signed by the customer is kept safely by the banker, and the customer surrenders the receipt to take the articles back."
+}
+},
+{
+"id": "c07-q140",
+"ch": 7,
+"topic": "Safe Custody Article",
+"subtopic": "Sec 151 vs Sec 152",
+"level": 5,
+"type": "difference",
+"q": "What is the distinction between Section 151 and Section 152 of the Indian Contract Act 1872 in safe custody?",
+"options": [
+"Section 151 fixes the bank's liability at 100 times the rent while Section 152 fixes the nomination rules",
+"Section 151 requires the bailee/banker to take proper care of the goods bailed, while Section 152 provides that on negligence the banker must compensate the bailor if there is a loss and the bailor claims damages",
+"Section 151 deals with lockers and Section 152 with safe custody articles",
+"Section 151 permits the branch to open sealed packets and Section 152 forbids it"
+],
+"answer": 1,
+"explain": "Section 151 lays down that the bailee or the banker should take proper care of the goods bailed to him. Section 152 provides that in case of any negligence on the part of the banker, the banker will have to compensate the bailor if there is a loss and the bailor claims damages.",
+"why": [
+"Wrong - the 100-times-rent liability is a locker rule, and nomination is under the BR Act",
+"Correct - Sec 151 = DUTY OF CARE; Sec 152 = COMPENSATION on NEGLIGENCE when the bailor claims damages",
+"Wrong - both sections relate to bailment of safe custody articles",
+"Wrong - branches must not open sealed/closed packets at all"
+],
+"trick": "151 = care; 152 = compensate.",
+"takeaway": "SEC 151 Indian Contract Act 1872 = bailee/banker must take PROPER CARE of goods bailed. SEC 152 = on NEGLIGENCE the banker COMPENSATES the bailor for loss where damages are claimed. Since the banker does not know the contents, the BAILOR must DECLARE the NATURE and VALUE of contents and the terms of safe custody.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q141",
+"ch": 7,
+"topic": "Safe Custody Nomination",
+"subtopic": "Who may nominate",
+"level": 4,
+"type": "eligibility",
+"q": "Nomination in a Safe Custody Article account is available to whom?",
+"options": [
+"All depositors including persons jointly depositing articles",
+"Only companies and firms",
+"Only individual depositors and sole proprietorships, and not persons jointly depositing articles, with the nomination made in favour of only one individual",
+"Individuals and HUFs, with up to three nominees permitted"
+],
+"answer": 2,
+"explain": "Nomination facilities are available only in the case of individual depositors/sole proprietorship and not in respect of persons jointly depositing articles for safe custody, and the nomination shall be made in favour of only one individual.",
+"why": [
+"Wrong - joint depositors of safe custody articles cannot nominate",
+"Wrong - nomination is for individual depositors and sole proprietorships",
+"Correct - individual depositors/sole proprietorship only, ONE individual nominee, and NOT for joint depositors",
+"Wrong - only one nominee is permitted and HUFs are not covered"
+],
+"trick": "Safe custody nomination: one depositor, one nominee - joint depositors get none.",
+"takeaway": "SAFE CUSTODY NOMINATION: only INDIVIDUAL depositors/SOLE PROPRIETORSHIP, in favour of ONLY ONE INDIVIDUAL; NOT for JOINT depositors. Nomination in Safe Custody = Sec 42ZC and in Safe Deposit Locker = Sec 42ZE of the BANKING REGULATION ACT 1949.",
+"src": "pp. 83-93",
+"retest": {
+"q": "A joint depositor tenders a sealed packet bearing the instruction 'Please deliver the articles to my son'. What should the branch do?",
+"options": [
+"Accept it and record the instruction in the Safe Custody Register",
+"Not accept such a packet for safe deposit; instead the customer should avail the nomination facility",
+"Accept it only if the son's KYC is obtained",
+"Accept it and open the packet to verify the contents"
+],
+"answer": 1,
+"explain": "Sealed packets/boxes/articles containing instructions like 'Please deliver the articles to son/daughter etc.' must not be accepted for safe deposit. Instead, the nomination facility should be availed by the customer - though nomination itself is not available to persons jointly depositing articles."
+}
+},
+{
+"id": "c07-q142",
+"ch": 7,
+"topic": "Nomination Law",
+"subtopic": "BR Act sections",
+"level": 5,
+"type": "difference",
+"q": "Nomination in a Safe Custody Account and in a Safe Deposit Locker are described in which sections of the Banking Regulation Act 1949?",
+"options": [
+"Sec 42 ZC for safe custody account and Sec 42 ZE for safe deposit locker",
+"Sec 42 ZE for safe custody account and Sec 42 ZC for safe deposit locker",
+"Sec 45 ZA for safe custody account and Sec 45 ZC for safe deposit locker",
+"Sec 151 for safe custody account and Sec 152 for safe deposit locker"
+],
+"answer": 0,
+"explain": "Nomination in a Safe Custody Account is described in Sec 42 ZC of the Banking Regulation Act 1949 and nomination in a Safe Deposit Locker in Sec 42 ZE of the Banking Regulation Act 1949.",
+"why": [
+"Correct - Sec 42 ZC = safe custody account nomination; Sec 42 ZE = safe deposit locker nomination",
+"Wrong - the two sections are the other way round",
+"Wrong - these section numbers are not the ones given in the source",
+"Wrong - Sections 151 and 152 belong to the Indian Contract Act 1872 and govern bailment"
+],
+"trick": "C for Custody (42ZC), E for lockEr (42ZE).",
+"takeaway": "BANKING REGULATION ACT 1949: SEC 42 ZC = nomination in SAFE CUSTODY account; SEC 42 ZE = nomination in SAFE DEPOSIT LOCKER. Bailment duties sit in SEC 151 and 152 of the INDIAN CONTRACT ACT 1872.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q143",
+"ch": 7,
+"topic": "Safe Custody Charges",
+"subtopic": "Packets and scrips",
+"level": 4,
+"type": "numerical",
+"q": "What are the charges for a small envelope/packet, a large packet and scrips held in safe custody?",
+"options": [
+"Rs.100 per quarter, Rs.200 per quarter and Rs.50 per scrip",
+"Rs.300 per annum, Rs.500 per annum and Rs.150 per annum",
+"Rs.500 per quarter, Rs.1000 per quarter and Rs.300 per scrip",
+"Rs.300 + GST per quarter for a small envelope/packet, Rs.500 + GST per quarter for a large packet, and Rs.150 + GST per scrip subject to a minimum of Rs.300 + GST p.a. or part thereof"
+],
+"answer": 3,
+"explain": "Safe Deposit Article charges are: Envelope/Packet (small) Rs.300 + GST per quarter; Large Packet (maximum dimension not exceeding 100 cms of Length + Width + Height) Rs.500 + GST per quarter; Safe Custody of scrips Rs.150 + GST per scrip, with a minimum of Rs.300 + GST p.a. or part thereof.",
+"why": [
+"Wrong - these figures do not match the charge schedule",
+"Wrong - the packet charges are per quarter, not per annum",
+"Wrong - Rs.500 is the large packet charge and Rs.300 the small one, both per quarter",
+"Correct - Rs.300+GST and Rs.500+GST per QUARTER, and Rs.150+GST per scrip with a Rs.300+GST p.a. minimum"
+],
+"trick": "Packets are quarterly 300/500; scrips are 150 each with a 300 floor.",
+"takeaway": "SAFE DEPOSIT ARTICLE CHARGES: small ENVELOPE/PACKET Rs.300+GST PER QUARTER; LARGE PACKET (max L+W+H not exceeding 100 CMS) Rs.500+GST PER QUARTER; SCRIPS Rs.150+GST PER SCRIP, MINIMUM Rs.300+GST p.a. or part thereof.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q144",
+"ch": 7,
+"topic": "Safe Custody Article",
+"subtopic": "Packet containing Will",
+"level": 5,
+"type": "case",
+"q": "A safe deposit packet of a deceased customer contains a Will along with other articles. What may be delivered to the claimant?",
+"options": [
+"The entire packet, on production of the death certificate alone",
+"Only the Will, on completion of formalities; the other articles kept along with the Will can be delivered only after obtaining probate from a competent court",
+"Nothing at all until a civil suit is decided",
+"The other articles first, with the Will retained by the bank permanently"
+],
+"answer": 1,
+"explain": "SD Packet containing 'Will': in case of death of the customer, only the 'Will' is to be delivered to the claimant on completion of formalities. Other articles kept along with the 'Will' can be delivered only after obtention of probate from a competent court.",
+"why": [
+"Wrong - the death certificate alone does not release the other articles",
+"Correct - only the WILL goes out on completion of formalities; other articles need PROBATE from a competent court",
+"Wrong - the Will itself can be released on completion of formalities",
+"Wrong - the Will is released, not retained permanently"
+],
+"trick": "Will walks out first; the rest waits for probate.",
+"takeaway": "SD PACKET WITH A WILL: on death only the WILL is delivered on completion of formalities; OTHER ARTICLES need PROBATE from a competent court. Where the bailor dies, articles may be delivered to the LEGAL REPRESENTATIVES on production of PROBATE OF WILL.",
+"src": "pp. 83-93",
+"retest": {
+"q": "A sole locker hirer dies leaving no nomination but a valid will. To whom may access be given?",
+"options": [
+"To any legal heir who produces a death certificate",
+"To the nominee recorded in the deposit account",
+"To the executor/administrator/legal representative of the deceased, probate having been obtained",
+"Access is refused and the locker is broken open by a committee"
+],
+"answer": 2,
+"explain": "In case of death of a sole locker hirer where there is no nomination and there is a valid will, probate may be obtained and access may be given to the executor/administrator/legal representative of the deceased."
+}
+},
+{
+"id": "c07-q145",
+"ch": 7,
+"topic": "Safe Custody Article",
+"subtopic": "Keys and sealed packets",
+"level": 4,
+"type": "tricky",
+"q": "Which statement about safe custody of packets and boxes is correct?",
+"options": [
+"The branch may open sealed packets to verify contents before acceptance",
+"The branch must hold the key of any box kept in safe deposit",
+"Packets said to contain keys are not accepted unless tendered by persons authorised to withdraw them or by their authorised representative, and no key of a box in safe deposit should be held by the branch",
+"Packets containing keys can be accepted from any person presenting them"
+],
+"answer": 2,
+"explain": "Packets said to contain keys should not be accepted unless they are tendered by persons authorised to withdraw them, or by their authorised representative. No key of a box in safe deposit should be held by the branch, so that the customer cannot contend that the contents of the box were removed or that the branch tampered with the contents. The branch shall also not open sealed/closed packets left with it for safe custody.",
+"why": [
+"Wrong - branches shall not open sealed/closed packets left for safe custody",
+"Wrong - the branch must NOT hold the key of a box in safe deposit",
+"Correct - keys-packets only from authorised persons, and the branch holds no key of a safe deposit box",
+"Wrong - only authorised persons or their authorised representatives may tender such packets"
+],
+"trick": "Bank keeps the box but never the key - and never breaks the seal.",
+"takeaway": "SAFE CUSTODY: branch SHALL NOT OPEN sealed/closed packets (even while releasing to nominees/survivors); NO KEY of a safe deposit box to be HELD BY THE BRANCH (so no tampering can be alleged); packets said to contain KEYS accepted only from AUTHORISED persons or their authorised representative.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q146",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "CBS marking",
+"level": 4,
+"type": "direct",
+"q": "In the physical mode of a deceased locker claim, which CBS screen is used to mark the CIF as deceased, and what happens in LAMP?",
+"options": [
+"Screen no. 35500, and the locker status becomes 'Surrendered' in LAMP",
+"Screen no. 67050, and the customer's status updates as 'Deceased' and the locker status as 'Blocked' in the LAMP module",
+"Screen no. 40500, and the locker is automatically broken open in LAMP",
+"Screen no. 67050, and the locker is automatically re-allotted in LAMP"
+],
+"answer": 1,
+"explain": "After satisfying itself about the documents, the branch will mandatorily mark the CIF as Deceased in CBS (Screen no. 67050). This ensures automatic updating of the customer's status as 'Deceased' and the locker status as 'Blocked' in the LAMP module.",
+"why": [
+"Wrong - Screen 35500 is for marking the Deceased flag on the Locker ID status, and the locker is Blocked, not Surrendered",
+"Correct - CBS SCREEN 67050 marks the CIF deceased; LAMP shows the customer 'Deceased' and the locker 'Blocked'",
+"Wrong - no such screen or automatic break-open exists",
+"Wrong - the locker is blocked, not re-allotted"
+],
+"trick": "67050 marks the person; 35500 flags the locker.",
+"takeaway": "DECEASED CLAIM MARKINGS: CBS SCREEN 67050 = mark CIF as DECEASED (LAMP then shows customer 'DECEASED' and locker 'BLOCKED'); CBS SCREEN 35500 = Deceased flag on LOCKER ID STATUS. Physical claims are lodged at the HOME BRANCH ONLY.",
+"src": "pp. 83-93",
+"retest": {
+"q": "Marking of the Deceased flag on Locker ID status is available in which CBS screen?",
+"options": [
+"Screen no 67050",
+"Screen no 40500",
+"Screen no 35500",
+"Screen no 15500"
+],
+"answer": 2,
+"explain": "In the event of a report of death of a locker hirer, a noting is made in the locker ledger, key register, systems and on the locker itself; marking of the Deceased flag on Locker ID status is available in CBS Screen no 35500."
+}
+},
+{
+"id": "c07-q147",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "CRM roles",
+"level": 4,
+"type": "direct",
+"q": "Which users have access to raise a deceased locker claim request in CRM?",
+"options": [
+"Any officer of any branch of the Bank",
+"Only the Regional Manager and the Zonal Head",
+"Only the Service Manager and the Cash Officer",
+"Only users having the roles of Branch Head (BM), Lead Advances and Lead Deposits"
+],
+"answer": 3,
+"explain": "Branch will create a case in CRM and upload the documents in CRM. Only the users having roles - Branch Head (BM), Lead Advances and Lead Deposits - will have access to raise a request in CRM.",
+"why": [
+"Wrong - access is role-restricted and confined to the home branch",
+"Wrong - the roles are at branch level, not Regional/Zonal",
+"Wrong - these roles are not listed",
+"Correct - BRANCH HEAD (BM), LEAD ADVANCES and LEAD DEPOSITS alone can raise the CRM request"
+],
+"trick": "BM, Lead Advances, Lead Deposits - only three doors into CRM.",
+"takeaway": "CRM CLAIM ACCESS: only BRANCH HEAD (BM), LEAD ADVANCES and LEAD DEPOSITS can raise the request. All claim proposals are PROCESSED and SANCTIONED in CRM by the HOME BRANCH ONLY, and NO CRM case may be PROCESSED and SANCTIONED by the SAME official.",
+"src": "pp. 83-93"
+},
+{
+"id": "c07-q148",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "Auto closure",
+"level": 5,
+"type": "numerical",
+"q": "If a claimant does not submit the required documents, when is the CRM case auto-closed and when are reminders sent?",
+"options": [
+"Auto-closed on the 60th day, with reminders on the 15th and 30th day",
+"Auto-closed on the 90th day of raising the requirements, with three reminders on the 30th, 45th and 60th day",
+"Auto-closed on the 45th day, with a single reminder on the 30th day",
+"Auto-closed on the 180th day, with monthly reminders"
+],
+"answer": 1,
+"explain": "In case the claimant(s) do not submit the required documents, the CRM case will be auto closed on the 90th day of raising the requirements by the branch. Three reminders are sent to the claimant's mobile number and email ID on the 30th, 45th and 60th day.",
+"why": [
+"Wrong - closure is on the 90th day and reminders run 30/45/60",
+"Correct - AUTO-CLOSURE on the 90TH DAY, with reminders on the 30TH, 45TH and 60TH day",
+"Wrong - the 45th day is a reminder date, not the closure date",
+"Wrong - no 180-day window is prescribed"
+],
+"trick": "30-45-60 remind, 90 close.",
+"takeaway": "NON-SUBMISSION OF DOCUMENTS: three auto SMS/EMAIL REMINDERS on the 30TH, 45TH and 60TH day; CRM case AUTO-CLOSED on the 90TH DAY of raising the requirement. VALIDITY OF SANCTION is also 90 DAYS from sanction, after which it lapses and a FRESH CLAIM is required.",
+"src": "pp. 83-93",
+"retest": {
+"q": "The condolence letter in a deceased locker claim is generated and dispatched how?",
+"options": [
+"Generated through CRM and dispatched by the branch through speed post to the claimant's address",
+"Sent only as an email from the Contact Centre",
+"Handed over at the branch counter when the claimant visits with originals",
+"Generated in CBS and dispatched by ordinary post by the Regional Office"
+],
+"answer": 0,
+"explain": "A Condolence letter will be generated through CRM, which will be printed and dispatched by the branch through speed post to the claimant's address; the format is placed at Annexure-II of the Master SOP."
+}
+},
+{
+"id": "c07-q149",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "TAT",
+"level": 5,
+"type": "sequence",
+"q": "In the TAT for deceased locker claim settlement, by when must the branch process the case and sanction it after the claimant uploads all documents on day T1?",
+"options": [
+"Process by T1+2 days and sanction by T1+5 days",
+"Process by T1+3 days and sanction by T1+7 days",
+"Process the case in T1+5 days and sanction in T1+7 days",
+"Process by T+3 days and sanction by T+5 days"
+],
+"answer": 2,
+"explain": "TAT is calculated as: case lodged on 'T' day with allotment to a designated official on T+1 day; scrutiny of the case and advising the claimant of further requirements by T+3 days; once the claimant uploads the required documents a fresh TAT starts on 'T1' day; scrutiny of documents and advising the claimant by T1+2 days; once all documents are received the branch official processes the case in T1+5 days; and sanction is to be done in T1+7 days.",
+"why": [
+"Wrong - T1+2 is the date for scrutiny of the uploaded documents, not processing",
+"Wrong - T+3 relates to the first scrutiny under the original TAT clock",
+"Correct - PROCESS in T1+5 DAYS and SANCTION in T1+7 DAYS",
+"Wrong - these are the first-leg milestones measured from T, not T1"
+],
+"trick": "T+1 allot, T+3 advise; then T1+2 scrutinise, T1+5 process, T1+7 sanction.",
+"takeaway": "CLAIM TAT: T = lodged; T+1 ALLOTMENT to designated official; T+3 SCRUTINY and advising requirements; T1 = documents uploaded (fresh clock); T1+2 SCRUTINY of documents; T1+5 PROCESS; T1+7 SANCTION. TAT applies to NOMINATION and SURVIVORSHIP cases ONLY and is calculated at EACH STAGE for the period the case sits in the Bank official's bucket.",
+"src": "pp. 83-93",
+"retest": {
+"q": "The TAT prescribed for deceased locker claim settlement applies to which cases?",
+"options": [
+"All deceased locker claim cases without exception",
+"Nomination and survivorship cases only",
+"Cases without nomination and without legal representation only",
+"Only cases where the locker key is not produced"
+],
+"answer": 1,
+"explain": "TAT is applicable for Nomination and survivorship cases only, and will be calculated at each stage for the period the case remains in the Bank official's bucket."
+}
+},
+{
+"id": "c07-q150",
+"ch": 7,
+"topic": "Deceased Claim",
+"subtopic": "Time limit",
+"level": 4,
+"type": "numerical",
+"q": "What is the time limit for settlement of a locker claim from the date of receipt of the claim?",
+"options": [
+"Within a period not exceeding 15 days from the date of receipt of the claim, subject to proof of death of the locker hirer and suitable identification of the claimant(s)",
+"Within 7 days of the claim",
+"Within 30 days of the claim",
+"Within 90 days of the claim"
+],
+"answer": 0,
+"explain": "Time limit for settlement of claim: within a period not exceeding 15 days from the date of receipt of the claim, subject to the production of proof of death of the locker-hirer and suitable identification of the claimant(s) with reference to nomination, and to the satisfaction of the Bank.",
+"why": [
+"Correct - NOT EXCEEDING 15 DAYS from receipt of the claim, against proof of death and identification of the claimant",
+"Wrong - 7 days is not the prescribed limit",
+"Wrong - 30 days is the public notice period when a hirer is untraceable",
+"Wrong - 90 days is the auto-closure/sanction validity period, not the settlement limit"
+],
+"trick": "Settle in 15 days; close the file in 90.",
+"takeaway": "CLAIM SETTLEMENT TIME LIMIT: NOT EXCEEDING 15 DAYS from receipt of claim, against proof of DEATH and IDENTIFICATION of claimant(s). Other clocks: public notice 30 DAYS; reminders 30/45/60 DAYS; CRM auto-closure and SANCTION VALIDITY 90 DAYS; break-open video 5 YEARS; CCTV 180 DAYS.",
+"src": "pp. 83-93",
+"retest": {
+"q": "For how long is the sanction of a deceased locker claim valid?",
+"options": [
+"30 days from the date of sanction",
+"60 days from the date of sanction",
+"90 days from the date of sanction, beyond which the sanction lapses and a fresh claim must be raised",
+"It does not lapse once sanctioned"
+],
+"answer": 2,
+"explain": "The validity of sanction is 90 days from the date of sanction, within which the stipulated conditions/formalities need to be fulfilled. Beyond 90 days the sanction lapses and the claimant must raise a fresh claim with all the required documents."
+}
+}
 ]

@@ -1,18 +1,1075 @@
 [
-{"id":"c02-q001","ch":2,"topic":"History","subtopic":"Bank of Calcutta","level":1,"type":"rapidfire","q":"The earliest ancestor of the State Bank of India, the Bank of Calcutta, was established on:","options":["2 January 1809","2 June 1806","15 April 1840","1 July 1843"],"answer":1,"explain":"The Bank of Calcutta was established on 2 June 1806. It was renamed the Bank of Bengal on 2 January 1809 when it received its charter.","why":["2 January 1809 is the date the Bank of Calcutta became the Bank of Bengal under charter.","Correct — Bank of Calcutta, 2 June 1806.","15 April 1840 is the date of the Bank of Bombay.","1 July 1843 is the date of the Bank of Madras."],"trick":"1806 Calcutta, 1809 Bengal, 1840 Bombay, 1843 Madras — the three Presidency Banks in date order.","takeaway":"2 June 1806 Bank of Calcutta is the origin point of the entire SBI lineage.","src":"pp. 6-20","retest":{"q":"The Bank of Calcutta was renamed the Bank of Bengal on:","options":["2 June 1806","2 January 1809","15 April 1840","1 July 1955"],"answer":1,"explain":"On 2 January 1809 the Bank of Calcutta received its charter and became the Bank of Bengal — the first joint-stock bank of British India."}},
-{"id":"c02-q002","ch":2,"topic":"History","subtopic":"Bank of Bengal","level":2,"type":"direct","q":"The Bank of Bengal holds which distinction?","options":["The first joint-stock bank of British India, sponsored by the Government of Bengal","The first private bank of India","The first cooperative bank of India","The first bank to be nationalised"],"answer":0,"explain":"The Bank of Bengal was the first joint-stock bank of British India and was sponsored by the Government of Bengal, which gave it a semi-official character from the outset.","why":["Correct — first joint-stock bank of British India, sponsored by the Government of Bengal.","It was not a purely private bank; the Government of Bengal sponsored it.","It had no cooperative character.","Nationalisation of banks came much later, in 1969 and 1980."],"trick":"Joint-stock + Government of Bengal sponsorship = a semi-official bank from day one.","takeaway":"Bank of Bengal = first joint-stock bank of British India, sponsored by the Government of Bengal.","src":"pp. 6-20"},
-{"id":"c02-q003","ch":2,"topic":"History","subtopic":"Imperial Bank","level":2,"type":"sequence","q":"The three Presidency Banks were amalgamated into the Imperial Bank of India in which year, and with how many branches?","options":["1921, with 70 branches","1935, with 100 branches","1955, with 480 offices","1909, with 50 branches"],"answer":0,"explain":"The three Presidency Banks — Bengal, Bombay and Madras — were amalgamated in 1921 to form the Imperial Bank of India, which started with 70 branches.","why":["Correct — 1921, 70 branches.","1935 is the year the Reserve Bank of India was established, ending the Imperial Bank's quasi-central-banking role.","1955 with 480 offices refers to the formation of SBI itself.","1909 has no significance in this sequence."],"trick":"1921 Imperial (70 branches) → 1935 RBI → 1955 SBI (480 offices).","takeaway":"Imperial Bank of India was formed in 1921 by amalgamating the three Presidency Banks, with 70 branches.","src":"pp. 6-20"},
-{"id":"c02-q004","ch":2,"topic":"History","subtopic":"RBI and the Imperial Bank","level":3,"type":"conceptual","q":"What happened to the Imperial Bank of India's role after the Reserve Bank of India was established in 1935?","options":["The Imperial Bank was wound up immediately","It lost its quasi-central-banking role and became RBI's agent where RBI had no presence","It became a subsidiary of the RBI","It continued as the central bank alongside the RBI"],"answer":1,"explain":"The establishment of the RBI in 1935 ended the Imperial Bank's quasi-central-banking functions. It was, however, retained as the agent of the RBI at places where the RBI had no office of its own — an arrangement that preserved its reach.","why":["It was not wound up; it continued to operate and later became SBI.","Correct — quasi-central role ended; it became RBI's agent where RBI was absent.","It did not become an RBI subsidiary in 1935.","Two central banks cannot coexist; the RBI took over that role."],"trick":"RBI took the crown in 1935, but kept the Imperial Bank as its agent in places it could not reach.","takeaway":"From 1935 the Imperial Bank acted as RBI's AGENT where RBI had no office.","src":"pp. 6-20"},
-{"id":"c02-q005","ch":2,"topic":"History","subtopic":"Formation of SBI","level":1,"type":"rapidfire","q":"The State Bank of India came into existence on:","options":["1 July 1955","1 July 1959","2 June 1955","1 April 1955"],"answer":0,"explain":"The State Bank of India Act was passed in May 1955 and the State Bank of India came into existence on 1 July 1955, with 480 offices including 3 Local Head Offices.","why":["Correct — 1 July 1955.","1959 is the year of the Subsidiary Banks Act.","2 June is the 1806 Bank of Calcutta date.","The Act was passed in May 1955 but the Bank came into existence on 1 July 1955."],"trick":"1 July is the Bank's birthday — the same date on which it celebrates its foundation day each year.","takeaway":"SBI came into existence on 1 July 1955 with 480 offices including 3 LHOs.","src":"pp. 6-20"},
-{"id":"c02-q006","ch":2,"topic":"History","subtopic":"Rural credit survey","level":3,"type":"direct","q":"The recommendation that led to the conversion of the Imperial Bank into the State Bank of India came from:","options":["The Narasimham Committee","The All-India Rural Credit Survey Committee","The Hilton Young Commission","The Banking Regulation Committee"],"answer":1,"explain":"The All-India Rural Credit Survey Committee recommended the creation of a State-partnered and State-sponsored bank with extensive rural reach, leading to the State Bank of India Act of May 1955.","why":["The Narasimham Committee dealt with banking sector reforms in the 1990s.","Correct — the All-India Rural Credit Survey Committee.","The Hilton Young Commission led to the establishment of the RBI.","No such committee produced this recommendation."],"trick":"Rural Credit Survey → rural reach → State Bank. The rural mandate is in SBI's founding DNA.","takeaway":"All-India Rural Credit Survey Committee recommendation → SBI Act May 1955 → SBI on 1 July 1955.","src":"pp. 6-20"},
-{"id":"c02-q007","ch":2,"topic":"History","subtopic":"Subsidiary Banks","level":2,"type":"numerical","q":"Under the State Bank of India (Subsidiary Banks) Act, 1959, how many banks became subsidiaries of SBI?","options":["5","7","8","11"],"answer":2,"explain":"The State Bank of India (Subsidiary Banks) Act, 1959 brought 8 banks in as subsidiaries of SBI. They were later redesignated as Associate Banks.","why":["5 is not the number under the 1959 Act.","7 is a common distractor but the Act covered 8 banks.","Correct — 8 banks became subsidiaries, later called Associates.","11 is not correct."],"trick":"1959 Act, 8 banks — subsidiaries first, Associates later.","takeaway":"Subsidiary Banks Act 1959 → 8 banks became subsidiaries, later renamed Associates.","src":"pp. 6-20"},
-{"id":"c02-q008","ch":2,"topic":"People","subtopic":"First chairmen","level":3,"type":"difference","q":"Match correctly: Badri Das Goenka and Dr John Mathai.","options":["Goenka was the first Chairman of SBI; Mathai was the first Indian Chairman of the Imperial Bank","Goenka was the first Indian Chairman of the Imperial Bank; Mathai was the first Chairman of SBI","Both were Chairmen of SBI","Both were Chairmen of the Imperial Bank"],"answer":1,"explain":"Badri Das Goenka was the first INDIAN Chairman of the IMPERIAL Bank. Dr John Mathai was the first Chairman of the State Bank of India after its formation in 1955.","why":["This reverses the two — a classic examination trap.","Correct — Goenka: first Indian Chairman of the Imperial Bank; Mathai: first Chairman of SBI.","Goenka was with the Imperial Bank, not SBI.","Mathai was SBI's first Chairman, not an Imperial Bank Chairman."],"trick":"Goenka = Imperial (the older institution, older name). Mathai = SBI (the newer institution).","takeaway":"Badri Das Goenka — first Indian Chairman, Imperial Bank. Dr John Mathai — first Chairman, SBI.","src":"pp. 6-20","retest":{"q":"The first Chairman of the State Bank of India was:","options":["Badri Das Goenka","Dr John Mathai","C. S. Setty","Shekhar"],"answer":1,"explain":"Dr John Mathai was SBI's first Chairman. Badri Das Goenka was the first Indian Chairman of the Imperial Bank."}},
-{"id":"c02-q009","ch":2,"topic":"Identity","subtopic":"Logo","level":2,"type":"direct","q":"The present SBI logo — a blue circle with an incision at the bottom — was designed by whom and adopted on which date?","options":["Shekhar of NID Ahmedabad, on 1 October 1971","Shekhar of NID Ahmedabad, on 1 July 1955","An in-house team, on 1 October 1971","Dr John Mathai, on 2 June 1806"],"answer":0,"explain":"The second and current logo, a blue circle with an incision at the bottom, was designed by Shekhar of the National Institute of Design, Ahmedabad, and was adopted on 1 October 1971 at Back Bay Reclamation, Bombay.","why":["Correct — Shekhar, NID Ahmedabad, 1 October 1971, Back Bay Reclamation, Bombay.","1 July 1955 is SBI's formation date, not the logo adoption date.","The designer is specifically named as Shekhar of NID Ahmedabad.","Dr John Mathai was the first Chairman, not the logo designer."],"trick":"Logo 1 = Banyan tree. Logo 2 = blue circle (1971, Shekhar, NID Ahmedabad).","takeaway":"Current logo: blue circle with incision at bottom, by Shekhar (NID Ahmedabad), adopted 1 October 1971.","src":"pp. 6-20"},
-{"id":"c02-q010","ch":2,"topic":"Identity","subtopic":"First logo","level":2,"type":"conceptual","q":"The Bank's first logo was a banyan tree. What did it signify?","options":["Longevity and tradition only","Strength, and the ability to propagate and develop in all directions","Rural presence only","Shelter for depositors"],"answer":1,"explain":"The banyan tree stood for strength together with the ability to propagate and develop in all directions — a reference to the Bank's capacity to grow and spread outward, as the banyan does through its aerial roots.","why":["Longevity alone does not capture the 'all directions' growth idea.","Correct — strength plus the ability to propagate and develop in all directions.","Rural presence is not the stated meaning.","Shelter is an appealing idea but not the stated significance."],"trick":"A banyan spreads sideways through its roots — strength PLUS growth in all directions.","takeaway":"Banyan tree logo = strength + ability to propagate and develop in all directions.","src":"pp. 6-20"},
-{"id":"c02-q011","ch":2,"topic":"Identity","subtopic":"Foundation day","level":1,"type":"numerical","q":"On 1 July 2026, SBI will celebrate which foundation day?","options":["70th","71st","72nd","75th"],"answer":1,"explain":"SBI came into existence on 1 July 1955. On 1 July 2026 it completes 71 years, so it celebrates its 71st Foundation Day. The Bank's overall legacy, counted from 1806, exceeds 220 years.","why":["The 70th Foundation Day fell on 1 July 2025.","Correct — 71st Foundation Day on 1 July 2026.","The 72nd would fall on 1 July 2027.","75 years would be reached in 2030."],"trick":"2026 − 1955 = 71. But the LEGACY is 220+ years, counted from 1806.","takeaway":"71st Foundation Day on 1 July 2026; legacy of 220+ years from the 1806 Bank of Calcutta.","src":"pp. 6-20"},
-{"id":"c02-q012","ch":2,"topic":"Board","subtopic":"Composition","level":3,"type":"numerical","q":"As on 01.07.2026, the Central Board of SBI had how many members, and how many were appointed under Section 19(d)?","options":["11 members, with 0 under Section 19(d)","11 members, with 2 under Section 19(d)","13 members, with 1 under Section 19(d)","10 members, with 1 under Section 19(d)"],"answer":0,"explain":"The Board had 11 members: 19(a) one Chairman, 19(b) four Managing Directors, 19(c) four members, 19(d) NIL, 19(e) one and 19(f) one. The 19(d) vacancy is a frequently tested detail.","why":["Correct — 11 members with NIL under Section 19(d).","There were no 19(d) appointees as on that date.","The total was 11, not 13.","The total was 11, not 10."],"trick":"1 + 4 + 4 + 0 + 1 + 1 = 11. The zero sits at 19(d).","takeaway":"Board as on 01.07.2026: 11 members, 19(d) NIL.","src":"pp. 6-20"},
-{"id":"c02-q013","ch":2,"topic":"Hierarchy","subtopic":"Chairman's reports","level":4,"type":"numerical","q":"How many direct reports does the Chairman have, and who are they?","options":["4 — the four Managing Directors only","8 — four MDs, DMD (HR & CDO), DMD (Finance), DMD & Head (Digital Banking & Transformation), and the CVO","6 — four MDs and two DMDs","10 — four MDs and six DMDs"],"answer":1,"explain":"The Chairman has 8 direct reports: the four Managing Directors, DMD (HR & CDO), DMD (Finance), DMD & Head (Digital Banking & Transformation), and the Chief Vigilance Officer.","why":["The four MDs are only half of the Chairman's direct reports.","Correct — 4 MDs + 3 DMDs + CVO = 8.","Three DMDs report directly, plus the CVO, so the count is 8.","There are not six DMDs reporting directly to the Chairman."],"trick":"4 MDs + 3 DMDs + 1 CVO = 8. The CVO reporting to the Chairman preserves vigilance independence.","takeaway":"Chairman's 8 direct reports include the CVO — an independence safeguard worth remembering.","src":"pp. 6-20","retest":{"q":"The Internal Ombudsman reports to:","options":["The Chairman","DMD & COO","The CVO","MD (Retail Business & Operations)"],"answer":1,"explain":"The Internal Ombudsman reports to the DMD & COO. The CVO, by contrast, reports directly to the Chairman."}},
-{"id":"c02-q014","ch":2,"topic":"Hierarchy","subtopic":"Reporting lines","level":4,"type":"match","q":"Which reporting line is correctly stated?","options":["CFO reports to the Chairman","Chief Ethics Officer reports to DMD (HR) & CDO","CGM (Circles) reports to DMD (Finance)","Internal Ombudsman reports to the CVO"],"answer":1,"explain":"The Chief Ethics Officer reports to the DMD (HR) & CDO. The CFO reports to DMD (Finance), CGM (Circles) reports to MD (Retail Business & Operations), and the Internal Ombudsman reports to DMD & COO.","why":["The CFO reports to DMD (Finance), not directly to the Chairman.","Correct — Chief Ethics Officer → DMD (HR) & CDO.","CGM (Circles) reports to MD (Retail Business & Operations), not DMD (Finance).","The Internal Ombudsman reports to DMD & COO, not to the CVO."],"trick":"Ethics sits with HR; Finance keeps the CFO; Circles sit with Retail Business & Operations.","takeaway":"CFO → DMD (Finance); Chief Ethics Officer → DMD (HR) & CDO; Internal Ombudsman → DMD & COO; CGM (Circles) → MD (RB&O).","src":"pp. 6-20"},
-{"id":"c02-q015","ch":2,"topic":"Board","subtopic":"Managing Directors","level":3,"type":"match","q":"Which Managing Director holds the portfolio of Risk, Compliance and SARG?","options":["Rama Mohan Rao Amara","Ravi Ranjan","Ashwini Kumar Tewari","Rana Ashutosh Kumar Singh"],"answer":1,"explain":"Ravi Ranjan holds the Risk, Compliance and SARG portfolio. Rama Mohan Rao Amara handles Retail Business & Operations, Ashwini Kumar Tewari Corporate Banking & Subsidiaries, and Rana Ashutosh Kumar Singh International Banking, Global Markets & Technology.","why":["Rama Mohan Rao Amara handles Retail Business & Operations.","Correct — Ravi Ranjan: Risk, Compliance and SARG.","Ashwini Kumar Tewari handles Corporate Banking & Subsidiaries.","Rana Ashutosh Kumar Singh handles International Banking, Global Markets & Technology."],"trick":"Risk/Compliance/SARG are all the defensive functions — grouped under one MD.","takeaway":"Four MD portfolios: Risk-Compliance-SARG; Retail Business & Operations; Corporate Banking & Subsidiaries; International Banking, Global Markets & Technology.","src":"pp. 6-20"},
-{"id":"c02-q016","ch":2,"topic":"History","subtopic":"Position in 1955","level":4,"type":"numerical","q":"At the time of its formation, SBI accounted for what share of banking resources in India?","options":["More than one-tenth","More than one-quarter","More than one-half","Exactly one-third"],"answer":1,"explain":"At formation, more than one-quarter of the resources of the Indian banking system were brought under the direct control of the State — a measure of how dominant the new institution was from day one.","why":["One-tenth understates the Bank's founding share.","Correct — more than one-quarter of banking resources came under State control.","One-half overstates it.","The figure is stated as more than one-quarter, not exactly one-third."],"trick":"More than a QUARTER of Indian banking, on day one in 1955.","takeaway":"On formation SBI brought more than 25% of Indian banking resources under State control.","src":"pp. 6-20"}
+{
+"id": "c02-q001",
+"ch": 2,
+"topic": "History",
+"subtopic": "Bank of Calcutta",
+"level": 1,
+"type": "rapidfire",
+"q": "The earliest ancestor of the State Bank of India, the Bank of Calcutta, was established on:",
+"options": [
+"2 January 1809",
+"2 June 1806",
+"15 April 1840",
+"1 July 1843"
+],
+"answer": 1,
+"explain": "The Bank of Calcutta was established on 2 June 1806. It was renamed the Bank of Bengal on 2 January 1809 when it received its charter.",
+"why": [
+"2 January 1809 is the date the Bank of Calcutta became the Bank of Bengal under charter.",
+"Correct — Bank of Calcutta, 2 June 1806.",
+"15 April 1840 is the date of the Bank of Bombay.",
+"1 July 1843 is the date of the Bank of Madras."
+],
+"trick": "1806 Calcutta, 1809 Bengal, 1840 Bombay, 1843 Madras — the three Presidency Banks in date order.",
+"takeaway": "2 June 1806 Bank of Calcutta is the origin point of the entire SBI lineage.",
+"src": "pp. 6-20",
+"retest": {
+"q": "The Bank of Calcutta was renamed the Bank of Bengal on:",
+"options": [
+"2 June 1806",
+"2 January 1809",
+"15 April 1840",
+"1 July 1955"
+],
+"answer": 1,
+"explain": "On 2 January 1809 the Bank of Calcutta received its charter and became the Bank of Bengal — the first joint-stock bank of British India."
+}
+},
+{
+"id": "c02-q002",
+"ch": 2,
+"topic": "History",
+"subtopic": "Bank of Bengal",
+"level": 2,
+"type": "direct",
+"q": "The Bank of Bengal holds which distinction?",
+"options": [
+"The first joint-stock bank of British India, sponsored by the Government of Bengal",
+"The first private bank of India",
+"The first cooperative bank of India",
+"The first bank to be nationalised"
+],
+"answer": 0,
+"explain": "The Bank of Bengal was the first joint-stock bank of British India and was sponsored by the Government of Bengal, which gave it a semi-official character from the outset.",
+"why": [
+"Correct — first joint-stock bank of British India, sponsored by the Government of Bengal.",
+"It was not a purely private bank; the Government of Bengal sponsored it.",
+"It had no cooperative character.",
+"Nationalisation of banks came much later, in 1969 and 1980."
+],
+"trick": "Joint-stock + Government of Bengal sponsorship = a semi-official bank from day one.",
+"takeaway": "Bank of Bengal = first joint-stock bank of British India, sponsored by the Government of Bengal.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q003",
+"ch": 2,
+"topic": "History",
+"subtopic": "Imperial Bank",
+"level": 2,
+"type": "sequence",
+"q": "The three Presidency Banks were amalgamated into the Imperial Bank of India in which year, and with how many branches?",
+"options": [
+"1921, with 70 branches",
+"1935, with 100 branches",
+"1955, with 480 offices",
+"1909, with 50 branches"
+],
+"answer": 0,
+"explain": "The three Presidency Banks — Bengal, Bombay and Madras — were amalgamated in 1921 to form the Imperial Bank of India, which started with 70 branches.",
+"why": [
+"Correct — 1921, 70 branches.",
+"1935 is the year the Reserve Bank of India was established, ending the Imperial Bank's quasi-central-banking role.",
+"1955 with 480 offices refers to the formation of SBI itself.",
+"1909 has no significance in this sequence."
+],
+"trick": "1921 Imperial (70 branches) → 1935 RBI → 1955 SBI (480 offices).",
+"takeaway": "Imperial Bank of India was formed in 1921 by amalgamating the three Presidency Banks, with 70 branches.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q004",
+"ch": 2,
+"topic": "History",
+"subtopic": "RBI and the Imperial Bank",
+"level": 3,
+"type": "conceptual",
+"q": "What happened to the Imperial Bank of India's role after the Reserve Bank of India was established in 1935?",
+"options": [
+"The Imperial Bank was wound up immediately",
+"It lost its quasi-central-banking role and became RBI's agent where RBI had no presence",
+"It became a subsidiary of the RBI",
+"It continued as the central bank alongside the RBI"
+],
+"answer": 1,
+"explain": "The establishment of the RBI in 1935 ended the Imperial Bank's quasi-central-banking functions. It was, however, retained as the agent of the RBI at places where the RBI had no office of its own — an arrangement that preserved its reach.",
+"why": [
+"It was not wound up; it continued to operate and later became SBI.",
+"Correct — quasi-central role ended; it became RBI's agent where RBI was absent.",
+"It did not become an RBI subsidiary in 1935.",
+"Two central banks cannot coexist; the RBI took over that role."
+],
+"trick": "RBI took the crown in 1935, but kept the Imperial Bank as its agent in places it could not reach.",
+"takeaway": "From 1935 the Imperial Bank acted as RBI's AGENT where RBI had no office.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q005",
+"ch": 2,
+"topic": "History",
+"subtopic": "Formation of SBI",
+"level": 1,
+"type": "rapidfire",
+"q": "The State Bank of India came into existence on:",
+"options": [
+"1 July 1955",
+"1 July 1959",
+"2 June 1955",
+"1 April 1955"
+],
+"answer": 0,
+"explain": "The State Bank of India Act was passed in May 1955 and the State Bank of India came into existence on 1 July 1955, with 480 offices including 3 Local Head Offices.",
+"why": [
+"Correct — 1 July 1955.",
+"1959 is the year of the Subsidiary Banks Act.",
+"2 June is the 1806 Bank of Calcutta date.",
+"The Act was passed in May 1955 but the Bank came into existence on 1 July 1955."
+],
+"trick": "1 July is the Bank's birthday — the same date on which it celebrates its foundation day each year.",
+"takeaway": "SBI came into existence on 1 July 1955 with 480 offices including 3 LHOs.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q006",
+"ch": 2,
+"topic": "History",
+"subtopic": "Rural credit survey",
+"level": 3,
+"type": "direct",
+"q": "The recommendation that led to the conversion of the Imperial Bank into the State Bank of India came from:",
+"options": [
+"The Narasimham Committee",
+"The All-India Rural Credit Survey Committee",
+"The Hilton Young Commission",
+"The Banking Regulation Committee"
+],
+"answer": 1,
+"explain": "The All-India Rural Credit Survey Committee recommended the creation of a State-partnered and State-sponsored bank with extensive rural reach, leading to the State Bank of India Act of May 1955.",
+"why": [
+"The Narasimham Committee dealt with banking sector reforms in the 1990s.",
+"Correct — the All-India Rural Credit Survey Committee.",
+"The Hilton Young Commission led to the establishment of the RBI.",
+"No such committee produced this recommendation."
+],
+"trick": "Rural Credit Survey → rural reach → State Bank. The rural mandate is in SBI's founding DNA.",
+"takeaway": "All-India Rural Credit Survey Committee recommendation → SBI Act May 1955 → SBI on 1 July 1955.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q007",
+"ch": 2,
+"topic": "History",
+"subtopic": "Subsidiary Banks",
+"level": 2,
+"type": "numerical",
+"q": "Under the State Bank of India (Subsidiary Banks) Act, 1959, how many banks became subsidiaries of SBI?",
+"options": [
+"5",
+"7",
+"8",
+"11"
+],
+"answer": 2,
+"explain": "The State Bank of India (Subsidiary Banks) Act, 1959 brought 8 banks in as subsidiaries of SBI. They were later redesignated as Associate Banks.",
+"why": [
+"5 is not the number under the 1959 Act.",
+"7 is a common distractor but the Act covered 8 banks.",
+"Correct — 8 banks became subsidiaries, later called Associates.",
+"11 is not correct."
+],
+"trick": "1959 Act, 8 banks — subsidiaries first, Associates later.",
+"takeaway": "Subsidiary Banks Act 1959 → 8 banks became subsidiaries, later renamed Associates.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q008",
+"ch": 2,
+"topic": "People",
+"subtopic": "First chairmen",
+"level": 3,
+"type": "difference",
+"q": "Match correctly: Badri Das Goenka and Dr John Mathai.",
+"options": [
+"Goenka was the first Chairman of SBI; Mathai was the first Indian Chairman of the Imperial Bank",
+"Goenka was the first Indian Chairman of the Imperial Bank; Mathai was the first Chairman of SBI",
+"Both were Chairmen of SBI",
+"Both were Chairmen of the Imperial Bank"
+],
+"answer": 1,
+"explain": "Badri Das Goenka was the first INDIAN Chairman of the IMPERIAL Bank. Dr John Mathai was the first Chairman of the State Bank of India after its formation in 1955.",
+"why": [
+"This reverses the two — a classic examination trap.",
+"Correct — Goenka: first Indian Chairman of the Imperial Bank; Mathai: first Chairman of SBI.",
+"Goenka was with the Imperial Bank, not SBI.",
+"Mathai was SBI's first Chairman, not an Imperial Bank Chairman."
+],
+"trick": "Goenka = Imperial (the older institution, older name). Mathai = SBI (the newer institution).",
+"takeaway": "Badri Das Goenka — first Indian Chairman, Imperial Bank. Dr John Mathai — first Chairman, SBI.",
+"src": "pp. 6-20",
+"retest": {
+"q": "The first Chairman of the State Bank of India was:",
+"options": [
+"Badri Das Goenka",
+"Dr John Mathai",
+"C. S. Setty",
+"Shekhar"
+],
+"answer": 1,
+"explain": "Dr John Mathai was SBI's first Chairman. Badri Das Goenka was the first Indian Chairman of the Imperial Bank."
+}
+},
+{
+"id": "c02-q009",
+"ch": 2,
+"topic": "Identity",
+"subtopic": "Logo",
+"level": 2,
+"type": "direct",
+"q": "The present SBI logo — a blue circle with an incision at the bottom — was designed by whom and adopted on which date?",
+"options": [
+"Shekhar of NID Ahmedabad, on 1 October 1971",
+"Shekhar of NID Ahmedabad, on 1 July 1955",
+"An in-house team, on 1 October 1971",
+"Dr John Mathai, on 2 June 1806"
+],
+"answer": 0,
+"explain": "The second and current logo, a blue circle with an incision at the bottom, was designed by Shekhar of the National Institute of Design, Ahmedabad, and was adopted on 1 October 1971 at Back Bay Reclamation, Bombay.",
+"why": [
+"Correct — Shekhar, NID Ahmedabad, 1 October 1971, Back Bay Reclamation, Bombay.",
+"1 July 1955 is SBI's formation date, not the logo adoption date.",
+"The designer is specifically named as Shekhar of NID Ahmedabad.",
+"Dr John Mathai was the first Chairman, not the logo designer."
+],
+"trick": "Logo 1 = Banyan tree. Logo 2 = blue circle (1971, Shekhar, NID Ahmedabad).",
+"takeaway": "Current logo: blue circle with incision at bottom, by Shekhar (NID Ahmedabad), adopted 1 October 1971.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q010",
+"ch": 2,
+"topic": "Identity",
+"subtopic": "First logo",
+"level": 2,
+"type": "conceptual",
+"q": "The Bank's first logo was a banyan tree. What did it signify?",
+"options": [
+"Longevity and tradition only",
+"Strength, and the ability to propagate and develop in all directions",
+"Rural presence only",
+"Shelter for depositors"
+],
+"answer": 1,
+"explain": "The banyan tree stood for strength together with the ability to propagate and develop in all directions — a reference to the Bank's capacity to grow and spread outward, as the banyan does through its aerial roots.",
+"why": [
+"Longevity alone does not capture the 'all directions' growth idea.",
+"Correct — strength plus the ability to propagate and develop in all directions.",
+"Rural presence is not the stated meaning.",
+"Shelter is an appealing idea but not the stated significance."
+],
+"trick": "A banyan spreads sideways through its roots — strength PLUS growth in all directions.",
+"takeaway": "Banyan tree logo = strength + ability to propagate and develop in all directions.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q011",
+"ch": 2,
+"topic": "Identity",
+"subtopic": "Foundation day",
+"level": 1,
+"type": "numerical",
+"q": "On 1 July 2026, SBI will celebrate which foundation day?",
+"options": [
+"70th",
+"71st",
+"72nd",
+"75th"
+],
+"answer": 1,
+"explain": "SBI came into existence on 1 July 1955. On 1 July 2026 it completes 71 years, so it celebrates its 71st Foundation Day. The Bank's overall legacy, counted from 1806, exceeds 220 years.",
+"why": [
+"The 70th Foundation Day fell on 1 July 2025.",
+"Correct — 71st Foundation Day on 1 July 2026.",
+"The 72nd would fall on 1 July 2027.",
+"75 years would be reached in 2030."
+],
+"trick": "2026 − 1955 = 71. But the LEGACY is 220+ years, counted from 1806.",
+"takeaway": "71st Foundation Day on 1 July 2026; legacy of 220+ years from the 1806 Bank of Calcutta.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q012",
+"ch": 2,
+"topic": "Board",
+"subtopic": "Composition",
+"level": 3,
+"type": "numerical",
+"q": "As on 01.07.2026, the Central Board of SBI had how many members, and how many were appointed under Section 19(d)?",
+"options": [
+"11 members, with 0 under Section 19(d)",
+"11 members, with 2 under Section 19(d)",
+"13 members, with 1 under Section 19(d)",
+"10 members, with 1 under Section 19(d)"
+],
+"answer": 0,
+"explain": "The Board had 11 members: 19(a) one Chairman, 19(b) four Managing Directors, 19(c) four members, 19(d) NIL, 19(e) one and 19(f) one. The 19(d) vacancy is a frequently tested detail.",
+"why": [
+"Correct — 11 members with NIL under Section 19(d).",
+"There were no 19(d) appointees as on that date.",
+"The total was 11, not 13.",
+"The total was 11, not 10."
+],
+"trick": "1 + 4 + 4 + 0 + 1 + 1 = 11. The zero sits at 19(d).",
+"takeaway": "Board as on 01.07.2026: 11 members, 19(d) NIL.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q013",
+"ch": 2,
+"topic": "Hierarchy",
+"subtopic": "Chairman's reports",
+"level": 4,
+"type": "numerical",
+"q": "How many direct reports does the Chairman have, and who are they?",
+"options": [
+"4 — the four Managing Directors only",
+"8 — four MDs, DMD (HR & CDO), DMD (Finance), DMD & Head (Digital Banking & Transformation), and the CVO",
+"6 — four MDs and two DMDs",
+"10 — four MDs and six DMDs"
+],
+"answer": 1,
+"explain": "The Chairman has 8 direct reports: the four Managing Directors, DMD (HR & CDO), DMD (Finance), DMD & Head (Digital Banking & Transformation), and the Chief Vigilance Officer.",
+"why": [
+"The four MDs are only half of the Chairman's direct reports.",
+"Correct — 4 MDs + 3 DMDs + CVO = 8.",
+"Three DMDs report directly, plus the CVO, so the count is 8.",
+"There are not six DMDs reporting directly to the Chairman."
+],
+"trick": "4 MDs + 3 DMDs + 1 CVO = 8. The CVO reporting to the Chairman preserves vigilance independence.",
+"takeaway": "Chairman's 8 direct reports include the CVO — an independence safeguard worth remembering.",
+"src": "pp. 6-20",
+"retest": {
+"q": "The Internal Ombudsman reports to:",
+"options": [
+"The Chairman",
+"DMD & COO",
+"The CVO",
+"MD (Retail Business & Operations)"
+],
+"answer": 1,
+"explain": "The Internal Ombudsman reports to the DMD & COO. The CVO, by contrast, reports directly to the Chairman."
+}
+},
+{
+"id": "c02-q014",
+"ch": 2,
+"topic": "Hierarchy",
+"subtopic": "Reporting lines",
+"level": 4,
+"type": "match",
+"q": "Which reporting line is correctly stated?",
+"options": [
+"CFO reports to the Chairman",
+"Chief Ethics Officer reports to DMD (HR) & CDO",
+"CGM (Circles) reports to DMD (Finance)",
+"Internal Ombudsman reports to the CVO"
+],
+"answer": 1,
+"explain": "The Chief Ethics Officer reports to the DMD (HR) & CDO. The CFO reports to DMD (Finance), CGM (Circles) reports to MD (Retail Business & Operations), and the Internal Ombudsman reports to DMD & COO.",
+"why": [
+"The CFO reports to DMD (Finance), not directly to the Chairman.",
+"Correct — Chief Ethics Officer → DMD (HR) & CDO.",
+"CGM (Circles) reports to MD (Retail Business & Operations), not DMD (Finance).",
+"The Internal Ombudsman reports to DMD & COO, not to the CVO."
+],
+"trick": "Ethics sits with HR; Finance keeps the CFO; Circles sit with Retail Business & Operations.",
+"takeaway": "CFO → DMD (Finance); Chief Ethics Officer → DMD (HR) & CDO; Internal Ombudsman → DMD & COO; CGM (Circles) → MD (RB&O).",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q015",
+"ch": 2,
+"topic": "Board",
+"subtopic": "Managing Directors",
+"level": 3,
+"type": "match",
+"q": "Which Managing Director holds the portfolio of Risk, Compliance and SARG?",
+"options": [
+"Rama Mohan Rao Amara",
+"Ravi Ranjan",
+"Ashwini Kumar Tewari",
+"Rana Ashutosh Kumar Singh"
+],
+"answer": 1,
+"explain": "Ravi Ranjan holds the Risk, Compliance and SARG portfolio. Rama Mohan Rao Amara handles Retail Business & Operations, Ashwini Kumar Tewari Corporate Banking & Subsidiaries, and Rana Ashutosh Kumar Singh International Banking, Global Markets & Technology.",
+"why": [
+"Rama Mohan Rao Amara handles Retail Business & Operations.",
+"Correct — Ravi Ranjan: Risk, Compliance and SARG.",
+"Ashwini Kumar Tewari handles Corporate Banking & Subsidiaries.",
+"Rana Ashutosh Kumar Singh handles International Banking, Global Markets & Technology."
+],
+"trick": "Risk/Compliance/SARG are all the defensive functions — grouped under one MD.",
+"takeaway": "Four MD portfolios: Risk-Compliance-SARG; Retail Business & Operations; Corporate Banking & Subsidiaries; International Banking, Global Markets & Technology.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q016",
+"ch": 2,
+"topic": "History",
+"subtopic": "Position in 1955",
+"level": 4,
+"type": "numerical",
+"q": "At the time of its formation, SBI accounted for what share of banking resources in India?",
+"options": [
+"More than one-tenth",
+"More than one-quarter",
+"More than one-half",
+"Exactly one-third"
+],
+"answer": 1,
+"explain": "At formation, more than one-quarter of the resources of the Indian banking system were brought under the direct control of the State — a measure of how dominant the new institution was from day one.",
+"why": [
+"One-tenth understates the Bank's founding share.",
+"Correct — more than one-quarter of banking resources came under State control.",
+"One-half overstates it.",
+"The figure is stated as more than one-quarter, not exactly one-third."
+],
+"trick": "More than a QUARTER of Indian banking, on day one in 1955.",
+"takeaway": "On formation SBI brought more than 25% of Indian banking resources under State control.",
+"src": "pp. 6-20"
+},
+{
+"id": "c02-q101",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Profile",
+"level": 2,
+"type": "direct",
+"q": "SBI is described as having a legacy of over how many years, and is headquartered where?",
+"options": [
+"Over 220 years; headquartered in Mumbai",
+"Over 250 years; headquartered in Delhi",
+"Over 150 years; headquartered in Mumbai",
+"Over 200 years; headquartered in Kolkata"
+],
+"answer": 0,
+"explain": "The source opens by stating that with a legacy of over 220 years, SBI is celebrating its 71st foundation day on 01 July 2026, and that it is headquartered in Mumbai. SBI is an Indian multinational, public sector banking and financial services institution.",
+"why": [
+"Correct - over 220 years of legacy, headquartered in Mumbai.",
+"Wrong - the legacy is over 220 years, not 250, and the headquarters is Mumbai.",
+"Wrong - over 220 years, counted from the Bank of Calcutta in 1806.",
+"Wrong - the legacy stated is over 220 years and the headquarters is Mumbai."
+],
+"trick": "1806 to today is over 220 years; the head office is Mumbai.",
+"takeaway": "SBI: LEGACY OF OVER 220 YEARS (from the BANK OF CALCUTTA, 2 JUNE 1806); HEADQUARTERED IN MUMBAI; an INDIAN MULTINATIONAL, PUBLIC SECTOR banking and financial services institution; 71ST FOUNDATION DAY on 01 JULY 2026.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q102",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Values",
+"level": 3,
+"type": "direct",
+"q": "SBI's stated values are:",
+"options": [
+"Service, Technology, Ethics, Partnership and Strength",
+"Service, Transparency, Ethics, Politeness and Sustainability",
+"Service, Trust, Equality, Performance and Speed",
+"Safety, Technology, Efficiency, Profit and Stability"
+],
+"answer": 1,
+"explain": "The source states the Bank has always been in the forefront to embrace changes without losing sight of its values of Service, Transparency, Ethics, Politeness and Sustainability.",
+"why": [
+"Wrong - Technology, Partnership and Strength are not among the stated values.",
+"Correct - Service, Transparency, Ethics, Politeness and Sustainability.",
+"Wrong - Trust, Equality, Performance and Speed are not the stated values.",
+"Wrong - Safety, Technology, Efficiency, Profit and Stability are not the stated values."
+],
+"trick": "STEPS - Service, Transparency, Ethics, Politeness, Sustainability.",
+"takeaway": "SBI VALUES (STEPS): SERVICE, TRANSPARENCY, ETHICS, POLITENESS, SUSTAINABILITY. The interests of the COMMON MAN remain at the core of its business.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q103",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Bank of Bengal",
+"level": 4,
+"type": "numerical",
+"q": "The Bank of Calcutta received its charter and was re-designated as the Bank of Bengal on:",
+"options": [
+"2 June 1806",
+"15 April 1809",
+"2 January 1809",
+"1 July 1843"
+],
+"answer": 2,
+"explain": "The Bank of Calcutta was established in Calcutta on 2 June 1806. Three years later the bank received its charter and was re-designed as the Bank of Bengal on 2 January 1809.",
+"why": [
+"Wrong - 2 June 1806 is the establishment date of the Bank of Calcutta.",
+"Wrong - 15 April is the Bank of Bombay date (1840), not the Bank of Bengal charter date.",
+"Correct - 2 January 1809, three years after the Bank of Calcutta was established.",
+"Wrong - 1 July 1843 is the Bank of Madras date."
+],
+"trick": "1806 born, 1809 chartered - three years to the charter.",
+"takeaway": "BANK OF CALCUTTA established 2 JUNE 1806; CHARTERED and re-designated BANK OF BENGAL on 2 JANUARY 1809 - the FIRST JOINT-STOCK BANK of British India, SPONSORED BY THE GOVERNMENT OF BENGAL.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q104",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Presidency Banks",
+"level": 4,
+"type": "sequence",
+"q": "Arrange the establishment of the Presidency Banks in correct chronological order with their dates:",
+"options": [
+"Bank of Bengal (2 January 1809) -> Bank of Madras (1 July 1843) -> Bank of Bombay (15 April 1840)",
+"Bank of Madras (1 July 1843) -> Bank of Bombay (15 April 1840) -> Bank of Bengal (2 January 1809)",
+"Bank of Bombay (15 April 1840) -> Bank of Bengal (2 January 1809) -> Bank of Madras (1 July 1843)",
+"Bank of Bengal (2 January 1809) -> Bank of Bombay (15 April 1840) -> Bank of Madras (1 July 1843)"
+],
+"answer": 3,
+"explain": "The source states that the Bank of Bombay (15 April 1840) and the Bank of Madras (1 July 1843) followed the Bank of Bengal (2 January 1809). The order is therefore Bengal, then Bombay, then Madras.",
+"why": [
+"Wrong - Bombay (1840) preceded Madras (1843).",
+"Wrong - this reverses the actual order.",
+"Wrong - the Bank of Bengal came first, in 1809.",
+"Correct - Bengal 1809, Bombay 1840, Madras 1843."
+],
+"trick": "Be-Bo-Ma: Bengal 1809, Bombay 1840, Madras 1843.",
+"takeaway": "PRESIDENCY BANKS: BANK OF BENGAL 2 JANUARY 1809, BANK OF BOMBAY 15 APRIL 1840, BANK OF MADRAS 1 JULY 1843; merged in 1921 with their 70 BRANCHES to form the IMPERIAL BANK OF INDIA.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q105",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Imperial Bank at independence",
+"level": 5,
+"type": "numerical",
+"q": "When India attained freedom, the Imperial Bank had a capital base including reserves of:",
+"options": [
+"Rs. 11.85 crores",
+"Rs. 275.14 crores",
+"Rs. 172 crores",
+"Rs. 72.94 crores"
+],
+"answer": 0,
+"explain": "The source states that when India attained freedom the Imperial Bank had a capital base (including reserves) of Rs.11.85 crores, deposits of Rs.275.14 crores and advances of Rs.72.94 crores, with a network of 172 branches and more than 200 sub offices extending all over the country.",
+"why": [
+"Correct - Rs. 11.85 crores was the capital base including reserves.",
+"Wrong - Rs. 275.14 crores was the DEPOSITS figure.",
+"Wrong - 172 is the number of branches, not a rupee figure.",
+"Wrong - Rs. 72.94 crores was the ADVANCES figure."
+],
+"trick": "Capital 11.85 is the smallest of the three crore figures; deposits 275.14 the largest.",
+"takeaway": "IMPERIAL BANK AT INDEPENDENCE: CAPITAL BASE (incl. reserves) Rs. 11.85 CRORES; DEPOSITS Rs. 275.14 CRORES; ADVANCES Rs. 72.94 CRORES; 172 BRANCHES and MORE THAN 200 SUB OFFICES all over the country.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q106",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Imperial Bank at independence",
+"level": 5,
+"type": "match",
+"q": "Match the Imperial Bank's deposits and advances at the time of independence:",
+"options": [
+"Deposits Rs. 72.94 crores; Advances Rs. 275.14 crores",
+"Deposits Rs. 275.14 crores; Advances Rs. 72.94 crores",
+"Deposits Rs. 275.14 crores; Advances Rs. 11.85 crores",
+"Deposits Rs. 11.85 crores; Advances Rs. 72.94 crores"
+],
+"answer": 1,
+"explain": "The Imperial Bank had deposits and advances of Rs.275.14 crores and Rs.72.94 crores respectively at the time India attained freedom, along with a capital base including reserves of Rs.11.85 crores.",
+"why": [
+"Wrong - the two figures are reversed; deposits were much larger than advances.",
+"Correct - deposits Rs. 275.14 crores and advances Rs. 72.94 crores.",
+"Wrong - Rs. 11.85 crores was the capital base, not advances.",
+"Wrong - Rs. 11.85 crores was the capital base, not deposits."
+],
+"trick": "Deposits 275.14 > Advances 72.94 > Capital 11.85.",
+"takeaway": "IMPERIAL BANK AT INDEPENDENCE: DEPOSITS Rs. 275.14 CRORES and ADVANCES Rs. 72.94 CRORES respectively; CAPITAL BASE including reserves Rs. 11.85 CRORES.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q107",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Imperial Bank network",
+"level": 4,
+"type": "numerical",
+"q": "At the time of independence, the Imperial Bank's network consisted of:",
+"options": [
+"70 branches and 200 sub offices",
+"480 offices including three Local Head Offices",
+"172 branches and more than 200 sub offices",
+"200 branches and 172 sub offices"
+],
+"answer": 2,
+"explain": "The source states the Imperial Bank had a network of 172 branches and more than 200 sub offices extending all over the country when India attained freedom. The 480 offices figure relates to what SBI inherited at its creation in 1955, and 70 branches relates to the Presidency Banks at the 1921 merger.",
+"why": [
+"Wrong - 70 branches is the Presidency Banks figure at the 1921 merger.",
+"Wrong - 480 offices is what SBI inherited at its creation in 1955.",
+"Correct - 172 branches and more than 200 sub offices.",
+"Wrong - the figures are transposed; there were 172 branches."
+],
+"trick": "Three network numbers: 70 (1921 merger), 172 branches (1947), 480 offices (1955).",
+"takeaway": "NETWORK MILESTONES: PRESIDENCY BANKS 70 BRANCHES merged in 1921; IMPERIAL BANK at independence 172 BRANCHES + MORE THAN 200 SUB OFFICES; SBI inherited 480 OFFICES (branches, sub offices and THREE LOCAL HEAD OFFICES) from the Imperial Bank.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q108",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "SBI Act 1955",
+"level": 3,
+"type": "direct",
+"q": "The Act constituting the State Bank of India was passed in Parliament in:",
+"options": [
+"July 1955",
+"January 1959",
+"April 1935",
+"May 1955"
+],
+"answer": 3,
+"explain": "The source states that an act was accordingly passed in Parliament in May 1955 and the State Bank of India was constituted on 1 July 1955, whereupon more than a quarter of the resources of the Indian banking system passed under the direct control of the State.",
+"why": [
+"Wrong - 1 July 1955 is the date SBI was constituted, not when the Act was passed.",
+"Wrong - 1959 is the year of the State Bank of India (Subsidiary Banks) Act.",
+"Wrong - 1935 is the year the Reserve Bank of India was established.",
+"Correct - the Act was passed in Parliament in May 1955."
+],
+"trick": "Act in May, Bank on 1 July - two months apart in 1955.",
+"takeaway": "ACT PASSED IN PARLIAMENT MAY 1955; SBI CONSTITUTED 1 JULY 1955; the STATE BANK OF INDIA (SUBSIDIARY BANKS) ACT passed 1959 enabling takeover of EIGHT former State-associated banks as SUBSIDIARIES (later ASSOCIATES).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q109",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Inherited offices",
+"level": 4,
+"type": "numerical",
+"q": "The State Bank of India was born with how many offices inherited from the Imperial Bank, and how many Local Head Offices did these include?",
+"options": [
+"480 offices including three Local Head Offices",
+"200 offices including three Local Head Offices",
+"172 offices including two Local Head Offices",
+"275 offices including five Local Head Offices"
+],
+"answer": 0,
+"explain": "The source states the State Bank of India was born with a new sense of social purpose aided by the 480 offices comprising branches, sub offices and three Local Head Offices inherited from the Imperial Bank.",
+"why": [
+"Correct - 480 offices comprising branches, sub offices and three Local Head Offices.",
+"Wrong - more than 200 sub offices is the Imperial Bank figure at independence.",
+"Wrong - 172 is the Imperial Bank branch count at independence.",
+"Wrong - neither figure is stated in the source."
+],
+"trick": "SBI started with 480 offices and just three LHOs.",
+"takeaway": "SBI AT BIRTH (1 JULY 1955): 480 OFFICES comprising BRANCHES, SUB OFFICES and THREE LOCAL HEAD OFFICES inherited from the IMPERIAL BANK; more than A QUARTER of the resources of the Indian banking system passed under direct State control.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q110",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Imperial Bank and RBI",
+"level": 4,
+"type": "conceptual",
+"q": "After the Reserve Bank of India was established in 1935, the Imperial Bank ceased to be bankers to the Government of India and instead became:",
+"options": [
+"A scheduled commercial bank with no government role",
+"Agent of the Reserve Bank for the transaction of government business at centres where the central bank was not established",
+"A subsidiary of the Reserve Bank of India",
+"The currency issuing authority for British India"
+],
+"answer": 1,
+"explain": "The establishment of the RBI as the central bank in 1935 ended the quasi-central banking role of the Imperial Bank. The latter ceased to be bankers to the Government of India and instead became agent of the Reserve Bank for the transaction of government business at centres at which the central bank was not established.",
+"why": [
+"Wrong - it retained a government-business role as RBI's agent.",
+"Correct - it became RBI's agent for government business where the central bank was not established.",
+"Wrong - it did not become a subsidiary of the RBI.",
+"Wrong - currency issue passed to the RBI as the central bank."
+],
+"trick": "1935: quasi-central banker becomes RBI's agent where RBI has no office.",
+"takeaway": "RBI ESTABLISHED 1935 as the central bank -> ENDED the IMPERIAL BANK's QUASI-CENTRAL BANKING ROLE; the Imperial Bank CEASED to be BANKERS TO THE GOVERNMENT OF INDIA and became AGENT OF THE RESERVE BANK for government business AT CENTRES WHERE THE CENTRAL BANK WAS NOT ESTABLISHED.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q111",
+"ch": 2,
+"topic": "Organisation History",
+"subtopic": "Logo",
+"level": 4,
+"type": "direct",
+"q": "The present SBI logo was unveiled on the day of the inauguration of which building?",
+"options": [
+"The Local Head Office at Calcutta",
+"The National Institute of Design campus at Ahmedabad",
+"The SBI Central Office building at Back Bay Reclamation, Bombay",
+"The Reserve Bank of India building at Mumbai"
+],
+"answer": 2,
+"explain": "The source states that the present logo - a blue circle with a slight incision at the bottom, designed by Shekhar, an alumnus of Ahmedabad's National Institute of Design - relates to the day of the inauguration of the SBI Central Office building at Back Bay Reclamation, Bombay on October 1, 1971.",
+"why": [
+"Wrong - the Calcutta Local Head Office is not the building named.",
+"Wrong - NID Ahmedabad is where the designer studied, not the building inaugurated.",
+"Correct - the SBI Central Office building at Back Bay Reclamation, Bombay, on 1 October 1971.",
+"Wrong - the RBI building is not named in this context."
+],
+"trick": "Back Bay Reclamation, Bombay, 1 October 1971 - the day the blue circle appeared.",
+"takeaway": "PRESENT LOGO: a BLUE CIRCLE with a SLIGHT INCISION AT THE BOTTOM, designed by SHEKHAR, alumnus of AHMEDABAD'S NATIONAL INSTITUTE OF DESIGN, on the inauguration day of the SBI CENTRAL OFFICE BUILDING at BACK BAY RECLAMATION, BOMBAY, 1 OCTOBER 1971. FIRST LOGO: the BANYAN TREE, representing the bank's STRENGTH and ability to PROPAGATE AND DEVELOP IN ALL DIRECTIONS.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q112",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Section 19 of SBI Act",
+"level": 4,
+"type": "direct",
+"q": "Under which clause of Section 19 of the SBI Act 1955 is the Chairman, Shri Challa Sreenivasulu Setty, appointed to the Central Board?",
+"options": [
+"Section 19(b)",
+"Section 19(c)",
+"Section 19(e)",
+"Section 19(a)"
+],
+"answer": 3,
+"explain": "In the Central Board of Directors as on 01.07.2026, Shri Challa Sreenivasulu Setty, Chairman, is shown under Section 19(a); the four Managing Directors under 19(b); four Non-Executive Directors under 19(c); Shri Sanjay Lohiya under 19(e); and Shri Ajay Kumar under 19(f).",
+"why": [
+"Wrong - 19(b) covers the Managing Directors.",
+"Wrong - 19(c) covers Non-Executive Directors.",
+"Wrong - 19(e) covers Shri Sanjay Lohiya.",
+"Correct - the Chairman is appointed under Section 19(a)."
+],
+"trick": "19(a) Chairman -> 19(b) MDs -> 19(c) Non-Executive -> 19(e)/19(f) one each.",
+"takeaway": "CENTRAL BOARD as on 01.07.2026 (11 MEMBERS): 19(a) CHAIRMAN Challa Sreenivasulu Setty; 19(b) FOUR MANAGING DIRECTORS; 19(c) FOUR NON-EXECUTIVE DIRECTORS; 19(e) SANJAY LOHIYA; 19(f) AJAY KUMAR.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q113",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Section 19(c) directors",
+"level": 4,
+"type": "numerical",
+"q": "How many Non-Executive Directors were on the Central Board under Section 19(c) as on 01.07.2026?",
+"options": [
+"Four",
+"Six",
+"Two",
+"Three"
+],
+"answer": 0,
+"explain": "Four Non-Executive Directors are listed under Section 19(c) as on 01.07.2026 - Shri Sandeep Natwarlal Shah, Dr. Sandhya Shekhar, Shri K. R. Ashok and Shri Khurshed Rustom Dordi. Two further Non-Executive Directors appear under 19(e) and 19(f).",
+"why": [
+"Correct - four Non-Executive Directors under Section 19(c).",
+"Wrong - six would include the 19(e) and 19(f) directors as well.",
+"Wrong - there are four under 19(c).",
+"Wrong - there are four under 19(c), not three."
+],
+"trick": "19(c) has four names; 19(e) and 19(f) have one each - six Non-Executive Directors in all.",
+"takeaway": "SECTION 19(c) NON-EXECUTIVE DIRECTORS as on 01.07.2026: SANDEEP NATWARLAL SHAH, Dr. SANDHYA SHEKHAR, K. R. ASHOK and KHURSHED RUSTOM DORDI - FOUR in number, plus SANJAY LOHIYA under 19(e) and AJAY KUMAR under 19(f).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q114",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Sections 19(e) and 19(f)",
+"level": 5,
+"type": "match",
+"q": "Match the directors appointed under Sections 19(e) and 19(f) as on 01.07.2026:",
+"options": [
+"19(e) Shri Ajay Kumar; 19(f) Shri Sanjay Lohiya",
+"19(e) Shri Sanjay Lohiya; 19(f) Shri Ajay Kumar",
+"19(e) Shri K. R. Ashok; 19(f) Dr. Sandhya Shekhar",
+"19(e) Shri Khurshed Rustom Dordi; 19(f) Shri Ajay Kumar"
+],
+"answer": 1,
+"explain": "The Central Board list as on 01.07.2026 shows Shri Sanjay Lohiya, Non-Executive Director, under Section 19(e) and Shri Ajay Kumar, Non-Executive Director, under Section 19(f).",
+"why": [
+"Wrong - the two names are interchanged.",
+"Correct - Sanjay Lohiya under 19(e) and Ajay Kumar under 19(f).",
+"Wrong - K. R. Ashok and Dr. Sandhya Shekhar are both under 19(c).",
+"Wrong - Khurshed Rustom Dordi is under 19(c)."
+],
+"trick": "Lohiya is (e), Ajay Kumar is (f) - the last two names on the Board list.",
+"takeaway": "19(e) SANJAY LOHIYA, Non-Executive Director; 19(f) AJAY KUMAR, Non-Executive Director; all four of SANDEEP NATWARLAL SHAH, Dr. SANDHYA SHEKHAR, K. R. ASHOK and KHURSHED RUSTOM DORDI are under 19(c).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q115",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "MD portfolios",
+"level": 4,
+"type": "match",
+"q": "Which Managing Director holds the portfolio of Retail Business & Operations?",
+"options": [
+"Shri Ashwini Kumar Tewari",
+"Shri Rana Ashutosh Kumar Singh",
+"Shri Rama Mohan Rao Amara",
+"Shri Ravi Ranjan"
+],
+"answer": 2,
+"explain": "The portfolio table shows Shri Rama Mohan Rao Amara as Managing Director (Retail Business & Operations), Shri Ashwini Kumar Tewari as MD (Corporate Banking & Subsidiaries), Shri Rana Ashutosh Kumar Singh as MD (International Banking, Global Markets & Technology) and Shri Ravi Ranjan as MD (Risk, Compliance & SARG).",
+"why": [
+"Wrong - Ashwini Kumar Tewari holds Corporate Banking & Subsidiaries.",
+"Wrong - Rana Ashutosh Kumar Singh holds International Banking, Global Markets & Technology.",
+"Correct - Rama Mohan Rao Amara holds Retail Business & Operations.",
+"Wrong - Ravi Ranjan holds Risk, Compliance & SARG."
+],
+"trick": "Amara = Retail; Tewari = Corporate; Singh = International; Ranjan = Risk.",
+"takeaway": "MD PORTFOLIOS: RAVI RANJAN - RISK, COMPLIANCE & SARG; RAMA MOHAN RAO AMARA - RETAIL BUSINESS & OPERATIONS; ASHWINI KUMAR TEWARI - CORPORATE BANKING & SUBSIDIARIES; RANA ASHUTOSH KUMAR SINGH - INTERNATIONAL BANKING, GLOBAL MARKETS & TECHNOLOGY. CHAIRMAN - CHALLA SREENIVASULU SETTY.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q116",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "MD portfolios",
+"level": 4,
+"type": "match",
+"q": "Shri Ashwini Kumar Tewari, Managing Director, holds which portfolio?",
+"options": [
+"Retail Business & Operations",
+"Risk, Compliance & SARG",
+"International Banking, Global Markets & Technology",
+"Corporate Banking & Subsidiaries"
+],
+"answer": 3,
+"explain": "The portfolio table shows Shri Ashwini Kumar Tewari as Managing Director for Corporate Banking & Subsidiaries. He is also listed second in the Central Board as a Managing Director appointed under Section 19(b).",
+"why": [
+"Wrong - Retail Business & Operations is held by Rama Mohan Rao Amara.",
+"Wrong - Risk, Compliance & SARG is held by Ravi Ranjan.",
+"Wrong - International Banking, Global Markets & Technology is held by Rana Ashutosh Kumar Singh.",
+"Correct - Corporate Banking & Subsidiaries."
+],
+"trick": "Tewari = Corporate; Singh = International; Amara = Retail; Ranjan = Risk.",
+"takeaway": "FOUR MDs under SECTION 19(b): ASHWINI KUMAR TEWARI (CORPORATE BANKING & SUBSIDIARIES), RANA ASHUTOSH KUMAR SINGH (INTERNATIONAL BANKING, GLOBAL MARKETS & TECHNOLOGY), RAMA MOHAN RAO AMARA (RETAIL BUSINESS & OPERATIONS), RAVI RANJAN (RISK, COMPLIANCE & SARG).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q117",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "MD portfolios",
+"level": 4,
+"type": "match",
+"q": "The portfolio of International Banking, Global Markets & Technology is held by:",
+"options": [
+"Shri Rana Ashutosh Kumar Singh",
+"Shri Ravi Ranjan",
+"Shri Rama Mohan Rao Amara",
+"Shri Ashwini Kumar Tewari"
+],
+"answer": 0,
+"explain": "The portfolio table shows Rana Ashutosh Kumar Singh as Managing Director for International Banking, Global Markets & Technology. Reporting to him are the DMD (International Banking Group), DMD (Global Markets) and DMD (IT).",
+"why": [
+"Correct - Rana Ashutosh Kumar Singh holds International Banking, Global Markets & Technology.",
+"Wrong - Ravi Ranjan holds Risk, Compliance & SARG.",
+"Wrong - Rama Mohan Rao Amara holds Retail Business & Operations.",
+"Wrong - Ashwini Kumar Tewari holds Corporate Banking & Subsidiaries."
+],
+"trick": "Singh's three DMDs: IBG, Global Markets and IT.",
+"takeaway": "MD (INTERNATIONAL BANKING, GLOBAL MARKETS & TECHNOLOGY) = RANA ASHUTOSH KUMAR SINGH; reporting to him: DMD (INTERNATIONAL BANKING GROUP), DMD (GLOBAL MARKETS) and DMD (IT).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q118",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 4,
+"type": "direct",
+"q": "The Chief Ethics Officer reports to:",
+"options": [
+"The Chairman directly",
+"DMD (Human Resources) & Corporate Development Officer",
+"DMD & Chief Operating Officer",
+"MD (Risk, Compliance and SARG)"
+],
+"answer": 1,
+"explain": "The reporting table shows the Chief Ethics Officer reporting to the DMD (Human Resources) & Corporate Development Officer, who in turn reports to the Chairman. The Chief Vigilance Officer, by contrast, reports directly to the Chairman.",
+"why": [
+"Wrong - the Chief VIGILANCE Officer reports directly to the Chairman; the Chief Ethics Officer does not.",
+"Correct - the Chief Ethics Officer reports to the DMD (Human Resources) & Corporate Development Officer.",
+"Wrong - the Internal Ombudsman reports to the DMD & Chief Operating Officer.",
+"Wrong - the compliance reporting line to this MD runs through the DMD & Group Compliance Officer."
+],
+"trick": "Ethics goes to HR; Vigilance goes straight to the Chairman.",
+"takeaway": "REPORTING: CHIEF ETHICS OFFICER -> DMD (HUMAN RESOURCES) & CORPORATE DEVELOPMENT OFFICER; CHIEF VIGILANCE OFFICER -> CHAIRMAN directly; CHIEF FINANCIAL OFFICER (CFO) -> DMD (FINANCE); INTERNAL OMBUDSMAN -> DMD & CHIEF OPERATING OFFICER.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q119",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 3,
+"type": "direct",
+"q": "The Chief Financial Officer (CFO) reports to:",
+"options": [
+"The Chairman",
+"MD (Corporate Banking & Subsidiaries)",
+"DMD (Finance)",
+"DMD & Chief Operating Officer"
+],
+"answer": 2,
+"explain": "The reporting table shows the Chief Financial Officer (CFO) reporting to the DMD (Finance), who is one of the direct reports to the Chairman along with the DMD (Human Resources) & Corporate Development Officer, the DMD & Head (Digital Banking & Transformation), the Chief Vigilance Officer and the four Managing Directors.",
+"why": [
+"Wrong - the DMD (Finance) reports to the Chairman, but the CFO reports to the DMD (Finance).",
+"Wrong - no finance line runs to this Managing Director.",
+"Correct - the CFO reports to the DMD (Finance).",
+"Wrong - the Internal Ombudsman reports to the DMD & Chief Operating Officer."
+],
+"trick": "CFO sits one step below the DMD (Finance), who sits under the Chairman.",
+"takeaway": "CHAIRMAN'S DIRECT REPORTS: DMD (HR) & CORPORATE DEVELOPMENT OFFICER, DMD (FINANCE), DMD & HEAD (DIGITAL BANKING & TRANSFORMATION), CHIEF VIGILANCE OFFICER and the FOUR MANAGING DIRECTORS. The CFO reports to the DMD (FINANCE).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q120",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 4,
+"type": "direct",
+"q": "The Internal Ombudsman reports to:",
+"options": [
+"The Chairman",
+"MD (Retail Business & Operations)",
+"Chief Vigilance Officer",
+"DMD & Chief Operating Officer"
+],
+"answer": 3,
+"explain": "The reporting table lists the Internal Ombudsman as reporting to the DMD & Chief Operating Officer, who himself reports to the MD (Retail Business & Operations).",
+"why": [
+"Wrong - the Internal Ombudsman is not a direct report to the Chairman.",
+"Wrong - the MD (Retail Business & Operations) receives the DMD & Chief Operating Officer, not the Internal Ombudsman directly.",
+"Wrong - the Chief Vigilance Officer has no reporting line from the Internal Ombudsman.",
+"Correct - the Internal Ombudsman reports to the DMD & Chief Operating Officer."
+],
+"trick": "Ombudsman -> COO -> MD (Retail Business & Operations).",
+"takeaway": "INTERNAL OMBUDSMAN -> DMD & CHIEF OPERATING OFFICER. The DMD & CHIEF OPERATING OFFICER in turn reports to the MD (RETAIL BUSINESS & OPERATIONS).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q121",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 4,
+"type": "direct",
+"q": "CGM (Circles) reports to:",
+"options": [
+"MD (Retail Business & Operations)",
+"MD (Corporate Banking & Subsidiaries)",
+"DMD (Human Resources) & Corporate Development Officer",
+"The Chairman"
+],
+"answer": 0,
+"explain": "The reporting table places CGM (Circles) under the MD (Retail Business & Operations), along with the DMD (Transaction Banking & New Initiatives), DMD & Chief Operating Officer, DMD (Retail - Personal Banking & Real Estate) and DMD (Retail Agri, SME and FI).",
+"why": [
+"Correct - CGM (Circles) reports to the MD (Retail Business & Operations).",
+"Wrong - CGM (Associates & Subsidiaries) is the one under MD (Corporate Banking & Subsidiaries).",
+"Wrong - the DMD (HR) & CDO receives the Chief Ethics Officer.",
+"Wrong - CGM (Circles) is not a direct report to the Chairman."
+],
+"trick": "Circles are retail - so CGM (Circles) sits under Retail Business & Operations.",
+"takeaway": "MD (RETAIL BUSINESS & OPERATIONS) receives: DMD (TRANSACTION BANKING & NEW INITIATIVES), DMD & CHIEF OPERATING OFFICER, DMD (RETAIL - PERSONAL BANKING & REAL ESTATE), DMD (RETAIL AGRI, SME AND FI) and CGM (CIRCLES).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q122",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 5,
+"type": "match",
+"q": "The DMD (International Banking Group), DMD (Global Markets) and DMD (IT) all report to:",
+"options": [
+"MD (Corporate Banking & Subsidiaries)",
+"MD (International Banking, Global Markets & Technology)",
+"The Chairman",
+"DMD & Head (Digital Banking & Transformation)"
+],
+"answer": 1,
+"explain": "The reporting table groups the DMD (International Banking Group), DMD (Global Markets) and DMD (IT) under the MD (International Banking, Global Markets & Technology) - the portfolio held by Shri Rana Ashutosh Kumar Singh.",
+"why": [
+"Wrong - that MD receives the Corporate Account Group, Commercial Clients Group and Associates & Subsidiaries.",
+"Correct - all three report to the MD (International Banking, Global Markets & Technology).",
+"Wrong - they report to their MD, who in turn reports to the Chairman.",
+"Wrong - the DMD & Head (Digital Banking & Transformation) reports to the Chairman and receives none of these three."
+],
+"trick": "The MD's title names its own three DMDs: IB, Global Markets and Technology (IT).",
+"takeaway": "MD (INTERNATIONAL BANKING, GLOBAL MARKETS & TECHNOLOGY) receives: DMD (INTERNATIONAL BANKING GROUP), DMD (GLOBAL MARKETS) and DMD (IT).",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q123",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 5,
+"type": "match",
+"q": "Which set of officials reports to the MD (Risk, Compliance and SARG)?",
+"options": [
+"DMD (Transaction Banking & New Initiatives), DMD & Chief Operating Officer and CGM (Circles)",
+"DMD (Corporate Account Group), DMD (Commercial Clients Group) and CGM (Associates & Subsidiaries)",
+"DMD & Chief Credit Officer, DMD (SARG), DMD (Internal Audit), DMD & Group Compliance Officer and DMD & Chief Risk Officer",
+"DMD (International Banking Group), DMD (Global Markets) and DMD (IT)"
+],
+"answer": 2,
+"explain": "The reporting table shows the DMD & Chief Credit Officer, DMD (SARG), DMD (Internal Audit), DMD & Group Compliance Officer and DMD & Chief Risk Officer all reporting to the MD (Risk, Compliance and SARG) - the portfolio of Shri Ravi Ranjan.",
+"why": [
+"Wrong - that set reports to the MD (Retail Business & Operations).",
+"Wrong - that set reports to the MD (Corporate Banking & Subsidiaries).",
+"Correct - credit, SARG, internal audit, compliance and risk all report to the MD (Risk, Compliance and SARG).",
+"Wrong - that set reports to the MD (International Banking, Global Markets & Technology)."
+],
+"trick": "The Risk MD holds the five control functions: credit, SARG, audit, compliance, risk.",
+"takeaway": "MD (RISK, COMPLIANCE AND SARG) - portfolio of RAVI RANJAN - receives: DMD & CHIEF CREDIT OFFICER, DMD (SARG), DMD (INTERNAL AUDIT), DMD & GROUP COMPLIANCE OFFICER and DMD & CHIEF RISK OFFICER.",
+"src": "pp. 6-9"
+},
+{
+"id": "c02-q124",
+"ch": 2,
+"topic": "Organisation Structure",
+"subtopic": "Reporting lines",
+"level": 4,
+"type": "direct",
+"q": "CGM (Associates & Subsidiaries) reports to:",
+"options": [
+"The Chairman",
+"MD (Retail Business & Operations)",
+"MD (Risk, Compliance and SARG)",
+"MD (Corporate Banking & Subsidiaries)"
+],
+"answer": 3,
+"explain": "The reporting table places the DMD (Corporate Account Group), DMD (Commercial Clients Group) and CGM (Associates & Subsidiaries) under the MD (Corporate Banking & Subsidiaries) - the portfolio of Shri Ashwini Kumar Tewari.",
+"why": [
+"Wrong - the Chairman's direct reports are three DMDs, the Chief Vigilance Officer and the four MDs.",
+"Wrong - CGM (Circles), not CGM (Associates & Subsidiaries), reports to the MD (Retail Business & Operations).",
+"Wrong - that MD receives the credit, SARG, audit, compliance and risk DMDs.",
+"Correct - CGM (Associates & Subsidiaries) reports to the MD (Corporate Banking & Subsidiaries)."
+],
+"trick": "Subsidiaries sit with the Subsidiaries MD - Corporate Banking & Subsidiaries.",
+"takeaway": "MD (CORPORATE BANKING & SUBSIDIARIES) receives: DMD (CORPORATE ACCOUNT GROUP), DMD (COMMERCIAL CLIENTS GROUP) and CGM (ASSOCIATES & SUBSIDIARIES). Compare: CGM (CIRCLES) -> MD (RETAIL BUSINESS & OPERATIONS).",
+"src": "pp. 6-9"
+}
 ]

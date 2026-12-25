@@ -1,16 +1,930 @@
 [
-{"id":"c01-q001","ch":1,"topic":"Eligibility criteria","subtopic":"Service in grade","level":1,"type":"numerical","q":"For promotion from Scale II to Scale III, what is the minimum service required in the present grade as on 01.04.2027?","options":["2 years","3 years","3 years 6 months","4 years"],"answer":1,"explain":"An officer must have completed a minimum of 3 years of service in Scale II as on the cut-off date of 01.04.2027 to be eligible for the Scale II to Scale III promotion exercise.","why":["2 years is the RESIDUAL service requirement, not the service in grade.","Correct — 3 years of completed service in the present grade.","3 years 6 months is the service-in-grade requirement for the Scale I to Scale II exercise, not II to III.","4 years is not prescribed anywhere in the eligibility norms."],"trick":"II→III needs 3 years in grade; I→II needs 3 years 6 months. The JUNIOR promotion needs the LONGER wait.","takeaway":"Scale II→III: 3 years in grade + 2 years residual service, reckoned as on 01.04.2027.","src":"pp. 3-5","retest":{"q":"Minimum service in grade for the Scale I to Scale II promotion exercise is:","options":["3 years","3 years 6 months","2 years","4 years"],"answer":1,"explain":"Scale I to Scale II requires 3 years 6 months of service in grade — longer than the 3 years needed for II to III."}},
-{"id":"c01-q002","ch":1,"topic":"Eligibility criteria","subtopic":"Residual service","level":1,"type":"numerical","q":"What is the minimum residual service an officer must have to be eligible for promotion from Scale II to Scale III?","options":["1 year","2 years","3 years","5 years"],"answer":1,"explain":"A minimum residual service of 2 years is required. Residual service means the service still left before superannuation, so that the Bank gets a reasonable return from the officer in the higher grade.","why":["1 year is too short and is not the prescribed norm.","Correct — 2 years of residual service.","3 years is the service-in-grade requirement, not residual service.","5 years is not prescribed."],"trick":"Both the numbers for II→III are small and easy: 3 behind you, 2 ahead of you.","takeaway":"Residual service of 2 years is mandatory, and it also conditions the unlimited-chances relaxation.","src":"pp. 3-5"},
-{"id":"c01-q003","ch":1,"topic":"Eligibility criteria","subtopic":"CDS rating","level":2,"type":"direct","q":"What is the CDS (Career Development System) rating requirement for Scale II to Scale III promotion?","options":["Grade A in each of the last 3 years","Grade A in each of the best 3 of the last 4 years","Grade B or better in the last 4 years","Grade A in any 2 of the last 4 years"],"answer":1,"explain":"The officer must have secured CDS Grade 'A' in EACH of the best 3 out of the last 4 years. Allowing the best 3 of 4 gives the officer the benefit of discarding one weaker year.","why":["'Last 3 years' removes the officer's benefit of dropping a weak year — the norm is best 3 of 4.","Correct — Grade A in each of the best 3 of the last 4 years.","Grade B is not sufficient; the requirement is Grade A.","It must be each of the best 3, not merely any 2."],"trick":"Best 3 of last 4 — the Bank lets you throw away your worst year, like dropping your lowest test score.","takeaway":"CDS Grade A in each of the best 3 of the last 4 years — note 'EACH', not 'average'.","src":"pp. 3-5"},
-{"id":"c01-q004","ch":1,"topic":"Eligibility criteria","subtopic":"Number of chances","level":3,"type":"exception","q":"Regarding the number of chances available in the Scale II to Scale III promotion process, which statement is correct?","options":["Chances are limited to 6 for all participating years without exception","Chances were limited to 6 up to PY 2024-25 and became unlimited from PY 2025-26, subject to the 2-year residual service condition","Chances have always been unlimited","Chances are limited to 3 and then the officer is permanently debarred"],"answer":1,"explain":"The cap of 6 chances applied up to Participating Year 2024-25. From PY 2025-26 the chances became unlimited, but the officer must still satisfy the 2-year residual service condition — so the relaxation is not truly without limit in practice.","why":["Incorrect — the 6-chance cap stopped applying from PY 2025-26.","Correct — 6 chances up to PY 2024-25, unlimited from PY 2025-26 subject to 2 years residual service.","Chances were capped at 6 earlier, so 'always unlimited' is wrong.","There is no 3-chance rule and no permanent debarment of this kind."],"trick":"Unlimited chances, but residual service still bites — you can keep trying only while you still have 2 years left.","takeaway":"PY 2025-26 onward chances are unlimited, BUT the 2-year residual service requirement continues to apply.","src":"pp. 3-5","retest":{"q":"From which Participating Year did the number of chances become unlimited?","options":["PY 2023-24","PY 2024-25","PY 2025-26","PY 2026-27"],"answer":2,"explain":"The 6-chance cap applied up to PY 2024-25; unlimited chances apply from PY 2025-26, still subject to 2 years residual service."}},
-{"id":"c01-q005","ch":1,"topic":"Eligibility criteria","subtopic":"Mandatory assignment","level":3,"type":"eligibility","q":"Which combination of mandatory assignment correctly describes the requirement for Scale II to Scale III promotion?","options":["2 years RUSU only","2 years operational assignment only","2 years RUSU AND (2 years operational OR 2 years as Branch Manager)","2 years RUSU OR 2 years operational assignment"],"answer":2,"explain":"The requirement is cumulative on the rural/semi-urban side and alternative on the operational side: 2 years RUSU service is compulsory, AND in addition either 2 years of operational assignment or 2 years as a Branch Manager.","why":["RUSU alone is not enough — the operational/BM limb must also be satisfied.","Operational service alone is not enough — RUSU is compulsory.","Correct — RUSU is an AND condition; operational or BM is an OR within it.","This makes RUSU optional, which it is not."],"trick":"RUSU is the AND, operational/BM is the OR. You cannot escape RUSU.","takeaway":"2 years RUSU is non-negotiable; the second limb allows either operational assignment or Branch Manager service.","src":"pp. 3-5"},
-{"id":"c01-q006","ch":1,"topic":"Eligibility criteria","subtopic":"RUSU definition","level":2,"type":"conceptual","q":"For reckoning RUSU service, which of the following is also counted?","options":["Only service at a rural or semi-urban branch","Service at AO, RBO or CPC located at RUSU centres","Only service at rural branches, excluding semi-urban","Service at any branch in a district headquarters"],"answer":1,"explain":"RUSU service is not limited to branch postings. Service at an Administrative Office, Regional Business Office or Central Processing Centre that is LOCATED at a RUSU centre also counts toward the RUSU requirement.","why":["Too narrow — administrative offices at RUSU centres also count.","Correct — AO, RBO and CPC at RUSU centres are included.","Semi-urban is expressly part of RUSU (Rural and Semi-Urban).","Location at a district headquarters does not by itself make a centre RUSU."],"trick":"RUSU is about the CENTRE, not the kind of office. If the centre is RUSU, the AO/RBO/CPC there counts too.","takeaway":"AO, RBO and CPC at RUSU centres qualify as RUSU service — a frequently missed relaxation.","src":"pp. 3-5"},
-{"id":"c01-q007","ch":1,"topic":"Selection process","subtopic":"Zone of selection","level":2,"type":"numerical","q":"The Zone of Selection for the promotion process is fixed at:","options":["2 times the number of vacancies","3 times the number of vacancies","5 times the number of vacancies","Equal to the number of vacancies"],"answer":1,"explain":"The Zone of Selection is 3 times the number of vacancies, meaning three candidates are called for every one vacancy to be filled.","why":["2x is not the prescribed multiple.","Correct — Zone of Selection is 3x the vacancies.","5x is not prescribed.","A 1:1 zone would leave no selection margin at all."],"trick":"Three for every one — the Zone of Selection is 3x.","takeaway":"Zone of Selection = 3 times the vacancies.","src":"pp. 3-5"},
-{"id":"c01-q008","ch":1,"topic":"Scoring pattern","subtopic":"Weightage II to III","level":1,"type":"numerical","q":"For Scale II to Scale III promotion, the weightage distribution is:","options":["Written 60 + PAF 40","Written 50 + PAF 30 + Interview 20","Written 40 + PAF 40 + Interview 20","Written 50 + PAF 20 + Interview 30"],"answer":1,"explain":"The Scale II to Scale III exercise carries three components totalling 100 marks: Written Test 50, Performance Appraisal Form (PAF) 30 and Interview 20.","why":["Written 60 + PAF 40 is the Scale I to Scale II pattern, which has no interview.","Correct — 50 + 30 + 20 = 100.","Written carries 50, not 40.","PAF carries 30 and Interview 20, not the reverse."],"trick":"II→III: 50-30-20, descending by tens. I→II: 60-40, no interview.","takeaway":"II→III weightage is Written 50 + PAF 30 + Interview 20; I→II is Written 60 + PAF 40.","src":"pp. 3-5","retest":{"q":"The weightage pattern for Scale I to Scale II promotion is:","options":["Written 50 + PAF 30 + Interview 20","Written 60 + PAF 40","Written 70 + PAF 30","Written 60 + PAF 20 + Interview 20"],"answer":1,"explain":"Scale I to Scale II has NO interview. The weightage is Written 60 + PAF 40 = 100."}},
-{"id":"c01-q009","ch":1,"topic":"Scoring pattern","subtopic":"Qualifying marks","level":2,"type":"direct","q":"What are the qualifying marks for the written test and the interview in the Scale II to Scale III exercise?","options":["Written 50%, Interview 50%","Written 40%, Interview 40%","Written 40%, Interview 50%","Written 45%, Interview 40%"],"answer":1,"explain":"The qualifying standard is 40% in the written test and 40% in the interview. Both must be cleared separately — clearing one does not compensate for the other.","why":["50% is above the prescribed qualifying standard for both.","Correct — 40% in the written test and 40% in the interview.","The interview qualifying mark is 40%, not 50%.","The written qualifying mark is 40%, not 45%."],"trick":"Forty and forty — the same figure for both hurdles in II→III.","takeaway":"40% written and 40% interview are separate hurdles; the Scale I→II exercise needs 40% written only, as it has no interview.","src":"pp. 3-5"},
-{"id":"c01-q010","ch":1,"topic":"Examination pattern","subtopic":"Section I","level":1,"type":"numerical","q":"Section I of the promotion examination consists of:","options":["140 questions / 100 minutes / 70 marks","120 questions / 90 minutes / 60 marks","140 questions / 120 minutes / 70 marks","100 questions / 100 minutes / 50 marks"],"answer":0,"explain":"Section I carries 140 objective questions to be answered in 100 minutes for 70 marks. Since 70 marks are spread over 140 questions, each question carries 0.5 mark.","why":["Correct — 140 questions, 100 minutes, 70 marks, 0.5 mark per question.","These figures do not match the prescribed pattern.","The time allotted to Section I is 100 minutes, not 120.","The question count is 140, not 100."],"trick":"140 questions in 100 minutes — less than 45 seconds per question. 70 marks over 140 questions = 0.5 each.","takeaway":"Section I: 140 Q / 100 min / 70 marks / 0.5 mark per question.","src":"pp. 3-5"},
-{"id":"c01-q011","ch":1,"topic":"Examination pattern","subtopic":"Section II","level":2,"type":"numerical","q":"Section II of the examination carries 30 marks in 80 minutes. The marks are distributed as:","options":["10-10-5-3-2","8-8-6-4-4","9-7-6-5-3","8-7-6-5-4"],"answer":1,"explain":"Section II carries 30 marks distributed as 8-8-6-4-4 across its questions, to be completed in 80 minutes.","why":["This adds to 30 but is not the prescribed distribution.","Correct — 8+8+6+4+4 = 30 marks.","This adds to 30 but is not the prescribed distribution.","This adds to 30 but is not the prescribed distribution."],"trick":"8-8-6-4-4: two eights, a six, two fours. Pairs at both ends with a six in the middle.","takeaway":"Section II: 80 minutes, 30 marks, distributed 8-8-6-4-4.","src":"pp. 3-5"},
-{"id":"c01-q012","ch":1,"topic":"Examination pattern","subtopic":"Total duration","level":1,"type":"rapidfire","q":"The total duration and total marks of the promotion examination are:","options":["150 minutes, 100 marks","180 minutes, 100 marks","180 minutes, 150 marks","200 minutes, 100 marks"],"answer":1,"explain":"Section I takes 100 minutes and Section II takes 80 minutes, giving a total of 180 minutes. Section I carries 70 marks and Section II 30 marks, totalling 100 marks.","why":["The total time is 180 minutes (100 + 80), not 150.","Correct — 100 + 80 = 180 minutes; 70 + 30 = 100 marks.","Total marks are 100, not 150.","The total is 180 minutes, not 200."],"trick":"100 + 80 = 180 minutes; 70 + 30 = 100 marks. Three hours, one hundred marks.","takeaway":"Total: 180 minutes and 100 marks across the two sections.","src":"pp. 3-5"},
-{"id":"c01-q013","ch":1,"topic":"Examination pattern","subtopic":"Syllabus weightage","level":3,"type":"direct","q":"Which block carries the LARGEST weightage in Section I of the syllabus?","options":["Forex, Treasury and International Banking","Systems, Organisational Structure and HR — 20 questions / 10 marks","Loan Policy and Credit","NPA Management"],"answer":1,"explain":"The Systems, Organisational Structure and HR block is the single largest, carrying 20 questions for 10 marks. The smallest block is Forex, Treasury and International Banking at 5 questions for 2.5 marks.","why":["Forex, Treasury and IB is in fact the SMALLEST block at 5 questions / 2.5 marks.","Correct — the largest block at 20 questions / 10 marks.","Important, but not the largest single block.","Important, but not the largest single block."],"trick":"Biggest 20 Q (Systems/Org/HR), smallest 5 Q (Forex/Treasury/IB) — a 4:1 ratio between the extremes.","takeaway":"Largest block 20 Q / 10 marks (Systems, Org Structure, HR); smallest 5 Q / 2.5 marks (Forex, Treasury, IB).","src":"pp. 3-5","retest":{"q":"Which block carries the SMALLEST weightage in Section I?","options":["Systems, Org Structure and HR","Forex, Treasury and International Banking — 5 Q / 2.5 marks","HR Policy","Agriculture Loan"],"answer":1,"explain":"Forex, Treasury and International Banking is the smallest block at 5 questions / 2.5 marks, against the largest at 20 questions / 10 marks."}},
-{"id":"c01-q014","ch":1,"topic":"Eligibility criteria","subtopic":"Certification","level":2,"type":"direct","q":"Besides service and CDS conditions, what further requirement must an officer satisfy to be eligible?","options":["A post-graduate degree","Completion of role-based certification and e-lessons","Passing JAIIB and CAIIB","A minimum of 5 years of urban posting"],"answer":1,"explain":"The officer must complete the prescribed role-based certification along with the e-lessons mapped to the role. This is an eligibility condition, not merely a recommendation.","why":["No post-graduate degree is prescribed as an eligibility condition.","Correct — role-based certification and e-lessons must be completed.","JAIIB/CAIIB are valuable but are not the stated eligibility condition here.","There is a RUSU requirement, not an urban-posting requirement."],"trick":"Certification + e-lessons: the Bank wants the learning done before the promotion, not after.","takeaway":"Role-based certification and e-lessons are a distinct eligibility condition alongside service, CDS and assignment norms.","src":"pp. 3-5"}
+{
+"id": "c01-q001",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "Service in grade",
+"level": 1,
+"type": "numerical",
+"q": "For promotion from Scale II to Scale III, what is the minimum service required in the present grade as on 01.04.2027?",
+"options": [
+"2 years",
+"3 years",
+"3 years 6 months",
+"4 years"
+],
+"answer": 1,
+"explain": "An officer must have completed a minimum of 3 years of service in Scale II as on the cut-off date of 01.04.2027 to be eligible for the Scale II to Scale III promotion exercise.",
+"why": [
+"2 years is the RESIDUAL service requirement, not the service in grade.",
+"Correct — 3 years of completed service in the present grade.",
+"3 years 6 months is the service-in-grade requirement for the Scale I to Scale II exercise, not II to III.",
+"4 years is not prescribed anywhere in the eligibility norms."
+],
+"trick": "II→III needs 3 years in grade; I→II needs 3 years 6 months. The JUNIOR promotion needs the LONGER wait.",
+"takeaway": "Scale II→III: 3 years in grade + 2 years residual service, reckoned as on 01.04.2027.",
+"src": "pp. 3-5",
+"retest": {
+"q": "Minimum service in grade for the Scale I to Scale II promotion exercise is:",
+"options": [
+"3 years",
+"3 years 6 months",
+"2 years",
+"4 years"
+],
+"answer": 1,
+"explain": "Scale I to Scale II requires 3 years 6 months of service in grade — longer than the 3 years needed for II to III."
+}
+},
+{
+"id": "c01-q002",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "Residual service",
+"level": 1,
+"type": "numerical",
+"q": "What is the minimum residual service an officer must have to be eligible for promotion from Scale II to Scale III?",
+"options": [
+"1 year",
+"2 years",
+"3 years",
+"5 years"
+],
+"answer": 1,
+"explain": "A minimum residual service of 2 years is required. Residual service means the service still left before superannuation, so that the Bank gets a reasonable return from the officer in the higher grade.",
+"why": [
+"1 year is too short and is not the prescribed norm.",
+"Correct — 2 years of residual service.",
+"3 years is the service-in-grade requirement, not residual service.",
+"5 years is not prescribed."
+],
+"trick": "Both the numbers for II→III are small and easy: 3 behind you, 2 ahead of you.",
+"takeaway": "Residual service of 2 years is mandatory, and it also conditions the unlimited-chances relaxation.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q003",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "CDS rating",
+"level": 2,
+"type": "direct",
+"q": "What is the CDS (Career Development System) rating requirement for Scale II to Scale III promotion?",
+"options": [
+"Grade A in each of the last 3 years",
+"Grade A in each of the best 3 of the last 4 years",
+"Grade B or better in the last 4 years",
+"Grade A in any 2 of the last 4 years"
+],
+"answer": 1,
+"explain": "The officer must have secured CDS Grade 'A' in EACH of the best 3 out of the last 4 years. Allowing the best 3 of 4 gives the officer the benefit of discarding one weaker year.",
+"why": [
+"'Last 3 years' removes the officer's benefit of dropping a weak year — the norm is best 3 of 4.",
+"Correct — Grade A in each of the best 3 of the last 4 years.",
+"Grade B is not sufficient; the requirement is Grade A.",
+"It must be each of the best 3, not merely any 2."
+],
+"trick": "Best 3 of last 4 — the Bank lets you throw away your worst year, like dropping your lowest test score.",
+"takeaway": "CDS Grade A in each of the best 3 of the last 4 years — note 'EACH', not 'average'.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q004",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "Number of chances",
+"level": 3,
+"type": "exception",
+"q": "Regarding the number of chances available in the Scale II to Scale III promotion process, which statement is correct?",
+"options": [
+"Chances are limited to 6 for all participating years without exception",
+"Chances were limited to 6 up to PY 2024-25 and became unlimited from PY 2025-26, subject to the 2-year residual service condition",
+"Chances have always been unlimited",
+"Chances are limited to 3 and then the officer is permanently debarred"
+],
+"answer": 1,
+"explain": "The cap of 6 chances applied up to Participating Year 2024-25. From PY 2025-26 the chances became unlimited, but the officer must still satisfy the 2-year residual service condition — so the relaxation is not truly without limit in practice.",
+"why": [
+"Incorrect — the 6-chance cap stopped applying from PY 2025-26.",
+"Correct — 6 chances up to PY 2024-25, unlimited from PY 2025-26 subject to 2 years residual service.",
+"Chances were capped at 6 earlier, so 'always unlimited' is wrong.",
+"There is no 3-chance rule and no permanent debarment of this kind."
+],
+"trick": "Unlimited chances, but residual service still bites — you can keep trying only while you still have 2 years left.",
+"takeaway": "PY 2025-26 onward chances are unlimited, BUT the 2-year residual service requirement continues to apply.",
+"src": "pp. 3-5",
+"retest": {
+"q": "From which Participating Year did the number of chances become unlimited?",
+"options": [
+"PY 2023-24",
+"PY 2024-25",
+"PY 2025-26",
+"PY 2026-27"
+],
+"answer": 2,
+"explain": "The 6-chance cap applied up to PY 2024-25; unlimited chances apply from PY 2025-26, still subject to 2 years residual service."
+}
+},
+{
+"id": "c01-q005",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "Mandatory assignment",
+"level": 3,
+"type": "eligibility",
+"q": "Which combination of mandatory assignment correctly describes the requirement for Scale II to Scale III promotion?",
+"options": [
+"2 years RUSU only",
+"2 years operational assignment only",
+"2 years RUSU AND (2 years operational OR 2 years as Branch Manager)",
+"2 years RUSU OR 2 years operational assignment"
+],
+"answer": 2,
+"explain": "The requirement is cumulative on the rural/semi-urban side and alternative on the operational side: 2 years RUSU service is compulsory, AND in addition either 2 years of operational assignment or 2 years as a Branch Manager.",
+"why": [
+"RUSU alone is not enough — the operational/BM limb must also be satisfied.",
+"Operational service alone is not enough — RUSU is compulsory.",
+"Correct — RUSU is an AND condition; operational or BM is an OR within it.",
+"This makes RUSU optional, which it is not."
+],
+"trick": "RUSU is the AND, operational/BM is the OR. You cannot escape RUSU.",
+"takeaway": "2 years RUSU is non-negotiable; the second limb allows either operational assignment or Branch Manager service.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q006",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "RUSU definition",
+"level": 2,
+"type": "conceptual",
+"q": "For reckoning RUSU service, which of the following is also counted?",
+"options": [
+"Only service at a rural or semi-urban branch",
+"Service at AO, RBO or CPC located at RUSU centres",
+"Only service at rural branches, excluding semi-urban",
+"Service at any branch in a district headquarters"
+],
+"answer": 1,
+"explain": "RUSU service is not limited to branch postings. Service at an Administrative Office, Regional Business Office or Central Processing Centre that is LOCATED at a RUSU centre also counts toward the RUSU requirement.",
+"why": [
+"Too narrow — administrative offices at RUSU centres also count.",
+"Correct — AO, RBO and CPC at RUSU centres are included.",
+"Semi-urban is expressly part of RUSU (Rural and Semi-Urban).",
+"Location at a district headquarters does not by itself make a centre RUSU."
+],
+"trick": "RUSU is about the CENTRE, not the kind of office. If the centre is RUSU, the AO/RBO/CPC there counts too.",
+"takeaway": "AO, RBO and CPC at RUSU centres qualify as RUSU service — a frequently missed relaxation.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q007",
+"ch": 1,
+"topic": "Selection process",
+"subtopic": "Zone of selection",
+"level": 2,
+"type": "numerical",
+"q": "The Zone of Selection for the promotion process is fixed at:",
+"options": [
+"2 times the number of vacancies",
+"3 times the number of vacancies",
+"5 times the number of vacancies",
+"Equal to the number of vacancies"
+],
+"answer": 1,
+"explain": "The Zone of Selection is 3 times the number of vacancies, meaning three candidates are called for every one vacancy to be filled.",
+"why": [
+"2x is not the prescribed multiple.",
+"Correct — Zone of Selection is 3x the vacancies.",
+"5x is not prescribed.",
+"A 1:1 zone would leave no selection margin at all."
+],
+"trick": "Three for every one — the Zone of Selection is 3x.",
+"takeaway": "Zone of Selection = 3 times the vacancies.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q008",
+"ch": 1,
+"topic": "Scoring pattern",
+"subtopic": "Weightage II to III",
+"level": 1,
+"type": "numerical",
+"q": "For Scale II to Scale III promotion, the weightage distribution is:",
+"options": [
+"Written 60 + PAF 40",
+"Written 50 + PAF 30 + Interview 20",
+"Written 40 + PAF 40 + Interview 20",
+"Written 50 + PAF 20 + Interview 30"
+],
+"answer": 1,
+"explain": "The Scale II to Scale III exercise carries three components totalling 100 marks: Written Test 50, Performance Appraisal Form (PAF) 30 and Interview 20.",
+"why": [
+"Written 60 + PAF 40 is the Scale I to Scale II pattern, which has no interview.",
+"Correct — 50 + 30 + 20 = 100.",
+"Written carries 50, not 40.",
+"PAF carries 30 and Interview 20, not the reverse."
+],
+"trick": "II→III: 50-30-20, descending by tens. I→II: 60-40, no interview.",
+"takeaway": "II→III weightage is Written 50 + PAF 30 + Interview 20; I→II is Written 60 + PAF 40.",
+"src": "pp. 3-5",
+"retest": {
+"q": "The weightage pattern for Scale I to Scale II promotion is:",
+"options": [
+"Written 50 + PAF 30 + Interview 20",
+"Written 60 + PAF 40",
+"Written 70 + PAF 30",
+"Written 60 + PAF 20 + Interview 20"
+],
+"answer": 1,
+"explain": "Scale I to Scale II has NO interview. The weightage is Written 60 + PAF 40 = 100."
+}
+},
+{
+"id": "c01-q009",
+"ch": 1,
+"topic": "Scoring pattern",
+"subtopic": "Qualifying marks",
+"level": 2,
+"type": "direct",
+"q": "What are the qualifying marks for the written test and the interview in the Scale II to Scale III exercise?",
+"options": [
+"Written 50%, Interview 50%",
+"Written 40%, Interview 40%",
+"Written 40%, Interview 50%",
+"Written 45%, Interview 40%"
+],
+"answer": 1,
+"explain": "The qualifying standard is 40% in the written test and 40% in the interview. Both must be cleared separately — clearing one does not compensate for the other.",
+"why": [
+"50% is above the prescribed qualifying standard for both.",
+"Correct — 40% in the written test and 40% in the interview.",
+"The interview qualifying mark is 40%, not 50%.",
+"The written qualifying mark is 40%, not 45%."
+],
+"trick": "Forty and forty — the same figure for both hurdles in II→III.",
+"takeaway": "40% written and 40% interview are separate hurdles; the Scale I→II exercise needs 40% written only, as it has no interview.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q010",
+"ch": 1,
+"topic": "Examination pattern",
+"subtopic": "Section I",
+"level": 1,
+"type": "numerical",
+"q": "Section I of the promotion examination consists of:",
+"options": [
+"140 questions / 100 minutes / 70 marks",
+"120 questions / 90 minutes / 60 marks",
+"140 questions / 120 minutes / 70 marks",
+"100 questions / 100 minutes / 50 marks"
+],
+"answer": 0,
+"explain": "Section I carries 140 objective questions to be answered in 100 minutes for 70 marks. Since 70 marks are spread over 140 questions, each question carries 0.5 mark.",
+"why": [
+"Correct — 140 questions, 100 minutes, 70 marks, 0.5 mark per question.",
+"These figures do not match the prescribed pattern.",
+"The time allotted to Section I is 100 minutes, not 120.",
+"The question count is 140, not 100."
+],
+"trick": "140 questions in 100 minutes — less than 45 seconds per question. 70 marks over 140 questions = 0.5 each.",
+"takeaway": "Section I: 140 Q / 100 min / 70 marks / 0.5 mark per question.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q011",
+"ch": 1,
+"topic": "Examination pattern",
+"subtopic": "Section II",
+"level": 2,
+"type": "numerical",
+"q": "Section II of the examination carries 30 marks in 80 minutes. The marks are distributed as:",
+"options": [
+"10-10-5-3-2",
+"8-8-6-4-4",
+"9-7-6-5-3",
+"8-7-6-5-4"
+],
+"answer": 1,
+"explain": "Section II carries 30 marks distributed as 8-8-6-4-4 across its questions, to be completed in 80 minutes.",
+"why": [
+"This adds to 30 but is not the prescribed distribution.",
+"Correct — 8+8+6+4+4 = 30 marks.",
+"This adds to 30 but is not the prescribed distribution.",
+"This adds to 30 but is not the prescribed distribution."
+],
+"trick": "8-8-6-4-4: two eights, a six, two fours. Pairs at both ends with a six in the middle.",
+"takeaway": "Section II: 80 minutes, 30 marks, distributed 8-8-6-4-4.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q012",
+"ch": 1,
+"topic": "Examination pattern",
+"subtopic": "Total duration",
+"level": 1,
+"type": "rapidfire",
+"q": "The total duration and total marks of the promotion examination are:",
+"options": [
+"150 minutes, 100 marks",
+"180 minutes, 100 marks",
+"180 minutes, 150 marks",
+"200 minutes, 100 marks"
+],
+"answer": 1,
+"explain": "Section I takes 100 minutes and Section II takes 80 minutes, giving a total of 180 minutes. Section I carries 70 marks and Section II 30 marks, totalling 100 marks.",
+"why": [
+"The total time is 180 minutes (100 + 80), not 150.",
+"Correct — 100 + 80 = 180 minutes; 70 + 30 = 100 marks.",
+"Total marks are 100, not 150.",
+"The total is 180 minutes, not 200."
+],
+"trick": "100 + 80 = 180 minutes; 70 + 30 = 100 marks. Three hours, one hundred marks.",
+"takeaway": "Total: 180 minutes and 100 marks across the two sections.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q013",
+"ch": 1,
+"topic": "Examination pattern",
+"subtopic": "Syllabus weightage",
+"level": 3,
+"type": "direct",
+"q": "Which block carries the LARGEST weightage in Section I of the syllabus?",
+"options": [
+"Forex, Treasury and International Banking",
+"Systems, Organisational Structure and HR — 20 questions / 10 marks",
+"Loan Policy and Credit",
+"NPA Management"
+],
+"answer": 1,
+"explain": "The Systems, Organisational Structure and HR block is the single largest, carrying 20 questions for 10 marks. The smallest block is Forex, Treasury and International Banking at 5 questions for 2.5 marks.",
+"why": [
+"Forex, Treasury and IB is in fact the SMALLEST block at 5 questions / 2.5 marks.",
+"Correct — the largest block at 20 questions / 10 marks.",
+"Important, but not the largest single block.",
+"Important, but not the largest single block."
+],
+"trick": "Biggest 20 Q (Systems/Org/HR), smallest 5 Q (Forex/Treasury/IB) — a 4:1 ratio between the extremes.",
+"takeaway": "Largest block 20 Q / 10 marks (Systems, Org Structure, HR); smallest 5 Q / 2.5 marks (Forex, Treasury, IB).",
+"src": "pp. 3-5",
+"retest": {
+"q": "Which block carries the SMALLEST weightage in Section I?",
+"options": [
+"Systems, Org Structure and HR",
+"Forex, Treasury and International Banking — 5 Q / 2.5 marks",
+"HR Policy",
+"Agriculture Loan"
+],
+"answer": 1,
+"explain": "Forex, Treasury and International Banking is the smallest block at 5 questions / 2.5 marks, against the largest at 20 questions / 10 marks."
+}
+},
+{
+"id": "c01-q014",
+"ch": 1,
+"topic": "Eligibility criteria",
+"subtopic": "Certification",
+"level": 2,
+"type": "direct",
+"q": "Besides service and CDS conditions, what further requirement must an officer satisfy to be eligible?",
+"options": [
+"A post-graduate degree",
+"Completion of role-based certification and e-lessons",
+"Passing JAIIB and CAIIB",
+"A minimum of 5 years of urban posting"
+],
+"answer": 1,
+"explain": "The officer must complete the prescribed role-based certification along with the e-lessons mapped to the role. This is an eligibility condition, not merely a recommendation.",
+"why": [
+"No post-graduate degree is prescribed as an eligibility condition.",
+"Correct — role-based certification and e-lessons must be completed.",
+"JAIIB/CAIIB are valuable but are not the stated eligibility condition here.",
+"There is a RUSU requirement, not an urban-posting requirement."
+],
+"trick": "Certification + e-lessons: the Bank wants the learning done before the promotion, not after.",
+"takeaway": "Role-based certification and e-lessons are a distinct eligibility condition alongside service, CDS and assignment norms.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q101",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Service in existing grade",
+"level": 3,
+"type": "direct",
+"q": "For promotion from JMGS-I to MMGS-II under the Merit Channel, the minimum service required in the existing grade as on the date of eligibility is:",
+"options": [
+"3 years 6 months",
+"4 years",
+"2 years",
+"3 years"
+],
+"answer": 0,
+"explain": "The Summary of Revised Promotion Policy (Merit Channel) prescribes service in the existing grade as 3-years 6-months for JMGS I to MMGS II and 3-years for MMGS II to MMGS III, both reckoned as on the date of eligibility.",
+"why": [
+"Correct - 3 years 6 months for JMGS I to MMGS II.",
+"Wrong - 4 years is not prescribed in the table.",
+"Wrong - 2 years is the RESIDUAL service requirement, not service in the existing grade.",
+"Wrong - 3 years is the requirement for the MMGS II to MMGS III channel."
+],
+"trick": "Going up from Scale I takes half a year longer: 3.5 years versus 3 years.",
+"takeaway": "SERVICE IN EXISTING GRADE (as on date of eligibility): JMGS-I to MMGS-II = 3 YEARS 6 MONTHS; MMGS-II to MMGS-III = 3 YEARS. RESIDUAL SERVICE = 2 YEARS in BOTH channels.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q102",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Reckoning date",
+"level": 2,
+"type": "direct",
+"q": "All eligibility criteria under the different channels of promotion are reckoned as on which date of the promotion year?",
+"options": [
+"1st January 2027",
+"1st April 2027",
+"31st March 2027",
+"1st July 2027"
+],
+"answer": 1,
+"explain": "The source states that eligibility criteria under different channels of promotion are all reckoned as on 1st April 2027 of the Promotion Year, and the policy summary table repeats '(All criteria as on 1st April 2027 of the Promotion Year)'.",
+"why": [
+"Wrong - the cut-off is the start of the financial year, 1st April.",
+"Correct - all criteria are as on 1st April 2027 of the Promotion Year.",
+"Wrong - 31st March is the preceding day, not the stated cut-off.",
+"Wrong - 1st July is the SBI foundation date, not the eligibility cut-off."
+],
+"trick": "Eligibility clock starts with the financial year: 1 April 2027.",
+"takeaway": "ALL ELIGIBILITY CRITERIA reckoned AS ON 1ST APRIL 2027 OF THE PROMOTION YEAR - minimum service requirement, upper age limit and number of chances included.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q103",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Criteria parameters",
+"level": 2,
+"type": "direct",
+"q": "The eligibility criteria for promotion under the different channels are stated to cover which parameters?",
+"options": [
+"Educational qualification, age and domicile",
+"Only service in the existing grade",
+"Minimum service requirement, upper age limit and number of chances for promotion",
+"Only CDS grade and written test marks"
+],
+"answer": 2,
+"explain": "The introductory text lists the eligibility criteria viz. minimum service requirement, upper age limit and number of chances for promotion etc., all reckoned as on 1st April 2027 of the promotion year.",
+"why": [
+"Wrong - educational qualification and domicile are not named in the source.",
+"Wrong - the criteria cover more than service in the existing grade.",
+"Correct - minimum service requirement, upper age limit and number of chances for promotion.",
+"Wrong - CDS grade and test marks are conditions and scoring parameters, not the listed criteria heads."
+],
+"trick": "Service, Age, Chances - the three named heads.",
+"takeaway": "ELIGIBILITY CRITERIA HEADS: MINIMUM SERVICE REQUIREMENT, UPPER AGE LIMIT and NUMBER OF CHANCES for promotion etc., all as on 1ST APRIL 2027 of the promotion year. The summary table applies to the MERIT CHANNEL.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q104",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Channel differences",
+"level": 4,
+"type": "difference",
+"q": "Which eligibility requirement DIFFERS between the JMGS-I to MMGS-II channel and the MMGS-II to MMGS-III channel?",
+"options": [
+"Residual service",
+"Minimum CDS grade",
+"Zone of Selection",
+"Service in the existing grade and the mandatory assignment requirement"
+],
+"answer": 3,
+"explain": "Residual service (2 years), minimum CDS grade (Grade A in each during the best 3 out of last 4 years), number of chances, mandatory learning and Zone of Selection (3 times vacancies) are the same for both channels. What differs is the service in the existing grade (3 years 6 months versus 3 years) and the mandatory assignment requirement (None for JMGS I to MMGS II, but RUSU plus operational/Branch Manager assignment for MMGS II to MMGS III), besides the interview and weightage pattern.",
+"why": [
+"Wrong - residual service is 2 years in both channels.",
+"Wrong - the minimum CDS grade requirement is the same in both.",
+"Wrong - the Zone of Selection is 3 times the number of vacancies in both.",
+"Correct - service in the existing grade and the mandatory assignment requirement differ between the channels."
+],
+"trick": "Same: residual service, CDS, chances, learning, zone. Different: grade service, mandatory assignment, interview and weightages.",
+"takeaway": "SAME IN BOTH CHANNELS: RESIDUAL SERVICE 2 YEARS, CDS GRADE A in best 3 of last 4 years, CHANCES, MANDATORY LEARNING, ZONE OF SELECTION 3 TIMES vacancies, WRITTEN TEST qualifying 40%. DIFFERENT: grade service 3Y6M vs 3Y; mandatory assignment NONE vs RUSU + operational/BM; INTERVIEW NA vs 40%.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q105",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Mandatory assignment",
+"level": 3,
+"type": "tricky",
+"q": "What is the Mandatory Assignment Requirement for promotion from JMGS-I to MMGS-II?",
+"options": [
+"None",
+"An operational assignment of minimum 2 years",
+"2 years in a RUSU branch",
+"2 years as Branch Manager"
+],
+"answer": 0,
+"explain": "The table records the Mandatory Assignment Requirement as 'None' for JMGS I to MMGS II. The RUSU plus operational assignment (or 2 years as Branch Manager) requirement applies only to the MMGS II to MMGS III channel.",
+"why": [
+"Correct - there is no mandatory assignment requirement for JMGS I to MMGS II.",
+"Wrong - the operational assignment requirement belongs to the MMGS II to MMGS III channel.",
+"Wrong - the RUSU requirement applies to the MMGS II to MMGS III channel.",
+"Wrong - the Branch Manager route is an alternative under the MMGS II to MMGS III channel."
+],
+"trick": "Scale I to II: no posting conditions at all.",
+"takeaway": "MANDATORY ASSIGNMENT: JMGS-I to MMGS-II = NONE. MMGS-II to MMGS-III = 2 YEARS in RUSU BRANCH(ES) AND an OPERATIONAL ASSIGNMENT of MINIMUM 2 YEARS, OR 2 YEARS as BRANCH MANAGER. RUSU includes posting in AO/RBO/CPCs LOCATED AT RUSU CENTRES.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q106",
+"ch": 1,
+"topic": "Eligibility Criteria",
+"subtopic": "Operational assignment",
+"level": 4,
+"type": "incorrect",
+"q": "Which of these is NOT listed among the qualifying OPERATIONAL assignments for the MMGS-II to MMGS-III mandatory assignment requirement?",
+"options": [
+"Customer Service Officer (CSO)",
+"Branch Manager",
+"Relationship Manager - MSME (RMSME)",
+"Field Officer"
+],
+"answer": 1,
+"explain": "The operational assignment list reads Field Officer/ CSO/ Deputy Branch Manager/ CRO/ RMSME/ RMNRI/ RMPB/ Service Manager/ etc. Branch Manager is NOT in that list - a 2-year assignment as Branch Manager is the separate ALTERNATIVE route offered by the word 'or'.",
+"why": [
+"Wrong - CSO is listed.",
+"Correct - Branch Manager is not an operational assignment in the list; 2 years as Branch Manager is the alternative route.",
+"Wrong - RMSME is listed.",
+"Wrong - Field Officer is the first listed operational assignment."
+],
+"trick": "BM is the 'or' route, not one of the operational assignments.",
+"takeaway": "OPERATIONAL ASSIGNMENTS (min 2 YEARS): FIELD OFFICER, CSO, DEPUTY BRANCH MANAGER, CRO, RMSME, RMNRI, RMPB, SERVICE MANAGER etc., ALONG WITH 2 years RUSU service - OR, as an ALTERNATIVE, 2 YEARS AS BRANCH MANAGER.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q107",
+"ch": 1,
+"topic": "Promotion Policy",
+"subtopic": "Weightage JMGS-I to MMGS-II",
+"level": 4,
+"type": "numerical",
+"q": "For the JMGS-I to MMGS-II channel, the weightages for Written Test, PAF Score (CDS score only) and Interview respectively are:",
+"options": [
+"50%, 30% and 20%",
+"50%, 50% and NA",
+"60%, 40% and NA",
+"40%, 60% and NA"
+],
+"answer": 2,
+"explain": "The weightage rows give, for JMGS I to MMGS II: Written Test 60%, PAF Score (CDS score only) 40%, Interview NA. For MMGS II to MMGS III the weightage is Written Test 50% and Other parameters (PAF Score + Interview) 50%.",
+"why": [
+"Wrong - there is no interview component in this channel.",
+"Wrong - 50/50 is the MMGS II to MMGS III split between written test and other parameters.",
+"Correct - Written Test 60%, PAF Score (CDS score only) 40%, no Interview.",
+"Wrong - the written test carries the larger weight of 60%."
+],
+"trick": "Scale I to II: 60 written + 40 CDS, no interview at all.",
+"takeaway": "WEIGHTAGE - JMGS-I to MMGS-II: WRITTEN TEST 60%, PAF SCORE (CDS SCORE ONLY) 40%, INTERVIEW NA. MMGS-II to MMGS-III: WRITTEN TEST 50%, OTHER PARAMETERS (PAF + INTERVIEW) 50%.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q108",
+"ch": 1,
+"topic": "Promotion Policy",
+"subtopic": "Other parameters split",
+"level": 5,
+"type": "conceptual",
+"q": "In the MMGS-II to MMGS-III exercise, the 50% allotted to 'Other parameters' is split between PAF Score and Interview in which ratio, and the resulting total is:",
+"options": [
+"PAF 50% and Interview 50%; total normalized to 40%",
+"PAF 70% and Interview 30%; total taken as it is",
+"PAF 40% and Interview 60%; total normalized to 60%",
+"PAF 60% and Interview 40%; total 100% to be normalized to 50%"
+],
+"answer": 3,
+"explain": "For MMGS II to MMGS III the table shows PAF Score 50%* of which PAF Score 60% and Interview 50%* of which Interview 40%, with a Total of 100% marked '# to be normalized to 50%'. The asterisk identifies 'Other parameters (PAF Score + Interview)'.",
+"why": [
+"Wrong - the split is not equal.",
+"Wrong - the total is explicitly to be normalized to 50%.",
+"Wrong - the PAF share is the larger one at 60%.",
+"Correct - PAF Score 60% and Interview 40% within the other-parameters block, totalling 100% which is normalized to 50%."
+],
+"trick": "Inside the other 50%: PAF 60, Interview 40 - then squeeze the 100 back to 50.",
+"takeaway": "MMGS-II to MMGS-III: WRITTEN TEST 50%; OTHER PARAMETERS 50% = PAF SCORE 60% + INTERVIEW 40%, the TOTAL 100% being NORMALIZED TO 50%.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q109",
+"ch": 1,
+"topic": "Promotion Policy",
+"subtopic": "Qualifying scores",
+"level": 3,
+"type": "statement",
+"q": "Which statement on minimum qualifying scores is CORRECT?",
+"options": [
+"The written test requires 40% in both channels, while the interview qualifying score of 40% applies only to MMGS-II to MMGS-III",
+"The written test requires 50% in both channels",
+"The interview qualifying score is 40% in both channels",
+"There is no minimum qualifying score for the written test"
+],
+"answer": 0,
+"explain": "The minimum qualifying score rows give Written Test 40% for both JMGS I to MMGS II and MMGS II to MMGS III, while the Interview is NA for JMGS I to MMGS II and 40% for MMGS II to MMGS III.",
+"why": [
+"Correct - written test 40% in both channels; interview 40% only in the MMGS-II to MMGS-III channel.",
+"Wrong - the written test qualifying score is 40%, not 50%.",
+"Wrong - there is no interview in the JMGS I to MMGS II channel (shown as NA).",
+"Wrong - 40% is prescribed as the minimum qualifying score for the written test."
+],
+"trick": "Forty to pass the paper in both; forty to pass the interview only in Scale II to III.",
+"takeaway": "MINIMUM QUALIFYING SCORE: WRITTEN TEST 40% IN BOTH CHANNELS; INTERVIEW - NA for JMGS-I to MMGS-II, 40% for MMGS-II to MMGS-III.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q110",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Marks per question",
+"level": 4,
+"type": "numerical",
+"q": "Section I carries 140 questions for 70 marks in 100 minutes. The marks per question therefore work out to:",
+"options": [
+"1 mark per question",
+"0.5 marks per question",
+"0.25 marks per question",
+"2 marks per question"
+],
+"answer": 1,
+"explain": "Section I has 140 questions for 70 marks, i.e. 0.5 marks per question, and every row follows this pattern - 15 questions = 7.5 marks, 20 questions = 10 marks, 10 questions = 5 marks and 5 questions = 2.5 marks.",
+"why": [
+"Wrong - 140 questions at 1 mark each would be 140 marks.",
+"Correct - 70 marks for 140 questions is 0.5 marks per question, consistent with every row.",
+"Wrong - 0.25 marks per question would give only 35 marks.",
+"Wrong - 2 marks per question would give 280 marks."
+],
+"trick": "Every Section I row is questions divided by two: 15Q=7.5, 20Q=10, 10Q=5, 5Q=2.5.",
+"takeaway": "SECTION I: 140 QUESTIONS, 70 MARKS, 100 MINUTES = 0.5 MARKS PER QUESTION (15Q=7.5, 20Q=10, 10Q=5, 5Q=2.5). SECTION II: DESCRIPTIVE, 30 MARKS, 80 MINUTES. TOTAL 100 MARKS.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q111",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Smallest block",
+"level": 4,
+"type": "direct",
+"q": "Which block of Section I carries the FEWEST questions, and how many?",
+"options": [
+"Data Interpretation - 10 questions",
+"Macro-economic Environment / General Awareness - 10 questions",
+"Forex/Treasury/IB - 5 questions",
+"Supervisory Role and Responsibilities - 10 questions"
+],
+"answer": 2,
+"explain": "Forex/Treasury/IB carries 5 questions for 2.5 marks, the smallest block in Section I. Data Interpretation, Macro-economic Environment/General Awareness, IT Channels and Supervisory Role each carry 10 questions for 5 marks.",
+"why": [
+"Wrong - Data Interpretation carries 10 questions.",
+"Wrong - Macro-economic Environment/General Awareness carries 10 questions.",
+"Correct - Forex/Treasury/IB is the smallest at 5 questions and 2.5 marks.",
+"Wrong - Supervisory Role and Responsibilities carries 10 questions."
+],
+"trick": "Forex is the lone 5-question block - the lightest in the paper.",
+"takeaway": "SECTION I SMALLEST BLOCK: FOREX/TREASURY/IB - 5 QUESTIONS, 2.5 MARKS. LARGEST: SYSTEMS AND PROCEDURE in branches and CPCs, ORGANIZATIONAL STRUCTURE and HR - 20 QUESTIONS, 10 MARKS.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q112",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Laws relevant to Banks",
+"level": 3,
+"type": "direct",
+"q": "How many questions and marks does 'Laws relevant to Banks' carry in Section I?",
+"options": [
+"20 questions and 10 marks",
+"5 questions and 2.5 marks",
+"10 questions and 5 marks",
+"15 questions and 7.5 marks"
+],
+"answer": 3,
+"explain": "The Section I table allots 15 questions and 7.5 marks to Laws relevant to Banks - the same as Product Features-Deposit/Liability, Product Features-Advances/Assets, Government Business/Cross Selling/Financial Inclusion and Pre sanction/post sanction processes & NPA management.",
+"why": [
+"Wrong - 20 questions and 10 marks belongs to Systems and Procedure/Organizational Structure/HR.",
+"Wrong - 5 questions and 2.5 marks is Forex/Treasury/IB.",
+"Wrong - 10 questions and 5 marks is the IT Channels, General Awareness and Data Interpretation pattern.",
+"Correct - 15 questions and 7.5 marks."
+],
+"trick": "Five 15-question blocks carry 7.5 marks each - Laws is one of them.",
+"takeaway": "SECTION I 15-QUESTION (7.5 MARK) BLOCKS: PRODUCT FEATURES-DEPOSIT/LIABILITY, PRODUCT FEATURES-ADVANCES/ASSETS, GOVERNMENT BUSINESS/CROSS SELLING/FINANCIAL INCLUSION, LAWS RELEVANT TO BANKS, and PRE SANCTION/POST SANCTION PROCESSES & NPA MANAGEMENT.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q113",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Product features",
+"level": 4,
+"type": "numerical",
+"q": "Taken together, Product Features-Deposit/Liability and Product Features-Advances/Assets account for how many questions and marks in Section I?",
+"options": [
+"30 questions and 15 marks",
+"35 questions and 17.5 marks",
+"20 questions and 10 marks",
+"25 questions and 12.5 marks"
+],
+"answer": 0,
+"explain": "Each of the two product-feature blocks carries 15 questions and 7.5 marks, so together they account for 30 questions and 15 marks out of Section I's 140 questions and 70 marks.",
+"why": [
+"Correct - 15 + 15 = 30 questions and 7.5 + 7.5 = 15 marks.",
+"Wrong - 35 questions would need an extra block.",
+"Wrong - 20 questions and 10 marks is a single block, Systems and Procedure/Org Structure/HR.",
+"Wrong - these totals do not match the two 15-question blocks."
+],
+"trick": "Both sides of the balance sheet get 15 questions each - 30 together.",
+"takeaway": "PRODUCT FEATURES: DEPOSIT/LIABILITY 15 Q / 7.5 marks + ADVANCES/ASSETS 15 Q / 7.5 marks = 30 QUESTIONS and 15 MARKS, out of SECTION I's 140 QUESTIONS and 70 MARKS.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q114",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Ten-question blocks",
+"level": 4,
+"type": "match",
+"q": "Which of the following Section I blocks carries 10 questions?",
+"options": [
+"Forex/Treasury/IB",
+"IT Channels, Payment Solutions, Transaction products and other new initiatives",
+"Laws relevant to Banks",
+"Systems and Procedure in branches and CPCs, Organizational Structure and HR"
+],
+"answer": 1,
+"explain": "IT Channels, Payment Solutions, Transaction products etc. and questions on other new initiatives carries 10 questions and 5 marks, as do Macro-economic Environment/General Awareness, Supervisory Role and Responsibilities and Data Interpretation.",
+"why": [
+"Wrong - Forex/Treasury/IB carries 5 questions and 2.5 marks.",
+"Correct - IT Channels, Payment Solutions and Transaction products carries 10 questions and 5 marks.",
+"Wrong - Laws relevant to Banks carries 15 questions and 7.5 marks.",
+"Wrong - Systems and Procedure/Organizational Structure/HR carries 20 questions and 10 marks."
+],
+"trick": "The four 10-question blocks: IT channels, General Awareness, Supervisory Role, Data Interpretation.",
+"takeaway": "SECTION I 10-QUESTION BLOCKS: IT CHANNELS/PAYMENT SOLUTIONS/TRANSACTION PRODUCTS, MACRO-ECONOMIC ENVIRONMENT/GENERAL AWARENESS, SUPERVISORY ROLE AND RESPONSIBILITIES, and DATA INTERPRETATION.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q115",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "NPA management block",
+"level": 3,
+"type": "direct",
+"q": "'Pre sanction / post sanction processes & NPA management in Loans and Advances' carries:",
+"options": [
+"20 questions and 10 marks",
+"5 questions and 2.5 marks",
+"15 questions and 7.5 marks",
+"10 questions and 5 marks"
+],
+"answer": 2,
+"explain": "The Section I table allots 15 questions and 7.5 marks to Pre sanction / post sanction processes & NPA management in Loans and Advances.",
+"why": [
+"Wrong - 20 questions and 10 marks is the Systems and Procedure/Org Structure/HR block.",
+"Wrong - 5 questions and 2.5 marks is Forex/Treasury/IB.",
+"Correct - 15 questions and 7.5 marks.",
+"Wrong - 10 questions and 5 marks applies to the IT channels, General Awareness, Supervisory Role and Data Interpretation blocks."
+],
+"trick": "Credit process and NPA sit in the 15-question tier along with Laws and Product Features.",
+"takeaway": "PRE SANCTION / POST SANCTION PROCESSES & NPA MANAGEMENT in Loans and Advances: 15 QUESTIONS, 7.5 MARKS. GOVERNMENT BUSINESS, CROSS SELLING PRODUCTS and FINANCIAL INCLUSION: also 15 QUESTIONS, 7.5 MARKS.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q116",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Supervisory Role block",
+"level": 5,
+"type": "tricky",
+"q": "How many questions does 'Supervisory Role and Responsibilities' carry in Section I, and what marks follow from the paper's uniform rate?",
+"options": [
+"15 questions; 7.5 marks",
+"20 questions; 10 marks",
+"5 questions; 2.5 marks",
+"10 questions; 5 marks at 0.5 marks per question"
+],
+"answer": 3,
+"explain": "The row shows 10 questions for Supervisory Role and Responsibilities. The source PRINTS 7.5 marks against it, but the source itself flags this as an arithmetic inconsistency: every other row follows 0.5 marks per question, and the printed Section I total is 70 - which is reached exactly only if this row is 5 marks. The arithmetically consistent value is therefore 5 marks.",
+"why": [
+"Wrong - the row shows 10 questions, not 15.",
+"Wrong - 20 questions belongs to the Systems and Procedure/Org Structure/HR row.",
+"Wrong - 5 questions belongs to Forex/Treasury/IB.",
+"Correct - 10 questions, which at the uniform 0.5 marks per question gives 5 marks and makes Section I total exactly 70."
+],
+"trick": "If you add Section I marks as printed you get 72.5 - the extra 2.5 sits in the Supervisory Role row.",
+"takeaway": "SUPERVISORY ROLE AND RESPONSIBILITIES: 10 QUESTIONS. Marks as printed in the source = 7.5, but the printed SECTION I TOTAL IS 70 and every other row runs at 0.5 MARKS PER QUESTION, so the consistent figure is 5 MARKS (as printed the rows sum to 72.5).",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q117",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Section II choices",
+"level": 4,
+"type": "match",
+"q": "In Section II (Descriptive), match the number of questions to be attempted against those offered:",
+"options": [
+"Rationale 4 out of 6; For & Against 4 out of 6; Situational Analysis 2 out of 3; Business Correspondences 1 out of 2",
+"Rationale 2 out of 3; For & Against 4 out of 6; Situational Analysis 4 out of 6; Business Correspondences 1 out of 2",
+"Rationale 4 out of 6; For & Against 2 out of 3; Situational Analysis 1 out of 2; Business Correspondences 4 out of 6",
+"All questions are compulsory with no internal choice"
+],
+"answer": 0,
+"explain": "Section II gives Rationale 4 (Out of 6) for 8 marks, For & Against 4 (Out of 6) for 8 marks, Situational Analysis 2 (Out of 3) for 6 marks, Comprehension 1 passage with 4 questions for 4 marks, and Business Correspondences 1 (Out of 2) for 4 marks - a total of 30 marks in 80 minutes.",
+"why": [
+"Correct - 4/6, 4/6, 2/3 and 1/2 respectively.",
+"Wrong - Rationale is 4 out of 6 and Situational Analysis is 2 out of 3.",
+"Wrong - the choices for For & Against, Situational Analysis and Business Correspondences are misallocated.",
+"Wrong - Section II carries internal choice in every component except Comprehension."
+],
+"trick": "Choice pattern: 4/6, 4/6, 2/3, comprehension fixed, 1/2.",
+"takeaway": "SECTION II (DESCRIPTIVE), 80 MINUTES, 30 MARKS: RATIONALE 4 OF 6 = 8; FOR & AGAINST 4 OF 6 = 8; SITUATIONAL ANALYSIS 2 OF 3 = 6; COMPREHENSION 1 passage with 4 QUESTIONS = 4; BUSINESS CORRESPONDENCES 1 OF 2 = 4.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q118",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Comprehension",
+"level": 3,
+"type": "direct",
+"q": "In Section II, Comprehension consists of:",
+"options": [
+"4 questions out of 6, for 8 marks",
+"1 passage carrying 4 questions, for 4 marks",
+"2 passages out of 3, for 6 marks",
+"1 question out of 2, for 4 marks"
+],
+"answer": 1,
+"explain": "The Section II table shows Comprehension as 1 (4 Questions) for 4 marks - a single comprehension set carrying four questions and four marks, with no internal choice, unlike Rationale, For & Against, Situational Analysis and Business Correspondences.",
+"why": [
+"Wrong - 4 out of 6 for 8 marks describes Rationale and For & Against.",
+"Correct - one comprehension set with 4 questions carrying 4 marks.",
+"Wrong - 2 out of 3 for 6 marks is Situational Analysis.",
+"Wrong - 1 out of 2 for 4 marks is Business Correspondences."
+],
+"trick": "Comprehension is the one Section II item with no choice: 1 set, 4 questions, 4 marks.",
+"takeaway": "COMPREHENSION in SECTION II: 1 SET of 4 QUESTIONS for 4 MARKS, with NO internal choice. BUSINESS CORRESPONDENCES also carries 4 MARKS but gives a choice of 1 OUT OF 2.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q119",
+"ch": 1,
+"topic": "Syllabus Pattern",
+"subtopic": "Highest-mark descriptive items",
+"level": 4,
+"type": "direct",
+"q": "Which TWO components of Section II carry the highest marks, at 8 marks each?",
+"options": [
+"Situational Analysis and Comprehension",
+"Comprehension and Business Correspondences",
+"Rationale and For & Against",
+"Situational Analysis and Business Correspondences"
+],
+"answer": 2,
+"explain": "In Section II, Rationale carries 8 marks (4 out of 6) and For & Against carries 8 marks (4 out of 6) - the highest. Situational Analysis carries 6 marks, while Comprehension and Business Correspondences carry 4 marks each, totalling 30 marks.",
+"why": [
+"Wrong - Situational Analysis is 6 marks and Comprehension 4 marks.",
+"Wrong - these two carry 4 marks each, the lowest in Section II.",
+"Correct - Rationale and For & Against carry 8 marks each.",
+"Wrong - Situational Analysis is 6 and Business Correspondences 4."
+],
+"trick": "Section II marks ladder: 8 + 8 + 6 + 4 + 4 = 30.",
+"takeaway": "SECTION II MARKS: RATIONALE 8 + FOR & AGAINST 8 + SITUATIONAL ANALYSIS 6 + COMPREHENSION 4 + BUSINESS CORRESPONDENCES 4 = 30 MARKS in 80 MINUTES.",
+"src": "pp. 3-5"
+},
+{
+"id": "c01-q120",
+"ch": 1,
+"topic": "Promotion Policy",
+"subtopic": "Channel name",
+"level": 2,
+"type": "direct",
+"q": "The Summary of Revised Promotion Policy for promotion from MMGS-II to MMGS-III set out in this unit relates to which channel?",
+"options": [
+"Fast Track Channel",
+"Specialist Channel",
+"Seniority Channel",
+"Merit Channel"
+],
+"answer": 3,
+"explain": "The source heading reads 'Summary of Revised Promotion Policy for promotion MMGS-II to MMGS-III (Merit Channel)', and the policy table itself is titled 'Summary of Revised Promotion Policy - MERIT CHANNEL (All criteria as on 1st April 2027 of the Promotion Year)'.",
+"why": [
+"Wrong - no Fast Track Channel is named in this unit.",
+"Wrong - no Specialist Channel is named in this unit.",
+"Wrong - the source names the Merit Channel.",
+"Correct - the summary relates to the Merit Channel."
+],
+"trick": "The whole table is headed MERIT CHANNEL.",
+"takeaway": "The summary covers the REVISED PROMOTION POLICY - MERIT CHANNEL, for both JMGS-I to MMGS-II and MMGS-II to MMGS-III, with all criteria as on 1ST APRIL 2027 of the promotion year and a ZONE OF SELECTION of 3 TIMES the number of vacancies in both channels.",
+"src": "pp. 3-5"
+}
 ]

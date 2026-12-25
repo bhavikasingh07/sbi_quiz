@@ -1,18 +1,1839 @@
 [
-{"id":"c03-q001","ch":3,"topic":"Vision and mission","subtopic":"Core statements","level":1,"type":"direct","q":"The Bank's Vision statement is:","options":["Simple, Responsive and Innovative Financial Solutions","Be The Bank Of Choice For A Transforming India","The Banker to Every Indian","Pure Banking, Nothing Else"],"answer":1,"explain":"'Be The Bank Of Choice For A Transforming India' is the Vision. 'Simple, Responsive and Innovative Financial Solutions' is the Mission. The Values are captured in the acronym STEPS.","why":["This is the MISSION statement, not the Vision.","Correct — this is the Vision statement.","This is a brand tagline, not the formal Vision.","This is an advertising line, not the Vision."],"trick":"Vision = where we want to BE (Bank of Choice). Mission = what we DO (provide solutions).","takeaway":"Vision: Be The Bank Of Choice For A Transforming India. Mission: Simple, Responsive and Innovative Financial Solutions. Values: STEPS.","src":"pp. 21-40","retest":{"q":"The Bank's Mission statement is:","options":["Be The Bank Of Choice For A Transforming India","Simple, Responsive and Innovative Financial Solutions","STEPS","Customer First"],"answer":1,"explain":"The Mission is 'Simple, Responsive and Innovative Financial Solutions'. The Vision is 'Be The Bank Of Choice For A Transforming India'."}},
-{"id":"c03-q002","ch":3,"topic":"FY27 aspirations","subtopic":"Asset quality","level":2,"type":"numerical","q":"The FY 2026-27 aspiration for Gross NPA and Net NPA is:","options":["GNPA below 2.00%, NNPA below 0.50%","GNPA below 1.52%, NNPA below 0.32%","GNPA below 1.00%, NNPA below 0.25%","GNPA below 1.52%, NNPA below 0.60%"],"answer":1,"explain":"The FY27 aspirations are GNPA below 1.52% and NNPA below 0.32%. The slippage ratio aspiration is separately set at below 0.60%.","why":["These figures are looser than the stated aspirations.","Correct — GNPA <1.52%, NNPA <0.32%.","These are tighter than the stated aspirations.","0.60% is the SLIPPAGE aspiration, not the NNPA aspiration — a classic mix-up."],"trick":"1.52 / 0.32 / 0.60 — Gross, Net, Slippage in that order.","takeaway":"FY27: GNPA <1.52%, NNPA <0.32%, Slippage <0.60%.","src":"pp. 21-40"},
-{"id":"c03-q003","ch":3,"topic":"FY27 aspirations","subtopic":"Growth","level":2,"type":"numerical","q":"The FY27 aspiration for deposit growth and advances growth respectively is approximately:","options":["10.8% and 12.0%","12.0% and 10.8%","12.9% and 13.0%","11.0% and 6.15%"],"answer":0,"explain":"Deposit growth is targeted at about 10.8% (Domestic 11%, IBG 5%) and advances growth at about 12.0% (Domestic 13%, IBG 6.15%). Advances are planned to grow faster than deposits.","why":["Correct — deposits ~10.8%, advances ~12.0%.","This reverses the two figures.","12.9% is the CASA growth aspiration, not deposits.","11% and 6.15% are the domestic deposit and IBG advances sub-targets, not the overall figures."],"trick":"Advances outrun deposits: 12.0 beats 10.8. CASA grows fastest at 12.9%.","takeaway":"FY27: Deposits ~10.8%, Advances ~12.0%, CASA ~12.9% with CASA ratio above 40%.","src":"pp. 21-40"},
-{"id":"c03-q004","ch":3,"topic":"FY27 aspirations","subtopic":"Profitability","level":3,"type":"numerical","q":"Which set of FY27 profitability aspirations is correctly stated?","options":["NIM above 3%, RoA above 1.1%, RoE around 17%","NIM above 4%, RoA above 1.5%, RoE around 20%","NIM above 3%, RoA above 2.0%, RoE around 15%","NIM above 2.5%, RoA above 1.1%, RoE around 17%"],"answer":0,"explain":"The FY27 aspirations are NIM above 3% (Domestic 3.14%), RoA above 1.1% and RoE around 17%. Cost-to-Income is targeted below 49.3% and Credit Cost below 0.5%.","why":["Correct — NIM >3%, RoA >1.1%, RoE ~17%.","These figures are well above the stated aspirations.","RoA above 2.0% is not the aspiration; it is above 1.1%.","NIM aspiration is above 3%, not 2.5%."],"trick":"3 / 1.1 / 17 — NIM, RoA, RoE. Domestic NIM is finer at 3.14%.","takeaway":"FY27: NIM >3% (Dom 3.14%), RoA >1.1%, RoE ~17%, Cost-to-Income <49.3%, Credit Cost <0.5%.","src":"pp. 21-40"},
-{"id":"c03-q005","ch":3,"topic":"Key numbers","subtopic":"Balance sheet size","level":3,"type":"numerical","q":"The Bank's balance sheet is about 20% of India's GDP. What is the stated target, and by when?","options":["25% by 2030","30% by 2030","25% by 2035","22% by 2028"],"answer":0,"explain":"The balance sheet, at roughly 20% of GDP, is targeted to reach 25% by 2030. The balance sheet has been doubling approximately every 6 years.","why":["Correct — 25% of GDP by 2030, with the balance sheet doubling every 6 years.","30% is not the stated target.","The target year is 2030, not 2035.","The target is 25%, not 22%."],"trick":"20% now → 25% by 2030, doubling every 6 years.","takeaway":"Balance sheet ~20% of GDP → 25% by 2030; doubles roughly every 6 years.","src":"pp. 21-40"},
-{"id":"c03-q006","ch":3,"topic":"Key numbers","subtopic":"Unclaimed deposits","level":3,"type":"numerical","q":"Unclaimed deposits stand at about Rs. 19,500 crore. What proportion does the Bank aim to activate, and through which portal?","options":["At least 10%, through the DEAF portal","At least 25%, through the DEAF portal","At least 50%, through the CRC portal","At least 25%, through the YONO portal"],"answer":1,"explain":"The Bank aims to activate at least 25% of the roughly Rs. 19,500 crore of unclaimed deposits, using the DEAF (Depositor Education and Awareness Fund) portal.","why":["The target is at least 25%, not 10%.","Correct — at least 25%, via the DEAF portal.","50% is not the stated target, and CRC is a different initiative.","The portal is DEAF, not YONO."],"trick":"DEAF = Depositor Education and Awareness Fund. Rs. 19,500 cr, activate 25%.","takeaway":"Unclaimed deposits ~Rs. 19,500 crore; activate at least 25% via the DEAF portal.","src":"pp. 21-40"},
-{"id":"c03-q007","ch":3,"topic":"Key numbers","subtopic":"Customer base","level":2,"type":"rapidfire","q":"The Bank's customer base and district coverage are stated as:","options":["43 crore customers across 700 districts","53 crore customers across 800 districts","50 crore customers across 750 districts","60 crore customers across 800 districts"],"answer":1,"explain":"The Bank serves about 53 crore customers across 800 districts, and serves roughly 1 in 3 citizens of India. Generation Z makes up about a quarter of the population.","why":["These figures understate the stated base.","Correct — 53 crore customers, 800 districts, roughly 1 in 3 citizens.","These figures do not match the stated base.","60 crore overstates the stated customer base."],"trick":"53 crore customers, 800 districts, 1 in 3 Indians.","takeaway":"53 crore customers, 800 districts, 1 in 3 citizens served; Gen Z is a quarter of the population.","src":"pp. 21-40"},
-{"id":"c03-q008","ch":3,"topic":"Key numbers","subtopic":"Seva Sarathi","level":2,"type":"direct","q":"Seva Sarathi is to be deployed at approximately how many branches?","options":["5,000","10,000","15,000","22,000"],"answer":1,"explain":"Seva Sarathi is to be deployed at approximately 10,000 branches as part of the customer service initiative under the Chairman's priorities.","why":["5,000 understates the stated deployment.","Correct — approximately 10,000 branches.","15,000 is not the stated figure.","22,000 is closer to the total branch network, not the Seva Sarathi deployment."],"trick":"Seva Sarathi at ~10,000 branches — roughly half the network.","takeaway":"Seva Sarathi: ~10,000 branches.","src":"pp. 21-40"},
-{"id":"c03-q009","ch":3,"topic":"Key numbers","subtopic":"YONO","level":2,"type":"numerical","q":"YONO was launched in which year, and what is the user growth ambition?","options":["2017, from ~10 crore users to 20 crore+","2015, from ~5 crore users to 15 crore+","2017, from ~5 crore users to 10 crore+","2019, from ~10 crore users to 20 crore+"],"answer":0,"explain":"YONO was launched in 2017. It has about 10 crore users and the ambition is to take this beyond 20 crore.","why":["Correct — launched 2017, ~10 crore users, target 20 crore+.","YONO was launched in 2017, not 2015.","The current base is about 10 crore, with a 20 crore+ target.","YONO was launched in 2017, not 2019."],"trick":"YONO 2017, 10 crore now, 20 crore next — a doubling ambition.","takeaway":"YONO: launched 2017, ~10 crore users, target 20 crore+.","src":"pp. 21-40"},
-{"id":"c03-q010","ch":3,"topic":"12 Priorities","subtopic":"Priority list","level":3,"type":"incorrect","q":"Which of the following is NOT one of the Chairman's 12 priorities for FY 2026-27?","options":["Customer First","Gold Standard Asset Quality","Branch Expansion in Metro Centres","HR Transformation"],"answer":2,"explain":"The 12 priorities are Customer First, Market Share, Deposit Franchise, Balanced Credit Growth, Gold Standard Asset Quality, Disciplined Cost Management, Efficiency Parameters, Fee Income, Digital Transformation, Technology & Analytics, Assurance Functions and HR Transformation. Branch expansion in metro centres is not among them.","why":["Customer First is the first of the 12 priorities.","Gold Standard Asset Quality is among the 12 priorities.","Correct answer — this is NOT one of the 12 priorities.","HR Transformation is the twelfth priority."],"trick":"The priorities are about QUALITY and EFFICIENCY, not about opening more branches.","takeaway":"Learn all 12 priorities; 'Gold Standard Asset Quality' and 'Assurance Functions' are the easily forgotten ones.","src":"pp. 21-40"},
-{"id":"c03-q011","ch":3,"topic":"Key numbers","subtopic":"ECL","level":4,"type":"rapidfire","q":"The Expected Credit Loss (ECL) framework takes effect from:","options":["01.04.2026","01.04.2027","01.10.2026","01.04.2025"],"answer":1,"explain":"ECL takes effect from 01.04.2027. This is a significant shift from the incurred-loss approach to a forward-looking expected-loss approach to provisioning.","why":["ECL applies from 01.04.2027, not 2026.","Correct — ECL with effect from 01.04.2027.","The effective date is 1 April 2027, not October 2026.","2025 is too early."],"trick":"ECL from 01.04.2027 — the financial year AFTER the FY27 policy year.","takeaway":"ECL framework effective 01.04.2027 — forward-looking provisioning replaces the incurred-loss model.","src":"pp. 21-40"},
-{"id":"c03-q012","ch":3,"topic":"Key numbers","subtopic":"Efficiency","level":3,"type":"numerical","q":"The business per branch and operating expenses per branch for 9M FY26 were:","options":["Rs. 417.23 crore and Rs. 5.16 crore","Rs. 517.23 crore and Rs. 6.16 crore","Rs. 317.23 crore and Rs. 4.16 crore","Rs. 417.23 crore and Rs. 9.90 crore"],"answer":0,"explain":"Business per branch was Rs. 417.23 crore and operating expenses per branch Rs. 5.16 crore for 9M FY26. Operating expense growth is to be held below 10%.","why":["Correct — Rs. 417.23 crore business and Rs. 5.16 crore opex per branch.","These figures are higher than those reported.","These figures are lower than those reported.","9.9 relates to the overheads aspiration (<9.9%), not opex per branch."],"trick":"417 in, 5.16 out — roughly 80 rupees of business for every rupee of branch cost.","takeaway":"9M FY26: business/branch Rs. 417.23 cr, opex/branch Rs. 5.16 cr; opex growth to stay below 10%.","src":"pp. 21-40"},
-{"id":"c03-q013","ch":3,"topic":"Named initiatives","subtopic":"Initiative identification","level":4,"type":"match","q":"COMPORT refers to which of the following?","options":["The compliance monitoring portal","The One View Dashboard","The complaint redressal system","The corporate portfolio reporting tool"],"answer":1,"explain":"COMPORT is the One View Dashboard. It sits among the named initiatives alongside Project SARAL, DDE, LAMS, Analytics 2.0, NBA/NBO, C.L.E.A.R., CCMS, DPRM, DPIA, AMLOCK, CRC, IDAU and others.","why":["COMPORT is not a compliance monitoring portal.","Correct — COMPORT is the One View Dashboard.","Complaint redressal is handled through CCMS, not COMPORT.","This is not the stated meaning of COMPORT."],"trick":"COMPORT = One View Dashboard. One place to see everything.","takeaway":"COMPORT is the One View Dashboard; learn it alongside CCMS, C.L.E.A.R., AMLOCK and LAMS.","src":"pp. 21-40"},
-{"id":"c03-q014","ch":3,"topic":"Key numbers","subtopic":"Branch staffing","level":2,"type":"application","q":"What is the stated minimum officer strength per branch?","options":["1 officer","2 officers","3 officers","4 officers"],"answer":1,"explain":"A minimum of 2 officers per branch is stated. This supports dual control over sensitive transactions and ensures continuity when one officer is absent.","why":["A single officer would defeat dual control.","Correct — minimum 2 officers per branch.","3 is not the stated minimum.","4 is not the stated minimum."],"trick":"Two officers minimum — dual control is the reason.","takeaway":"Minimum 2 officers per branch.","src":"pp. 21-40"},
-{"id":"c03-q015","ch":3,"topic":"Key numbers","subtopic":"Market share","level":3,"type":"direct","q":"The stated market share ambition at district level is:","options":["+1% per district","+5% per district","+2% in metro districts only","+1% in rural districts only"],"answer":0,"explain":"The ambition is to gain one percentage point of market share in every district. Spread across 800 districts, a one-point gain each is a very large absolute increase.","why":["Correct — +1% per district, across all 800 districts.","5% per district is not the stated ambition.","The ambition is not restricted to metro districts.","The ambition is not restricted to rural districts."],"trick":"Just one point — but in EVERY one of 800 districts.","takeaway":"Market share ambition: +1% in each district across 800 districts.","src":"pp. 21-40"},
-{"id":"c03-q016","ch":3,"topic":"FY27 aspirations","subtopic":"Income","level":3,"type":"numerical","q":"The FY27 aspirations for Other Income and Fee Income growth are:","options":["Other Income above 10.0%, Fee Income above 18.8%","Other Income above 18.8%, Fee Income above 10.0%","Other Income above 12.0%, Fee Income above 15.0%","Other Income above 9.9%, Fee Income above 18.8%"],"answer":0,"explain":"Other Income is targeted above 10.0% and Fee Income above 18.8%. Overheads are separately targeted below 9.9%.","why":["Correct — Other Income >10.0%, Fee Income >18.8%.","This reverses the two figures.","These are not the stated aspirations.","9.9% is the OVERHEADS aspiration (a ceiling), not an income target."],"trick":"Income targets are floors (above); cost targets are ceilings (below). 10.0 and 18.8 up, 9.9 down.","takeaway":"FY27: Other Income >10.0%, Fee Income >18.8%, Overheads <9.9%.","src":"pp. 21-40"}
+{
+"id": "c03-q001",
+"ch": 3,
+"topic": "Vision and mission",
+"subtopic": "Core statements",
+"level": 1,
+"type": "direct",
+"q": "The Bank's Vision statement is:",
+"options": [
+"Simple, Responsive and Innovative Financial Solutions",
+"Be The Bank Of Choice For A Transforming India",
+"The Banker to Every Indian",
+"Pure Banking, Nothing Else"
+],
+"answer": 1,
+"explain": "'Be The Bank Of Choice For A Transforming India' is the Vision. 'Simple, Responsive and Innovative Financial Solutions' is the Mission. The Values are captured in the acronym STEPS.",
+"why": [
+"This is the MISSION statement, not the Vision.",
+"Correct — this is the Vision statement.",
+"This is a brand tagline, not the formal Vision.",
+"This is an advertising line, not the Vision."
+],
+"trick": "Vision = where we want to BE (Bank of Choice). Mission = what we DO (provide solutions).",
+"takeaway": "Vision: Be The Bank Of Choice For A Transforming India. Mission: Simple, Responsive and Innovative Financial Solutions. Values: STEPS.",
+"src": "pp. 21-40",
+"retest": {
+"q": "The Bank's Mission statement is:",
+"options": [
+"Be The Bank Of Choice For A Transforming India",
+"Simple, Responsive and Innovative Financial Solutions",
+"STEPS",
+"Customer First"
+],
+"answer": 1,
+"explain": "The Mission is 'Simple, Responsive and Innovative Financial Solutions'. The Vision is 'Be The Bank Of Choice For A Transforming India'."
+}
+},
+{
+"id": "c03-q002",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Asset quality",
+"level": 2,
+"type": "numerical",
+"q": "The FY 2026-27 aspiration for Gross NPA and Net NPA is:",
+"options": [
+"GNPA below 2.00%, NNPA below 0.50%",
+"GNPA below 1.52%, NNPA below 0.32%",
+"GNPA below 1.00%, NNPA below 0.25%",
+"GNPA below 1.52%, NNPA below 0.60%"
+],
+"answer": 1,
+"explain": "The FY27 aspirations are GNPA below 1.52% and NNPA below 0.32%. The slippage ratio aspiration is separately set at below 0.60%.",
+"why": [
+"These figures are looser than the stated aspirations.",
+"Correct — GNPA <1.52%, NNPA <0.32%.",
+"These are tighter than the stated aspirations.",
+"0.60% is the SLIPPAGE aspiration, not the NNPA aspiration — a classic mix-up."
+],
+"trick": "1.52 / 0.32 / 0.60 — Gross, Net, Slippage in that order.",
+"takeaway": "FY27: GNPA <1.52%, NNPA <0.32%, Slippage <0.60%.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q003",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Growth",
+"level": 2,
+"type": "numerical",
+"q": "The FY27 aspiration for deposit growth and advances growth respectively is approximately:",
+"options": [
+"10.8% and 12.0%",
+"12.0% and 10.8%",
+"12.9% and 13.0%",
+"11.0% and 6.15%"
+],
+"answer": 0,
+"explain": "Deposit growth is targeted at about 10.8% (Domestic 11%, IBG 5%) and advances growth at about 12.0% (Domestic 13%, IBG 6.15%). Advances are planned to grow faster than deposits.",
+"why": [
+"Correct — deposits ~10.8%, advances ~12.0%.",
+"This reverses the two figures.",
+"12.9% is the CASA growth aspiration, not deposits.",
+"11% and 6.15% are the domestic deposit and IBG advances sub-targets, not the overall figures."
+],
+"trick": "Advances outrun deposits: 12.0 beats 10.8. CASA grows fastest at 12.9%.",
+"takeaway": "FY27: Deposits ~10.8%, Advances ~12.0%, CASA ~12.9% with CASA ratio above 40%.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q004",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Profitability",
+"level": 3,
+"type": "numerical",
+"q": "Which set of FY27 profitability aspirations is correctly stated?",
+"options": [
+"NIM above 3%, RoA above 1.1%, RoE around 17%",
+"NIM above 4%, RoA above 1.5%, RoE around 20%",
+"NIM above 3%, RoA above 2.0%, RoE around 15%",
+"NIM above 2.5%, RoA above 1.1%, RoE around 17%"
+],
+"answer": 0,
+"explain": "The FY27 aspirations are NIM above 3% (Domestic 3.14%), RoA above 1.1% and RoE around 17%. Cost-to-Income is targeted below 49.3% and Credit Cost below 0.5%.",
+"why": [
+"Correct — NIM >3%, RoA >1.1%, RoE ~17%.",
+"These figures are well above the stated aspirations.",
+"RoA above 2.0% is not the aspiration; it is above 1.1%.",
+"NIM aspiration is above 3%, not 2.5%."
+],
+"trick": "3 / 1.1 / 17 — NIM, RoA, RoE. Domestic NIM is finer at 3.14%.",
+"takeaway": "FY27: NIM >3% (Dom 3.14%), RoA >1.1%, RoE ~17%, Cost-to-Income <49.3%, Credit Cost <0.5%.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q005",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Balance sheet size",
+"level": 3,
+"type": "numerical",
+"q": "The Bank's balance sheet is about 20% of India's GDP. What is the stated target, and by when?",
+"options": [
+"25% by 2030",
+"30% by 2030",
+"25% by 2035",
+"22% by 2028"
+],
+"answer": 0,
+"explain": "The balance sheet, at roughly 20% of GDP, is targeted to reach 25% by 2030. The balance sheet has been doubling approximately every 6 years.",
+"why": [
+"Correct — 25% of GDP by 2030, with the balance sheet doubling every 6 years.",
+"30% is not the stated target.",
+"The target year is 2030, not 2035.",
+"The target is 25%, not 22%."
+],
+"trick": "20% now → 25% by 2030, doubling every 6 years.",
+"takeaway": "Balance sheet ~20% of GDP → 25% by 2030; doubles roughly every 6 years.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q006",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Unclaimed deposits",
+"level": 3,
+"type": "numerical",
+"q": "Unclaimed deposits stand at about Rs. 19,500 crore. What proportion does the Bank aim to activate, and through which portal?",
+"options": [
+"At least 10%, through the DEAF portal",
+"At least 25%, through the DEAF portal",
+"At least 50%, through the CRC portal",
+"At least 25%, through the YONO portal"
+],
+"answer": 1,
+"explain": "The Bank aims to activate at least 25% of the roughly Rs. 19,500 crore of unclaimed deposits, using the DEAF (Depositor Education and Awareness Fund) portal.",
+"why": [
+"The target is at least 25%, not 10%.",
+"Correct — at least 25%, via the DEAF portal.",
+"50% is not the stated target, and CRC is a different initiative.",
+"The portal is DEAF, not YONO."
+],
+"trick": "DEAF = Depositor Education and Awareness Fund. Rs. 19,500 cr, activate 25%.",
+"takeaway": "Unclaimed deposits ~Rs. 19,500 crore; activate at least 25% via the DEAF portal.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q007",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Customer base",
+"level": 2,
+"type": "rapidfire",
+"q": "The Bank's customer base and district coverage are stated as:",
+"options": [
+"43 crore customers across 700 districts",
+"53 crore customers across 800 districts",
+"50 crore customers across 750 districts",
+"60 crore customers across 800 districts"
+],
+"answer": 1,
+"explain": "The Bank serves about 53 crore customers across 800 districts, and serves roughly 1 in 3 citizens of India. Generation Z makes up about a quarter of the population.",
+"why": [
+"These figures understate the stated base.",
+"Correct — 53 crore customers, 800 districts, roughly 1 in 3 citizens.",
+"These figures do not match the stated base.",
+"60 crore overstates the stated customer base."
+],
+"trick": "53 crore customers, 800 districts, 1 in 3 Indians.",
+"takeaway": "53 crore customers, 800 districts, 1 in 3 citizens served; Gen Z is a quarter of the population.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q008",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Seva Sarathi",
+"level": 2,
+"type": "direct",
+"q": "Seva Sarathi is to be deployed at approximately how many branches?",
+"options": [
+"5,000",
+"10,000",
+"15,000",
+"22,000"
+],
+"answer": 1,
+"explain": "Seva Sarathi is to be deployed at approximately 10,000 branches as part of the customer service initiative under the Chairman's priorities.",
+"why": [
+"5,000 understates the stated deployment.",
+"Correct — approximately 10,000 branches.",
+"15,000 is not the stated figure.",
+"22,000 is closer to the total branch network, not the Seva Sarathi deployment."
+],
+"trick": "Seva Sarathi at ~10,000 branches — roughly half the network.",
+"takeaway": "Seva Sarathi: ~10,000 branches.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q009",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "YONO",
+"level": 2,
+"type": "numerical",
+"q": "YONO was launched in which year, and what is the user growth ambition?",
+"options": [
+"2017, from ~10 crore users to 20 crore+",
+"2015, from ~5 crore users to 15 crore+",
+"2017, from ~5 crore users to 10 crore+",
+"2019, from ~10 crore users to 20 crore+"
+],
+"answer": 0,
+"explain": "YONO was launched in 2017. It has about 10 crore users and the ambition is to take this beyond 20 crore.",
+"why": [
+"Correct — launched 2017, ~10 crore users, target 20 crore+.",
+"YONO was launched in 2017, not 2015.",
+"The current base is about 10 crore, with a 20 crore+ target.",
+"YONO was launched in 2017, not 2019."
+],
+"trick": "YONO 2017, 10 crore now, 20 crore next — a doubling ambition.",
+"takeaway": "YONO: launched 2017, ~10 crore users, target 20 crore+.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q010",
+"ch": 3,
+"topic": "12 Priorities",
+"subtopic": "Priority list",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT one of the Chairman's 12 priorities for FY 2026-27?",
+"options": [
+"Customer First",
+"Gold Standard Asset Quality",
+"Branch Expansion in Metro Centres",
+"HR Transformation"
+],
+"answer": 2,
+"explain": "The 12 priorities are Customer First, Market Share, Deposit Franchise, Balanced Credit Growth, Gold Standard Asset Quality, Disciplined Cost Management, Efficiency Parameters, Fee Income, Digital Transformation, Technology & Analytics, Assurance Functions and HR Transformation. Branch expansion in metro centres is not among them.",
+"why": [
+"Customer First is the first of the 12 priorities.",
+"Gold Standard Asset Quality is among the 12 priorities.",
+"Correct answer — this is NOT one of the 12 priorities.",
+"HR Transformation is the twelfth priority."
+],
+"trick": "The priorities are about QUALITY and EFFICIENCY, not about opening more branches.",
+"takeaway": "Learn all 12 priorities; 'Gold Standard Asset Quality' and 'Assurance Functions' are the easily forgotten ones.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q011",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "ECL",
+"level": 4,
+"type": "rapidfire",
+"q": "The Expected Credit Loss (ECL) framework takes effect from:",
+"options": [
+"01.04.2026",
+"01.04.2027",
+"01.10.2026",
+"01.04.2025"
+],
+"answer": 1,
+"explain": "ECL takes effect from 01.04.2027. This is a significant shift from the incurred-loss approach to a forward-looking expected-loss approach to provisioning.",
+"why": [
+"ECL applies from 01.04.2027, not 2026.",
+"Correct — ECL with effect from 01.04.2027.",
+"The effective date is 1 April 2027, not October 2026.",
+"2025 is too early."
+],
+"trick": "ECL from 01.04.2027 — the financial year AFTER the FY27 policy year.",
+"takeaway": "ECL framework effective 01.04.2027 — forward-looking provisioning replaces the incurred-loss model.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q012",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Efficiency",
+"level": 3,
+"type": "numerical",
+"q": "The business per branch and operating expenses per branch for 9M FY26 were:",
+"options": [
+"Rs. 417.23 crore and Rs. 5.16 crore",
+"Rs. 517.23 crore and Rs. 6.16 crore",
+"Rs. 317.23 crore and Rs. 4.16 crore",
+"Rs. 417.23 crore and Rs. 9.90 crore"
+],
+"answer": 0,
+"explain": "Business per branch was Rs. 417.23 crore and operating expenses per branch Rs. 5.16 crore for 9M FY26. Operating expense growth is to be held below 10%.",
+"why": [
+"Correct — Rs. 417.23 crore business and Rs. 5.16 crore opex per branch.",
+"These figures are higher than those reported.",
+"These figures are lower than those reported.",
+"9.9 relates to the overheads aspiration (<9.9%), not opex per branch."
+],
+"trick": "417 in, 5.16 out — roughly 80 rupees of business for every rupee of branch cost.",
+"takeaway": "9M FY26: business/branch Rs. 417.23 cr, opex/branch Rs. 5.16 cr; opex growth to stay below 10%.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q013",
+"ch": 3,
+"topic": "Named initiatives",
+"subtopic": "Initiative identification",
+"level": 4,
+"type": "match",
+"q": "COMPORT refers to which of the following?",
+"options": [
+"The compliance monitoring portal",
+"The One View Dashboard",
+"The complaint redressal system",
+"The corporate portfolio reporting tool"
+],
+"answer": 1,
+"explain": "COMPORT is the One View Dashboard. It sits among the named initiatives alongside Project SARAL, DDE, LAMS, Analytics 2.0, NBA/NBO, C.L.E.A.R., CCMS, DPRM, DPIA, AMLOCK, CRC, IDAU and others.",
+"why": [
+"COMPORT is not a compliance monitoring portal.",
+"Correct — COMPORT is the One View Dashboard.",
+"Complaint redressal is handled through CCMS, not COMPORT.",
+"This is not the stated meaning of COMPORT."
+],
+"trick": "COMPORT = One View Dashboard. One place to see everything.",
+"takeaway": "COMPORT is the One View Dashboard; learn it alongside CCMS, C.L.E.A.R., AMLOCK and LAMS.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q014",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Branch staffing",
+"level": 2,
+"type": "application",
+"q": "What is the stated minimum officer strength per branch?",
+"options": [
+"1 officer",
+"2 officers",
+"3 officers",
+"4 officers"
+],
+"answer": 1,
+"explain": "A minimum of 2 officers per branch is stated. This supports dual control over sensitive transactions and ensures continuity when one officer is absent.",
+"why": [
+"A single officer would defeat dual control.",
+"Correct — minimum 2 officers per branch.",
+"3 is not the stated minimum.",
+"4 is not the stated minimum."
+],
+"trick": "Two officers minimum — dual control is the reason.",
+"takeaway": "Minimum 2 officers per branch.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q015",
+"ch": 3,
+"topic": "Key numbers",
+"subtopic": "Market share",
+"level": 3,
+"type": "direct",
+"q": "The stated market share ambition at district level is:",
+"options": [
+"+1% per district",
+"+5% per district",
+"+2% in metro districts only",
+"+1% in rural districts only"
+],
+"answer": 0,
+"explain": "The ambition is to gain one percentage point of market share in every district. Spread across 800 districts, a one-point gain each is a very large absolute increase.",
+"why": [
+"Correct — +1% per district, across all 800 districts.",
+"5% per district is not the stated ambition.",
+"The ambition is not restricted to metro districts.",
+"The ambition is not restricted to rural districts."
+],
+"trick": "Just one point — but in EVERY one of 800 districts.",
+"takeaway": "Market share ambition: +1% in each district across 800 districts.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q016",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Income",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 aspirations for Other Income and Fee Income growth are:",
+"options": [
+"Other Income above 10.0%, Fee Income above 18.8%",
+"Other Income above 18.8%, Fee Income above 10.0%",
+"Other Income above 12.0%, Fee Income above 15.0%",
+"Other Income above 9.9%, Fee Income above 18.8%"
+],
+"answer": 0,
+"explain": "Other Income is targeted above 10.0% and Fee Income above 18.8%. Overheads are separately targeted below 9.9%.",
+"why": [
+"Correct — Other Income >10.0%, Fee Income >18.8%.",
+"This reverses the two figures.",
+"These are not the stated aspirations.",
+"9.9% is the OVERHEADS aspiration (a ceiling), not an income target."
+],
+"trick": "Income targets are floors (above); cost targets are ceilings (below). 10.0 and 18.8 up, 9.9 down.",
+"takeaway": "FY27: Other Income >10.0%, Fee Income >18.8%, Overheads <9.9%.",
+"src": "pp. 21-40"
+},
+{
+"id": "c03-q101",
+"ch": 3,
+"topic": "Vision and mission",
+"subtopic": "Mission statement",
+"level": 2,
+"type": "direct",
+"q": "As per the Chairman Policy Abstract FY 2026-27, the Bank's MISSION statement is:",
+"options": [
+"Be The Bank Of Choice For A Transforming India",
+"Service, Transparency, Ethics, Politeness and Sustainability",
+"Committed To Providing Simple, Responsive And Innovative Financial Solutions",
+"The Strategic Path to Success"
+],
+"answer": 2,
+"explain": "The policy abstract lists VISION, MISSION and VALUES separately. MISSION is 'Committed To Providing Simple, Responsive And Innovative Financial Solutions'. 'Be The Bank Of Choice For A Transforming India' is the VISION, the five words are the VALUES, and 'The Strategic Path to Success' is the title/theme of the policy abstract.",
+"why": [
+"This is the VISION statement, not the Mission - classic swap.",
+"These five words are the Bank's VALUES (S-T-E-P-S), not the Mission.",
+"Correct - the MISSION is 'Committed To Providing Simple, Responsive And Innovative Financial Solutions'.",
+"This is the theme/sub-title of the Chairman Policy Abstract FY 2026-27, not the Mission."
+],
+"trick": "Mission = three adjectives: SIMPLE, RESPONSIVE, INNOVATIVE. Vision = Bank of CHOICE.",
+"takeaway": "VISION: Be The Bank Of Choice For A Transforming India. MISSION: Committed To Providing SIMPLE, RESPONSIVE And INNOVATIVE Financial Solutions. VALUES: Service, Transparency, Ethics, Politeness, Sustainability (STEPS). Theme: 'The Strategic Path to Success'.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q102",
+"ch": 3,
+"topic": "Vision and mission",
+"subtopic": "Values - STEPS",
+"level": 2,
+"type": "direct",
+"q": "The first letters of the Bank's five VALUES spell which word, and in what order?",
+"options": [
+"STEPS - Service, Transparency, Ethics, Politeness, Sustainability",
+"STEPS - Sustainability, Transparency, Ethics, Politeness, Service",
+"SPETS - Service, Politeness, Ethics, Transparency, Sustainability",
+"STEPS - Service, Trust, Ethics, Punctuality, Sustainability"
+],
+"answer": 0,
+"explain": "The five VALUES are listed as Service | Transparency | Ethics | Politeness | Sustainability, and the source notes that the first letters spell S-T-E-P-S.",
+"why": [
+"Correct - Service, Transparency, Ethics, Politeness, Sustainability spells STEPS in that order.",
+"The letters are right but the order is reversed at both ends - Service comes first and Sustainability last.",
+"Re-ordering the words breaks the STEPS acronym given in the source.",
+"'Trust' and 'Punctuality' are not among the five values - they are Transparency and Politeness."
+],
+"trick": "S-T-E-P-S: the Strategic Path to Success is walked in STEPS.",
+"takeaway": "VALUES spell STEPS: Service, Transparency, Ethics, Politeness, Sustainability. Not Trust, not Punctuality.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q103",
+"ch": 3,
+"topic": "Vision and mission",
+"subtopic": "Values",
+"level": 3,
+"type": "exception",
+"q": "Which of the following is NOT one of the Bank's five stated VALUES?",
+"options": [
+"Politeness",
+"Sustainability",
+"Transparency",
+"Accountability"
+],
+"answer": 3,
+"explain": "The five VALUES are Service, Transparency, Ethics, Politeness and Sustainability. Accountability, though a desirable trait, does not appear in the value set listed in the Chairman Policy Abstract FY 2026-27.",
+"why": [
+"Politeness is the 'P' in STEPS - it is a stated value.",
+"Sustainability is the final 'S' in STEPS - it is a stated value.",
+"Transparency is the 'T' in STEPS - it is a stated value.",
+"Correct - Accountability is not listed among the five VALUES (Service, Transparency, Ethics, Politeness, Sustainability)."
+],
+"trick": "Only 5 values and they must spell STEPS - any word that does not fit S/T/E/P/S is a distractor.",
+"takeaway": "VALUES = exactly FIVE: Service, Transparency, Ethics, Politeness, Sustainability = STEPS. Accountability, Trust, Integrity, Punctuality are NOT in the list.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q104",
+"ch": 3,
+"topic": "Chairman policy",
+"subtopic": "Theme",
+"level": 1,
+"type": "direct",
+"q": "The Chairman Policy Abstract FY 2026-27 carries which theme line?",
+"options": [
+"Powering Viksit Bharat with Strength, Scale and Stability",
+"The Strategic Path to Success",
+"Winning Every District",
+"Empowering People, Enabling Growth"
+],
+"answer": 1,
+"explain": "The Chairman Policy Abstract FY 2026-27 is titled with the theme 'The Strategic Path to Success'. 'Powering Viksit Bharat with Strength, Scale and Stability' is the strap-line of the Key Execution Priorities for FY27, 'Winning every district' is the market-share priority, and 'Empowering People, Enabling Growth' is the HR Transformation priority.",
+"why": [
+"This is the strap-line of the Key Execution Priorities for FY27 section, not the policy theme.",
+"Correct - 'The Strategic Path to Success' is the theme of the Chairman Policy Abstract FY 2026-27.",
+"'Winning every district' is the tag of priority 2, Market Share.",
+"'Empowering People, Enabling Growth' is the tag of priority 12, HR Transformation."
+],
+"trick": "Policy theme = PATH to Success; Priorities strap-line = Viksit Bharat.",
+"takeaway": "Chairman Policy Abstract FY 2026-27 theme = 'The Strategic Path to Success'. Key Execution Priorities FY27 strap-line = 'Powering Viksit Bharat with Strength, Scale and Stability'.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q105",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "CASA",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 aspiration for CASA growth and the CASA ratio respectively is:",
+"options": [
+"~10.8% growth; ratio > 40%",
+"~12.0% growth; ratio > 45%",
+"~12.9% growth; ratio > 40%",
+"~12.9% growth; ratio > 49.3%"
+],
+"answer": 2,
+"explain": "Under BUSINESS aspirations, CASA Growth is targeted at ~12.9% with the sub-break-up CASA Ratio: > 40%. Deposit growth is ~10.8% and advances growth ~12.0%; 49.3% is the Cost to Income ceiling, not a CASA figure.",
+"why": [
+"~10.8% is the DEPOSIT growth aspiration, not CASA growth.",
+"~12.0% is the ADVANCES growth aspiration, and the CASA ratio floor is 40%, not 45%.",
+"Correct - CASA Growth ~12.9% with CASA Ratio > 40%.",
+"The growth figure is right but 49.3% is the Cost to Income Ratio ceiling (< 49.3%), not the CASA ratio."
+],
+"trick": "Business trio rises 10.8 -> 12.0 -> 12.9: Deposits, Advances, CASA. CASA ratio floor is a round 40%.",
+"takeaway": "FY27 BUSINESS aspirations: Deposit growth ~10.8% (Dom 11%, IBG 5%); Advances growth ~12.0% (Dom 13%, IBG 6.15%); CASA growth ~12.9% with CASA RATIO > 40%.",
+"src": "pp. 10-17",
+"retest": {
+"q": "Which FY27 business aspiration figure is the LOWEST of the three headline growth numbers?",
+"options": [
+"CASA growth ~12.9%",
+"Advances growth ~12.0%",
+"Deposit growth ~10.8%",
+"All three are equal"
+],
+"answer": 2,
+"explain": "Deposit growth ~10.8% is the lowest, followed by advances ~12.0% and CASA ~12.9%."
+}
+},
+{
+"id": "c03-q106",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Asset quality",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 aspiration for the Slippage Ratio is:",
+"options": [
+"< 0.32%",
+"< 0.60%",
+"< 0.50%",
+"< 1.52%"
+],
+"answer": 1,
+"explain": "Under ASSET QUALITY, the three aspirations are GNPA < 1.52%, NNPA < 0.32% and Slippage Ratio < 0.60%. 0.50% is the Credit Cost ceiling, which sits under EFFICIENCY RATIOS, not asset quality.",
+"why": [
+"< 0.32% is the NNPA aspiration, not the slippage ratio.",
+"Correct - the Slippage Ratio aspiration is < 0.60%.",
+"< 0.5% is the Credit Cost aspiration under efficiency ratios.",
+"< 1.52% is the GNPA aspiration."
+],
+"trick": "Asset quality ladder: GNPA 1.52 > Slippage 0.60 > NNPA 0.32 - all with '<'.",
+"takeaway": "FY27 ASSET QUALITY: GNPA < 1.52%, NNPA < 0.32%, SLIPPAGE RATIO < 0.60%. Separately, Credit Cost < 0.5% sits under efficiency ratios.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q107",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Efficiency ratios",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 aspiration for the Cost to Income Ratio is:",
+"options": [
+"< 49.3%",
+"< 9.9%",
+"> 49.3%",
+"< 40%"
+],
+"answer": 0,
+"explain": "Under EFFICIENCY RATIOS the Cost to Income Ratio aspiration is < 49.3%. The inequality is a ceiling because cost-to-income is a cost ratio - lower is better. 9.9% is the Overheads Growth ceiling and 40% is the CASA ratio floor.",
+"why": [
+"Correct - Cost to Income Ratio aspiration is < 49.3%.",
+"< 9.9% is the Overheads Growth aspiration, not cost to income.",
+"The direction is wrong - a cost ratio carries '<' (ceiling), so it is < 49.3%.",
+"40% relates to the CASA Ratio (> 40%), not cost to income."
+],
+"trick": "Cost-to-Income is a COST, so it gets a '<'. Remember 49.3 as 'just under 50'.",
+"takeaway": "FY27 EFFICIENCY RATIOS: NIM > 3% (Dom 3.14%), COST TO INCOME RATIO < 49.3%, CREDIT COST < 0.5%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q108",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Credit cost",
+"level": 2,
+"type": "numerical",
+"q": "The FY27 aspiration for Credit Cost is:",
+"options": [
+"< 0.32%",
+"< 0.60%",
+"> 0.5%",
+"< 0.5%"
+],
+"answer": 3,
+"explain": "Credit Cost is listed under EFFICIENCY RATIOS with an aspiration of < 0.5%. It is a cost, so the inequality is a ceiling, not a floor.",
+"why": [
+"< 0.32% is the NNPA aspiration.",
+"< 0.60% is the Slippage Ratio aspiration.",
+"Direction reversed - credit cost is a cost, so the target is '<', not '>'.",
+"Correct - Credit Cost aspiration is < 0.5%."
+],
+"trick": "Credit COST -> '<' 0.5%. Half a percent is the ceiling.",
+"takeaway": "FY27: CREDIT COST < 0.5%, COST TO INCOME < 49.3%, NIM > 3% (Dom 3.14%) - the three efficiency ratios.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q109",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Profitability ratios",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 aspirations for Return on Assets (RoA) and Return on Equity (RoE) respectively are:",
+"options": [
+"> 1.0% and > 15%",
+"> 1.1% and ~17%",
+"> 1.9% and ~17%",
+"> 1.1% and > 19%"
+],
+"answer": 1,
+"explain": "Under PROFITABILITY RATIOS, RoA is targeted at > 1.1% and RoE at ~17%. Note the different forms: RoA carries a '>' floor while RoE is given as an approximation (~17%). The 'Guidance > 1%' and 'Guidance > 15%' lines seen against the RoA and RoE charts are the older guidance figures, not the FY27 aspirations.",
+"why": [
+"> 1% and > 15% are the guidance markers printed against the trend charts, not the FY27 aspirational numbers.",
+"Correct - RoA > 1.1% and RoE ~17% are the FY27 aspirations.",
+"> 1.9% is the RoRWA (on PAT) aspiration, not RoA.",
+"The RoA figure is right, but RoE is stated as ~17%, not > 19%."
+],
+"trick": "RoA gets a decimal floor (1.1), RoE gets a tilde (~17).",
+"takeaway": "FY27 PROFITABILITY RATIOS: RoA > 1.1%, RoE ~17%, RoRWA (on PAT) > 1.9%, RoRWA (on PBT) > 2.5%. Chart guidance lines: RoA > 1%, RoE > 15%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q110",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "RoRWA",
+"level": 4,
+"type": "numerical",
+"q": "The FY27 aspirations for RoRWA on PAT and RoRWA on PBT respectively are:",
+"options": [
+"> 1.1% and > 1.9%",
+"> 2.5% and > 1.9%",
+"> 1.9% and > 2.5%",
+"~17% and > 2.5%"
+],
+"answer": 2,
+"explain": "The PROFITABILITY RATIOS block gives RoRWA (on PAT): > 1.9% with the sub-figure RoRWA (on PBT): > 2.5%. PBT is before tax so it is naturally the higher of the two.",
+"why": [
+"> 1.1% is the RoA aspiration, not RoRWA on PAT.",
+"The two figures are swapped - PBT (before tax) must be the higher number, 2.5%.",
+"Correct - RoRWA (on PAT) > 1.9% and RoRWA (on PBT) > 2.5%.",
+"~17% is the RoE aspiration, not RoRWA on PAT."
+],
+"trick": "PBT is BEFORE tax, so it is the BIGGER number: PAT 1.9 < PBT 2.5.",
+"takeaway": "FY27: RORWA ON PAT > 1.9%; RORWA ON PBT > 2.5%; RoA > 1.1%; RoE ~17%. Domestic advances growth is to be optimised FOR RoRWA.",
+"src": "pp. 10-17",
+"retest": {
+"q": "Which ratio is explicitly linked to the objective behind the domestic advances growth target?",
+"options": [
+"Cost to Income Ratio",
+"Return on Risk-Weighted Assets (RoRWA)",
+"CASA Ratio",
+"Slippage Ratio"
+],
+"answer": 1,
+"explain": "The Bank targets domestic advances growth of 13% 'with a clear objective of optimising Returns on Risk-Weighted Assets (RoRWA)'."
+}
+},
+{
+"id": "c03-q111",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Overheads growth",
+"level": 4,
+"type": "tricky",
+"q": "The FY27 aspiration for Overheads Growth is stated as:",
+"options": [
+"< 9.9%",
+"> 9.9%",
+"> 10.0%",
+"< 18.8%"
+],
+"answer": 0,
+"explain": "Overheads Growth is targeted at < 9.9%. Although it sits in the PROFITABILITY block alongside Other Income Growth (> 10.0%) and Fee Income Growth (> 18.8%), it is a COST item, so the inequality flips to a ceiling - the source flags this as a classic trap.",
+"why": [
+"Correct - Overheads Growth < 9.9%, a ceiling because overheads are a cost.",
+"Direction reversed - the Bank wants overheads to grow LESS than 9.9%, not more.",
+"> 10.0% is the Other Income Growth aspiration.",
+"18.8% belongs to Fee Income Growth (> 18.8%), and the direction there is a floor."
+],
+"trick": "Two income growths get '>', the one cost growth gets '<'. Overheads is the odd one out at 9.9%.",
+"takeaway": "FY27 PROFITABILITY: Other Income Growth > 10.0%, Fee Income Growth > 18.8%, OVERHEADS GROWTH < 9.9% (a growth figure with a '<' because it is a cost).",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q112",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "NIM",
+"level": 3,
+"type": "numerical",
+"q": "The FY27 Net Interest Margin aspiration, with its domestic sub-figure, is:",
+"options": [
+"> 3.14% overall with domestic > 3%",
+"< 3% overall with domestic 3.14%",
+"~3% overall with domestic ~2.5%",
+"> 3% overall with domestic 3.14%"
+],
+"answer": 3,
+"explain": "Under EFFICIENCY RATIOS, NIM is targeted at > 3% with the sub-break-up Dom: 3.14%. The text repeats this: 'Our emphasis needs to be on keeping our Net Interest Margins (NIM) above 3%'.",
+"why": [
+"The two figures are swapped - 3% is the headline floor and 3.14% is the domestic sub-figure.",
+"A margin is a return, so it carries a '>' floor, not a '<' ceiling.",
+"The headline is a '>' floor of 3%, and the domestic figure is 3.14%, not ~2.5%.",
+"Correct - NIM > 3% overall, with domestic NIM at 3.14%."
+],
+"trick": "NIM: keep it ABOVE 3; domestic adds the decimal tail .14.",
+"takeaway": "FY27 NIM > 3% (DOMESTIC 3.14%) - restated in the text as 'keeping our NIM above 3%'. Efficiency ratios: Cost to Income < 49.3%, Credit Cost < 0.5%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q113",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "IBG sub-targets",
+"level": 4,
+"type": "numerical",
+"q": "The FY27 sub-break-up for the International Banking Group (IBG) under deposit growth and advances growth respectively is:",
+"options": [
+"11% and 13%",
+"5% and 6.15%",
+"6.15% and 5%",
+"5% and 12%"
+],
+"answer": 1,
+"explain": "Deposit Growth ~10.8% breaks into Dom: 11% and IBG: 5%; Advances Growth ~12.0% breaks into Dom: 13% and IBG: 6.15%. So IBG deposits 5% and IBG advances 6.15%.",
+"why": [
+"11% and 13% are the DOMESTIC sub-figures, not IBG.",
+"Correct - IBG deposit growth 5% and IBG advances growth 6.15%.",
+"The two IBG figures are swapped - deposits 5%, advances 6.15%.",
+"The deposit figure is right, but IBG advances growth is 6.15%, not 12% (12.0% is the overall advances aspiration)."
+],
+"trick": "IBG numbers are the small ones: 5 and 6.15. Domestic are the big ones: 11 and 13.",
+"takeaway": "FY27 split - DEPOSITS ~10.8% (DOM 11%, IBG 5%); ADVANCES ~12.0% (DOM 13%, IBG 6.15%). Only advances carries the odd decimal 6.15%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q114",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Domestic deposit growth",
+"level": 2,
+"type": "direct",
+"q": "The FY27 aspiration for DOMESTIC deposit growth is:",
+"options": [
+"10.8%",
+"12.9%",
+"11%",
+"13%"
+],
+"answer": 2,
+"explain": "The headline deposit growth aspiration of ~10.8% is broken up as Dom: 11% and IBG: 5%. The domestic figure of 11% is therefore slightly higher than the blended headline number, because the international book grows only 5%.",
+"why": [
+"~10.8% is the blended headline deposit growth aspiration, not the domestic figure.",
+"12.9% is the CASA growth aspiration.",
+"Correct - domestic deposit growth is targeted at 11%.",
+"13% is the DOMESTIC ADVANCES growth target, not deposits."
+],
+"trick": "Domestic deposits 11 beats the blended 10.8 because IBG drags at 5.",
+"takeaway": "FY27 DOMESTIC DEPOSIT GROWTH 11% vs blended ~10.8% vs IBG 5%. Domestic ADVANCES 13% vs blended ~12.0% vs IBG 6.15%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q115",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Nature of the numbers",
+"level": 2,
+"type": "conceptual",
+"q": "The footnote below the FY27 aspiration tables describes those numbers as:",
+"options": [
+"The Bank's forward looking / aspirational numbers",
+"Audited results approved by the Board",
+"Minimum regulatory thresholds prescribed by RBI",
+"Published quarterly guidance to the stock exchanges"
+],
+"answer": 0,
+"explain": "The verbatim footnote reads: 'The numbers indicated above are Bank's forward looking / aspirational numbers.' They are internal aspirations, not audited results, not RBI-prescribed thresholds and not exchange guidance.",
+"why": [
+"Correct - the footnote calls them the Bank's forward looking / aspirational numbers.",
+"They are forward-looking aspirations, not audited past results.",
+"RBI prescribes no such ratio set here; these are the Bank's own aspirations.",
+"The footnote does not describe them as published guidance to exchanges."
+],
+"trick": "The word to remember is ASPIRATIONAL - targets, not results.",
+"takeaway": "FY27 table footnote (verbatim): 'The numbers indicated above are Bank's FORWARD LOOKING / ASPIRATIONAL numbers.' Growth/return metrics use '>' (floor); risk/cost metrics use '<' (ceiling).",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q116",
+"ch": 3,
+"topic": "FY27 aspirations",
+"subtopic": "Direction of inequality",
+"level": 4,
+"type": "difference",
+"q": "Which of the following FY27 aspirations is correctly paired with the DIRECTION of its inequality?",
+"options": [
+"Fee Income Growth: < 18.8%",
+"GNPA: > 1.52%",
+"CASA Ratio: < 40%",
+"Cost to Income Ratio: < 49.3%"
+],
+"answer": 3,
+"explain": "Growth and return metrics carry '>' (a floor, higher is better) while risk and cost metrics carry '<' (a ceiling, lower is better). So Fee Income Growth is > 18.8%, GNPA is < 1.52%, CASA Ratio is > 40%, and Cost to Income Ratio is correctly < 49.3%.",
+"why": [
+"Fee income is revenue - it carries a floor: > 18.8%.",
+"GNPA is a risk metric - it carries a ceiling: < 1.52%.",
+"The CASA ratio is a desirable mix metric - it carries a floor: > 40%.",
+"Correct - Cost to Income is a cost ratio, so the aspiration is a ceiling: < 49.3%."
+],
+"trick": "Good things get '>', bad things get '<'. Overheads Growth is the trap - it is a cost, so '<'.",
+"takeaway": "DIRECTION RULE: growth/return metrics use '>' (NIM > 3%, Other Income > 10.0%, Fee Income > 18.8%, CASA Ratio > 40%, RoA > 1.1%, RoRWA PAT > 1.9%); risk/cost metrics use '<' (GNPA < 1.52%, NNPA < 0.32%, Slippage < 0.60%, OVERHEADS GROWTH < 9.9%, Cost to Income < 49.3%, Credit Cost < 0.5%).",
+"src": "pp. 10-17",
+"retest": {
+"q": "Which 'growth' figure in the FY27 table carries a '<' sign instead of a '>' sign?",
+"options": [
+"Fee Income Growth",
+"Other Income Growth",
+"Overheads Growth",
+"CASA Growth"
+],
+"answer": 2,
+"explain": "Overheads Growth < 9.9% is the only growth figure with a ceiling, because overheads are a cost."
+}
+},
+{
+"id": "c03-q117",
+"ch": 3,
+"topic": "Key execution priorities",
+"subtopic": "Strap-line",
+"level": 2,
+"type": "direct",
+"q": "The Key Execution Priorities for FY27 are introduced under which strap-line?",
+"options": [
+"Celebrating Our People, Our Pride",
+"Powering Viksit Bharat with Strength, Scale and Stability",
+"Simple, Responsive and Innovative",
+"Gold Standard Asset Quality"
+],
+"answer": 1,
+"explain": "The Key Execution Priorities for FY27 are headed 'Powering Viksit Bharat with Strength, Scale and Stability', followed by the note that India's growth journey brings greater responsibility and that FY27 strategy centres on strengthening fundamentals, expanding responsibly and building a future-ready institution.",
+"why": [
+"'Celebrating Our People, Our Pride' is the tag-line of the SBI STAR Awards.",
+"Correct - 'Powering Viksit Bharat with Strength, Scale and Stability'.",
+"'Simple, Responsive and Innovative' comes from the Mission statement.",
+"'Gold Standard Asset Quality' is priority number 5, not the strap-line."
+],
+"trick": "Three S-words follow Viksit Bharat: STRENGTH, SCALE, STABILITY.",
+"takeaway": "Key Execution Priorities FY27 = 'Powering Viksit Bharat with STRENGTH, SCALE and STABILITY'; strategy centres on strengthening fundamentals, expanding responsibly and building a future-ready institution.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q118",
+"ch": 3,
+"topic": "Key execution priorities",
+"subtopic": "Order of priorities",
+"level": 3,
+"type": "sequence",
+"q": "In the listed order of Key Execution Priorities for FY27, which priority comes immediately AFTER 'Well Balanced Credit Growth'?",
+"options": [
+"Disciplined Cost Management",
+"Focus on Efficiency Parameters",
+"Gold Standard Asset Quality",
+"Boosting Fee Income & Non-Interest Revenue"
+],
+"answer": 2,
+"explain": "The order runs: 1 Customer First, 2 Market Share, 3 Strong Deposit Franchise, 4 Well Balanced Credit Growth, 5 Gold Standard Asset Quality, 6 Disciplined Cost Management, 7 Focus on Efficiency Parameters, 8 Boosting Fee Income & Non-Interest Revenue, 9 Digital Transformation, 10 Technology & Analytics, 11 Assurance Functions, 12 HR Transformation.",
+"why": [
+"Disciplined Cost Management is number 6, one step later.",
+"Focus on Efficiency Parameters is number 7.",
+"Correct - Gold Standard Asset Quality is number 5, immediately after Well Balanced Credit Growth (4).",
+"Boosting Fee Income & Non-Interest Revenue is number 8."
+],
+"trick": "Grow the book (4) then protect it (5): Credit Growth is followed by Asset Quality.",
+"takeaway": "TWELVE FY27 priorities in order: 1 Customer First, 2 Market Share (winning every district), 3 Strong Deposit Franchise, 4 Well Balanced Credit Growth, 5 Gold Standard Asset Quality, 6 Disciplined Cost Management, 7 Efficiency Parameters, 8 Fee Income & Non-Interest Revenue, 9 Digital Transformation, 10 Technology & Analytics, 11 Assurance Functions, 12 HR Transformation.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q119",
+"ch": 3,
+"topic": "Customer First",
+"subtopic": "EASE of Banking",
+"level": 3,
+"type": "direct",
+"q": "Under 'EASE of Banking', the convergence of the Home and Non-Home branch concept is intended to:",
+"options": [
+"Enable customers to undertake transactions at any branch",
+"Close low-footfall branches and merge them with larger ones",
+"Restrict high-value transactions to the home branch only",
+"Shift all cash transactions to BC/CSP outlets"
+],
+"answer": 0,
+"explain": "The Customer First initiatives list 'Convergence of Home and Non-Home branch concept to enable customers to undertake transactions at any branch' - the stated purpose is branch-agnostic transacting, not branch closure or restriction.",
+"why": [
+"Correct - the stated purpose is to let customers transact at ANY branch.",
+"The source says nothing about merging or closing branches under this initiative.",
+"The opposite - convergence removes the home-branch restriction rather than tightening it.",
+"Channel migration is a separate point; BC/CSP outlets are mentioned in the customer-feedback context."
+],
+"trick": "Converge Home and Non-Home = every branch is your home branch.",
+"takeaway": "CUSTOMER FIRST / EASE of Banking: channel migration, modernisation and strengthening; SEVA SARATHI at ~10,000 high-footfall branches; CONVERGENCE of Home and Non-Home branch concept so customers transact at ANY branch; AI-driven VOICE BOTS for service efficiency and accessibility.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q120",
+"ch": 3,
+"topic": "Customer First",
+"subtopic": "Six key initiative pillars",
+"level": 3,
+"type": "incorrect",
+"q": "Which of the following is NOT one of the key initiative pillars shown under 'Customer First: Be the Bank of Choice'?",
+"options": [
+"Safeguarding from Fraud",
+"Simplification of Processes",
+"Improve grievance resolution",
+"Winning every district"
+],
+"answer": 3,
+"explain": "The Customer First graphic lists six pillars: EASE of Banking, Safeguarding from Fraud, Customer Feedback, Simplification of Processes, Improve grievance resolution, and Enhance branch and digital experience. 'Winning every district' is the tag of priority 2, Market Share.",
+"why": [
+"Safeguarding from Fraud is one of the six Customer First pillars.",
+"Simplification of Processes is one of the six Customer First pillars.",
+"Improve grievance resolution is one of the six Customer First pillars.",
+"Correct - 'Winning every district' belongs to priority 2 (Market Share), not to the Customer First pillars."
+],
+"trick": "Customer First has SIX pillars - all about the customer's experience, none about market share.",
+"takeaway": "CUSTOMER FIRST - six pillars: EASE of Banking; Safeguarding from Fraud; Customer Feedback; Simplification of Processes; Improve grievance resolution; Enhance branch and digital experience.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q121",
+"ch": 3,
+"topic": "HR Transformation",
+"subtopic": "No Single Officer Branch",
+"level": 3,
+"type": "conceptual",
+"q": "The 'No Single Officer Branch' manpower measure is stated to ensure all of the following EXCEPT:",
+"options": [
+"Business continuity",
+"Reduction in branch operating expenses",
+"Compliance and risk mitigation",
+"Improved service delivery and staff safety"
+],
+"answer": 1,
+"explain": "Under Manpower, implementation of 'No Single Officer Branch' (minimum 2 officers in a branch) is stated to ensure business continuity, compliance and risk mitigation, and improved service delivery and staff safety. Cost reduction is not among the stated objectives - indeed adding an officer increases cost.",
+"why": [
+"Business continuity is explicitly stated as an objective.",
+"Correct - cost reduction is NOT a stated objective of the No Single Officer Branch measure.",
+"Compliance and risk mitigation is explicitly stated.",
+"Improved service delivery and staff safety is explicitly stated."
+],
+"trick": "Minimum 2 officers is about CONTINUITY, CONTROL and SAFETY - never about saving money.",
+"takeaway": "MANPOWER: 'NO SINGLE OFFICER BRANCH' = MINIMUM 2 OFFICERS in a branch, to ensure business continuity, compliance and risk mitigation, and improved service delivery and staff safety.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q122",
+"ch": 3,
+"topic": "Customer First",
+"subtopic": "Customer feedback metrics",
+"level": 3,
+"type": "direct",
+"q": "Customer feedback is to be captured through which three measures, and across which channels?",
+"options": [
+"NPS, CSAT and ROI, across branches only",
+"CES, CASA and CSAT, across digital channels only",
+"NPS, CSAT and CES, across branches, BC/CSP outlets and digital channels",
+"NPS, CRM and CES, across contact centres and ATMs only"
+],
+"answer": 2,
+"explain": "The Bank will 'derive insights from customer feedback captured through NPS, CSAT and CES across branches, BC/CSP outlets and digital channels, analyse them regularly and implement time-bound remedial actions'.",
+"why": [
+"ROI is a profitability measure, not a feedback measure, and the coverage is wider than branches alone.",
+"CASA is a deposit mix measure, not a feedback measure.",
+"Correct - NPS, CSAT and CES captured across branches, BC/CSP outlets and digital channels.",
+"CRM is a system, not a feedback score, and the coverage listed is broader."
+],
+"trick": "Three feedback scores: NPS (promoter), CSAT (satisfaction), CES (effort).",
+"takeaway": "Customer feedback captured via NPS, CSAT and CES across BRANCHES, BC/CSP OUTLETS and DIGITAL CHANNELS; analysed regularly with TIME-BOUND remedial actions.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q123",
+"ch": 3,
+"topic": "Simplification of processes",
+"subtopic": "KYC updation channels",
+"level": 4,
+"type": "exception",
+"q": "Which of the following is NOT listed among the digital channels enabled for KYC updation?",
+"options": [
+"WhatsApp Banking",
+"V-CIP",
+"Contact Centre",
+"Business Correspondent outlets"
+],
+"answer": 3,
+"explain": "The channels listed for KYC updation are: Web-based journey, Contact Centre, ATM, WhatsApp Banking, Internet Banking, YONO and V-CIP. BC/CSP outlets are mentioned elsewhere (customer feedback capture) but are not in the KYC updation channel list.",
+"why": [
+"WhatsApp Banking is one of the seven listed KYC updation channels.",
+"V-CIP (video customer identification process) is one of the seven listed channels.",
+"Contact Centre is one of the seven listed channels.",
+"Correct - Business Correspondent outlets are not among the listed KYC updation channels; the list is Web-based journey, Contact Centre, ATM, WhatsApp Banking, Internet Banking, YONO and V-CIP."
+],
+"trick": "SEVEN KYC channels: Web, Contact Centre, ATM, WhatsApp, INB, YONO, V-CIP.",
+"takeaway": "KYC UPDATION via SEVEN digital channels: Web-based journey, Contact Centre, ATM, WhatsApp Banking, Internet Banking, YONO and V-CIP.",
+"src": "pp. 10-17",
+"retest": {
+"q": "How many digital channels are listed for KYC updation?",
+"options": [
+"Five",
+"Six",
+"Seven",
+"Nine"
+],
+"answer": 2,
+"explain": "Seven: Web-based journey, Contact Centre, ATM, WhatsApp Banking, Internet Banking, YONO and V-CIP."
+}
+},
+{
+"id": "c03-q124",
+"ch": 3,
+"topic": "Simplification of processes",
+"subtopic": "DEAF portal",
+"level": 3,
+"type": "direct",
+"q": "The DEAF portal that is under development is intended to:",
+"options": [
+"Simplify claims of unclaimed deposits and improve transparency",
+"Automate KYC updation through video verification",
+"Track law enforcement agency communications",
+"Host the compliance library and incident reporting module"
+],
+"answer": 0,
+"explain": "Under Simplification of Processes, the Bank aims to activate at least 25% of unclaimed deposits of ~Rs.19,500 crores, and 'A DEAF portal is under development to simplify claims and improve transparency.'",
+"why": [
+"Correct - the DEAF portal is to simplify claims of unclaimed deposits and improve transparency.",
+"V-CIP, not the DEAF portal, handles video-based KYC.",
+"The C.L.E.A.R. Portal handles law enforcement agency communications.",
+"The Compliance Library and Incident Reporting Module sit within the compliance framework, not the DEAF portal."
+],
+"trick": "DEAF = Depositor Education and Awareness - think unclaimed money, claims made easy.",
+"takeaway": "UNCLAIMED DEPOSITS ~Rs.19,500 CRORE; aim to activate AT LEAST 25%; DEAF PORTAL under development to simplify claims and improve transparency.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q125",
+"ch": 3,
+"topic": "Market share",
+"subtopic": "Balance sheet growth",
+"level": 3,
+"type": "numerical",
+"q": "The Bank's balance sheet has been doubling approximately every:",
+"options": [
+"3 years",
+"6 years",
+"10 years",
+"12 years"
+],
+"answer": 1,
+"explain": "Under 'Market Share: Winning every district', the source states the Bank's balance sheet has been doubling approximately every 6 years and today stands at nearly 20% of the country's GDP, with an aspiration to move up to 25% by 2030.",
+"why": [
+"3 years is too short - the stated doubling period is about 6 years.",
+"Correct - the balance sheet has been doubling approximately every 6 years.",
+"10 years is not the stated doubling period.",
+"12 years is double the stated period."
+],
+"trick": "Doubles every SIX years; sits at 20% of GDP heading to 25% by 2030.",
+"takeaway": "Balance sheet DOUBLES approx every 6 YEARS; today nearly 20% OF INDIA'S GDP; aspiration 25% BY 2030; to get there, improve market share by 1% IN EACH DISTRICT in FY27.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q126",
+"ch": 3,
+"topic": "Market share",
+"subtopic": "Customer reach and Gen Z",
+"level": 3,
+"type": "numerical",
+"q": "The chapter states that the Bank serves one in every ___ citizens, and that Gen Z forms approximately ___ of the population:",
+"options": [
+"two; one half",
+"five; one third",
+"three; one fourth",
+"three; one third"
+],
+"answer": 2,
+"explain": "The source states 'we serve one in every three citizens of our country' and that there is untapped potential with Gen Z 'who are approximately one fourth of our population'. The earlier Gen Z are onboarded, the greater the opportunity to grow together.",
+"why": [
+"Neither figure matches - it is one in three citizens and one fourth for Gen Z.",
+"The reach is one in three, not one in five.",
+"Correct - one in every THREE citizens served; Gen Z is approximately ONE FOURTH of the population.",
+"The reach figure is right but Gen Z is one fourth, not one third."
+],
+"trick": "Serve 1 in 3; Gen Z is 1 in 4 - the reach number is smaller than the Gen Z number.",
+"takeaway": "Bank serves ONE IN EVERY THREE citizens; GEN Z is approx ONE FOURTH of the population; almost 53 CRORE customers among 147 crore population across 800 DISTRICTS.",
+"src": "pp. 10-17",
+"retest": {
+"q": "Why is Gen Z singled out as untapped potential?",
+"options": [
+"They hold the largest deposit balances",
+"They are approximately one fourth of the population and early onboarding builds a longer relationship",
+"They are exempt from KYC",
+"They form one third of the Bank's borrowers"
+],
+"answer": 1,
+"explain": "Gen Z are approximately one fourth of the population; the earlier they are onboarded and a relationship is built, the greater the opportunity to grow together."
+}
+},
+{
+"id": "c03-q127",
+"ch": 3,
+"topic": "Deposit franchise",
+"subtopic": "Low-cost funds",
+"level": 3,
+"type": "direct",
+"q": "In expanding low-cost funds, the Bank will place strong emphasis on which product, while maintaining leadership in which other?",
+"options": [
+"Emphasis on Current Account, while maintaining leadership in Savings Bank deposits",
+"Emphasis on Savings Bank, while maintaining leadership in Current Account deposits",
+"Emphasis on retail term deposits, while maintaining leadership in bulk deposits",
+"Emphasis on bulk deposits, while maintaining leadership in Current Account deposits"
+],
+"answer": 0,
+"explain": "The Bank 'will continue to place strong emphasis on low-cost deposits, particularly Current Account, while maintaining leadership position in Savings Bank deposits'. Retail term deposits are a separate key focus area that provides stability and supports a judicious liability mix.",
+"why": [
+"Correct - strong emphasis on CURRENT ACCOUNT while retaining leadership in SAVINGS BANK deposits.",
+"The two are swapped - leadership is already held in Savings Bank; the push is on Current Account.",
+"Retail term deposits are a key focus area but are not low-cost funds, and bulk deposits are not mentioned as a leadership area.",
+"Bulk deposits are not the stated emphasis - low-cost CASA is."
+],
+"trick": "Push the CA (hardest to get), defend the SB (already number one).",
+"takeaway": "DEPOSIT FRANCHISE: push low-cost deposits particularly CURRENT ACCOUNT; retain LEADERSHIP in SAVINGS BANK; RETAIL TERM DEPOSITS a key focus for stability and judicious liability mix; ALL BRANCHES to contribute irrespective of size, location or business mix.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q128",
+"ch": 3,
+"topic": "HR Transformation",
+"subtopic": "SBI STAR Awards",
+"level": 3,
+"type": "direct",
+"q": "In the SBI STAR Annual Employee Excellence Awards, STAR stands for:",
+"options": [
+"Service, Transparency And Recognition",
+"Staff Talent Acknowledgment & Recognition",
+"Skill Training And Reskilling",
+"Strategic Talent Assessment Review"
+],
+"answer": 1,
+"explain": "SBI STAR (Staff Talent Acknowledgment & Recognition) Annual Employee Excellence Awards carry the tag-line 'Celebrating Our People, Our Pride' and have been institutionalised as an Annual Employee Excellence Framework to recognise employees for achievements beyond core professional roles.",
+"why": [
+"Not the stated expansion - STAR is Staff Talent Acknowledgment & Recognition.",
+"Correct - STAR = Staff Talent Acknowledgment & Recognition.",
+"Reskilling belongs to SPARK (SBI Platform for Adaptive Reskilling and Knowledge), not STAR.",
+"Invented expansion; the source gives Staff Talent Acknowledgment & Recognition."
+],
+"trick": "STAR acknowledges a STAR: Staff Talent Acknowledgment & Recognition.",
+"takeaway": "SBI STAR = STAFF TALENT ACKNOWLEDGMENT & RECOGNITION, Annual Employee Excellence Awards, 'CELEBRATING OUR PEOPLE, OUR PRIDE', recognising achievements BEYOND core professional roles in Arts (Visual and Performing), Culture, Games & Sports, Literature, and Social & Environmental.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q129",
+"ch": 3,
+"topic": "Deposit franchise",
+"subtopic": "CSP accounts",
+"level": 3,
+"type": "direct",
+"q": "In the deposit franchise discussion, 'CSP' accounts are described as a strong and stable CASA pipeline. CSP here stands for:",
+"options": [
+"Customer Service Point",
+"Centralised Settlement Platform",
+"Corporate Salary Package",
+"Current and Savings Pool"
+],
+"answer": 2,
+"explain": "The source states 'Corporate Salary Package (CSP) accounts offer a strong and stable CASA pipeline with long-term CVE potential, calling for continuous and constructive engagement.' Note that BC/CSP outlets elsewhere in the chapter refer to Customer Service Points - the same abbreviation in a different context.",
+"why": [
+"Customer Service Point is the BC-channel meaning of CSP, not the deposit-franchise meaning used here.",
+"Not a term used in the chapter.",
+"Correct - in the deposit franchise context CSP = Corporate Salary Package, a stable CASA pipeline with long-term CVE potential.",
+"Invented expansion."
+],
+"trick": "Two CSPs in this unit: Corporate Salary Package (deposits) and Customer Service Point (BC outlets). Read the context.",
+"takeaway": "CORPORATE SALARY PACKAGE (CSP) accounts = strong, stable CASA pipeline with long-term CVE potential; Premier Banking and Wealth deepen advisory-led balances; GEN-Z, young professionals and the EMERGING AFFLUENT are the future deposit franchise.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q130",
+"ch": 3,
+"topic": "Credit growth",
+"subtopic": "RAM segments",
+"level": 1,
+"type": "direct",
+"q": "In the FY27 credit growth priority, 'RAM' refers to:",
+"options": [
+"Rural, Agriculture and Micro-finance",
+"Retail, Advances and MSME",
+"Risk, Appraisal and Monitoring",
+"Retail, Agriculture and MSME"
+],
+"answer": 3,
+"explain": "The focus 'remains on Retail, Agriculture and MSME (RAM) segments, which provide diversification, better yield stability and lower concentration risk'. Within retail, housing loans continue to be a key driver, supported by strong demand, favourable demographics and increasing urbanization.",
+"why": [
+"Micro-finance is not the M in RAM; it is MSME, and the R is Retail, not Rural.",
+"The A stands for Agriculture, not Advances.",
+"Not the stated expansion.",
+"Correct - RAM = Retail, Agriculture and MSME."
+],
+"trick": "RAM = Retail + Agri + MSME: the three diversifiers.",
+"takeaway": "RAM = RETAIL, AGRICULTURE and MSME - gives diversification, better yield stability and lower concentration risk. Within retail, HOUSING LOANS are the key driver (strong demand, favourable demographics, increasing urbanization); AGRICULTURE lending supports food security and self-reliance.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q131",
+"ch": 3,
+"topic": "HR Transformation",
+"subtopic": "HR-UDAY",
+"level": 3,
+"type": "direct",
+"q": "FY27 will mark a structural shift in HR operations with the launch of HR-UDAY, whose stated aim is to:",
+"options": [
+"Create a single, data-driven HR ecosystem connecting the employee lifecycle from recruitment to retirement",
+"Replace SPARK as the Bank's learning management system",
+"Award employees for achievements beyond their core professional roles",
+"Ensure a minimum of two officers in every branch"
+],
+"answer": 0,
+"explain": "'FY27 will mark a structural shift in HR operations with the launch of HR-UDAY: Through HR-UDAY, SBI aims to create a single, data-driven HR ecosystem that seamlessly connects the employee lifecycle - from recruitment and performance management to career progression, engagement and retirement.'",
+"why": [
+"Correct - a single, data-driven HR ecosystem spanning recruitment, performance management, career progression, engagement and retirement.",
+"SPARK continues as the unified learning platform; HR-UDAY does not replace it.",
+"Recognising achievements beyond core roles is the SBI STAR Awards framework.",
+"The minimum two officers rule is the 'No Single Officer Branch' manpower measure."
+],
+"trick": "UDAY = the sunrise of one single HR ecosystem, cradle to retirement.",
+"takeaway": "HR-UDAY launches in FY27: ONE single, DATA-DRIVEN HR ECOSYSTEM covering the full employee lifecycle - RECRUITMENT, PERFORMANCE MANAGEMENT, CAREER PROGRESSION, ENGAGEMENT and RETIREMENT.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q132",
+"ch": 3,
+"topic": "Credit growth",
+"subtopic": "Domestic advances target",
+"level": 4,
+"type": "tricky",
+"q": "The Bank is targeting domestic advances growth of ___, with an aspirational target of ___:",
+"options": [
+"12% and 13%",
+"13% and 14%",
+"14% and 15%",
+"11% and 13%"
+],
+"answer": 1,
+"explain": "'The Bank is targeting domestic advances growth of 13%, with a clear objective of optimising Returns on Risk-Weighted Assets (RoRWA). Our aspirational target would be to grow our domestic advances by 14%.' The 14% is to be achieved by combining corporate expansion with the traditional RAM segments and a strong push towards end-to-end digital journeys.",
+"why": [
+"12.0% is the overall (blended) advances growth aspiration, not the domestic target.",
+"Correct - domestic advances target 13% with an aspirational 14%.",
+"14% is the aspirational figure, not the base target; 15% does not appear.",
+"11% is the domestic DEPOSIT growth aspiration, not advances."
+],
+"trick": "Target 13, stretch to 14 - the stretch is always one point higher.",
+"takeaway": "DOMESTIC ADVANCES: target 13%, ASPIRATIONAL 14%, with the objective of optimising RORWA, via corporate plus RAM and END-TO-END DIGITAL JOURNEYS; efficiency, turnaround time and risk discipline central to underwriting.",
+"src": "pp. 10-17",
+"retest": {
+"q": "Besides growth, what is the stated objective behind the 13% domestic advances target?",
+"options": [
+"Maximising CASA ratio",
+"Optimising Returns on Risk-Weighted Assets (RoRWA)",
+"Reducing the cost to income ratio below 49.3%",
+"Raising fee income growth above 18.8%"
+],
+"answer": 1,
+"explain": "The target is set 'with a clear objective of optimising Returns on Risk-Weighted Assets (RoRWA)'."
+}
+},
+{
+"id": "c03-q133",
+"ch": 3,
+"topic": "Asset quality",
+"subtopic": "ECL guidelines",
+"level": 3,
+"type": "direct",
+"q": "Stressed assets management is to be fine-tuned and aligned with the upcoming ECL guidelines. ECL here stands for, and is issued by:",
+"options": [
+"Enhanced Credit Limit, issued by the Bank's Board",
+"Expected Credit Loss, issued by SEBI",
+"Expected Credit Loss, issued by RBI",
+"Early Credit Lapse, issued by IBA"
+],
+"answer": 2,
+"explain": "'Our stressed assets management should be suitably fine-tuned and aligned with the upcoming expected credit loss (ECL) guidelines of RBI which is expected to be implemented w.e.f. 01.04.2027.'",
+"why": [
+"ECL is Expected Credit Loss, and the guidelines are RBI's, not a Board product.",
+"The expansion is right but the regulator is RBI, not SEBI.",
+"Correct - Expected Credit Loss (ECL) guidelines of RBI, expected w.e.f. 01.04.2027.",
+"Invented expansion and wrong issuer."
+],
+"trick": "ECL = Expected Credit Loss, RBI's, from 01.04.2027.",
+"takeaway": "ECL = EXPECTED CREDIT LOSS guidelines of RBI, expected to be implemented W.E.F. 01.04.2027; stressed assets management must align with it. Indian banking currently at DECADAL LOW / lowest NPA in the last few quarters.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q134",
+"ch": 3,
+"topic": "Cost management",
+"subtopic": "Operating expenses growth",
+"level": 3,
+"type": "numerical",
+"q": "Under Disciplined Cost Management, the Bank states it has in the recent past restricted operating expenses growth:",
+"options": [
+"Well below 5% for most of the periods",
+"Below 9.9% in every single quarter",
+"At about 12% on average",
+"Well below 10% for most of the periods"
+],
+"answer": 3,
+"explain": "'In the recent past, we have been able to restrict our operating expenses growth well below 10% for most of the periods. We need to maintain the same trend in future.' The FY27 aspiration table separately sets Overheads Growth at < 9.9%.",
+"why": [
+"The stated benchmark is 10%, not 5%.",
+"9.9% is the FY27 aspirational ceiling for overheads growth, and the claim is 'most of the periods', not every quarter.",
+"The claim is growth well BELOW 10%, not about 12%.",
+"Correct - operating expenses growth restricted well below 10% for most of the periods."
+],
+"trick": "Past record: below 10%. Future aspiration: below 9.9%. Slightly tighter.",
+"takeaway": "COST MANAGEMENT: opex growth restricted WELL BELOW 10% for most periods in the recent past; FY27 OVERHEADS GROWTH aspiration < 9.9%; every unit and employee to oversee expenses without compromising service quality.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q135",
+"ch": 3,
+"topic": "Cost management",
+"subtopic": "Branch efficiency",
+"level": 4,
+"type": "conceptual",
+"q": "The Bank cites a WIDENING gap between business per branch and operating expenses per branch as an indicator of:",
+"options": [
+"Improved branch efficiency",
+"Rising cost to income ratio",
+"Deteriorating asset quality",
+"Increasing capital consumption"
+],
+"answer": 0,
+"explain": "'While our business per branch has been increasing, it is noteworthy that even the gap between business per branch and operating expenses per branch is widening indicating improved branch efficiency. We expect the trend to continue in future.'",
+"why": [
+"Correct - a widening gap indicates improved branch efficiency.",
+"A widening gap means income-generating business is outpacing cost, which would ease the cost to income ratio, not raise it.",
+"The gap is a cost-efficiency measure, unrelated to asset quality.",
+"The source links the widening gap to efficiency, not capital consumption."
+],
+"trick": "Business per branch climbing fast, opex per branch almost flat -> the gap widens -> efficiency improves.",
+"takeaway": "BRANCH EFFICIENCY: business per branch rising while opex per branch stays broadly flat, so the GAP WIDENS = IMPROVED BRANCH EFFICIENCY; trend expected to continue.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q136",
+"ch": 3,
+"topic": "Cost management",
+"subtopic": "Business per branch figures",
+"level": 4,
+"type": "numerical",
+"q": "As per the Increased Branch Efficiency chart, business per branch (Rs. in crores) moved from FY24 to FY25 as:",
+"options": [
+"Rs. 377.47 crore to Rs. 409.55 crore",
+"Rs. 352.01 crore to Rs. 385.58 crore",
+"Rs. 385.58 crore to Rs. 417.23 crore",
+"Rs. 352.01 crore to Rs. 417.23 crore"
+],
+"answer": 1,
+"explain": "The chart series for business per branch runs FY24 352.01, Q1FY25 377.47, H1FY25 379.69, 9MFY25 383.94, FY25 385.58, Q1FY26 409.55, H1FY26 411.70, 9MFY26 417.23 (Rs. in crores). So FY24 to FY25 is 352.01 -> 385.58.",
+"why": [
+"377.47 is Q1FY25 and 409.55 is Q1FY26 - these are quarter points, not the FY24 and FY25 year-ends.",
+"Correct - FY24 Rs. 352.01 crore rising to FY25 Rs. 385.58 crore.",
+"385.58 is FY25 and 417.23 is 9MFY26 - that is the FY25 to 9MFY26 move.",
+"352.01 is FY24 but 417.23 is 9MFY26, not FY25."
+],
+"trick": "Business per branch year-ends: FY24 = 352.01, FY25 = 385.58, latest 9MFY26 = 417.23.",
+"takeaway": "BUSINESS PER BRANCH (Rs. crore): FY24 352.01, Q1FY25 377.47, H1FY25 379.69, 9MFY25 383.94, FY25 385.58, Q1FY26 409.55, H1FY26 411.70, 9MFY26 417.23. OPEX PER BRANCH: 5.22, 4.57, 4.71, 4.82, 5.14, 4.84, 5.10, 5.16.",
+"src": "pp. 10-17",
+"retest": {
+"q": "Operating expenses per branch (Rs. in crores) in FY24 and FY25 respectively were:",
+"options": [
+"4.57 and 4.84",
+"5.22 and 5.14",
+"5.14 and 5.16",
+"4.82 and 5.10"
+],
+"answer": 1,
+"explain": "The opex per branch series gives FY24 at 5.22 and FY25 at 5.14 - it actually dipped slightly while business per branch rose."
+}
+},
+{
+"id": "c03-q137",
+"ch": 3,
+"topic": "Efficiency parameters",
+"subtopic": "Simplification initiatives",
+"level": 3,
+"type": "direct",
+"q": "Which initiatives are named as driving process simplification, automation and optimal resource utilisation?",
+"options": [
+"HR-UDAY, SPARK and SBI STAR",
+"CCMS, DPRM and DPIA",
+"Project SARAL, Analytics Dashboard and DDE",
+"AMLOCK, CRC and C.L.E.A.R."
+],
+"answer": 2,
+"explain": "'The Bank is emphasizing process simplification, automation and optimal resource utilization through various initiatives like Project SARAL, Analytics Dashboard, DDE, etc., allowing employees to focus on customer engagement and business development.'",
+"why": [
+"These are HR Transformation initiatives, not process simplification/automation initiatives.",
+"CCMS, DPRM and DPIA are DPDP Act 2023 compliance deliverables.",
+"Correct - Project SARAL, Analytics Dashboard and DDE.",
+"AMLOCK, CRC and C.L.E.A.R. belong to the AML-CFT and assurance framework."
+],
+"trick": "SARAL means 'simple' - the simplification project. Pair it with Analytics Dashboard and DDE.",
+"takeaway": "EFFICIENCY: process simplification, automation and optimal resource utilisation via PROJECT SARAL, ANALYTICS DASHBOARD and DDE, freeing employees for customer engagement and business development; keep NIM ABOVE 3%; CAPITAL is the most precious resource.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q138",
+"ch": 3,
+"topic": "Fee income",
+"subtopic": "Other income levers",
+"level": 3,
+"type": "direct",
+"q": "Which of the following is named as a lever for increasing other income, including capture of the start-up ecosystem?",
+"options": [
+"Seva Sarathi deployment at high-footfall branches",
+"The DEAF portal for unclaimed deposits",
+"Project SARAL and the Analytics Dashboard",
+"Global Trade Finance Centres (GTFC) and the start-up ecosystem including AIFs & VCs"
+],
+"answer": 3,
+"explain": "'We must increase our other income leveraging ONE SBI, Ecosystem Banking, YONO Business, Global Trade Finance Centres (GTFC) set up and capturing start up ecosystem including AIFs & VCs.'",
+"why": [
+"Seva Sarathi is a Customer First / EASE of Banking initiative.",
+"The DEAF portal relates to unclaimed deposit claims.",
+"Project SARAL and the Analytics Dashboard are efficiency/simplification initiatives.",
+"Correct - ONE SBI, Ecosystem Banking, YONO Business, GTFC and the start-up ecosystem including AIFs & VCs are the other-income levers."
+],
+"trick": "Other income levers: ONE SBI + Ecosystem Banking + YONO Business + GTFC + AIFs/VCs.",
+"takeaway": "FEE/OTHER INCOME levers: ONE SBI, ECOSYSTEM BANKING, YONO BUSINESS, GLOBAL TRADE FINANCE CENTRES (GTFC), start-up ecosystem incl. AIFs & VCs; plus off-balance sheet structures, CVE, service-based offerings and digital transactions. Concessions in fee income must be PRUDENT and NOT ROUTINE. FY27: Fee Income Growth > 18.8%, Other Income Growth > 10.0%.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q139",
+"ch": 3,
+"topic": "HR Transformation",
+"subtopic": "SPARK learning platform",
+"level": 3,
+"type": "direct",
+"q": "SPARK, the Bank's unified learning platform, stands for SBI Platform for Adaptive Reskilling and Knowledge and offers courses through partnerships with:",
+"options": [
+"Coursera and CRISIL",
+"Coursera and NIBM",
+"Microsoft and Google",
+"CRISIL and IIBF"
+],
+"answer": 0,
+"explain": "'Learning Management System - SPARK: The SBI Platform for Adaptive Reskilling and Knowledge (SPARK) will continue to serve as the Bank's unified learning platform for all employees', providing AI-based personalised learning recommendations, an integrated classroom and digital training approach, and access to industry-leading courses through partnerships with platforms such as Coursera and CRISIL.",
+"why": [
+"Correct - the named partnerships are with Coursera and CRISIL.",
+"NIBM is not named in the chapter; the second partner is CRISIL.",
+"Microsoft Copilot is named as a GenAI productivity tool, not a SPARK learning partner; Google appears only via Google business profiling.",
+"IIBF is not named in this chapter."
+],
+"trick": "SPARK learns from Coursera (global courses) and CRISIL (credit/finance).",
+"takeaway": "SPARK = SBI PLATFORM FOR ADAPTIVE RESKILLING AND KNOWLEDGE, the unified learning platform for ALL employees: AI-BASED PERSONALISED learning recommendations, integrated classroom + digital training, courses via COURSERA and CRISIL. HR focus boxes: skill-based training, digital capability enhancement, leadership development.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q140",
+"ch": 3,
+"topic": "Digital transformation",
+"subtopic": "YONO focus areas",
+"level": 3,
+"type": "direct",
+"q": "Which set correctly lists the stated key focus areas for expanding digital capability going forward?",
+"options": [
+"YONO Krishi, YONO Cash, ATMs and passbook kiosks",
+"Yono Business, CRM, Trade Finance, Martech and Google business profiling",
+"V-CIP, WhatsApp Banking, IVR and vernacular agents",
+"Analytics 2.0, IDAU, CCMS and AMLOCK"
+],
+"answer": 1,
+"explain": "'Expanding our capabilities in Yono Business, CRM, Trade Finance, Martech and introducing Google business profiling will be our key focus areas going forward.'",
+"why": [
+"These products are not listed as the going-forward focus areas in this chapter.",
+"Correct - Yono Business, CRM, Trade Finance, Martech and Google business profiling.",
+"V-CIP and WhatsApp Banking are KYC updation channels; IVR and vernacular capability belong to the Contact Centre strategy.",
+"Analytics 2.0 is a technology initiative and IDAU, CCMS and AMLOCK are assurance/compliance items."
+],
+"trick": "Digital focus: Business, CRM, Trade, Martech + Google profiling.",
+"takeaway": "DIGITAL TRANSFORMATION: YONO launched in 2017, close to 10 CRORE users, New YONO built to serve OVER 20 CRORE users; focus areas = YONO BUSINESS, CRM, TRADE FINANCE, MARTECH and GOOGLE BUSINESS PROFILING.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q141",
+"ch": 3,
+"topic": "Technology and analytics",
+"subtopic": "Analytics 2.0",
+"level": 3,
+"type": "conceptual",
+"q": "Analytics 2.0 is described as a transformative initiative to consolidate and expand the role of AI in the Bank. Its plan includes:",
+"options": [
+"Replacing the core banking system with an AI platform",
+"Outsourcing all analytics to external vendors",
+"Benchmarking / gap analysis followed by remediation / expansion to build an AI-driven Bank of the future",
+"Discontinuing proof-of-concepts in favour of research papers"
+],
+"answer": 2,
+"explain": "'Analytics 2.0: A transformative initiative to consolidate and expand the role of AI in the Bank. The plan includes benchmarking / gap analysis followed by remediation / expansion to build an AI driven Bank of the future.' The chapter also says the focus must shift from exploring use cases and proofs-of-concept to delivering tangible value through execution and scaled deployment.",
+"why": [
+"No core banking replacement is mentioned.",
+"The thrust is internal adoption and capability building, not outsourcing.",
+"Correct - benchmarking / gap analysis, then remediation / expansion.",
+"The shift is away from proofs-of-concept towards execution and scaled deployment, not towards research papers."
+],
+"trick": "Analytics 2.0 sequence: benchmark -> find gaps -> remediate -> expand.",
+"takeaway": "ANALYTICS 2.0 = consolidate and expand AI: BENCHMARKING / GAP ANALYSIS then REMEDIATION / EXPANSION. Data is the Bank's STRATEGIC ASSET, guiding PRICING, RISK, CROSS-SELLING and FRAUD DETECTION; shift from use cases and POCs to EXECUTION and SCALED DEPLOYMENT.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q142",
+"ch": 3,
+"topic": "Technology and analytics",
+"subtopic": "Generative AI tools",
+"level": 2,
+"type": "application",
+"q": "To streamline routine tasks and generate insights, the chapter asks employees to use which Generative AI tool by name?",
+"options": [
+"AMLOCK",
+"Project SARAL",
+"LAMS",
+"Microsoft Copilot"
+],
+"answer": 3,
+"explain": "'Utilize Generative AI tools such as Microsoft Copilot to streamline routine tasks and generate insights.' The chapter also asks frontline staff to actively leverage the Bank's own Generative AI chatbot.",
+"why": [
+"AMLOCK is the Transaction Monitoring System used for AML-CFT.",
+"Project SARAL is a process simplification initiative, not a GenAI tool.",
+"LAMS appears among the data/analytics systems, not as a GenAI tool.",
+"Correct - Microsoft Copilot is named as the Generative AI tool for routine tasks and insights."
+],
+"trick": "Two GenAI prompts: frontline staff -> Bank's own GenAI chatbot; everyone -> Microsoft Copilot.",
+"takeaway": "GENERATIVE AI: frontline staff to actively leverage the BANK'S GENERATIVE AI CHATBOT; employees to use GenAI tools such as MICROSOFT COPILOT for routine tasks and insights. Smart banking systems named: DDE, Analytics Dashboard, LAMS.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q143",
+"ch": 3,
+"topic": "Technology and analytics",
+"subtopic": "Contact Centre strategy",
+"level": 3,
+"type": "direct",
+"q": "In strengthening the Contact Centre as a strategic independent business lever, 'SPAs' refers to:",
+"options": [
+"Super Premium Agents",
+"Special Purpose Accounts",
+"Strategic Process Automation",
+"Self-service Payment Applications"
+],
+"answer": 0,
+"explain": "Contact Centre adoption will decongest branches by strengthening IVR-enabled self-service, 'deploying Super Premium Agents (SPAs), expanding services available at Contact Centre and adding more vernacular language capabilities'.",
+"why": [
+"Correct - SPAs = Super Premium Agents deployed at the Contact Centre.",
+"Not a term used in the chapter.",
+"Invented expansion.",
+"Invented expansion - self-service is delivered through IVR, not 'SPAs'."
+],
+"trick": "SPA = Super Premium Agent: the premium human on the Contact Centre line.",
+"takeaway": "CONTACT CENTRE as a strategic independent business lever: IVR-ENABLED SELF-SERVICE, SUPER PREMIUM AGENTS (SPAs), more services at the Contact Centre, more VERNACULAR languages, and loan DISBURSEMENTS WITHOUT BRANCH INTERVENTION; all to decongest branches.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q144",
+"ch": 3,
+"topic": "Technology and analytics",
+"subtopic": "NBA and NBO",
+"level": 2,
+"type": "direct",
+"q": "In the lead generation and business development strategies, NBA / NBO stand for:",
+"options": [
+"New Business Accounts / New Business Opportunities",
+"Next Best Actions / Next Best Offers",
+"Net Banking Access / Net Banking Operations",
+"Non-Branch Activity / Non-Branch Operations"
+],
+"answer": 1,
+"explain": "'Strengthen engagement through Next Best Actions (NBA) / Next Best Offers (NBO) across digital channels.' The same section also covers using analytics to identify and recover income leakage, mobilising the contact centre ecosystem for branch-free loan disbursements, and structured outbound calling for pre-approved products.",
+"why": [
+"Not the stated expansion.",
+"Correct - NBA = Next Best Actions and NBO = Next Best Offers, deployed across digital channels.",
+"Invented expansion.",
+"Invented expansion."
+],
+"trick": "NBA acts, NBO offers - both are the 'Next Best' thing across digital channels.",
+"takeaway": "LEAD GENERATION: analytics to identify and recover INCOME LEAKAGE; contact centre to enable loan DISBURSEMENTS WITHOUT BRANCH INTERVENTION; NEXT BEST ACTIONS (NBA) / NEXT BEST OFFERS (NBO) across digital channels; structured OUTBOUND CALLING for pre-approved products and lead conversion.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q145",
+"ch": 3,
+"topic": "Assurance functions",
+"subtopic": "One View Dashboard",
+"level": 4,
+"type": "direct",
+"q": "The One View Dashboard hosted on the Bank's in-house COMPORT Portal enables monitoring of:",
+"options": [
+"Branch footfall, queue times and Seva Sarathi deployment",
+"Deposit and advances growth against FY27 aspirations",
+"Regulatory communications, returns, inspections and key compliance indicators through a single interface",
+"Law enforcement agency references from CBI and ED"
+],
+"answer": 2,
+"explain": "'One View Dashboard has been hosted on the Bank's in-house COMPORT Portal. The dashboard enables monitoring of regulatory communications, returns, inspections and key compliance indicators through a single interface.'",
+"why": [
+"Branch footfall and Seva Sarathi belong to the Customer First priority, not the compliance dashboard.",
+"Business growth is tracked against the FY27 aspiration table, not the One View Dashboard.",
+"Correct - regulatory communications, returns, inspections and key compliance indicators in a single interface.",
+"LEA communications from CBI and ED are handled by the C.L.E.A.R. Portal, not the One View Dashboard."
+],
+"trick": "ONE VIEW on COMPORT = one screen for four things: communications, returns, inspections, compliance indicators.",
+"takeaway": "ASSURANCE: ONE VIEW DASHBOARD on the in-house COMPORT PORTAL monitors REGULATORY COMMUNICATIONS, RETURNS, INSPECTIONS and KEY COMPLIANCE INDICATORS in a single interface; an INCIDENT REPORTING MODULE (penalties, show cause notices, regulatory actions) and a COMPLIANCE LIBRARY are being developed. Zero tolerance for regulatory breaches.",
+"src": "pp. 10-17",
+"retest": {
+"q": "The Incident Reporting Module being developed is to facilitate reporting of:",
+"options": [
+"Customer grievances and NPS scores",
+"Penalties, show cause notices and regulatory actions",
+"Fraud attempts flagged by AI/ML",
+"Staff disciplinary cases"
+],
+"answer": 1,
+"explain": "The Incident Reporting Module facilitates reporting of penalties, show cause notices and regulatory actions, while the Compliance Library acts as a repository of regulatory knowledge and institutional memory."
+}
+},
+{
+"id": "c03-q146",
+"ch": 3,
+"topic": "Assurance functions",
+"subtopic": "C.L.E.A.R. Portal",
+"level": 3,
+"type": "direct",
+"q": "The C.L.E.A.R. Portal stands for Centralised LEA Automated Response Portal. It manages communication received from agencies such as CBI and ED in coordination with:",
+"options": [
+"The Integrated IT & Digital Audit Unit (IDAU)",
+"The Data Principal Rights Management system",
+"The Compliance Library",
+"The centralised Cyber Cell"
+],
+"answer": 3,
+"explain": "'The Bank has also come up with the Centralised LEA Automated Response (C.L.E.A.R.) Portal. The portal leverages analytics for managing communication received from law enforcement agencies such as CBI, ED and works in coordination with the centralised Cyber Cell to ensure efficient tracking and timely responses.'",
+"why": [
+"IDAU is the newly introduced Integrated IT & Digital Audit Unit, a separate audit initiative.",
+"DPRM is a DPDP Act 2023 deliverable, unrelated to LEA responses.",
+"The Compliance Library is a repository of regulatory knowledge, not the C.L.E.A.R. counterpart.",
+"Correct - C.L.E.A.R. works in coordination with the centralised Cyber Cell for efficient tracking and timely responses."
+],
+"trick": "C.L.E.A.R. = Centralised LEA Automated Response; CBI/ED letters -> analytics -> Cyber Cell -> timely reply.",
+"takeaway": "C.L.E.A.R. = CENTRALISED LEA AUTOMATED RESPONSE PORTAL: analytics-led handling of communications from LAW ENFORCEMENT AGENCIES such as CBI and ED, coordinated with the CENTRALISED CYBER CELL for efficient tracking and timely responses.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q147",
+"ch": 3,
+"topic": "Assurance functions",
+"subtopic": "DPDP Act compliance",
+"level": 4,
+"type": "direct",
+"q": "To ensure compliance with the Digital Personal Data Protection (DPDP) Act, 2023, the Bank proposes all of the following EXCEPT:",
+"options": [
+"Implementation of the new version of AMLOCK",
+"An in-house Centralised Consent Management Solution (CCMS)",
+"A Data Principal Rights Management (DPRM) system",
+"A Data Privacy Impact Assessment (DPIA)"
+],
+"answer": 0,
+"explain": "For DPDP Act, 2023 compliance the Bank proposes to finalise Data Privacy Notices and Consent Forms, develop an in-house Centralised Consent Management Solution (CCMS), implement a Data Principal Rights Management (DPRM) system and undertake a Data Privacy Impact Assessment (DPIA). The new version of AMLOCK belongs to the AML-CFT framework, not DPDP compliance.",
+"why": [
+"Correct - the new AMLOCK version is an AML-CFT (transaction monitoring) measure, not a DPDP Act deliverable.",
+"CCMS is an explicit DPDP Act deliverable.",
+"DPRM is an explicit DPDP Act deliverable.",
+"DPIA is an explicit DPDP Act deliverable."
+],
+"trick": "DPDP family all start with 'Data' or 'Consent': Notices/Consent Forms, CCMS, DPRM, DPIA. AMLOCK is money-laundering, not privacy.",
+"takeaway": "DPDP ACT, 2023 compliance: finalise DATA PRIVACY NOTICES and CONSENT FORMS, build in-house CENTRALISED CONSENT MANAGEMENT SOLUTION (CCMS), implement DATA PRINCIPAL RIGHTS MANAGEMENT (DPRM), undertake DATA PRIVACY IMPACT ASSESSMENT (DPIA).",
+"src": "pp. 10-17",
+"retest": {
+"q": "The DPDP Act referred to in the chapter is of which year?",
+"options": [
+"2023",
+"2019",
+"2025",
+"2027"
+],
+"answer": 0,
+"explain": "The chapter refers to the Digital Personal Data Protection (DPDP) Act, 2023."
+}
+},
+{
+"id": "c03-q148",
+"ch": 3,
+"topic": "Assurance functions",
+"subtopic": "AML-CFT framework",
+"level": 4,
+"type": "direct",
+"q": "To strengthen the AML-CFT framework, the Bank proposes implementation of a new version of AMLOCK. AMLOCK is:",
+"options": [
+"A customer consent management platform",
+"The Transaction Monitoring System, whose new version aims to reduce false positives",
+"The internal audit scoring methodology",
+"A portal for responding to law enforcement agencies"
+],
+"answer": 1,
+"explain": "'To further strengthen the AML-CFT framework, the Bank proposes implementation of the new version of AMLOCK (Transaction Monitoring System) to reduce false positives, revamp of Customer Risk Categorisation (CRC), enhancements for CTR reporting, automation of PEP and non-face-to-face customer risk categorisation and exploration of Agentic AI tools for advanced transaction monitoring.'",
+"why": [
+"Consent management is the CCMS under DPDP Act compliance.",
+"Correct - AMLOCK is the Transaction Monitoring System and the new version is to reduce false positives.",
+"The audit scoring methodology is RFIA, being replaced by a Risk Assessment Methodology.",
+"That describes the C.L.E.A.R. Portal."
+],
+"trick": "AMLOCK locks on to transactions - new version fires fewer false alarms.",
+"takeaway": "AML-CFT: new version of AMLOCK (TRANSACTION MONITORING SYSTEM) to REDUCE FALSE POSITIVES; revamp of CUSTOMER RISK CATEGORISATION (CRC); enhancements for CTR REPORTING; automation of PEP and NON-FACE-TO-FACE customer risk categorisation; exploration of AGENTIC AI tools for advanced transaction monitoring.",
+"src": "pp. 10-17"
+},
+{
+"id": "c03-q149",
+"ch": 3,
+"topic": "Assurance functions",
+"subtopic": "Audit methodology and IDAU",
+"level": 4,
+"type": "direct",
+"q": "Under Methodology Enhancement, internal audit is transitioning:",
+"options": [
+"From a Risk Assessment Methodology to RFIA Scoring",
+"From manual inspection to the RFIA Scoring Methodology",
+"From the RFIA Scoring Methodology to a more robust Risk Assessment Methodology",
+"From branch audit to concurrent audit only"
+],
+"answer": 2,
+"explain": "'Methodology Enhancement: Transition from RFIA Scoring Methodology to a more robust Risk Assessment Methodology'. Alongside, the newly introduced Integrated IT & Digital Audit Unit (IDAU) gives comprehensive coverage of the Bank's IT and digital risk framework.",
+"why": [
+"The direction is reversed - RFIA is being moved AWAY from.",
+"RFIA is the methodology being replaced, not the destination.",
+"Correct - from RFIA Scoring Methodology to a more robust Risk Assessment Methodology.",
+"No such transition is stated in the chapter."
+],
+"trick": "Out with RFIA scoring, in with Risk Assessment. New unit for IT audit = IDAU.",
+"takeaway": "AUDIT: transition FROM RFIA SCORING METHODOLOGY TO a more robust RISK ASSESSMENT METHODOLOGY; new INTEGRATED IT & DIGITAL AUDIT UNIT (IDAU) covers the IT and digital risk framework; increased use of data analytics, automation and AI/ML for continuous monitoring and EARLY DETECTION OF RED FLAGS.",
+"src": "pp. 10-17",
+"retest": {
+"q": "IDAU stands for:",
+"options": [
+"Internal Data Audit Unit",
+"IT Data Assurance Unit",
+"Integrated IT & Digital Audit Unit",
+"Independent Digital Assurance Unit"
+],
+"answer": 2,
+"explain": "IDAU is the newly introduced Integrated IT & Digital Audit Unit, giving comprehensive coverage of the Bank's IT and digital risk framework."
+}
+},
+{
+"id": "c03-q150",
+"ch": 3,
+"topic": "HR Transformation",
+"subtopic": "Mass outreach programmes",
+"level": 3,
+"type": "sequence",
+"q": "Following the success of the Next Leap and Super SBI 1.0 programmes, which mass outreach programme was conducted, and in which year?",
+"options": [
+"HR-UDAY, in FY27",
+"SPARK, in FY25",
+"Super SBI 1.0, in FY26",
+"Super SBI 2.0, in FY26"
+],
+"answer": 3,
+"explain": "'Looking at the overwhelming success of the Next Leap and Super SBI 1.0 programmes, the Bank has successfully conducted a follow up mass outreach Super SBI 2.0 in FY26, preparing our frontline employees and senior operating functionaries to confidently face the evolving financial landscape.'",
+"why": [
+"HR-UDAY launches in FY27 as an HR ecosystem, not as a mass outreach programme.",
+"SPARK is the learning management platform, not a mass outreach programme.",
+"Super SBI 1.0 is the earlier programme whose success led to the follow-up; the FY26 programme is 2.0.",
+"Correct - Super SBI 2.0 was conducted in FY26 for frontline employees and senior operating functionaries."
+],
+"trick": "Next Leap -> Super SBI 1.0 -> Super SBI 2.0 (FY26) -> HR-UDAY (FY27).",
+"takeaway": "HR sequence: NEXT LEAP and SUPER SBI 1.0, then SUPER SBI 2.0 mass outreach in FY26 for FRONTLINE EMPLOYEES and SENIOR OPERATING FUNCTIONARIES; FY27 brings the structural shift with HR-UDAY.",
+"src": "pp. 10-17"
+}
 ]

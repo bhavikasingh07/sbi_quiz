@@ -1,16 +1,1798 @@
 [
-{"id":"c20-q001","ch":20,"topic":"Digital milestones","subtopic":"Firsts","level":3,"type":"match","q":"SBI's first ATM was installed in 1993 at which location?","options":["Backbay Reclamation, Mumbai","JAMSHEDPUR","Kolkata","New Delhi"],"answer":1,"explain":"The first ATM was installed at JAMSHEDPUR in 1993. Backbay Reclamation, Mumbai, was the site of the FIRST COMPUTERIZED BRANCH in 1992 — a different milestone and a different year.","why":["Correct for the first COMPUTERIZED BRANCH (1992), not the first ATM.","Correct — Jamshedpur, 1993.","Not the recorded location.","Not the recorded location."],"trick":"1992 Mumbai computerised the branch; 1993 Jamshedpur gave the first ATM.","takeaway":"1992 first computerized branch at BACKBAY RECLAMATION, Mumbai · 1993 FIRST ATM at JAMSHEDPUR · 2000 OnlineSBI · 2002 ATM-cum-debit card · 2003 CBS · 2009 SBI Freedom · 2014 first Indian bank with a payment gateway (SBI e-Pay) · 2017 India's first Banking & Lifestyle App · 2019 most followed bank globally on social media.","src":"pp. 521-540"},
-{"id":"c20-q002","ch":20,"topic":"YONO","subtopic":"Name and launch","level":2,"type":"direct","q":"YONO stands for, and was launched in:","options":["'Your Online Nexus Online', 2019","'YOU ONLY NEED ONE', NOVEMBER 2017","'Your One Nation Online', 2014","'You Only Need Online', 2021"],"answer":1,"explain":"YONO expands to 'YOU ONLY NEED ONE' and was launched in NOVEMBER 2017, with the tagline 'LIFESTYLE AND BANKING, DONO'. Registrations stood at 12.4 CRORE as on 31.03.2024.","why":["Neither the expansion nor the year is correct.","Correct — You Only Need One, November 2017.","2014 is the payment-gateway milestone, not YONO.","Neither the expansion nor the year is correct."],"trick":"One app for everything — 'You Only Need One', and 'Lifestyle and Banking, Dono'.","takeaway":"YONO = 'YOU ONLY NEED ONE'; tagline 'LIFESTYLE AND BANKING, DONO'; launched NOVEMBER 2017; 12.4 CRORE registrations as on 31.03.2024.","src":"pp. 521-540"},
-{"id":"c20-q003","ch":20,"topic":"YONO","subtopic":"Compatibility","level":3,"type":"tricky","q":"Which operating system is NOT compatible with YONO?","options":["Android 12.0 and above","iOS 11.0 and above","WINDOWS","Both Android and iOS"],"answer":2,"explain":"YONO requires ANDROID 12.0 AND ABOVE or iOS 11.0 AND ABOVE. WINDOWS is NOT COMPATIBLE. The registration rule is strictly one-to-one-to-one: ONE CBS RMN → ONE YONO USER → ONE DEVICE.","why":["Android 12.0+ is supported.","iOS 11.0+ is supported.","Correct — Windows is not compatible.","Both are supported."],"trick":"Android 12, iOS 11, Windows never.","takeaway":"YONO compatibility: ANDROID 12.0+ · iOS 11.0+ · WINDOWS NOT COMPATIBLE. ONE CBS RMN → ONE YONO USER → ONE DEVICE.","src":"pp. 521-540"},
-{"id":"c20-q004","ch":20,"topic":"YONO","subtopic":"Segments","level":3,"type":"sequence","q":"Which YONO segment was launched LAST?","options":["YONO Retail (2017)","YONO Krishi (2019)","YONO Business (2019)","YONO MERCHANT (2021)"],"answer":3,"explain":"The segment launch order is YONO Retail 2017, then YONO Krishi, YONO Business and YONO Global all in 2019, and finally YONO MERCHANT in 2021.","why":["Retail was the first, in 2017.","Krishi came in 2019, before Merchant.","Business came in 2019, before Merchant.","Correct — YONO Merchant, 2021, is the last."],"trick":"Retail 2017 → the 2019 trio (Krishi, Business, Global) → Merchant 2021.","takeaway":"YONO segments: RETAIL 2017 · KRISHI 2019 · BUSINESS 2019 · GLOBAL 2019 · MERCHANT 2021.","src":"pp. 521-540"},
-{"id":"c20-q005","ch":20,"topic":"YONO limits","subtopic":"Quick Transfer","level":4,"type":"numerical","q":"The Quick Transfer limit in YONO is Rs. 50,000 per transaction. What is the overall per-day cap?","options":["Rs. 50,000","Rs. 5 lakh","RS. 25 LAKH","Rs. 2 crore"],"answer":2,"explain":"Quick Transfer is Rs. 50,000 per transaction, within an OVERALL per-day cap of RS. 25 LAKH. Self-account transfer is Rs. 2 CRORE; third-party transfer, RTGS and NEFT are Rs. 25 LAKH; IMPS is Rs. 5 LAKH; UPI is Rs. 1 LAKH.","why":["Rs. 50,000 is the per-transaction limit, not the daily cap.","Rs. 5 lakh is the IMPS limit.","Correct — Rs. 25 lakh overall per day.","Rs. 2 crore is the self-account transfer limit."],"trick":"Rs. 50,000 a time, Rs. 25 lakh a day.","takeaway":"YONO limits: QUICK TRANSFER Rs. 50,000/txn within an overall Rs. 25 LAKH/day · SELF ACCOUNT Rs. 2 CRORE · THIRD PARTY Rs. 25 LAKH · RTGS/NEFT Rs. 25 LAKH · IMPS Rs. 5 LAKH · UPI Rs. 1 LAKH · NEW BENEFICIARY first 4 days Rs. 5 LAKH · activation default reduced to 1 HOUR from 4 hours.","src":"pp. 521-540","retest":{"q":"For a NEWLY ADDED beneficiary, what limit applies during the first 4 days?","options":["Rs. 50,000","RS. 5 LAKH","Rs. 25 lakh","No limit"],"answer":1,"explain":"A new beneficiary carries a Rs. 5 LAKH limit for the first 4 days. The activation waiting time has been reduced to a default of 1 HOUR from the earlier 4 hours."}},
-{"id":"c20-q006","ch":20,"topic":"YONO deposits","subtopic":"Minimum amounts","level":4,"type":"exception","q":"Opening a regular fixed deposit through YONO needs a minimum of Rs. 1,000. What is the minimum for a SENIOR CITIZEN?","options":["Rs. 1,000 — the same","RS. 10,000","Rs. 5,000","Rs. 1,50,000"],"answer":1,"explain":"A regular FD through YONO needs a minimum of Rs. 1,000, but for a SENIOR CITIZEN the minimum is RS. 10,000. The Tax Saver deposit has a MAXIMUM of Rs. 1,50,000, a LOCK-IN OF 5 YEARS, NO PREMATURE CLOSURE and NO OVERDRAFT facility.","why":["Senior citizens face a higher minimum.","Correct — Rs. 10,000 for a senior citizen.","Not the prescribed figure.","Rs. 1,50,000 is the Tax Saver maximum."],"trick":"Senior citizens need ten times the regular minimum through YONO.","takeaway":"YONO FD: regular minimum Rs. 1,000; SENIOR CITIZEN minimum RS. 10,000. TAX SAVER: maximum Rs. 1,50,000, LOCK-IN 5 YEARS, NO premature closure, NO overdraft.","src":"pp. 521-540"},
-{"id":"c20-q007","ch":20,"topic":"Wearables","subtopic":"Limits","level":4,"type":"numerical","q":"For SBI wearable devices, the limits are:","options":["Rs. 5,000 per transaction, 5 transactions a day, Rs. 15,000 a day, maximum 3 wearables","Rs. 2,000 per transaction, unlimited transactions","Rs. 10,000 per transaction, 3 transactions a day","Rs. 5,000 per transaction, no daily cap"],"answer":0,"explain":"Wearables permit RS. 5,000 PER TRANSACTION, a MAXIMUM OF 5 TRANSACTIONS PER DAY, RS. 15,000 PER DAY, and a MAXIMUM OF 3 WEARABLES per customer. SBI One Touch carries Rs. 5,000 per transaction and Rs. 15,000 per day, with issuance at Rs. 399 + GST and AMC at Rs. 200 + GST; its IVR is for BLOCKING ONLY.","why":["Correct — Rs. 5,000/txn, 5 txns, Rs. 15,000/day, 3 devices.","Neither figure matches.","Neither figure matches.","There is a Rs. 15,000 daily cap."],"trick":"Five thousand a tap, five taps, fifteen thousand a day, three devices.","takeaway":"WEARABLES: Rs. 5,000/txn · MAX 5 txns/day · Rs. 15,000/day · MAX 3 WEARABLES. SBI ONE TOUCH: Rs. 5,000/txn, Rs. 15,000/day; ISSUANCE Rs. 399 + GST, AMC Rs. 200 + GST; IVR FOR BLOCKING ONLY.","src":"pp. 521-540"},
-{"id":"c20-q008","ch":20,"topic":"CBDC","subtopic":"eRupee limits","level":4,"type":"numerical","q":"What is the CBDC (eRupee) wallet limit, and the per-transaction limit?","options":["Wallet Rs. 25,000; per transaction Rs. 10,000","WALLET RS. 1,00,000; PER TRANSACTION RS. 10,000","Wallet Rs. 1,00,000; per transaction Rs. 25,000","Wallet Rs. 10,000; per transaction Rs. 1,00,000"],"answer":1,"explain":"The CBDC / eRupee WALLET LIMIT is RS. 1,00,000 and the PER TRANSACTION limit is RS. 10,000. LOADING and UNLOADING are capped at RS. 25,000 PER DAY and 20 COUNTS per day.","why":["Rs. 25,000 is the load/unload daily cap, not the wallet limit.","Correct — wallet Rs. 1,00,000, per transaction Rs. 10,000.","Rs. 25,000 is the load/unload cap, not the per-transaction limit.","These figures are reversed."],"trick":"Wallet holds a lakh; each spend is ten thousand; loading is twenty-five thousand a day.","takeaway":"CBDC / eRUPEE: WALLET Rs. 1,00,000 · PER TRANSACTION Rs. 10,000 · LOAD/UNLOAD Rs. 25,000 PER DAY and 20 COUNTS per day.","src":"pp. 521-540"},
-{"id":"c20-q009","ch":20,"topic":"YONO Cash","subtopic":"Purpose and validity","level":4,"type":"conceptual","q":"YONO Cash was introduced chiefly to counter which risk, and its transaction number is valid for how long?","options":["Cheque fraud; 24 hours","CARD CLONING / SKIMMING FRAUD; a MAXIMUM OF 4 HOURS","Phishing; 1 hour","Identity theft; 48 hours"],"answer":1,"explain":"YONO Cash enables card-less cash withdrawal, introduced chiefly against CARD CLONING and SKIMMING FRAUD. The transaction number is valid for a MAXIMUM OF 4 HOURS and the ENTIRE AMOUNT must be withdrawn in a SINGLE TRANSACTION.","why":["Cheque fraud is not the stated driver, and the validity is 4 hours.","Correct — card cloning, 4 hours maximum.","Phishing is not the stated driver.","Neither element matches."],"trick":"No card at the ATM means nothing to clone — and the code dies in four hours.","takeaway":"YONO CASH: card-less withdrawal against CARD CLONING fraud; transaction number valid MAX 4 HOURS; ENTIRE AMOUNT in a SINGLE TRANSACTION. Limits: @ATM Rs. 20,000 · @CSP Rs. 10,000 · @PoS Rs. 2,000 · YONO Shop@PoS Rs. 10,000 · CUMULATIVE Rs. 40,000 PER CIF PER DAY.","src":"pp. 521-540","retest":{"q":"What is the cumulative YONO Cash limit per CIF per day?","options":["Rs. 20,000","Rs. 10,000","RS. 40,000","Rs. 2,000"],"answer":2,"explain":"The cumulative YONO Cash limit is Rs. 40,000 PER CIF PER DAY, across @ATM Rs. 20,000, @CSP Rs. 10,000, @PoS Rs. 2,000 and YONO Shop@PoS Rs. 10,000."}},
-{"id":"c20-q010","ch":20,"topic":"YONO Cash","subtopic":"Channel limits","level":4,"type":"match","q":"The YONO Cash limit at a PoS terminal is:","options":["Rs. 20,000","Rs. 10,000","RS. 2,000","Rs. 40,000"],"answer":2,"explain":"YONO Cash @PoS is capped at RS. 2,000 — the lowest of the four channels. @ATM is Rs. 20,000, @CSP is Rs. 10,000, and YONO Shop@PoS is Rs. 10,000, against a cumulative Rs. 40,000 per CIF per day.","why":["Rs. 20,000 is the @ATM limit.","Rs. 10,000 applies at a CSP and at YONO Shop@PoS.","Correct — Rs. 2,000 at a PoS terminal.","Rs. 40,000 is the cumulative daily figure."],"trick":"The plain PoS counter gets the smallest allowance — two thousand.","takeaway":"YONO Cash by channel: @ATM Rs. 20,000 · @CSP Rs. 10,000 · @PoS Rs. 2,000 · YONO Shop@PoS Rs. 10,000 · cumulative Rs. 40,000 per CIF per day.","src":"pp. 521-540"},
-{"id":"c20-q011","ch":20,"topic":"YONO Lite","subtopic":"Biometric login","level":4,"type":"exception","q":"Under YONO Lite biometric login, which transactions carry a NIL limit?","options":["All transactions","FD/RD, RTGS, YONO Cash and new beneficiaries","Only UPI","Only QR cash"],"answer":1,"explain":"Biometric login in YONO Lite permits a general limit of Rs. 5,000 and Rs. 4,000 for QR cash, but the limit is NIL for FIXED/RECURRING DEPOSITS, RTGS, YONO CASH and NEW BENEFICIARIES — these cannot be done on a biometric login at all.","why":["General transactions are allowed up to Rs. 5,000.","Correct — FD/RD, RTGS, YONO Cash and new beneficiaries are NIL.","UPI is not in the NIL list.","QR cash has a Rs. 4,000 limit, not NIL."],"trick":"A fingerprint buys you small payments — never a new beneficiary or a big-ticket channel.","takeaway":"YONO LITE BIOMETRIC LOGIN: general Rs. 5,000 · QR CASH Rs. 4,000 · NIL for FD/RD, RTGS, YONO CASH and NEW BENEFICIARIES.","src":"pp. 521-540"},
-{"id":"c20-q012","ch":20,"topic":"Minor accounts","subtopic":"Uniform cap","level":4,"type":"tricky","q":"For a MINOR's account, what transaction limit applies?","options":["The same limits as an adult","RS. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN","Rs. 50,000 for transfers only","Minors cannot transact"],"answer":1,"explain":"A minor's account carries RS. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN — a single uniform cap, not a set of per-channel figures. This is a favourite examination point because it overrides all the channel limits.","why":["Adult limits do not apply to a minor's account.","Correct — Rs. 5,000 uniformly, across every type and every column.","The cap is uniform, not transfer-specific.","Minors may transact, within Rs. 5,000."],"trick":"One figure covers everything for a minor — five thousand, full stop.","takeaway":"MINOR ACCOUNT: Rs. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN.","src":"pp. 521-540"},
-{"id":"c20-q013","ch":20,"topic":"YONO Lite","subtopic":"Statements and languages","level":3,"type":"numerical","q":"In YONO Lite, the mini statement shows how many transactions and the m-passbook how many?","options":["10 and 150","20 and 100","10 and 100","5 and 50"],"answer":0,"explain":"The MINI STATEMENT shows the last 10 TRANSACTIONS and the M-PASSBOOK the last 150 TRANSACTIONS. YONO Lite is available in 13 LANGUAGES, and the password for a downloaded statement is the ACCOUNT NUMBER.","why":["Correct — 10 in the mini statement, 150 in the m-passbook.","Neither figure matches.","The m-passbook shows 150, not 100.","Neither figure matches."],"trick":"Ten on the mini, a hundred and fifty in the passbook.","takeaway":"YONO LITE: 13 LANGUAGES · MINI STATEMENT 10 transactions · M-PASSBOOK 150 transactions · statement PASSWORD = ACCOUNT NUMBER · maximum FOUR interbank and FOUR intra-bank beneficiaries per day · IMPS charges Rs. 2 / Rs. 6 / Rs. 10 by slab.","src":"pp. 521-540"},
-{"id":"c20-q014","ch":20,"topic":"Beneficiaries","subtopic":"Daily additions","level":4,"type":"numerical","q":"How many beneficiaries may be added per day?","options":["Four in total","A MAXIMUM OF FOUR INTERBANK and FOUR INTRA-BANK — eight in all","Two of each","Unlimited"],"answer":1,"explain":"A maximum of FOUR INTERBANK and FOUR INTRA-BANK beneficiaries may be added per day — the two counts are separate, not a shared total of four.","why":["Four is the limit for each category separately, not in total.","Correct — four interbank and four intra-bank, counted separately.","Two is not the prescribed figure.","There is a daily limit."],"trick":"Four outside the bank, four inside — the counts do not share a pot.","takeaway":"Beneficiary additions: MAXIMUM FOUR INTERBANK and FOUR INTRA-BANK per day, counted separately.","src":"pp. 521-540"}
+{
+"id": "c20-q001",
+"ch": 20,
+"topic": "Digital milestones",
+"subtopic": "Firsts",
+"level": 3,
+"type": "match",
+"q": "SBI's first ATM was installed in 1993 at which location?",
+"options": [
+"Backbay Reclamation, Mumbai",
+"JAMSHEDPUR",
+"Kolkata",
+"New Delhi"
+],
+"answer": 1,
+"explain": "The first ATM was installed at JAMSHEDPUR in 1993. Backbay Reclamation, Mumbai, was the site of the FIRST COMPUTERIZED BRANCH in 1992 — a different milestone and a different year.",
+"why": [
+"Correct for the first COMPUTERIZED BRANCH (1992), not the first ATM.",
+"Correct — Jamshedpur, 1993.",
+"Not the recorded location.",
+"Not the recorded location."
+],
+"trick": "1992 Mumbai computerised the branch; 1993 Jamshedpur gave the first ATM.",
+"takeaway": "1992 first computerized branch at BACKBAY RECLAMATION, Mumbai · 1993 FIRST ATM at JAMSHEDPUR · 2000 OnlineSBI · 2002 ATM-cum-debit card · 2003 CBS · 2009 SBI Freedom · 2014 first Indian bank with a payment gateway (SBI e-Pay) · 2017 India's first Banking & Lifestyle App · 2019 most followed bank globally on social media.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q002",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Name and launch",
+"level": 2,
+"type": "direct",
+"q": "YONO stands for, and was launched in:",
+"options": [
+"'Your Online Nexus Online', 2019",
+"'YOU ONLY NEED ONE', NOVEMBER 2017",
+"'Your One Nation Online', 2014",
+"'You Only Need Online', 2021"
+],
+"answer": 1,
+"explain": "YONO expands to 'YOU ONLY NEED ONE' and was launched in NOVEMBER 2017, with the tagline 'LIFESTYLE AND BANKING, DONO'. Registrations stood at 12.4 CRORE as on 31.03.2024.",
+"why": [
+"Neither the expansion nor the year is correct.",
+"Correct — You Only Need One, November 2017.",
+"2014 is the payment-gateway milestone, not YONO.",
+"Neither the expansion nor the year is correct."
+],
+"trick": "One app for everything — 'You Only Need One', and 'Lifestyle and Banking, Dono'.",
+"takeaway": "YONO = 'YOU ONLY NEED ONE'; tagline 'LIFESTYLE AND BANKING, DONO'; launched NOVEMBER 2017; 12.4 CRORE registrations as on 31.03.2024.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q003",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Compatibility",
+"level": 3,
+"type": "tricky",
+"q": "Which operating system is NOT compatible with YONO?",
+"options": [
+"Android 12.0 and above",
+"iOS 11.0 and above",
+"WINDOWS",
+"Both Android and iOS"
+],
+"answer": 2,
+"explain": "YONO requires ANDROID 12.0 AND ABOVE or iOS 11.0 AND ABOVE. WINDOWS is NOT COMPATIBLE. The registration rule is strictly one-to-one-to-one: ONE CBS RMN → ONE YONO USER → ONE DEVICE.",
+"why": [
+"Android 12.0+ is supported.",
+"iOS 11.0+ is supported.",
+"Correct — Windows is not compatible.",
+"Both are supported."
+],
+"trick": "Android 12, iOS 11, Windows never.",
+"takeaway": "YONO compatibility: ANDROID 12.0+ · iOS 11.0+ · WINDOWS NOT COMPATIBLE. ONE CBS RMN → ONE YONO USER → ONE DEVICE.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q004",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Segments",
+"level": 3,
+"type": "sequence",
+"q": "Which YONO segment was launched LAST?",
+"options": [
+"YONO Retail (2017)",
+"YONO Krishi (2019)",
+"YONO Business (2019)",
+"YONO MERCHANT (2021)"
+],
+"answer": 3,
+"explain": "The segment launch order is YONO Retail 2017, then YONO Krishi, YONO Business and YONO Global all in 2019, and finally YONO MERCHANT in 2021.",
+"why": [
+"Retail was the first, in 2017.",
+"Krishi came in 2019, before Merchant.",
+"Business came in 2019, before Merchant.",
+"Correct — YONO Merchant, 2021, is the last."
+],
+"trick": "Retail 2017 → the 2019 trio (Krishi, Business, Global) → Merchant 2021.",
+"takeaway": "YONO segments: RETAIL 2017 · KRISHI 2019 · BUSINESS 2019 · GLOBAL 2019 · MERCHANT 2021.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q005",
+"ch": 20,
+"topic": "YONO limits",
+"subtopic": "Quick Transfer",
+"level": 4,
+"type": "numerical",
+"q": "The Quick Transfer limit in YONO is Rs. 50,000 per transaction. What is the overall per-day cap?",
+"options": [
+"Rs. 50,000",
+"Rs. 5 lakh",
+"RS. 25 LAKH",
+"Rs. 2 crore"
+],
+"answer": 2,
+"explain": "Quick Transfer is Rs. 50,000 per transaction, within an OVERALL per-day cap of RS. 25 LAKH. Self-account transfer is Rs. 2 CRORE; third-party transfer, RTGS and NEFT are Rs. 25 LAKH; IMPS is Rs. 5 LAKH; UPI is Rs. 1 LAKH.",
+"why": [
+"Rs. 50,000 is the per-transaction limit, not the daily cap.",
+"Rs. 5 lakh is the IMPS limit.",
+"Correct — Rs. 25 lakh overall per day.",
+"Rs. 2 crore is the self-account transfer limit."
+],
+"trick": "Rs. 50,000 a time, Rs. 25 lakh a day.",
+"takeaway": "YONO limits: QUICK TRANSFER Rs. 50,000/txn within an overall Rs. 25 LAKH/day · SELF ACCOUNT Rs. 2 CRORE · THIRD PARTY Rs. 25 LAKH · RTGS/NEFT Rs. 25 LAKH · IMPS Rs. 5 LAKH · UPI Rs. 1 LAKH · NEW BENEFICIARY first 4 days Rs. 5 LAKH · activation default reduced to 1 HOUR from 4 hours.",
+"src": "pp. 521-540",
+"retest": {
+"q": "For a NEWLY ADDED beneficiary, what limit applies during the first 4 days?",
+"options": [
+"Rs. 50,000",
+"RS. 5 LAKH",
+"Rs. 25 lakh",
+"No limit"
+],
+"answer": 1,
+"explain": "A new beneficiary carries a Rs. 5 LAKH limit for the first 4 days. The activation waiting time has been reduced to a default of 1 HOUR from the earlier 4 hours."
+}
+},
+{
+"id": "c20-q006",
+"ch": 20,
+"topic": "YONO deposits",
+"subtopic": "Minimum amounts",
+"level": 4,
+"type": "exception",
+"q": "Opening a regular fixed deposit through YONO needs a minimum of Rs. 1,000. What is the minimum for a SENIOR CITIZEN?",
+"options": [
+"Rs. 1,000 — the same",
+"RS. 10,000",
+"Rs. 5,000",
+"Rs. 1,50,000"
+],
+"answer": 1,
+"explain": "A regular FD through YONO needs a minimum of Rs. 1,000, but for a SENIOR CITIZEN the minimum is RS. 10,000. The Tax Saver deposit has a MAXIMUM of Rs. 1,50,000, a LOCK-IN OF 5 YEARS, NO PREMATURE CLOSURE and NO OVERDRAFT facility.",
+"why": [
+"Senior citizens face a higher minimum.",
+"Correct — Rs. 10,000 for a senior citizen.",
+"Not the prescribed figure.",
+"Rs. 1,50,000 is the Tax Saver maximum."
+],
+"trick": "Senior citizens need ten times the regular minimum through YONO.",
+"takeaway": "YONO FD: regular minimum Rs. 1,000; SENIOR CITIZEN minimum RS. 10,000. TAX SAVER: maximum Rs. 1,50,000, LOCK-IN 5 YEARS, NO premature closure, NO overdraft.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q007",
+"ch": 20,
+"topic": "Wearables",
+"subtopic": "Limits",
+"level": 4,
+"type": "numerical",
+"q": "For SBI wearable devices, the limits are:",
+"options": [
+"Rs. 5,000 per transaction, 5 transactions a day, Rs. 15,000 a day, maximum 3 wearables",
+"Rs. 2,000 per transaction, unlimited transactions",
+"Rs. 10,000 per transaction, 3 transactions a day",
+"Rs. 5,000 per transaction, no daily cap"
+],
+"answer": 0,
+"explain": "Wearables permit RS. 5,000 PER TRANSACTION, a MAXIMUM OF 5 TRANSACTIONS PER DAY, RS. 15,000 PER DAY, and a MAXIMUM OF 3 WEARABLES per customer. SBI One Touch carries Rs. 5,000 per transaction and Rs. 15,000 per day, with issuance at Rs. 399 + GST and AMC at Rs. 200 + GST; its IVR is for BLOCKING ONLY.",
+"why": [
+"Correct — Rs. 5,000/txn, 5 txns, Rs. 15,000/day, 3 devices.",
+"Neither figure matches.",
+"Neither figure matches.",
+"There is a Rs. 15,000 daily cap."
+],
+"trick": "Five thousand a tap, five taps, fifteen thousand a day, three devices.",
+"takeaway": "WEARABLES: Rs. 5,000/txn · MAX 5 txns/day · Rs. 15,000/day · MAX 3 WEARABLES. SBI ONE TOUCH: Rs. 5,000/txn, Rs. 15,000/day; ISSUANCE Rs. 399 + GST, AMC Rs. 200 + GST; IVR FOR BLOCKING ONLY.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q008",
+"ch": 20,
+"topic": "CBDC",
+"subtopic": "eRupee limits",
+"level": 4,
+"type": "numerical",
+"q": "What is the CBDC (eRupee) wallet limit, and the per-transaction limit?",
+"options": [
+"Wallet Rs. 25,000; per transaction Rs. 10,000",
+"WALLET RS. 1,00,000; PER TRANSACTION RS. 10,000",
+"Wallet Rs. 1,00,000; per transaction Rs. 25,000",
+"Wallet Rs. 10,000; per transaction Rs. 1,00,000"
+],
+"answer": 1,
+"explain": "The CBDC / eRupee WALLET LIMIT is RS. 1,00,000 and the PER TRANSACTION limit is RS. 10,000. LOADING and UNLOADING are capped at RS. 25,000 PER DAY and 20 COUNTS per day.",
+"why": [
+"Rs. 25,000 is the load/unload daily cap, not the wallet limit.",
+"Correct — wallet Rs. 1,00,000, per transaction Rs. 10,000.",
+"Rs. 25,000 is the load/unload cap, not the per-transaction limit.",
+"These figures are reversed."
+],
+"trick": "Wallet holds a lakh; each spend is ten thousand; loading is twenty-five thousand a day.",
+"takeaway": "CBDC / eRUPEE: WALLET Rs. 1,00,000 · PER TRANSACTION Rs. 10,000 · LOAD/UNLOAD Rs. 25,000 PER DAY and 20 COUNTS per day.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q009",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "Purpose and validity",
+"level": 4,
+"type": "conceptual",
+"q": "YONO Cash was introduced chiefly to counter which risk, and its transaction number is valid for how long?",
+"options": [
+"Cheque fraud; 24 hours",
+"CARD CLONING / SKIMMING FRAUD; a MAXIMUM OF 4 HOURS",
+"Phishing; 1 hour",
+"Identity theft; 48 hours"
+],
+"answer": 1,
+"explain": "YONO Cash enables card-less cash withdrawal, introduced chiefly against CARD CLONING and SKIMMING FRAUD. The transaction number is valid for a MAXIMUM OF 4 HOURS and the ENTIRE AMOUNT must be withdrawn in a SINGLE TRANSACTION.",
+"why": [
+"Cheque fraud is not the stated driver, and the validity is 4 hours.",
+"Correct — card cloning, 4 hours maximum.",
+"Phishing is not the stated driver.",
+"Neither element matches."
+],
+"trick": "No card at the ATM means nothing to clone — and the code dies in four hours.",
+"takeaway": "YONO CASH: card-less withdrawal against CARD CLONING fraud; transaction number valid MAX 4 HOURS; ENTIRE AMOUNT in a SINGLE TRANSACTION. Limits: @ATM Rs. 20,000 · @CSP Rs. 10,000 · @PoS Rs. 2,000 · YONO Shop@PoS Rs. 10,000 · CUMULATIVE Rs. 40,000 PER CIF PER DAY.",
+"src": "pp. 521-540",
+"retest": {
+"q": "What is the cumulative YONO Cash limit per CIF per day?",
+"options": [
+"Rs. 20,000",
+"Rs. 10,000",
+"RS. 40,000",
+"Rs. 2,000"
+],
+"answer": 2,
+"explain": "The cumulative YONO Cash limit is Rs. 40,000 PER CIF PER DAY, across @ATM Rs. 20,000, @CSP Rs. 10,000, @PoS Rs. 2,000 and YONO Shop@PoS Rs. 10,000."
+}
+},
+{
+"id": "c20-q010",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "Channel limits",
+"level": 4,
+"type": "match",
+"q": "The YONO Cash limit at a PoS terminal is:",
+"options": [
+"Rs. 20,000",
+"Rs. 10,000",
+"RS. 2,000",
+"Rs. 40,000"
+],
+"answer": 2,
+"explain": "YONO Cash @PoS is capped at RS. 2,000 — the lowest of the four channels. @ATM is Rs. 20,000, @CSP is Rs. 10,000, and YONO Shop@PoS is Rs. 10,000, against a cumulative Rs. 40,000 per CIF per day.",
+"why": [
+"Rs. 20,000 is the @ATM limit.",
+"Rs. 10,000 applies at a CSP and at YONO Shop@PoS.",
+"Correct — Rs. 2,000 at a PoS terminal.",
+"Rs. 40,000 is the cumulative daily figure."
+],
+"trick": "The plain PoS counter gets the smallest allowance — two thousand.",
+"takeaway": "YONO Cash by channel: @ATM Rs. 20,000 · @CSP Rs. 10,000 · @PoS Rs. 2,000 · YONO Shop@PoS Rs. 10,000 · cumulative Rs. 40,000 per CIF per day.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q011",
+"ch": 20,
+"topic": "YONO Lite",
+"subtopic": "Biometric login",
+"level": 4,
+"type": "exception",
+"q": "Under YONO Lite biometric login, which transactions carry a NIL limit?",
+"options": [
+"All transactions",
+"FD/RD, RTGS, YONO Cash and new beneficiaries",
+"Only UPI",
+"Only QR cash"
+],
+"answer": 1,
+"explain": "Biometric login in YONO Lite permits a general limit of Rs. 5,000 and Rs. 4,000 for QR cash, but the limit is NIL for FIXED/RECURRING DEPOSITS, RTGS, YONO CASH and NEW BENEFICIARIES — these cannot be done on a biometric login at all.",
+"why": [
+"General transactions are allowed up to Rs. 5,000.",
+"Correct — FD/RD, RTGS, YONO Cash and new beneficiaries are NIL.",
+"UPI is not in the NIL list.",
+"QR cash has a Rs. 4,000 limit, not NIL."
+],
+"trick": "A fingerprint buys you small payments — never a new beneficiary or a big-ticket channel.",
+"takeaway": "YONO LITE BIOMETRIC LOGIN: general Rs. 5,000 · QR CASH Rs. 4,000 · NIL for FD/RD, RTGS, YONO CASH and NEW BENEFICIARIES.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q012",
+"ch": 20,
+"topic": "Minor accounts",
+"subtopic": "Uniform cap",
+"level": 4,
+"type": "tricky",
+"q": "For a MINOR's account, what transaction limit applies?",
+"options": [
+"The same limits as an adult",
+"RS. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN",
+"Rs. 50,000 for transfers only",
+"Minors cannot transact"
+],
+"answer": 1,
+"explain": "A minor's account carries RS. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN — a single uniform cap, not a set of per-channel figures. This is a favourite examination point because it overrides all the channel limits.",
+"why": [
+"Adult limits do not apply to a minor's account.",
+"Correct — Rs. 5,000 uniformly, across every type and every column.",
+"The cap is uniform, not transfer-specific.",
+"Minors may transact, within Rs. 5,000."
+],
+"trick": "One figure covers everything for a minor — five thousand, full stop.",
+"takeaway": "MINOR ACCOUNT: Rs. 5,000 ACROSS EVERY TRANSACTION TYPE AND EVERY LIMIT COLUMN.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q013",
+"ch": 20,
+"topic": "YONO Lite",
+"subtopic": "Statements and languages",
+"level": 3,
+"type": "numerical",
+"q": "In YONO Lite, the mini statement shows how many transactions and the m-passbook how many?",
+"options": [
+"10 and 150",
+"20 and 100",
+"10 and 100",
+"5 and 50"
+],
+"answer": 0,
+"explain": "The MINI STATEMENT shows the last 10 TRANSACTIONS and the M-PASSBOOK the last 150 TRANSACTIONS. YONO Lite is available in 13 LANGUAGES, and the password for a downloaded statement is the ACCOUNT NUMBER.",
+"why": [
+"Correct — 10 in the mini statement, 150 in the m-passbook.",
+"Neither figure matches.",
+"The m-passbook shows 150, not 100.",
+"Neither figure matches."
+],
+"trick": "Ten on the mini, a hundred and fifty in the passbook.",
+"takeaway": "YONO LITE: 13 LANGUAGES · MINI STATEMENT 10 transactions · M-PASSBOOK 150 transactions · statement PASSWORD = ACCOUNT NUMBER · maximum FOUR interbank and FOUR intra-bank beneficiaries per day · IMPS charges Rs. 2 / Rs. 6 / Rs. 10 by slab.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q014",
+"ch": 20,
+"topic": "Beneficiaries",
+"subtopic": "Daily additions",
+"level": 4,
+"type": "numerical",
+"q": "How many beneficiaries may be added per day?",
+"options": [
+"Four in total",
+"A MAXIMUM OF FOUR INTERBANK and FOUR INTRA-BANK — eight in all",
+"Two of each",
+"Unlimited"
+],
+"answer": 1,
+"explain": "A maximum of FOUR INTERBANK and FOUR INTRA-BANK beneficiaries may be added per day — the two counts are separate, not a shared total of four.",
+"why": [
+"Four is the limit for each category separately, not in total.",
+"Correct — four interbank and four intra-bank, counted separately.",
+"Two is not the prescribed figure.",
+"There is a daily limit."
+],
+"trick": "Four outside the bank, four inside — the counts do not share a pot.",
+"takeaway": "Beneficiary additions: MAXIMUM FOUR INTERBANK and FOUR INTRA-BANK per day, counted separately.",
+"src": "pp. 521-540"
+},
+{
+"id": "c20-q101",
+"ch": 20,
+"topic": "SBI Digital Journey",
+"subtopic": "Firsts and milestones",
+"level": 2,
+"type": "direct",
+"q": "SBI inaugurated its very first computerized branch at which place and in which year?",
+"options": [
+"Jamshedpur in 1993",
+"Backbay Reclamation, Bombay in 1992",
+"Online SBI centre, New Delhi in 2000",
+"Mumbai Main Branch in 2003"
+],
+"answer": 1,
+"explain": "The source states: SBI inaugurated the very first computerized branch at the Backbay Reclamation in Bombay, in the year 1992. Jamshedpur (1993) was the first ATM, not the first computerized branch.",
+"why": [
+"Wrong - Jamshedpur 1993 was SBI's FIRST ATM, not the first computerized branch.",
+"Correct - Backbay Reclamation, Bombay, 1992 was the very first computerized branch.",
+"Wrong - 2000 was the year the Internet Banking portal Online SBI was launched.",
+"Wrong - 2003 was the year Core Banking Solution was introduced."
+],
+"trick": "BACKBAY-92 comes BEFORE Jamshedpur-93: Branch first, then ATM.",
+"takeaway": "SBI digital firsts: 1st COMPUTERIZED BRANCH Backbay Reclamation Bombay 1992 -> 1st ATM Jamshedpur 1993 -> Online SBI internet banking portal 2000 -> ATM cum Debit Card 2002 -> Core Banking Solution 2003 -> SBI Freedom mobile banking 2009 -> SBI e-pay payment gateway 2014 -> India's first Banking & lifestyle App 2017 -> most followed bank globally 2019.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q102",
+"ch": 20,
+"topic": "SBI Digital Journey",
+"subtopic": "First ATM",
+"level": 2,
+"type": "direct",
+"q": "Moving ahead with digital transformation, SBI set up its first ATM in which city and year?",
+"options": [
+"Jamshedpur in 1993",
+"Bombay in 1992",
+"Jamshedpur in 2002",
+"Kolkata in 2000"
+],
+"answer": 0,
+"explain": "The source states that in the year 1993 SBI set up its first ATM in Jamshedpur. The ATM cum Debit Card came later, in 2002.",
+"why": [
+"Correct - SBI's first ATM was set up at Jamshedpur in 1993.",
+"Wrong - Bombay 1992 was the first computerized branch (Backbay Reclamation).",
+"Wrong - 2002 is the year the ATM cum Debit Card was introduced, not the first ATM.",
+"Wrong - the source names Jamshedpur, not Kolkata, and the year is 1993."
+],
+"trick": "J for Jamshedpur, and 1993 - the ATM arrived one year after the computerized branch.",
+"takeaway": "First ATM: JAMSHEDPUR 1993. ATM cum Debit Card: 2002. Core Banking Solution: 2003. Internet banking portal Online SBI: 2000.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q103",
+"ch": 20,
+"topic": "SBI Digital Journey",
+"subtopic": "Online SBI and CBS",
+"level": 3,
+"type": "sequence",
+"q": "Arrange correctly: the Internet Banking Portal Online SBI, the ATM cum Debit Card and the Core Banking Solution were introduced in which years respectively?",
+"options": [
+"2002, 2000, 2003",
+"2003, 2002, 2000",
+"2000, 2002, 2003",
+"2000, 2003, 2002"
+],
+"answer": 2,
+"explain": "The source states: In 2000 SBI launched its Internet Banking Portal Online SBI and in 2003 Core Banking Solution was introduced; the ATM cum Debit Card was introduced in the year 2002. So the order is 2000 -> 2002 -> 2003.",
+"why": [
+"Wrong - it reverses Online SBI and the debit card years.",
+"Wrong - this is the exact reverse order.",
+"Correct - Online SBI 2000, ATM cum Debit Card 2002, Core Banking Solution 2003.",
+"Wrong - CBS was 2003 and the debit card 2002, not the other way round."
+],
+"trick": "Portal (2000) -> Plastic (2002) -> Platform/CBS (2003) - P, P, P in year order.",
+"takeaway": "ONLINE SBI internet banking portal 2000, ATM CUM DEBIT CARD 2002, CORE BANKING SOLUTION 2003, SBI FREEDOM mobile banking 2009.",
+"src": "pp. 311-325",
+"retest": {
+"q": "SBI took a big leap from computer screen to mobile screen with the launch of SBI Freedom, a mobile banking service, in which year?",
+"options": [
+"2003",
+"2009",
+"2014",
+"2017"
+],
+"answer": 1,
+"explain": "The source says SBI took a big leap from computer screen to mobile screen in the year 2009 with the launch of SBI Freedom, a mobile banking service."
+}
+},
+{
+"id": "c20-q104",
+"ch": 20,
+"topic": "SBI Digital Journey",
+"subtopic": "Payment gateway and app",
+"level": 3,
+"type": "direct",
+"q": "In which year did SBI become the first Indian bank to set up a payment gateway, and what was it called?",
+"options": [
+"2009, SBI Freedom",
+"2017, YONO",
+"2019, BHIM SBI Pay",
+"2014, SBI e-pay"
+],
+"answer": 3,
+"explain": "The source states: 2014 witnessed a huge change in the payment system as SBI became the first Indian bank to set up a payment gateway (SBI e-pay). In 2017 SBI launched India's first Banking & lifestyle App, and in 2019 SBI became the most followed bank globally.",
+"why": [
+"Wrong - SBI Freedom (2009) was the mobile banking service, not a payment gateway.",
+"Wrong - 2017 is when India's first Banking & lifestyle App was launched.",
+"Wrong - 2019 is the year SBI became the most followed bank globally.",
+"Correct - 2014, SBI e-pay, the first payment gateway set up by an Indian bank."
+],
+"trick": "e-PAY in 20-14: pay comes before the lifestyle app (2017).",
+"takeaway": "2014 SBI E-PAY - first Indian bank to set up a PAYMENT GATEWAY. 2017 India's FIRST BANKING & LIFESTYLE APP. 2019 MOST FOLLOWED BANK GLOBALLY.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q105",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Full forms",
+"level": 1,
+"type": "direct",
+"q": "What do YONO and YFEI stand for?",
+"options": [
+"You Only Need One; Yono For Every Indian",
+"Your Online Network Option; Yono For Enterprise India",
+"You Only Need Online; Yono Financial Enquiry Interface",
+"Youth Online Network Operation; Yono For Each Individual"
+],
+"answer": 0,
+"explain": "The source gives YONO as 'YOU ONLY NEED ONE' with the tagline 'Lifestyle and Banking, Dono', and states the full form of YFEI as 'Yono For Every Indian'.",
+"why": [
+"Correct - YONO = You Only Need One; YFEI = Yono For Every Indian.",
+"Wrong - neither expansion appears in the source.",
+"Wrong - YONO is You Only Need ONE, not Online.",
+"Wrong - YFEI is For Every Indian, not For Each Individual."
+],
+"trick": "YONO tagline: Lifestyle and Banking, Dono - You Only Need One app.",
+"takeaway": "YONO = YOU ONLY NEED ONE (tagline: Lifestyle and Banking, Dono). YFEI = YONO FOR EVERY INDIAN, the version introduced on 01.07.2023.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q106",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Launch and registrations",
+"level": 3,
+"type": "numerical",
+"q": "YONO was launched in which month/year and how many registrations had it reached as on 31.03.2024?",
+"options": [
+"Nov 2019; 10.4 crore",
+"July 2023; 12.4 crore",
+"Nov 2017; 12.4 crore",
+"Nov 2017; 24.1 crore"
+],
+"answer": 2,
+"explain": "The source states YONO was launched in Nov 2017 to provide a unique Omni channel (mobiles & Smart Watch) experience to customers, and the journey of the application since inception has been emerging over 12.4 crore registrations as on 31.03.2024.",
+"why": [
+"Wrong - 2019 is the year YONO Krishi/Business/Global were launched, and the figure is not 10.4 crore.",
+"Wrong - 01.07.2023 is the YFEI version date, not the original launch.",
+"Correct - launched Nov 2017 with over 12.4 crore registrations as on 31.03.2024.",
+"Wrong - the registration figure in the source is 12.4 crore, not 24.1 crore."
+],
+"trick": "YONO retail segment is dated 2017 in the segment table - same as its Nov 2017 launch; 12.4 crore by March 2024.",
+"takeaway": "YONO launched NOV 2017, Omni channel (MOBILES & SMART WATCH), over 12.4 CRORE REGISTRATIONS as on 31.03.2024; built using ARTIFICIAL INTELLIGENCE, PREDICTIVE ANALYTICS and MACHINE LEARNING.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q107",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Infrastructure requirement",
+"level": 3,
+"type": "eligibility",
+"q": "Which operating system versions are required to register the YONO application?",
+"options": [
+"Android 11.0 & above and iOS 12.0 & above; Windows also compatible",
+"Android 12.0 & above and iOS 11.0 & above; Windows is not compatible",
+"Android 10.0 & above and iOS 10.0 & above; Windows is not compatible",
+"Any Android or iOS version, with Windows compatible from 2023"
+],
+"answer": 1,
+"explain": "The source states: Smart Phone with OS - Android version 12.0 & above, iOS version 11.0 & above; Windows is not compatible to register YONO application. An active mobile number is mandatory and the customer should possess it at the time of opening the account.",
+"why": [
+"Wrong - the versions are swapped and Windows is NOT compatible.",
+"Correct - Android 12.0 & above, iOS 11.0 & above, Windows not compatible.",
+"Wrong - the minimum versions are higher than this.",
+"Wrong - minimum versions are specified and Windows remains incompatible."
+],
+"trick": "Android 12, iOS 11 - the bigger number goes with the bigger platform name (Android). Windows: out.",
+"takeaway": "YONO / YONO LITE / YONO BUSINESS all need ANDROID 12.0 & ABOVE and iOS 11.0 & ABOVE. WINDOWS IS NOT COMPATIBLE. ACTIVE MOBILE NUMBER MANDATORY at the time of opening account.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q108",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Registration rule",
+"level": 3,
+"type": "conceptual",
+"q": "The new version of the YONO app works with which rule?",
+"options": [
+"One CBS RMN -> multiple YONO users on one device",
+"One YONO user -> up to three mobile devices",
+"One mobile device -> up to four CBS RMNs",
+"One CBS RMN -> One YONO User & One Mobile Device"
+],
+"answer": 3,
+"explain": "The source states: The new version of YONO app will work with the rule - One CBS RMN (Registered Mobile Number) -> One YONO User & One Mobile Device.",
+"why": [
+"Wrong - multiple YONO users per RMN is not permitted under the rule.",
+"Wrong - three devices is the maximum WEARABLES limit, not devices for a YONO user.",
+"Wrong - the rule maps one RMN to one user and one device, not many RMNs to one device.",
+"Correct - One CBS RMN -> One YONO User & One Mobile Device."
+],
+"trick": "One-One-One: one RMN, one user, one device. YONO = You Only Need ONE.",
+"takeaway": "YONO rule: ONE CBS RMN (Registered Mobile Number) -> ONE YONO USER & ONE MOBILE DEVICE. Maximum 3 WEARABLES may be linked to an account.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q109",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "Segments and years",
+"level": 4,
+"type": "match",
+"q": "Match the YONO segments to their years as given in the source: Retail, Krishi, Business, Global, Merchant.",
+"options": [
+"Retail 2017; Krishi 2019; Business 2019; Global 2019; Merchant 2021",
+"Retail 2017; Krishi 2017; Business 2019; Global 2021; Merchant 2021",
+"Retail 2019; Krishi 2019; Business 2021; Global 2021; Merchant 2023",
+"Retail 2017; Krishi 2018; Business 2019; Global 2020; Merchant 2021"
+],
+"answer": 0,
+"explain": "The source table gives: RETAIL 2017, KRISHI 2019, BUSINESS 2019, GLOBAL 2019, MERCHANT 2021.",
+"why": [
+"Correct - Retail 2017, then Krishi, Business and Global all in 2019, and Merchant in 2021.",
+"Wrong - Krishi is 2019 and Global is 2019, not 2017/2021.",
+"Wrong - Retail is 2017 and Merchant is 2021.",
+"Wrong - Krishi is 2019 (not 2018) and Global is 2019 (not 2020)."
+],
+"trick": "2017 Retail alone; THREE in 2019 (Krishi, Business, Global); Merchant last in 2021.",
+"takeaway": "YONO segments: RETAIL 2017, KRISHI 2019, BUSINESS 2019, GLOBAL 2019, MERCHANT 2021.",
+"src": "pp. 311-325",
+"retest": {
+"q": "Which YONO segment is the most recent as per the source segment table?",
+"options": [
+"YONO Krishi",
+"YONO Global",
+"YONO Merchant",
+"YONO Business"
+],
+"answer": 2,
+"explain": "YONO Merchant is dated 2021 in the table, the latest of the five segments (Retail 2017; Krishi, Business and Global 2019)."
+}
+},
+{
+"id": "c20-q110",
+"ch": 20,
+"topic": "YONO",
+"subtopic": "URLs",
+"level": 2,
+"type": "direct",
+"q": "As given in the source, what are the URLs for YONO Business and for RINB?",
+"options": [
+"https://yonobusiness.sbi and https://yono.sbi",
+"https://onlinesbi.com and https://yonokrishi.sbi",
+"https://yonobusimess.sbi and https://onlinesbi.sbi",
+"https://sbibusiness.sbi and https://retailsbi.sbi"
+],
+"answer": 2,
+"explain": "The source gives: URL for YONO Business: Https://yonobusimess.sbi and URL for RINB: https://onlinesbi.sbi. (Note that CINB is accessed through the portal www.onlinesbi.com.)",
+"why": [
+"Wrong - the RINB URL in the source is onlinesbi.sbi.",
+"Wrong - onlinesbi.com is the Internet Banking portal referred to under CINB, not the YONO Business URL.",
+"Correct - YONO Business https://yonobusimess.sbi and RINB https://onlinesbi.sbi, exactly as printed in the source.",
+"Wrong - neither URL appears in the source."
+],
+"trick": "Retail Internet Net Banking -> onlinesbi.SBI; Business -> yonobusimess.SBI; CINB portal -> onlinesbi.COM.",
+"takeaway": "URLs: YONO BUSINESS https://yonobusimess.sbi; RINB https://onlinesbi.sbi; CINB portal www.onlinesbi.com.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q111",
+"ch": 20,
+"topic": "YONO limits",
+"subtopic": "Quick transfer and self accounts",
+"level": 4,
+"type": "numerical",
+"q": "In YONO, what is the Quick Transfer limit and the limit for transfer within self-accounts?",
+"options": [
+"Rs.25,000 per day; Rs.1 Cr per day",
+"Rs.1 lac per day; Rs.2 Cr per day",
+"Rs.50,000 per day; Rs.25 lac per day",
+"Rs.50,000 per day per transaction with an overall limit of Rs.25 lac per day; Rs.2 Cr per day"
+],
+"answer": 3,
+"explain": "The source states: Quick Transfer limit Rs.50000/day per Txn with an overall limit of Rs.25 Lac per day; Transfer within self-accounts Rs.2 Cr/day.",
+"why": [
+"Wrong - Rs.25,000 is the CINB per-user quick transfer figure, and self accounts is Rs.2 Cr.",
+"Wrong - Rs.1 lac is the UPI daily limit in YONO, not Quick Transfer.",
+"Wrong - Rs.25 lac is the overall per day ceiling, not the self-account limit.",
+"Correct - Quick Transfer Rs.50,000/day per transaction, overall Rs.25 lac per day, and self-accounts Rs.2 Cr/day."
+],
+"trick": "Quick Transfer is the SMALL one (Rs.50,000); Self account is the BIG one (Rs.2 Cr) - your own money moves freest.",
+"takeaway": "YONO limits: QUICK TRANSFER Rs.50,000/DAY per txn with overall Rs.25 LAC/DAY; SELF ACCOUNTS Rs.2 CR/DAY; 3rd party within SBI Rs.25 LAC; RTGS/NEFT Rs.25 LAC; IMPS Rs.5 LAC; UPI Rs.1 LAC.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q112",
+"ch": 20,
+"topic": "YONO limits",
+"subtopic": "IMPS, UPI, RTGS/NEFT",
+"level": 4,
+"type": "match",
+"q": "Match the YONO transaction limits: third party transfer within SBI, RTGS/NEFT, IMPS and UPI.",
+"options": [
+"Rs.2 Cr; Rs.25 lac; Rs.1 lac; Rs.5 lac",
+"Rs.25 lac; Rs.25 lac; Rs.5 lac; Rs.1 lac",
+"Rs.25 lac; Rs.50 lac; Rs.5 lac; Rs.2 lac",
+"Rs.5 lac; Rs.25 lac; Rs.1 lac; Rs.50,000"
+],
+"answer": 1,
+"explain": "The source lists for YONO: 3rd party transfer within SBI Rs.25 lac, RTGS/NEFT Rs.25 lac, IMPS Rs.5 lac, UPI Rs.1 lac.",
+"why": [
+"Wrong - IMPS and UPI are swapped; IMPS is Rs.5 lac and UPI Rs.1 lac.",
+"Correct - 3rd party within SBI Rs.25 lac, RTGS/NEFT Rs.25 lac, IMPS Rs.5 lac, UPI Rs.1 lac.",
+"Wrong - RTGS/NEFT is Rs.25 lac (Rs.50 lac is a CINB Saral per-transaction limit) and UPI is Rs.1 lac.",
+"Wrong - these figures do not match the YONO table."
+],
+"trick": "Step down 25 - 25 - 5 - 1 (lacs): SBI party and RTGS/NEFT at 25, IMPS 5, UPI 1.",
+"takeaway": "YONO: 3RD PARTY WITHIN SBI Rs.25 LAC, RTGS/NEFT Rs.25 LAC, IMPS Rs.5 LAC, UPI Rs.1 LAC, QR CASH WITHDRAWAL Rs.4,000, YONO CASH Rs.20,000.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q113",
+"ch": 20,
+"topic": "YONO deposits",
+"subtopic": "FD and RD limits",
+"level": 4,
+"type": "numerical",
+"q": "In YONO, what are the RD minimum and maximum amounts, and in what multiples can an RD be opened?",
+"options": [
+"Min Rs.100, Max Rs.99,99,990, in multiples of Rs.10",
+"Min Rs.1,000, Max Rs.99,99,999, in multiples of Rs.100",
+"Min Rs.500, Max Rs.99,99,900, in multiples of Rs.50",
+"Min Rs.100, Max Rs.1,99,99,999, in multiples of Rs.10"
+],
+"answer": 0,
+"explain": "The source gives for YONO: RD Min Rs.100, Max Rs.99,99,990, and RD can be opened in multiples of Rs.10. FD is Min Rs.1,000 and Max Rs.99,99,999.",
+"why": [
+"Correct - RD Min Rs.100, Max Rs.99,99,990, in multiples of Rs.10.",
+"Wrong - those are the FD figures (Min Rs.1,000, Max Rs.99,99,999).",
+"Wrong - Rs.500 multiples belong to YONO Cash@ATM, not RD.",
+"Wrong - Rs.1,99,99,999 is the YONO LITE FD maximum when logging in with User Id & Password."
+],
+"trick": "RD ends in 90 because it must be a multiple of 10; FD ends in 99.",
+"takeaway": "YONO: FD MIN Rs.1,000 MAX Rs.99,99,999. RD MIN Rs.100 MAX Rs.99,99,990, in MULTIPLES OF Rs.10.",
+"src": "pp. 311-325",
+"retest": {
+"q": "The YONO Fixed Deposit maximum amount is:",
+"options": [
+"Rs.99,99,990",
+"Rs.1,50,000",
+"Rs.99,99,999",
+"Rs.1,99,99,999"
+],
+"answer": 2,
+"explain": "YONO FD Max is Rs.99,99,999 (Rs.99,99,990 is the RD maximum, which must be a multiple of Rs.10)."
+}
+},
+{
+"id": "c20-q114",
+"ch": 20,
+"topic": "YONO beneficiary",
+"subtopic": "Cooling period and limit",
+"level": 3,
+"type": "difference",
+"q": "In YONO, the transaction limit for a newly added beneficiary during the first 4 days is Rs.5 lac. By default, third party beneficiary activation time has been reduced to:",
+"options": [
+"30 minutes, from 2 hours earlier",
+"2 hours, from 4 hours earlier",
+"1 hour, from 4 hours earlier",
+"4 hours, from 24 hours earlier"
+],
+"answer": 2,
+"explain": "The source states: Transaction limit for a newly added beneficiary (First 4 days): Rs.5 lac, and third party beneficiary activation by default is reduced to 1 hour (earlier it was 4 hours).",
+"why": [
+"Wrong - the source gives 1 hour reduced from 4 hours.",
+"Wrong - 4 hours was the OLD period, and the new one is 1 hour, not 2.",
+"Correct - default activation is now 1 hour, earlier it was 4 hours.",
+"Wrong - 4 hours is the earlier position, now superseded."
+],
+"trick": "4 hours -> 1 hour, matching the Saral revision; and Rs.5 lac for the first 4 DAYS.",
+"takeaway": "YONO new beneficiary: TRANSACTION LIMIT Rs.5 LAC FOR FIRST 4 DAYS. Third party beneficiary activation now 1 HOUR by default (EARLIER 4 HOURS). Maximum 4 INTERBANK and 4 INTRA BANK beneficiaries can be added in a day.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q115",
+"ch": 20,
+"topic": "YONO deposits",
+"subtopic": "eSTDR / eTDR",
+"level": 4,
+"type": "numerical",
+"q": "For a regular Fixed Deposit through YONO (eSTDR/eTDR), what is the minimum amount for a senior citizen and the tenure range?",
+"options": [
+"Rs.1,000; 5 to 10 years",
+"Rs.10,000; 7 days to 10 years",
+"Rs.10,000; 7 days to 5 years",
+"Rs.5,000; 15 days to 10 years"
+],
+"answer": 1,
+"explain": "The source gives for Fixed Deposit through YONO (eSTDR/eTDR): Regular minimum Rs.1,000; for Senior Citizen minimum Rs.10,000; maximum Rs.99,99,999; Tenure Min 7 days, Max 10 years.",
+"why": [
+"Wrong - Rs.1,000 is the regular minimum and 5-10 years is the Tax Saver FD tenure.",
+"Correct - senior citizen minimum Rs.10,000 and tenure from 7 days to 10 years.",
+"Wrong - the maximum tenure is 10 years, not 5.",
+"Wrong - these figures do not appear in the source."
+],
+"trick": "Senior citizens put in TEN thousand; everyone else ONE thousand. 7 days to 10 years.",
+"takeaway": "YONO eSTDR/eTDR regular FD: MIN Rs.1,000, SENIOR CITIZEN MIN Rs.10,000, MAX Rs.99,99,999, TENURE 7 DAYS to 10 YEARS.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q116",
+"ch": 20,
+"topic": "YONO deposits",
+"subtopic": "Tax Saver FD",
+"level": 4,
+"type": "exception",
+"q": "Which statement about the Tax Saver Fixed Deposit through YONO is INCORRECT?",
+"options": [
+"Minimum amount Rs.1,000 and maximum amount Rs.1,50,000",
+"Minimum lock in period is 5 years and tenure is Min 5 years, Max 10 years",
+"Premature closure during the lock in period of 5 years is not allowed",
+"Overdraft facility is available against this type of FD"
+],
+"answer": 3,
+"explain": "The source expressly states: Overdraft Facility is NOT available against this type of FD. The other three statements - min Rs.1,000, max Rs.1,50,000, lock in 5 years, tenure min 5 max 10 years, and no premature closure during the lock in period - are all correct.",
+"why": [
+"Wrong choice - this IS correct: min Rs.1,000, max Rs.1,50,000.",
+"Wrong choice - this IS correct: lock in 5 years, tenure 5 to 10 years.",
+"Wrong choice - this IS correct: premature closure during the 5 year lock in is not allowed.",
+"Correct - this is the INCORRECT statement; overdraft facility is NOT available against a Tax Saver FD."
+],
+"trick": "Tax Saver = locked and loan-less: no premature closure, NO overdraft, cap Rs.1.5 lakh.",
+"takeaway": "YONO TAX SAVER FD: MIN Rs.1,000, MAX Rs.1,50,000, LOCK IN 5 YEARS, TENURE MIN 5 - MAX 10 YEARS, NO PREMATURE CLOSURE during lock in, NO OVERDRAFT facility.",
+"src": "pp. 311-325",
+"retest": {
+"q": "The maximum amount for a Tax Saver Fixed Deposit through YONO is:",
+"options": [
+"Rs.1,00,000",
+"Rs.1,50,000",
+"Rs.99,99,999",
+"Rs.2,00,000"
+],
+"answer": 1,
+"explain": "The source caps the Tax Saver FD at Rs.1,50,000 (minimum Rs.1,000), unlike the regular FD maximum of Rs.99,99,999."
+}
+},
+{
+"id": "c20-q117",
+"ch": 20,
+"topic": "YONO Wearable",
+"subtopic": "Contactless banking",
+"level": 4,
+"type": "numerical",
+"q": "YONO Wearable allows contactless payments through an NFC debit card chip embedded in the strap of which watch, and what are its transaction limits?",
+"options": [
+"TITAN watch; Rs.5,000 per transaction, maximum 5 transactions a day, subject to a maximum of Rs.15,000",
+"TITAN watch; Rs.2,000 per transaction, maximum 2 transactions a day, up to Rs.4,000",
+"Fastrack watch; Rs.5,000 per transaction with no daily cap",
+"TITAN watch; Rs.10,000 per transaction, maximum 3 transactions a day, up to Rs.30,000"
+],
+"answer": 0,
+"explain": "The source states the NFC debit card chip is embedded in the strap of a TITAN watch, the transaction ceiling is Rs.5,000 per transaction with a maximum of 5 transactions in a day subject to a maximum limit of Rs.15,000, and a customer can have a maximum of 3 wearables linked to his/her account.",
+"why": [
+"Correct - TITAN watch, Rs.5,000 per transaction, maximum 5 transactions a day, overall ceiling Rs.15,000.",
+"Wrong - Rs.2,000 is the YONO Cash@PoS limit, not the wearable limit.",
+"Wrong - the brand is TITAN and there IS a daily cap of Rs.15,000.",
+"Wrong - the ceiling is Rs.5,000 per transaction and Rs.15,000 per day; 3 is the number of wearables allowed, not transactions."
+],
+"trick": "TITAN strap: 5,000 x 5 taps would be 25,000, but the day stops at 15,000. Max 3 wearables.",
+"takeaway": "YONO WEARABLE (Tap and Pay, NFC chip in TITAN watch strap): Rs.5,000 PER TRANSACTION, MAX 5 TRANSACTIONS A DAY, MAXIMUM Rs.15,000 PER DAY, MAXIMUM 3 WEARABLES linked to an account.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q118",
+"ch": 20,
+"topic": "SBI One Touch",
+"subtopic": "Charges and blocking",
+"level": 3,
+"type": "direct",
+"q": "What are the Issuance and Annual Maintenance Charges for SBI One Touch, and through which channels can it be blocked if lost or stolen?",
+"options": [
+"Rs.200 plus GST and Rs.399 plus GST; YONO only",
+"Rs.399 plus GST and Rs.200 plus GST; YONO and Branch only",
+"Rs.399 plus GST and Rs.200 plus GST; YONO / YONO Lite / Branch / IVR",
+"Rs.500 plus GST and Rs.250 plus GST; YONO / YONO Lite / Branch / IVR"
+],
+"answer": 2,
+"explain": "The source table gives Issuance Charges Rs.399/- plus GST and Annual Maintenance Charges Rs.200/- plus GST. It also states the SBI One Touch can be blocked immediately if lost or stolen through YONO / YONO Lite / Branch / IVR, while NFC and POS are enabled through YONO / YONO Lite / Branch.",
+"why": [
+"Wrong - the charges are reversed and more channels than YONO are available for blocking.",
+"Wrong - IVR is also a blocking channel.",
+"Correct - Issuance Rs.399 + GST, AMC Rs.200 + GST, and blocking through YONO / YONO Lite / Branch / IVR.",
+"Wrong - the charges are Rs.399 and Rs.200 plus GST."
+],
+"trick": "Issue high (399), maintain low (200). Blocking gets the extra channel: IVR.",
+"takeaway": "SBI ONE TOUCH: ISSUANCE Rs.399 + GST, AMC Rs.200 + GST; LIMIT Rs.5,000 PER TRANSACTION and Rs.15,000 PER DAY; ENABLE NFC/POS via YONO / YONO LITE / BRANCH; BLOCK via YONO / YONO LITE / BRANCH / IVR; stick the NFC sticker on keychain or back of mobile.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q119",
+"ch": 20,
+"topic": "CBDC / eRupee",
+"subtopic": "Wallet limits",
+"level": 4,
+"type": "numerical",
+"q": "For the CBDC (Digital Rupee / eRupee) wallet, what are the holding capacity and the per day load/unload amount?",
+"options": [
+"Rs.50,000 and Rs.10,000",
+"Rs.1,00,000 and Rs.25,000",
+"Rs.1,00,000 and Rs.10,000",
+"Rs.25,000 and Rs.1,00,000"
+],
+"answer": 1,
+"explain": "The source table gives: Holding capacity for wallet (Amount) Rs.1,00,000; Per day Load / Unload (Amount) Rs.25,000; No. of Load / Unload (Count) 20; Per transaction (pay/collect) Rs.10,000.",
+"why": [
+"Wrong - Rs.10,000 is the per transaction (pay/collect) limit, not the per day load/unload amount.",
+"Correct - holding capacity Rs.1,00,000 and per day load/unload Rs.25,000.",
+"Wrong - Rs.10,000 is the per transaction limit; load/unload per day is Rs.25,000.",
+"Wrong - the two figures are swapped."
+],
+"trick": "Hold a LAKH, load 25K a day, 20 loads, pay 10K a shot.",
+"takeaway": "eRUPEE / CBDC WALLET: HOLDING CAPACITY Rs.1,00,000; PER DAY LOAD/UNLOAD Rs.25,000; NO. OF LOAD/UNLOAD COUNT 20; PER TRANSACTION (pay/collect) Rs.10,000; usable 24 HOURS, 7 DAYS, 365 DAYS A YEAR.",
+"src": "pp. 311-325",
+"retest": {
+"q": "The permitted number of load / unload transactions (count) for the eRupee wallet is:",
+"options": [
+"10",
+"15",
+"20",
+"25"
+],
+"answer": 2,
+"explain": "The CBDC limits table gives the No. of Load / Unload (Count) as 20."
+}
+},
+{
+"id": "c20-q120",
+"ch": 20,
+"topic": "CBDC / eRupee",
+"subtopic": "Concept",
+"level": 3,
+"type": "conceptual",
+"q": "Which statement correctly describes the key difference between eRupee and payment modes such as UPI, NEFT, RTGS and IMPS?",
+"options": [
+"eRupee is issued by commercial banks while UPI is issued by RBI",
+"eRupee can be used only on working days whereas UPI works 24x7",
+"eRupee is available only to corporate customers",
+"eRupee is itself a digital form of currency notes issued by the central bank, whereas UPI, NEFT, RTGS and IMPS use underlying currency/cash to transfer funds"
+],
+"answer": 3,
+"explain": "The source states that CBDC or Digital Rupee or eRupee is a digital form of currency notes issued by the central bank held in a CBDC wallet issued by banks, while other payments like UPI, NEFT, RTGS, IMPS etc use underlying currency/cash to transfer the funds. eRupee can be used 24 hours a day, 7 days a week, 365 days a year.",
+"why": [
+"Wrong - eRupee is issued by the CENTRAL BANK; the WALLET is issued by banks.",
+"Wrong - eRupee can be used 24 hours per day, 7 days a week and 365 days a year.",
+"Wrong - the source places no such restriction; the wallet is linked to the SBI account for loading eRupee.",
+"Correct - eRupee IS digital currency notes issued by the central bank; UPI/NEFT/RTGS/IMPS merely move underlying currency/cash."
+],
+"trick": "eRupee is the NOTE in digital form; UPI is only the PIPE that moves notes.",
+"takeaway": "CBDC / DIGITAL RUPEE / eRUPEE = digital form of CURRENCY NOTES ISSUED BY THE CENTRAL BANK, held in a CBDC WALLET ISSUED BY BANKS and linked to the SBI account; usable 24x7x365; UPI/NEFT/RTGS/IMPS instead use underlying currency/cash.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q121",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "Purpose and validity",
+"level": 3,
+"type": "conceptual",
+"q": "YONO Cash was developed in view of which risk, and what is the validity of the YONO Cash Transaction Number?",
+"options": [
+"Increasing instances of ATM card cloning frauds; maximum 4 hours",
+"Increasing instances of phishing; maximum 24 hours",
+"Increasing instances of cheque forgery; maximum 2 hours",
+"Increasing instances of SIM swap; maximum 1 hour"
+],
+"answer": 0,
+"explain": "The source states: In view of increasing instances of ATM card cloning frauds, YONO Cash is developed for a card-less cash withdrawal facility through the YONO platform, and the Transaction Number for YONO Cash will have a validity of maximum 4 hrs. The customer must withdraw the entire amount in a single transaction - no partial withdrawals under a single transaction number are allowed.",
+"why": [
+"Correct - ATM card cloning frauds, and the transaction number is valid for a maximum of 4 hours.",
+"Wrong - the stated reason is card cloning and the validity is 4 hours.",
+"Wrong - cheque forgery is not the reason given.",
+"Wrong - SIM swap is not mentioned and the validity is 4 hours, not 1."
+],
+"trick": "Cloning -> Card-LESS. The OTP-style transaction number lives 4 hours - the same 4 that caps active transactions.",
+"takeaway": "YONO CASH: card-less withdrawal built against ATM CARD CLONING FRAUDS; TRANSACTION NUMBER VALID MAXIMUM 4 HRS; ENTIRE AMOUNT IN A SINGLE TRANSACTION - NO PARTIAL WITHDRAWALS; MAXIMUM 2 ACTIVE TRANSACTIONS at all channels in 4 hrs.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q122",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "ATM limits",
+"level": 4,
+"type": "numerical",
+"q": "For YONO Cash@ATM, what are the minimum and maximum withdrawal per transaction and the cumulative limit per CIF per day?",
+"options": [
+"Min Rs.100 in multiples of Rs.100; max Rs.10,000; Rs.20,000 per CIF per day",
+"Min Rs.500 in multiples of Rs.500; max Rs.20,000; Rs.20,000 per CIF per day",
+"Min Rs.500 in multiples of Rs.500; max Rs.20,000 per transaction; Rs.40,000 per CIF per day including all 3 channels POS, CSP and ATM",
+"Min Rs.1,000 in multiples of Rs.1,000; max Rs.40,000; Rs.40,000 per CIF per day"
+],
+"answer": 2,
+"explain": "The source states: YONO Cash@ATM, minimum withdrawal is Rs.500 (in multiples of Rs.500) with a maximum ceiling up to Rs.20,000 per transaction, along with a maximum limit of Rs.40,000 per CIF per day which includes all 3 channels POS, CSP and ATM under YONO Cash.",
+"why": [
+"Wrong - Rs.100 multiples and Rs.10,000 belong to YONO Cash@CSP, and Rs.20,000 per day is the YONO Shop@POS cumulative limit.",
+"Wrong - the per CIF per day cumulative limit is Rs.40,000, not Rs.20,000.",
+"Correct - min Rs.500 in multiples of Rs.500, max Rs.20,000 per transaction, cumulative Rs.40,000 per CIF per day across POS, CSP and ATM.",
+"Wrong - the minimum and multiple are Rs.500, not Rs.1,000."
+],
+"trick": "ATM dispenses in 500s: 500 min, 20,000 max a go, 40,000 the whole day across all three channels.",
+"takeaway": "YONO CASH@ATM: MIN Rs.500 in MULTIPLES OF Rs.500, MAX Rs.20,000 PER TRANSACTION, 2 TRANSACTIONS PER DAY, CUMULATIVE Rs.40,000 PER CIF PER DAY including all 3 channels POS, CSP and ATM.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q123",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "PoS and CSP limits",
+"level": 5,
+"type": "match",
+"q": "Match the per transaction maximum limits: YONO Cash@PoS (mPOS) and YONO Cash@CSP.",
+"options": [
+"Rs.10,000 and Rs.2,000, both in multiples of Rs.500",
+"Rs.2,000 and Rs.10,000, both with minimum Rs.100 and in multiples of Rs.100",
+"Rs.5,000 and Rs.20,000, both in multiples of Rs.100",
+"Rs.2,000 and Rs.20,000, both with minimum Rs.500"
+],
+"answer": 1,
+"explain": "The source table gives YONO Cash @ Pos as Rs.2,000 (Min Rs.100 & multiples of Rs.100) and YONO Cash @ CSP as Rs.10,000 (min Rs.100 & in multiples of Rs.100), each with 2 active transactions in 4 hrs and a limit of 2 transactions per day per channel.",
+"why": [
+"Wrong - the amounts are swapped and the multiple is Rs.100, not Rs.500.",
+"Correct - PoS Rs.2,000 and CSP Rs.10,000, each with minimum Rs.100 and in multiples of Rs.100.",
+"Wrong - neither figure matches; Rs.20,000 is the ATM limit.",
+"Wrong - Rs.500 minimum applies only at the ATM; CSP is Rs.10,000, not Rs.20,000."
+],
+"trick": "PoS is smallest (2,000), CSP middle (10,000), ATM largest (20,000) - and only the ATM uses Rs.500 steps.",
+"takeaway": "YONO CASH per transaction: @PoS Rs.2,000, @CSP Rs.10,000, @ATM Rs.20,000. PoS and CSP: MIN Rs.100 in MULTIPLES OF Rs.100; ATM: MIN Rs.500 in MULTIPLES OF Rs.500. Each channel: 2 TRANSACTIONS PER DAY and 2 ACTIVE TRANSACTIONS in 4 HRS.",
+"src": "pp. 311-325",
+"retest": {
+"q": "What is the maximum number of active YONO Cash transactions at all channels at any time, and over what period?",
+"options": [
+"2, in 4 hours",
+"3, in 24 hours",
+"5, in 4 hours",
+"2, in 1 hour"
+],
+"answer": 0,
+"explain": "The source states the maximum number of active transactions at all channels is 2 within 4 hrs, matching the 4 hour validity of the YONO Cash transaction number."
+}
+},
+{
+"id": "c20-q124",
+"ch": 20,
+"topic": "YONO Cash",
+"subtopic": "YONO Shop@POS",
+"level": 4,
+"type": "numerical",
+"q": "For YONO Shop@POS, what is the per day transaction limit and the cumulative limit per CIF per day?",
+"options": [
+"Rs.2,000 and Rs.4,000",
+"Rs.20,000 and Rs.40,000",
+"Rs.5,000 and Rs.15,000",
+"Rs.10,000 per day (min Rs.100 and in multiples of Rs.100) with a cumulative limit of Rs.20,000"
+],
+"answer": 3,
+"explain": "The source table gives YONO Shop@POS as Rs.10,000 (per day) with Min Rs.100 and multiples of Rs.100, a cumulative limit of Rs.20,000, 2 transactions per day and a maximum of 2 active transactions in 4 hrs - note the Rs.20,000 cumulative differs from the Rs.40,000 cumulative applying to the three YONO Cash channels.",
+"why": [
+"Wrong - Rs.2,000 is the YONO Cash@PoS figure.",
+"Wrong - Rs.20,000/Rs.40,000 is the ATM transaction/cumulative pair.",
+"Wrong - Rs.5,000 and Rs.15,000 are the SBI One Touch and wearable limits.",
+"Correct - YONO Shop@POS is Rs.10,000 per day with a cumulative limit of Rs.20,000 per CIF per day."
+],
+"trick": "YONO SHOP keeps its own purse: cumulative 20,000, not the 40,000 shared by PoS, CSP and ATM.",
+"takeaway": "YONO SHOP@POS: Rs.10,000 PER DAY, MIN Rs.100 in MULTIPLES OF Rs.100, CUMULATIVE Rs.20,000 PER CIF PER DAY, 2 TRANSACTIONS PER DAY, 2 ACTIVE TRANSACTIONS (4 HRS). YONO Cash POS+CSP+ATM share Rs.40,000 per CIF per day.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q125",
+"ch": 20,
+"topic": "YONO LITE",
+"subtopic": "Nature and availability",
+"level": 3,
+"type": "direct",
+"q": "Which statement about YONO LITE is correct?",
+"options": [
+"It is a Retail Internet Banking (RINB) application offered on Mobile, supporting English and Hindi, available in Google Play Store, iOS App Store and Windows marketplace, and the app is available in 13 languages",
+"It is a Corporate Internet Banking application available only on Android",
+"It is the merchant acquiring app launched in 2021 and available in 16 languages",
+"It is available only in English and only in the Google Play Store"
+],
+"answer": 0,
+"explain": "The source describes YONO LITE as State Bank's mobile banking application for retail users - a Retail Internet Banking (RINB) application offered on Mobile (supporting English and Hindi languages), available in Google Play Store, iOS App Store and Windows marketplace. Separately, the language table lists 13 for YONO LITE.",
+"why": [
+"Correct - RINB app on mobile, English and Hindi, in Google Play, iOS App Store and Windows marketplace, 13 languages in the app table.",
+"Wrong - YONO LITE is a RETAIL application, and it is available on iOS and Windows marketplace too.",
+"Wrong - YONO Merchant is the 2021 segment; 16 languages is YONO, not YONO LITE.",
+"Wrong - it supports English and Hindi and is available in three stores."
+],
+"trick": "LITE = retail (RINB) on mobile; the app table says 13 for LITE and 16 for YONO.",
+"takeaway": "YONO LITE: State Bank's mobile banking app for RETAIL users, a RINB application on mobile, supports ENGLISH and HINDI, available on GOOGLE PLAY STORE, iOS APP STORE and WINDOWS MARKETPLACE, listed at 13 LANGUAGES in the digital apps table.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q126",
+"ch": 20,
+"topic": "YONO LITE",
+"subtopic": "Statement and QR limits",
+"level": 4,
+"type": "numerical",
+"q": "In YONO LITE, how many transactions appear in the mini statement and the M-passbook, and what is the password for statement download?",
+"options": [
+"20 and 100 transactions; the customer's date of birth",
+"10 transactions and 150 transactions; the account number",
+"15 and 150 transactions; the MPIN",
+"10 and 100 transactions; the CIF number"
+],
+"answer": 1,
+"explain": "The source states: Mini statement at YONO LITE: 10 txn; M-passbook YONO LITE: 150 txn; Password for Statement download through YONO LITE - (A/C No.). The QR cash withdrawal limit is Rs.4,000.",
+"why": [
+"Wrong - the figures are 10 and 150, and the password is the account number.",
+"Correct - mini statement 10 transactions, M-passbook 150 transactions, password is the account number.",
+"Wrong - the mini statement shows 10 transactions and the password is the account number, not the MPIN.",
+"Wrong - the M-passbook shows 150 transactions and the password is the A/C No."
+],
+"trick": "Mini is 10, passbook is 150 (15 times more); unlock with your A/C No.",
+"takeaway": "YONO LITE: MINI STATEMENT 10 TXN, M-PASSBOOK 150 TXN, STATEMENT DOWNLOAD PASSWORD = ACCOUNT NUMBER, QR CASH WITHDRAWAL LIMIT Rs.4,000, YONO CASH Rs.20,000.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q127",
+"ch": 20,
+"topic": "YONO LITE",
+"subtopic": "FD and RD through M-pin vs User Id",
+"level": 5,
+"type": "difference",
+"q": "What is the maximum Fixed Deposit amount that can be booked when logging in through M-pin as against logging in through User Id & Password?",
+"options": [
+"Rs.99,99,999 in both cases",
+"Rs.99,99,999 through M-pin and Rs.1,99,99,999 through User Id & Password",
+"Rs.1,99,99,999 through M-pin and Rs.99,99,999 through User Id & Password",
+"Rs.99,99,900 through M-pin and Rs.1,50,000 through User Id & Password"
+],
+"answer": 1,
+"explain": "The source gives: FD (login Through M-pin) Min Rs.1,000, Max Rs.99,99,999; FD (Login Through User Id & Password) Min Rs.1,000, Max Rs.1,99,99,999; RD (login Through M-pin) Min Rs.100, Max Rs.99,99,900.",
+"why": [
+"Wrong - the User Id & Password route allows a higher maximum of Rs.1,99,99,999.",
+"Correct - M-pin login caps the FD at Rs.99,99,999 while User Id & Password allows up to Rs.1,99,99,999.",
+"Wrong - the two values are reversed; the stronger credential gets the higher limit.",
+"Wrong - Rs.99,99,900 is the RD maximum through M-pin and Rs.1,50,000 is the Tax Saver FD cap."
+],
+"trick": "Stronger login, bigger deposit: User Id & Password doubles the ceiling to nearly Rs.2 crore.",
+"takeaway": "YONO LITE FD: via M-PIN MIN Rs.1,000 MAX Rs.99,99,999; via USER ID & PASSWORD MIN Rs.1,000 MAX Rs.1,99,99,999. RD via M-PIN MIN Rs.100 MAX Rs.99,99,900.",
+"src": "pp. 311-325",
+"retest": {
+"q": "The maximum RD amount in YONO LITE when logging in through M-pin is:",
+"options": [
+"Rs.99,99,990",
+"Rs.99,99,900",
+"Rs.1,99,99,999",
+"Rs.99,99,999"
+],
+"answer": 1,
+"explain": "The source gives RD (login Through M-pin) Min Rs.100, Max Rs.99,99,900 - distinct from the YONO RD maximum of Rs.99,99,990."
+}
+},
+{
+"id": "c20-q128",
+"ch": 20,
+"topic": "Beneficiary management",
+"subtopic": "Number per day",
+"level": 3,
+"type": "direct",
+"q": "How many beneficiaries can be added in a day through YONO LITE and/or INB and/or YONO SBI?",
+"options": [
+"Four in total, interbank and intra bank combined",
+"Two interbank and two intra bank",
+"Unlimited, subject to the Rs.5 lac first-4-days limit",
+"A maximum of four interbank and four intra bank beneficiaries"
+],
+"answer": 3,
+"explain": "The source states: Maximum of Four Interbank and Four Intra Bank beneficiaries can be added in a day through YONO LITE and/or INB and/or YONO SBI, and the transaction limit for a newly added beneficiary for the first 4 days is Rs.5 lac.",
+"why": [
+"Wrong - the four interbank and four intra bank are separate quotas, not a combined four.",
+"Wrong - the number is four of each, not two.",
+"Wrong - a numerical cap does apply.",
+"Correct - maximum FOUR interbank and FOUR intra bank beneficiaries in a day."
+],
+"trick": "4 and 4 for the 4-day Rs.5 lac window - fours all the way.",
+"takeaway": "Maximum 4 INTERBANK and 4 INTRA BANK beneficiaries can be added IN A DAY through YONO LITE / INB / YONO SBI. New beneficiary transaction limit for FIRST 4 DAYS: Rs.5 LAC.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q129",
+"ch": 20,
+"topic": "Charges",
+"subtopic": "IMPS charges",
+"level": 4,
+"type": "numerical",
+"q": "As per the RINB/YONO LITE limits table, what are the IMPS charges for the slabs Rs.25,000 to Rs.1 lac, Rs.1 lac to Rs.2 lac and Rs.2 lac to Rs.5 lac?",
+"options": [
+"Rs.2, Rs.6 and Rs.10",
+"Rs.5, Rs.10 and Rs.15",
+"Nil, Rs.5 and Rs.10",
+"Rs.2, Rs.5 and Rs.20"
+],
+"answer": 0,
+"explain": "The source charges column for IMPS reads: 25k to 1 lac - Rs.2; 1 lac to 2 lac - Rs.6; 2 lac to 5 lac - Rs.10. All other listed transaction types in that table carry Nil charges.",
+"why": [
+"Correct - Rs.2, Rs.6 and Rs.10 for the three IMPS slabs.",
+"Wrong - these figures do not appear in the source table.",
+"Wrong - the first slab carries Rs.2, not Nil.",
+"Wrong - the middle slab is Rs.6 and the top slab Rs.10."
+],
+"trick": "2 - 6 - 10: the charge rises by 4 at each step, and IMPS is the only charged row in the table.",
+"takeaway": "IMPS CHARGES: Rs.25,000 to Rs.1 LAC = Rs.2; Rs.1 LAC to Rs.2 LAC = Rs.6; Rs.2 LAC to Rs.5 LAC = Rs.10. IMPS per transaction and overall daily limit Rs.5 LAKH, EasyPIN limit Rs.5,000. All other rows in the table: NIL charges.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q130",
+"ch": 20,
+"topic": "Digits and codes",
+"subtopic": "Number of digits",
+"level": 4,
+"type": "match",
+"q": "Match the number of digits: MPIN, CKYC No, SYS No, MICR and IFSC.",
+"options": [
+"4, 12, 16, 9, 11",
+"6, 16, 20, 11, 9",
+"6 (MPIN), 14 (CKYC No), 20 (SYS No), 9 (MICR), 11 (IFSC)",
+"8, 14, 20, 11, 9"
+],
+"answer": 2,
+"explain": "The source table gives: MPIN Six, UPI Four or Six, OTP Four or Six, CKYC No Fourteen, SYS No Twenty, MICR Nine, IFSC Eleven, RINB Login password 8 to 20, M-cash passcode Eight, MMID Seven, E-KYC ref No Fifteen.",
+"why": [
+"Wrong - MPIN is six and CKYC is fourteen.",
+"Wrong - CKYC is 14 not 16, and MICR/IFSC are 9 and 11 in that order.",
+"Correct - MPIN 6, CKYC No 14, SYS No 20, MICR 9, IFSC 11.",
+"Wrong - 8 digits is the M-cash passcode, not the MPIN."
+],
+"trick": "MICR 9 then IFSC 11 (alphabetical M before I is reversed, so remember: MICR is the smaller 9).",
+"takeaway": "DIGITS: MPIN 6, UPI 4 or 6, OTP 4 or 6, CKYC No 14, SYS No 20, MICR 9, IFSC 11, RINB LOGIN PASSWORD 8 to 20, M-CASH PASSCODE 8, MMID 7 (first four digits 9002), E-KYC REF NO 15.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q131",
+"ch": 20,
+"topic": "Digits and codes",
+"subtopic": "MMID and reference numbers",
+"level": 5,
+"type": "direct",
+"q": "How many digits does an MMID have, and what are its first four digits for SBI?",
+"options": [
+"Nine digits beginning 9022",
+"Seven digits, with the first four digits being 9002",
+"Eleven digits beginning 9002",
+"Seven digits beginning 7208"
+],
+"answer": 1,
+"explain": "The source table gives MMID as Seven digits and states that the first four digits of MMID are 9002. (9022690226 is the WhatsApp Banking dedicated handle and 7208933148 is the WAREG registration number - neither relates to MMID.)",
+"why": [
+"Wrong - MMID is seven digits and 9022 is the start of the WhatsApp handle number.",
+"Correct - MMID is SEVEN digits with the first four digits 9002.",
+"Wrong - eleven digits is the IFSC length.",
+"Wrong - 7208933148 is the WAREG SMS number for WhatsApp Banking registration."
+],
+"trick": "MMID = 7 digits, and 9002 is the SBI prefix - do not confuse it with the WhatsApp 9022690226.",
+"takeaway": "MMID: 7 DIGITS, FIRST FOUR DIGITS 9002. M-CASH PASSCODE 8 digits. RINB LOGIN PASSWORD 8 to 20. E-KYC REF NO 15 digits. CKYC No 14 digits. SYS No 20 digits.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q132",
+"ch": 20,
+"topic": "Password expiry",
+"subtopic": "Expiry days",
+"level": 5,
+"type": "match",
+"q": "Match the password expiry days: INB login/profile, CINB login/profile, CBS and CBS inactive.",
+"options": [
+"90/365, 180/365, 30, 7",
+"180/365, 90/365, 7, 30",
+"180/180, 90/90, 30, 15",
+"180/365 (INB), 90/365 (CINB), 30 (CBS), 7 days (CBS inactive)"
+],
+"answer": 3,
+"explain": "The source table gives: INB login/profile 180/365; CINB login/profile 90/365; ADS 90 days; EMAIL genetic/personal 90 days; CBS 30; CBS INACTIVE 7 DAYS; MPIN 180.",
+"why": [
+"Wrong - the INB and CINB figures are swapped.",
+"Wrong - CBS is 30 days and CBS inactive is 7 days, not the reverse.",
+"Wrong - the profile password expiry is 365 days for both INB and CINB.",
+"Correct - INB 180/365, CINB 90/365, CBS 30, CBS inactive 7 days."
+],
+"trick": "Corporate is stricter: CINB login expires in 90, retail INB in 180. Profile is 365 for both. MPIN also 180.",
+"takeaway": "PASSWORD EXPIRY: INB LOGIN/PROFILE 180/365; CINB LOGIN/PROFILE 90/365; ADS 90 DAYS; EMAIL GENETIC/PERSONAL 90 DAYS; CBS 30; CBS INACTIVE 7 DAYS; MPIN 180.",
+"src": "pp. 311-325",
+"retest": {
+"q": "The MPIN password expiry, as per the source table, is:",
+"options": [
+"30 days",
+"90 days",
+"180 days",
+"365 days"
+],
+"answer": 2,
+"explain": "The password expiry table gives MPIN as 180 days, the same as the INB login password."
+}
+},
+{
+"id": "c20-q133",
+"ch": 20,
+"topic": "Digital apps",
+"subtopic": "Number of languages",
+"level": 5,
+"type": "match",
+"q": "Match the number of languages available: YONO, YONO LITE, YONO KRISHI and YONO Business.",
+"options": [
+"16 (YONO), 13 (YONO LITE), 12 (YONO KRISHI), 02 (YONO Business)",
+"13, 16, 12, 03",
+"12, 13, 16, 02",
+"16, 12, 13, 10"
+],
+"answer": 0,
+"explain": "The source list of languages in digital apps gives: 16 - YONO; 13 - YONO LITE; 12 - YONO KRISHI; 02 - YONO business; 03 - Bhim sbi pay; 10 - SBI LIFE and GOOGLE PAY; 14 - STMT and PASSBOOK PRINTING; 15 - SBI QUICK; 20 - BHIM APP; 22 - SBI AI; 7 - SBI WhatsApp banking.",
+"why": [
+"Correct - YONO 16, YONO LITE 13, YONO KRISHI 12, YONO Business 02.",
+"Wrong - YONO is 16 and YONO LITE is 13; 03 belongs to Bhim SBI Pay.",
+"Wrong - the three figures are rotated out of order.",
+"Wrong - YONO LITE is 13 and YONO KRISHI is 12; 10 belongs to SBI Life and Google Pay."
+],
+"trick": "Flagship widest: YONO 16 > LITE 13 > KRISHI 12 > Business 2. SBI AI tops the whole list at 22.",
+"takeaway": "LANGUAGES in digital apps: YONO 16, YONO BUSINESS 02, BHIM SBI PAY 03, SBI LIFE & GOOGLE PAY 10, YONO KRISHI 12, YONO LITE 13, STMT & PASSBOOK PRINTING 14, SBI QUICK 15, BHIM APP 20, SBI AI 22, SBI WHATSAPP BANKING 7.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q134",
+"ch": 20,
+"topic": "YONO Pay",
+"subtopic": "Payment channels",
+"level": 2,
+"type": "direct",
+"q": "YONO-Pay helps the user remit money through different channels. How many primary payment channels are linked with YONO-Pay?",
+"options": [
+"5",
+"6",
+"7",
+"10"
+],
+"answer": 2,
+"explain": "The source states: Yono Pay is to help the user for remitting money through different channels. There are 7 primary payment channels linked with YONO-Pay.",
+"why": [
+"Wrong - the source specifies 7.",
+"Wrong - the source specifies 7.",
+"Correct - there are 7 primary payment channels linked with YONO-Pay.",
+"Wrong - 10 is the maximum number of YFEI UPI transactions in 24 hours per account."
+],
+"trick": "YONO-Pay = 7 channels, the same 7 as the digits in an MMID.",
+"takeaway": "YONO-PAY: 7 PRIMARY PAYMENT CHANNELS for remitting money.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q135",
+"ch": 20,
+"topic": "YONO Krishi",
+"subtopic": "YONO Khata",
+"level": 4,
+"type": "exception",
+"q": "Under YONO-Khata, specialized services like Agriculture Gold Loan, Tractor Loan and Kisan Credit Card are listed. Which of these is currently available?",
+"options": [
+"Tractor Loan only",
+"Agricultural Gold Loan only",
+"Kisan Credit Card only",
+"All three are currently available"
+],
+"answer": 1,
+"explain": "The source states that under YONO-Khata, specialized services like Agriculture Gold Loan, Tractor Loan and Kisan Credit Card will be available under this category, but 'Currently, under this, Agricultural Gold Loan is only available.' Regular financial and non-financial services like fund transfer, recharges and bill payment are also offered.",
+"why": [
+"Wrong - the Tractor Loan is listed as a future service, not currently available.",
+"Correct - currently only the AGRICULTURAL GOLD LOAN is available under YONO-Khata.",
+"Wrong - the Kisan Credit Card is listed but not currently available.",
+"Wrong - only one of the three, the Agricultural Gold Loan, is currently available."
+],
+"trick": "Khata = GOLD only for now; tractor and KCC are on the way.",
+"takeaway": "YONO-KHATA (YONO Krishi): regular fund transfer, recharges, bill payment plus specialized services - AGRICULTURE GOLD LOAN, TRACTOR LOAN, KISAN CREDIT CARD - but CURRENTLY ONLY AGRICULTURAL GOLD LOAN IS AVAILABLE.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q136",
+"ch": 20,
+"topic": "YONO Krishi",
+"subtopic": "YONO Bachat",
+"level": 3,
+"type": "direct",
+"q": "Which products are currently offered through the YONO Bachat category of YONO Krishi?",
+"options": [
+"Agricultural Gold Loan, Tractor Loan and Kisan Credit Card",
+"Seeds, fertilizers, pesticides, pumps and harvesters",
+"Weather news, crop advisory and mandi prices",
+"Personal Accident Insurance, Motor Insurance, Health Insurance and SBI Life Sampoorn Suraksha"
+],
+"answer": 3,
+"explain": "The source states YONO Bachat offers investment and insurance products like Mutual Funds, Life Insurance, General Insurance, D-mat accounts etc., and that the products currently offered through this platform are Personal Accident Insurance, Motor Insurance, Health Insurance and SBI Life Sampoorn Suraksha.",
+"why": [
+"Wrong - those are the YONO-Khata specialized loan services.",
+"Wrong - agri inputs are sold through YONO Mandi.",
+"Wrong - weather, crop advisory and mandi prices come from YONO Mitra.",
+"Correct - the four products currently offered under YONO Bachat are Personal Accident Insurance, Motor Insurance, Health Insurance and SBI Life Sampoorn Suraksha."
+],
+"trick": "BACHAT = savings and protection: 3 insurances plus SBI Life Sampoorn Suraksha.",
+"takeaway": "YONO BACHAT: investment and insurance (Mutual Funds, Life Insurance, General Insurance, D-mat). CURRENTLY OFFERED: PERSONAL ACCIDENT INSURANCE, MOTOR INSURANCE, HEALTH INSURANCE, SBI LIFE SAMPOORN SURAKSHA.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q137",
+"ch": 20,
+"topic": "YONO Krishi",
+"subtopic": "YONO Mandi",
+"level": 3,
+"type": "direct",
+"q": "Which of the following is a merchant partner currently available in the Mandi section of YONO-Krishi?",
+"options": [
+"Kisan e Store, Farmers stop, Big Haat, Poorti, BehatarZindagi and Agri Begri",
+"Amazon Kisan, Flipkart Krishi and Reliance Agri",
+"Kisan Credit Card, Tractor Loan and Agri Gold",
+"SBI Life Sampoorn Suraksha and Motor Insurance"
+],
+"answer": 0,
+"explain": "The source lists the different merchant partners available in the Mandi section as: 1. KISAN e STORE, 2. Farmers stop, 3. Big Haat, 4. Poorti, 5. BehatarZindagi, 6. Agri Begri. Before being redirected to a Mandi service provider webpage, the user must read and accept the disclaimer, and only after clicking 'I Agree' is the user redirected.",
+"why": [
+"Correct - these are the six merchant partners named in the Mandi section.",
+"Wrong - none of these appears in the source.",
+"Wrong - these are YONO-Khata loan services, not Mandi merchants.",
+"Wrong - these are YONO Bachat insurance products."
+],
+"trick": "Six Mandi partners: Kisan e Store, Farmers stop, Big Haat, Poorti, BehatarZindagi, Agri Begri - and you must click 'I Agree' first.",
+"takeaway": "YONO MANDI = online marketplace for ALL AGRI-INPUTS (seeds, fertilizers, pesticides, pumps, harvesters). SIX MERCHANT PARTNERS: KISAN e STORE, FARMERS STOP, BIG HAAT, POORTI, BEHATARZINDAGI, AGRI BEGRI. User must read and accept the disclaimer by clicking 'I AGREE' before redirection.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q138",
+"ch": 20,
+"topic": "YONO Krishi",
+"subtopic": "YONO Mitra",
+"level": 2,
+"type": "conceptual",
+"q": "In the YONO-Krishi platform, which component acts as a knowledge hub for all agriculture related information?",
+"options": [
+"YONO Khata",
+"YONO Bachat",
+"YONO Mitra",
+"YONO Mandi"
+],
+"answer": 2,
+"explain": "The source states that 'Mitra' in the YONO-Krishi platform acts as a knowledge hub for all agriculture related information and as a catalyst to improve farm/allied activity income, providing weather news and information, crop advisory, expert advice on fertilizer usage, soil management, best practices in sowing and harvesting, pest management, and market (Mandi) prices.",
+"why": [
+"Wrong - Khata covers regular banking plus specialized agri loan services.",
+"Wrong - Bachat covers investment and insurance products.",
+"Correct - MITRA is the knowledge hub for agriculture related information.",
+"Wrong - Mandi is the online marketplace for agri inputs."
+],
+"trick": "Mitra means friend - a friend gives you ADVICE (knowledge); Mandi gives you GOODS.",
+"takeaway": "YONO KRISHI four parts: KHATA (banking + Agri Gold Loan), BACHAT (investment/insurance), MANDI (agri-input marketplace), MITRA (KNOWLEDGE HUB - weather news, crop advisory, expert advice on fertilizer/soil/sowing/pest management, MARKET (MANDI) PRICES).",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q139",
+"ch": 20,
+"topic": "CINB",
+"subtopic": "Portal and coverage",
+"level": 2,
+"type": "direct",
+"q": "Corporate Internet Banking is offered through which portal, and which entities are covered under it?",
+"options": [
+"www.yonobusimess.sbi; only private limited companies",
+"www.onlinesbi.com; companies, institutions, public sector undertakings and even Government Departments",
+"www.onlinesbi.sbi; only partnership firms and LLPs",
+"www.sbi.co.in; only public sector undertakings"
+],
+"answer": 1,
+"explain": "The source states that State Bank of India offers world class Internet Banking services to all the Customers through the portal www.onlinesbi.com, and that the Corporate Internet Banking (CINB) application provides the necessary services to corporate clients - companies, institutions, public sector undertakings, and even Government Departments are covered under Corporate Internet Banking.",
+"why": [
+"Wrong - yonobusimess.sbi is the YONO Business URL and coverage is far wider than private limited companies.",
+"Correct - www.onlinesbi.com, covering companies, institutions, PSUs and Government Departments.",
+"Wrong - onlinesbi.sbi is the RINB URL, and the coverage is wider.",
+"Wrong - this portal is not given in the source and coverage is not limited to PSUs."
+],
+"trick": "CINB = .COM (Corporate -> onlinesbi.COM); Retail = .SBI (onlinesbi.SBI).",
+"takeaway": "CINB portal: www.ONLINESBI.COM. Covers COMPANIES, INSTITUTIONS, PUBLIC SECTOR UNDERTAKINGS and GOVERNMENT DEPARTMENTS. RINB URL: https://onlinesbi.sbi. YONO Business URL: https://yonobusimess.sbi.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q140",
+"ch": 20,
+"topic": "CINB variants",
+"subtopic": "Old and new names",
+"level": 4,
+"type": "match",
+"q": "Match the earlier CINB product names with their current descriptions: Khata, Saral and Khata Plus.",
+"options": [
+"Khata = Multi User Enquiry Only; Saral = Multi User Transaction rights; Khata Plus = Single User Enquiry Only",
+"Khata = Single User Transaction rights; Saral = Single User Enquiry Only; Khata Plus = Multi User Transaction rights",
+"Khata = Two User variant; Saral = Multi User Enquiry Only; Khata Plus = Multi User multi Admin",
+"Khata = Single User Enquiry Only; Saral = Single User Transaction rights; Khata Plus = Multi User Enquiry Only"
+],
+"answer": 3,
+"explain": "The source lists the CINB variants as: Single User Enquiry Only (earlier known as Khata); Single User - Transaction rights (earlier known as Saral); Two User variant - start-ups and LLP; Multi User Enquiry Only (earlier known as Khata Plus); Multi User - Transaction rights (earlier known as Vyapaar); Multi User, multi Admin - Transaction rights (earlier known as Vistaar).",
+"why": [
+"Wrong - Khata is SINGLE user enquiry only and Saral is single user transaction rights.",
+"Wrong - Khata is enquiry only and Saral carries transaction rights, not the reverse.",
+"Wrong - the Two User variant is a separate product for start-ups and LLP.",
+"Correct - Khata = Single User Enquiry Only, Saral = Single User Transaction rights, Khata Plus = Multi User Enquiry Only."
+],
+"trick": "KHATA = enquiry (just look at the khata); PLUS = multi user; SARAL = single user who can transact.",
+"takeaway": "CINB variants: SINGLE USER ENQUIRY ONLY (Khata), SINGLE USER TRANSACTION RIGHTS (SARAL), TWO USER VARIANT (start-ups and LLP), MULTI USER ENQUIRY ONLY (KHATA PLUS), MULTI USER TRANSACTION RIGHTS (VYAPAAR), MULTI USER MULTI ADMIN TRANSACTION RIGHTS (VISTAAR). Khata can be upgraded to Saral on customer request.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q141",
+"ch": 20,
+"topic": "CINB variants",
+"subtopic": "Vyapaar, Vistaar and Two User",
+"level": 4,
+"type": "match",
+"q": "Which CINB variant is specifically meant for start-ups and LLPs, and what was the earlier name of the Multi User, multi Admin - Transaction rights product?",
+"options": [
+"The Two User variant; earlier known as Vistaar",
+"The Single User Enquiry Only variant; earlier known as Vyapaar",
+"The Multi User Enquiry Only variant; earlier known as Khata Plus",
+"The Saral variant; earlier known as Vistaar"
+],
+"answer": 0,
+"explain": "The source lists a 'Two User variant - start-ups and LLP', and gives 'Multi User, multi Admin - Transaction rights (earlier known as Vistaar)'. Multi User - Transaction rights was earlier known as Vyapaar.",
+"why": [
+"Correct - the Two User variant serves start-ups and LLP, and Multi User multi Admin Transaction rights was earlier Vistaar.",
+"Wrong - Single User Enquiry Only was earlier Khata, and Vyapaar was Multi User Transaction rights.",
+"Wrong - Khata Plus is Multi User ENQUIRY ONLY, not multi Admin with transaction rights.",
+"Wrong - Saral is the single user transaction product, not the multi user multi admin one."
+],
+"trick": "Two users for the two-partner world of start-ups and LLP; VISTAAR = vast = multi user AND multi admin.",
+"takeaway": "CINB: TWO USER VARIANT for START-UPS and LLP. VYAPAAR = MULTI USER TRANSACTION RIGHTS. VISTAAR = MULTI USER, MULTI ADMIN TRANSACTION RIGHTS. Single User Enquiry Only (Khata) can be upgraded to Single User Transaction (Saral) on customer request.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q142",
+"ch": 20,
+"topic": "CINB Saral",
+"subtopic": "Cooling period revision",
+"level": 5,
+"type": "difference",
+"q": "After the revision for the single user product Saral of YONO Business/CINB, a newly added beneficiary is activated within how long, and during what window?",
+"options": [
+"Within 4 hours, if approved during 6.00 AM to 8.00 PM (IST)",
+"Within 2 hours, if added during 8.00 AM to 8.00 PM (IST)",
+"Within one hour, if added during 6.00 AM to 11.00 PM (IST); a beneficiary added after 11.00 PM is activated next day after 6.00 AM (IST)",
+"Immediately at any hour, with no cooling period at all"
+],
+"answer": 2,
+"explain": "The revision table states: existing - a newly added beneficiary is activated within 4 hours, if approved during 6.00 AM to 8.00 PM (IST), and a beneficiary approved after 8.00 PM is activated next day after 8.00 AM (IST). Revised - activation of a newly added beneficiary within one hour, if added during 6.00 AM to 11.00 PM (IST); a beneficiary added after 11.00 PM will be activated next day after 6.00 AM (IST). The cooling period itself is reduced from 4 hours to one hour.",
+"why": [
+"Wrong - that is the EXISTING (pre-revision) position.",
+"Wrong - neither the duration nor the window matches the source.",
+"Correct - one hour activation, window 6.00 AM to 11.00 PM (IST), and after 11.00 PM activation is next day after 6.00 AM (IST).",
+"Wrong - a one hour cooling period still applies, though a customer may approach the branch to bypass it."
+],
+"trick": "Old: 4 hours, 6 AM-8 PM, next day 8 AM. New: 1 hour, 6 AM-11 PM, next day 6 AM.",
+"takeaway": "CINB/YONO BUSINESS SARAL beneficiary: COOLING PERIOD CUT FROM 4 HOURS TO 1 HOUR; activation within ONE HOUR if added 6.00 AM to 11.00 PM IST; added AFTER 11.00 PM -> activated NEXT DAY AFTER 6.00 AM IST (earlier: 4 hours, 6.00 AM-8.00 PM, and next day after 8.00 AM). Customer may approach the BRANCH to BYPASS the cooling period for immediate activation with full limits - NO CHANGE. Cooling period and limits in VAN, IMPS, MMID and UPI - NO CHANGE.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q143",
+"ch": 20,
+"topic": "CINB Saral",
+"subtopic": "New beneficiary transaction limit",
+"level": 5,
+"type": "difference",
+"q": "What is the revised transaction limit after activation of a new beneficiary for the single user product Saral?",
+"options": [
+"Rs.5 lakh for the first 4 days after adding the beneficiary",
+"Rs.10 lakh or the limit set by the user, whichever is lower, up to 4 days in total after activation",
+"Rs.50 lakh per transaction from the first day itself",
+"Rs.2 Crore or the limit set by the user, whichever is higher, for 4 days"
+],
+"answer": 1,
+"explain": "The revision table states: Existing - transaction limit of Rs.5 lakhs for the first 4 days after adding beneficiary and thereafter full transaction limits as per product. Revised - transaction limit of Rs.10 Lakh or the limit set by user, whichever is lower, up to 4 days in total after activation of a new beneficiary; thereafter full transaction limits as per product.",
+"why": [
+"Wrong - Rs.5 lakh for the first 4 days is the EXISTING position, now revised.",
+"Correct - Rs.10 Lakh or the user-set limit, whichever is LOWER, up to 4 days in total after activation.",
+"Wrong - Rs.50 lakh per transaction applies only THEREAFTER, as the full product limit.",
+"Wrong - the test is whichever is LOWER, against Rs.10 lakh, not Rs.2 Crore."
+],
+"trick": "5 lakh doubled to 10 lakh, but 'whichever is LOWER' - the bank keeps the brake on.",
+"takeaway": "CINB SARAL new beneficiary limit: EXISTING Rs.5 LAKH for first 4 days -> REVISED Rs.10 LAKH or the LIMIT SET BY USER, WHICHEVER IS LOWER, UP TO 4 DAYS IN TOTAL after activation; THEREAFTER full product limits - PER TRANSACTION Rs.50 LAKHS, PER DAY Rs.2 CRORE.",
+"src": "pp. 311-325",
+"retest": {
+"q": "After the 4 day window, the full transaction limits for CINB Saral are:",
+"options": [
+"Per transaction Rs.25 lakh, per day Rs.1 Crore",
+"Per transaction Rs.10 lakh, per day Rs.50 lakh",
+"Per transaction Rs.50 lakhs, per day Rs.2 Crore",
+"Per transaction Rs.2 Crore, per day no cap"
+],
+"answer": 2,
+"explain": "The revision table states that thereafter the full transaction limits as per product apply: Per transaction limit Rs.50 Lakhs and Per day transaction limit Rs.2 Crore. Per transaction Rs.2 Crore with no per day cap is the Vyapaar position."
+}
+},
+{
+"id": "c20-q144",
+"ch": 20,
+"topic": "CINB Saral",
+"subtopic": "Bypass and unchanged items",
+"level": 4,
+"type": "statement",
+"q": "Which of the following was marked 'No change' in the Saral cooling period revision circular?",
+"options": [
+"The transaction limit for the first 4 days after adding a beneficiary",
+"The cooling period for activation of a new beneficiary",
+"The window during which a newly added beneficiary is activated",
+"The customer's ability to approach the branch to bypass the cooling period, and the cooling period and limits in VAN, IMPS, MMID and UPI"
+],
+"answer": 3,
+"explain": "The revision table marks 'No change' against two items: (iv) Customer can approach branch to bypass the cooling period and immediate activation of the beneficiary with full transaction limits, and (v) Cooling period in VAN, IMPS, MMID and UPI and Limits. Items (i) to (iii) - the cooling period, the transaction limit and the activation window - were all revised.",
+"why": [
+"Wrong - this was revised from Rs.5 lakh to Rs.10 lakh or the user-set limit, whichever is lower.",
+"Wrong - this was revised from 4 hours to one hour.",
+"Wrong - this was revised from 6.00 AM-8.00 PM to 6.00 AM-11.00 PM.",
+"Correct - the branch bypass facility and the cooling period/limits in VAN, IMPS, MMID and UPI are both marked No change."
+],
+"trick": "The BRANCH route and the VAN/IMPS/MMID/UPI rules stayed put - everything about the beneficiary timing changed.",
+"takeaway": "SARAL revision - NO CHANGE items: (a) CUSTOMER CAN APPROACH BRANCH to BYPASS the cooling period for IMMEDIATE ACTIVATION with FULL TRANSACTION LIMITS; (b) COOLING PERIOD AND LIMITS IN VAN, IMPS, MMID AND UPI. Changed: cooling period 4 HRS -> 1 HR; limit Rs.5 LAKH -> Rs.10 LAKH or user limit whichever lower; window 6 AM-8 PM -> 6 AM-11 PM.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q145",
+"ch": 20,
+"topic": "CINB limits",
+"subtopic": "Third party and RTGS/NEFT",
+"level": 5,
+"type": "match",
+"q": "For Third Party SBI account and RTGS/NEFT transactions, what are the per transaction limits for Saral, Vyapaar and Vistaar respectively?",
+"options": [
+"Rs.50 lac, Rs.2 Cr and Rs.2000 Cr",
+"Rs.25 lac, Rs.50 lac and Rs.1 Cr",
+"Rs.2 Cr, Rs.50 lac and Rs.10,000 Cr",
+"Rs.5 lac, Rs.50 lac and Rs.2000 Cr"
+],
+"answer": 0,
+"explain": "The CINB limits table gives, for both Third Party SBI account and RTGS/NEFT: Saral per transaction Rs.50 lac with a per day limit of Rs.2 Cr; Vyapaar per transaction Rs.2 Cr with no cap on per day; Vistaar per transaction Rs.2000 Cr with no cap on per day.",
+"why": [
+"Correct - Saral Rs.50 lac, Vyapaar Rs.2 Cr, Vistaar Rs.2000 Cr per transaction, with Saral capped at Rs.2 Cr per day and the other two with No Cap.",
+"Wrong - Rs.25 lac and Rs.50 lac are the Saral/Vyapaar Supplier Payment limits.",
+"Wrong - Rs.2 Cr is Vyapaar's per transaction limit, not Saral's; Rs.10,000 Cr is Vistaar's Government/Tax limit.",
+"Wrong - Rs.5 lac is Saral's DD issue and Bill Payment limit."
+],
+"trick": "Per transaction ladder: Saral 50 lac -> Vyapaar 2 Cr -> Vistaar 2000 Cr. Only Saral has a per day cap (Rs.2 Cr); the rest are No Cap.",
+"takeaway": "CINB THIRD PARTY SBI A/C and RTGS/NEFT per transaction / per day: SARAL Rs.50 LAC / Rs.2 CR; VYAPAAR Rs.2 CR / NO CAP; VISTAAR Rs.2000 CR / NO CAP. Per transaction limit for both single and joint authorisation within bank/interbank/government/tax is Rs.50 LAKHS.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q146",
+"ch": 20,
+"topic": "CINB limits",
+"subtopic": "Supplier payment and DD/Bill payment",
+"level": 5,
+"type": "match",
+"q": "What are the Supplier Payment and the DD issue/Bill Payment per transaction limits for CINB Saral?",
+"options": [
+"Rs.50 lac and Rs.50 lac",
+"Rs.5 lac and Rs.25 lac",
+"Rs.25 lac (Supplier Payment, also Rs.25 lac per day) and Rs.5 lac (DD issue and Bill Payment, also Rs.5 lac per day)",
+"Rs.1 cr and Rs.5 cr"
+],
+"answer": 2,
+"explain": "The CINB limits table gives Saral: Supplier Payment Rs.25 lac per transaction and Rs.25 lac per day; DD issue and Bill Payment Rs.5 lac per transaction and Rs.5 lac per day. For Vyapaar, Supplier Payment is Rs.50 lac and DD/Bill Payment Rs.50 lac (both with No Cap per day); for Vistaar, Supplier Payment Rs.2000 Cr and DD/Bill Payment Rs.1 Cr.",
+"why": [
+"Wrong - Rs.50 lac for both is the Vyapaar position.",
+"Wrong - the figures are swapped; Supplier Payment is Rs.25 lac and DD/Bill Payment Rs.5 lac.",
+"Correct - Saral Supplier Payment Rs.25 lac/Rs.25 lac and DD issue & Bill Payment Rs.5 lac/Rs.5 lac.",
+"Wrong - Rs.1 cr is Saral's E-Auction limit and Rs.5 cr its Government/Tax limit."
+],
+"trick": "In Saral, Supplier (25 lac) and DD/Bill (5 lac) have the SAME per transaction and per day figure - the day adds nothing.",
+"takeaway": "CINB SUPPLIER PAYMENT per txn/per day: SARAL Rs.25 LAC/Rs.25 LAC; VYAPAAR Rs.50 LAC/NO CAP; VISTAAR Rs.2000 CR/NO CAP. DD ISSUE AND BILL PAYMENT: SARAL Rs.5 LAC/Rs.5 LAC; VYAPAAR Rs.50 LAC/NO CAP; VISTAAR Rs.1 CR/NO CAP.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q147",
+"ch": 20,
+"topic": "CINB limits",
+"subtopic": "Government/Tax and E-Auction",
+"level": 5,
+"type": "match",
+"q": "For Government/Tax transactions, what are the per transaction limits for Saral, Vyapaar and Vistaar, and what is Saral's E-Auction limit for government departments?",
+"options": [
+"Rs.1 cr, Rs.5 cr, Rs.10 cr; E-Auction Rs.5 cr",
+"Rs.5 cr, Rs.10 cr and Rs.10000 Cr; E-Auction for government department Rs.1 cr (also Rs.1 cr per day)",
+"Rs.50 lac, Rs.2 cr, Rs.2000 Cr; E-Auction No Cap",
+"Rs.5 cr, Rs.5 cr, Rs.5 cr; E-Auction Rs.10 cr"
+],
+"answer": 1,
+"explain": "The CINB limits table gives Government/Tax transaction per transaction limits as Saral Rs.5 cr (Rs.5 cr per day), Vyapaar Rs.10 cr (No Cap per day) and Vistaar Rs.10000 Cr (No Cap per day). For E-Auction for government department, Saral is Rs.1 cr per transaction and Rs.1 cr per day, while Vyapaar and Vistaar are No Cap.",
+"why": [
+"Wrong - Rs.1 cr is the Saral E-Auction limit, not its Government/Tax limit.",
+"Correct - Government/Tax: Saral Rs.5 cr, Vyapaar Rs.10 cr, Vistaar Rs.10000 Cr; Saral E-Auction Rs.1 cr per transaction and per day.",
+"Wrong - those are the Third Party SBI/RTGS/NEFT figures.",
+"Wrong - the three variants have different Government/Tax limits."
+],
+"trick": "Govt/Tax is the only row where Vistaar hits Rs.10,000 Cr - ten times its Rs.2000 Cr elsewhere. E-Auction in Saral is just Rs.1 cr.",
+"takeaway": "CINB GOVERNMENT/TAX TRANSACTION per txn/per day: SARAL Rs.5 CR/Rs.5 CR; VYAPAAR Rs.10 CR/NO CAP; VISTAAR Rs.10000 CR/NO CAP. E-AUCTION FOR GOVERNMENT DEPARTMENT: SARAL Rs.1 CR/Rs.1 CR; VYAPAAR and VISTAAR NO CAP. QUICK TRANSFER: SARAL Rs.1 LAC/Rs.2 LAC; VYAPAAR and VISTAAR Rs.1 LAC/Rs.10 LAC.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q148",
+"ch": 20,
+"topic": "Unauthorized digital transactions",
+"subtopic": "Insurance coverage and nodal officer",
+"level": 5,
+"type": "match",
+"q": "Who is the Nodal Officer for handling insurance claims covering Unauthorized Digital Transactions, and what is the insurance coverage per user for YONO and for UPI?",
+"options": [
+"Branch Manager; YONO Rs.2 lacs and UPI Rs.1 lac",
+"Chief Manager; YONO Rs.2 lacs and UPI Rs.1 lac",
+"Regional Manager; YONO Rs.10 lacs and UPI Rs.50 K",
+"Chief Manager; YONO Rs.1 lac and UPI Rs.50 K"
+],
+"answer": 3,
+"explain": "The source states that the Chief Manager will be the Nodal Officer for handling Insurance claims covering Unauthorized Digital Transactions. The coverage table (per user, any one year and any one account) gives YONO 1 LAC, RETAIL INB 2 LACS, CINB SARAL 2 LACS, CINB VYAPAAR 10 LACS, CINB VISTAAR 10 LACS, YONO LITE 2 LACS, YONO SARAL 2 LACS, YONO VYAPAAR 10 LACS and UPI 50 K.",
+"why": [
+"Wrong - the Nodal Officer is the Chief Manager, and YONO cover is Rs.1 lac.",
+"Wrong - YONO cover is Rs.1 lac and UPI Rs.50 K.",
+"Wrong - the Nodal Officer is the Chief Manager, not the Regional Manager.",
+"Correct - CHIEF MANAGER is the Nodal Officer; YONO cover Rs.1 LAC and UPI Rs.50 K."
+],
+"trick": "UPI lowest at 50K, YONO 1 lac, everything 'Retail INB / Lite / Saral' 2 lacs, Vyapaar and Vistaar 10 lacs.",
+"takeaway": "Nodal Officer for INSURANCE CLAIMS on UNAUTHORIZED DIGITAL TRANSACTIONS: CHIEF MANAGER. COVERAGE PER USER (any one year & any one account): YONO 1 LAC, RETAIL INB 2 LACS, CINB SARAL 2 LACS, CINB VYAPAAR 10 LACS, CINB VISTAAR 10 LACS, YONO LITE 2 LACS, YONO SARAL 2 LACS, YONO VYAPAAR 10 LACS, UPI 50 K.",
+"src": "pp. 311-325"
+},
+{
+"id": "c20-q149",
+"ch": 20,
+"topic": "YFEI",
+"subtopic": "Launch date and UPI limits",
+"level": 5,
+"type": "numerical",
+"q": "YONO For Every Indian (YFEI) was introduced on which date, and what is the limit for the first transaction after setting or resetting the UPI PIN?",
+"options": [
+"01.07.2023; maximum Rs.5,000 per transaction with a cumulative Rs.5,000 in a day for the first 24 hours",
+"01.07.2023; maximum Rs.1,00,000 immediately",
+"01.11.2017; maximum Rs.5,000 for the first 4 days",
+"31.03.2024; maximum Rs.10,000 for the first 24 hours"
+],
+"answer": 0,
+"explain": "The source states the version of YONO introduced on 01.07.2023, also known as YONO For Every Indian (YFEI), is a payment solution allowing account holders of ANY bank participating in UPI to send and receive money. For the first transaction after setting/resetting the UPI PIN the maximum amount is Rs.5,000 and the cumulative amount in a day is Rs.5,000 for the first 24 hours; after 24 hours the per transaction and per day limit is Rs.1,00,000, with a maximum of 10 transactions in 24 hours per account within that Rs.1,00,000 limit.",
+"why": [
+"Correct - YFEI introduced 01.07.2023 with a Rs.5,000 per transaction and Rs.5,000 cumulative cap for the first 24 hours.",
+"Wrong - Rs.1,00,000 applies only AFTER the first 24 hours.",
+"Wrong - Nov 2017 is the original YONO launch, and the restriction runs for 24 hours, not 4 days.",
+"Wrong - 31.03.2024 is the registration-count date, and the first-transaction cap is Rs.5,000."
+],
+"trick": "New UPI PIN = 5K for 24 hours, then 1 lakh and only 10 transactions a day.",
+"takeaway": "YFEI introduced 01.07.2023 - a payment solution for account holders of ANY BANK PARTICIPATING IN UPI. First transaction after SETTING/RESETTING UPI PIN: MAX Rs.5,000 per transaction and Rs.5,000 CUMULATIVE for the FIRST 24 HOURS. AFTER 24 HOURS: Rs.1,00,000 per transaction and per day, MAXIMUM 10 TRANSACTIONS IN 24 HOURS PER ACCOUNT. Existing SBI customers use the 'LET'S GET STARTED' button; new/non-SBI customers use 'REGISTER NOW'.",
+"src": "pp. 311-325",
+"retest": {
+"q": "After 24 hours, the maximum number of UPI transactions permitted in 24 hours per account in YFEI is:",
+"options": [
+"5",
+"7",
+"10",
+"20"
+],
+"answer": 2,
+"explain": "The source states a maximum of 10 transactions can be done in 24 hours per account within the Rs.1,00,000 limit."
+}
+},
+{
+"id": "c20-q150",
+"ch": 20,
+"topic": "WhatsApp Banking",
+"subtopic": "Registration and eligibility",
+"level": 4,
+"type": "direct",
+"q": "To register for SBI WhatsApp Banking using an outgoing SMS, what must be sent and to which number, and which handle sends the acknowledgement?",
+"options": [
+"Send 'REG <Account Number>' to 9022690226; acknowledgement from 7208933148",
+"Send 'Hi SBI' to 7208933148; acknowledgement from 9002690226",
+"Send 'WAREG <Account Number>' to 7208933148; acknowledgement from the WhatsApp dedicated handle 9022690226, after which the customer sends 'Hi SBI' to 9022690226",
+"Send 'WAREG <CIF Number>' to 9022690226; acknowledgement from 7208933148"
+],
+"answer": 2,
+"explain": "The source states: Users need to send SMS WAREG 'Account Number' on 7208933148; on receiving the SMS on the designated VMN the SMS aggregator sends the content to the WhatsApp banking system; upon successful validation of the allowed product code the user gets registered and receives acknowledgement from WhatsApp dedicated handle 9022690226; subsequently the customer sends 'Hi SBI' on 9022690226 and the system presents the WhatsApp menu. Alternatively, registration by OTP: send 'Hi' on 9022690226, enter the last 4 digits of the account number, accept T&C and enter the OTP received on the RMN. Eligibility requires a saving, current or loan account, a mobile number registered with the bank and KYC compliance.",
+"why": [
+"Wrong - the keyword is WAREG and the two numbers are reversed.",
+"Wrong - 'Hi SBI' goes to 9022690226, not to the WAREG number.",
+"Correct - WAREG <Account Number> to 7208933148, acknowledgement from handle 9022690226, then 'Hi SBI' to 9022690226.",
+"Wrong - the account number, not the CIF, is sent, and the numbers are reversed."
+],
+"trick": "WAREG goes OUT to 7208933148; all CHAT happens on 9022690226.",
+"takeaway": "SBI WHATSAPP BANKING (chat-based ENQUIRY service, NON-FINANCIAL transactions; other-bank customers get only generic non-financial information). ELIGIBILITY: SAVING, CURRENT OR LOAN ACCOUNT + MOBILE NUMBER REGISTERED + KYC COMPLIANT. SMS registration: WAREG <Account Number> to 7208933148, acknowledgement from handle 9022690226, then send 'HI SBI' to 9022690226. OTP registration: send 'Hi' to 9022690226 -> enter LAST 4 DIGITS of account number -> accept T&C -> enter OTP on RMN. Available in 7 LANGUAGES.",
+"src": "pp. 311-325"
+}
 ]
